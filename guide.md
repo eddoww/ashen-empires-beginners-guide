@@ -11,7 +11,7 @@ It is written for somebody who has never played. If you only want the order, rea
 | What to do on the first island | [Valinor, level 1 to 10](#valinor-level-1-to-10) |
 | What to do in your town | [Krog](#krog-and-the-black-swamp), [Silvest](#silvest-and-the-silvest-valley) or [Whisperdale](#whisperdale-and-the-darkwoods) |
 | How to level fastest | [The patron](#the-patron-your-main-source-of-levels) up to 40, then [the Trading Mercenary](#level-40-on-the-trading-mercenary) |
-| What to wear | [What to wear from level 8 to 25](#what-to-wear-from-level-8-to-25) |
+| What to wear | [What to wear from level 8 to 25](#what-to-wear-from-level-8-to-25); at any level, [the Gear Optimizer and its builds for 30, 60, 90 and 110](#what-to-wear-at-any-level-the-gear-optimizer) |
 | Which expansion to buy, and how to get a boat | [The expansions](#the-expansions-what-each-one-opens) |
 | How to make things | [Trades: how they work](#trades-how-they-work), [making gear](#trades-making-gear), [potions, food and the rest](#trades-potions-food-and-the-rest) |
 | How to get a creature to fight for you | [Followers](#followers-taming-and-leadership) |
@@ -1801,7 +1801,8 @@ counts bonuses too is not stated. If it does, a Shepherd's Staff and a little sk
 
 ## How far to trust this
 
-The guide was put together in October 2026 from seven sources, and they are not equally sure.
+The guide was put together in October 2026 from seven sources, and the Gear Optimizer's builds were added in
+November. They are not equally sure.
 
 | Source | What it is | Used for |
 |---|---|---|
@@ -1812,6 +1813,7 @@ The guide was put together in October 2026 from seven sources, and they are not 
 | The community map | 1,308 markers | Where banks, gates, portals and shops are |
 | [Dragoneer's Den](https://aedragoneers.com/) | A guild's own pages | The Trading Mercenary's level requirements, followers |
 | Our own play | Two characters run through Valinor, one archer played from level 10 to 35 in Whisperdale, with the game's chat logs | What the game says today |
+| [Gear Optimizer](https://imperialrose.app/gear-optimizer/) (added November 2026) | A guild's tool: the game's own item data, with AE Database's listings for where a piece comes from and its bestiary for drops | The [ready builds by level](#ready-builds-by-level). They are worked out, not played, and nothing else in the guide rests on them |
 
 Where they disagree, the game's data wins on what it holds, the newest patch note wins on rules, and our own logs
 win on what was seen. Three things follow from that, and you will meet them all through the guide:
@@ -2660,9 +2662,12 @@ ourselves in Whisperdale.
 
 ## What to wear from level 8 to 25
 
-Put together from the rewards above. The patron's pieces come on top as your coins allow; they have no level
-requirement and beat most of this in your main attribute, but these give you something in every slot long before
-you can afford the set.
+For any other level, or to check this against your own orbs and expansions, use
+[the Gear Optimizer](#what-to-wear-at-any-level-the-gear-optimizer).
+
+This table is put together from the rewards above. The patron's pieces come on top as your coins allow; they have
+no level requirement and beat most of this in your main attribute, but these give you something in every slot long
+before you can afford the set.
 
 | Slot | From Valinor | Level 8 to 15 | Level 15 to 25 |
 |---|---|---|---|
@@ -2725,10 +2730,83 @@ discovery. If the Warehouse Foreman has already sent you to kill 100 Goblin Pira
 [Half Empty or Half Full?](https://ashenempires.fandom.com/wiki/Half_Empty_or_Half_Full), work on that stage
 at the same camp while searching for the shoe.
 
+## What to wear at any level: the Gear Optimizer
+
+**For gear at any level, use the [Gear Optimizer](https://imperialrose.app/gear-optimizer/).** The Imperial Order
+of the Rose, a guild, made it, and anyone can use it for free without an account. It goes through every item in the
+game for the best set your character can wear, and says where each piece comes from: the monster that drops it,
+the quest that gives it, the trade that makes it.
+
+### How to use it
+
+1. **Your character.** Give your level and your weapon skill: armor asks for your character level, a weapon for
+   the level of its own weapon skill. Choose **My attributes** and give your base orbs, without what gear adds.
+2. **What matters to you.** Start from Warrior, Archer, Mage or Tank, or pick one under **More roles** (small
+   blades, axes, crossbows, healer and more). A role sets the weapon, the shield and what counts most.
+3. **Where it may come from.** Untick the expansions you do not own, and the ways of getting things you will not
+   use, such as events. Set **Monsters up to level** to what you can kill, so that it leaves out drops from
+   harder monsters and bosses.
+4. **Build around a piece.** Pin what you already wear, and the rest is chosen around it. Open a piece you cannot
+   get and choose **Leave it out**; the next best takes its place.
+5. **How to get it all**, under the result, lists first the monsters that drop two or more of the pieces, then
+   each piece by its easiest way.
+
+### Ready builds by level
+
+The optimizer has made a build for each of the four main roles at levels 30, 60, 90 and 110, the highest level.
+Each is the best set at that level with all three expansions and without events, counting drops only from monsters
+up to half again the level (45 for the level 30 builds). Open the build for the bottom of your range, then put in
+your own level, orbs and expansions: it works the set out again for you.
+
+| Your level | Warrior | Archer | Mage | Tank |
+|---|---|---|---|---|
+| 30 to 59 | [Warrior 30](https://imperialrose.app/b/SRDrdXYI) | [Archer 30](https://imperialrose.app/b/SxaNEiyK) | [Mage 30](https://imperialrose.app/b/SyhdWTYA) | [Tank 30](https://imperialrose.app/b/Sl2YH068) |
+| 60 to 89 | [Warrior 60](https://imperialrose.app/b/Sx0gJJCn) | [Archer 60](https://imperialrose.app/b/S45DvdAW) | [Mage 60](https://imperialrose.app/b/SiPrCZTb) | [Tank 60](https://imperialrose.app/b/S1Zg8hC8) |
+| 90 to 109 | [Warrior 90](https://imperialrose.app/b/Sj3OCXMo) | [Archer 90](https://imperialrose.app/b/SIXDzFYA) | [Mage 90](https://imperialrose.app/b/SGNisfzG) | [Tank 90](https://imperialrose.app/b/SY5oUJ9u) |
+| 110 | [Warrior 110](https://imperialrose.app/b/StwNuetG) | [Archer 110](https://imperialrose.app/b/SzJAtk5T) | [Mage 110](https://imperialrose.app/b/SACZ8pHa) | [Tank 110](https://imperialrose.app/b/SwdhCG7v) |
+
+Without any expansion, in the base game only:
+
+| Your level | Warrior | Archer | Mage | Tank |
+|---|---|---|---|---|
+| 60 to 109 | [Warrior 60](https://imperialrose.app/b/ScfoKPHm) | [Archer 60](https://imperialrose.app/b/SQABldwe) | [Mage 60](https://imperialrose.app/b/Sh9EZJvv) | [Tank 60](https://imperialrose.app/b/SLqnsU45) |
+| 110 | [Warrior 110](https://imperialrose.app/b/Sn6sM6QA) | [Archer 110](https://imperialrose.app/b/SvEMfYcS) | [Mage 110](https://imperialrose.app/b/SySLYXdz) | [Tank 110](https://imperialrose.app/b/SRkqfkhq) |
+
+Below 60 without an expansion, open the level 30 build and untick the expansions. Below 30 there is no ready
+build: [What to wear from level 8 to 25](#what-to-wear-from-level-8-to-25) is our own pick, from quests a
+character of that level can do.
+
+Which role is which of the [builds in the Help Menu](#the-four-attributes):
+
+- **Warrior** is the Classic Warrior: Strength, a large blade and a shield.
+- **Archer** is Dexterity and a bow, with no shield, since every bow takes two hands.
+- **Mage** is either mage: Intelligence and a mage weapon, with something in the other hand.
+- **Tank** puts Constitution, armor, block and dodge first, for whoever takes the blows in a group.
+
+The [Builds page](https://imperialrose.app/gear-optimizer/builds/#tab=top) also has builds at 60 and 110 for
+small blades, axes, maces, polearms, unarmed, crossbows, thrown weapons, a battle mage, a healer and every
+resistance; one for a sailor; and the best gear for each trade, such as Mining or Fly-casting. Players publish
+their own builds there and vote on them.
+
+### Read this before you follow a build
+
+- **It looks at what a piece asks to wear it, not to get it.** The monster limit covers drops, not quests. The
+  level 30 builds take the Termigon Eye Ring, worn from level 11, whose quest ends with the boss Umbergon (40); the
+  Pirate Shackles, from Hemrich's Test, which sends you after Boss Scalo. Nearly every build has the Mark of Minos
+  from Celis's Secret, which needs a Lair of Minos Access Ticket from the store and the Slayer of Minotaurs rank
+  (see [What all the quests ask of you](#expansions-store-items-and-events)). Leave out what you cannot get.
+- **The orbs it plans are not a plan for your orbs.** "Plan them for me" places them for the best gear at that
+  one level: the level 30 warrior puts every free orb in Strength and none in Constitution. Place yours as
+  [your build](#the-four-attributes) says, then give them under **My attributes**.
+- **It does not know** drop rates, enchantments, runes, the wear on a piece, or bonuses for wearing a whole set.
+- **The ready builds were worked out, not played.** The optimizer made them itself, and the site marks them
+  "Starter". Nobody has tested them in the game.
+
 ## After your starting region
 
 All three starting regions run out of new quests between level 25 and 28. The patron still pays well up to 50,
-so keep a mission running wherever you go, and use the Stone or a Scroll of Return to hand it in.
+so keep a mission running wherever you go, and use the Stone or a Scroll of Return to hand it in. From level 30,
+open [the ready build for your level](#ready-builds-by-level) in the Gear Optimizer to see what to wear next.
 
 ### The Highlands, level 15 to 50
 
@@ -3414,9 +3492,12 @@ lists every creature with its level and what it drops, and has a
 
 ### ... find better gear?
 
-Besides the quests in this guide: AE Database has a [gear optimizer](https://www.aedatabase.com/optimize.php)
-that picks the best pieces for your level and orbs, and a [list of every quest reward](https://www.aedatabase.com/quest_rewards.php).
-Guilds often keep a hall full of spare gear for their members.
+Use the [Gear Optimizer](https://imperialrose.app/gear-optimizer/): give it your level, orbs and expansions, and
+it picks the best pieces you can wear and says where each comes from. It has
+[ready builds for levels 30, 60, 90 and 110](#ready-builds-by-level), and
+[what to wear from level 8 to 25](#what-to-wear-from-level-8-to-25) is our own pick for the levels before that.
+AE Database keeps a [list of every quest reward](https://www.aedatabase.com/quest_rewards.php). Guilds often keep
+a hall full of spare gear for their members.
 
 ### ... find things outside the game?
 
@@ -3426,7 +3507,8 @@ Guilds often keep a hall full of spare gear for their members.
 | [Discord](https://discord.gg/hfewEHmfYg) | Announcements, patch notes, the community |
 | [AE Guides](https://bofur24.github.io/AEGuides) | A picture walk through every early quest |
 | [Ashen Empires Wiki](https://ashenempires.fandom.com/wiki/Quests) | A page for most quests |
-| [AE Database](https://www.aedatabase.com) | Every item and creature; the gear optimizer; the monster map |
+| [AE Database](https://www.aedatabase.com) | Every item and creature; every quest reward; the monster map |
+| [Gear Optimizer](https://imperialrose.app/gear-optimizer/) | The best gear for your level, orbs and expansions, and [ready builds by level](#ready-builds-by-level) |
 | [Interactive map](https://gork3n.github.io/ashen-empires-map/openlayers.html) | Shops, banks, gates and portals |
 | [Dragoneer's Den](https://aedragoneers.com/) | A guild's pages on trades, magic, followers and sailing |
 
@@ -3628,6 +3710,8 @@ This guide stands on other people's work.
 - **[Dragoneer's Den](https://aedragoneers.com/)**, a guild's site, with Grat Rochord's pages foremost: the
   level each of the Trading Mercenary's missions needs, the list of what can be tamed at which level, how
   followers work, the skill chart and much of what is known about the trades.
+- **The [Gear Optimizer](https://imperialrose.app/gear-optimizer/)** of the Imperial Order of the Rose, a guild:
+  the best gear for any level, and the [ready builds by level](#ready-builds-by-level).
 - **Ashen Empires** itself is the work of Iron Will Games. Every name, quest and picture of the game is theirs.
 
 Each picture on these pages names where it comes from and links back to it.
