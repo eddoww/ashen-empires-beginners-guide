@@ -37,6 +37,7 @@ PAGES = [
     ("requirements", "What the quests ask of you", ["What all the quests ask of you"]),
     ("basics", "Things to know", ["Things a beginner has to know"]),
     ("howto", "How do I ...?", ["How do I ...?"]),
+    ("events", "Events through the year", ["Events through the year"]),
     ("trades", "Trades and Taskmasters", ["Trades: how they work"]),
     ("tradesgear", "Trades: making gear", ["Trades: making gear"]),
     ("tradesrest", "Trades: potions and food", ["Trades: potions, food and the rest"]),

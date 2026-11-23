@@ -10569,6 +10569,90 @@
    "key": "w4bc6d6e95c1d",
    "w": 145,
    "h": 202
+  },
+  {
+   "from": "aeguides",
+   "url": "https://raw.githubusercontent.com/bofur24/AEGuides/74d143ff02aa8bfed69aca38ffd5bea8673fd3f0/Images/NPC/Monsters/Wild_Turkey.png",
+   "caption": "A Wild Turkey, level 30",
+   "kind": "prose",
+   "page": "https://bofur24.github.io/AEGuides/events.html",
+   "key": "a8f8b5d03aeba",
+   "w": 95,
+   "h": 105
+  },
+  {
+   "from": "aeguides",
+   "url": "https://raw.githubusercontent.com/bofur24/AEGuides/74d143ff02aa8bfed69aca38ffd5bea8673fd3f0/Images/SystemMessage/Thanksgiving_System_Message.png",
+   "caption": "The hint where Gobble Wobble is",
+   "kind": "prose",
+   "page": "https://bofur24.github.io/AEGuides/events.html",
+   "key": "a7c25426d0ea5",
+   "w": 516,
+   "h": 42
+  },
+  {
+   "from": "aeguides",
+   "url": "https://raw.githubusercontent.com/bofur24/AEGuides/74d143ff02aa8bfed69aca38ffd5bea8673fd3f0/Images/NPC/Monsters/Gobble_Wobble.png",
+   "caption": "Gobble Wobble, level 80",
+   "kind": "prose",
+   "page": "https://bofur24.github.io/AEGuides/events.html",
+   "key": "ad68d8cb9c156",
+   "w": 123,
+   "h": 103
+  },
+  {
+   "from": "aeguides",
+   "url": "https://raw.githubusercontent.com/bofur24/AEGuides/74d143ff02aa8bfed69aca38ffd5bea8673fd3f0/Images/Items/Totem_of_the_Turkey_Slayer_Stats.png",
+   "caption": "The Totem of the Turkey Slayer",
+   "kind": "prose",
+   "page": "https://bofur24.github.io/AEGuides/events.html",
+   "key": "a9b62e6bec224",
+   "w": 219,
+   "h": 136
+  },
+  {
+   "from": "wiki",
+   "file": "Ancient Demon HH.PNG",
+   "caption": "An Ancient Demon, level 115, in the Hunter's Handbook",
+   "page": "https://ashenempires.fandom.com/wiki/Hell_Siege",
+   "url": "https://static.wikia.nocookie.net/ashenempires/images/7/70/Ancient_Demon_HH.PNG/revision/latest?cb=20260424040826",
+   "by": "Slayer21",
+   "key": "w228124ad70c8",
+   "w": 364,
+   "h": 274
+  },
+  {
+   "from": "wiki",
+   "file": "Spire Spawn Announcement.PNG",
+   "caption": "A spire's announcement: stay away from that town",
+   "page": "https://ashenempires.fandom.com/wiki/Hell_Siege",
+   "url": "https://static.wikia.nocookie.net/ashenempires/images/f/fb/Spire_Spawn_Announcement.PNG/revision/latest?cb=20260513125735",
+   "by": "Slayer21",
+   "key": "w6fcb78c47010",
+   "w": 218,
+   "h": 40
+  },
+  {
+   "from": "wiki",
+   "file": "Event Ticket.png",
+   "caption": "An event ticket, 5 tokens in the store",
+   "page": "https://ashenempires.fandom.com/wiki/Template:Items_Store",
+   "url": "https://static.wikia.nocookie.net/ashenempires/images/9/9e/Event_Ticket.png/revision/latest?cb=20220907075102",
+   "by": "Slayer21",
+   "key": "w5965992727bd",
+   "w": 33,
+   "h": 33
+  },
+  {
+   "from": "wiki",
+   "file": "Fishing Trophy.PNG",
+   "caption": "A fishing tournament trophy",
+   "page": "https://ashenempires.fandom.com/wiki/Fishing_for_Friends",
+   "url": "https://static.wikia.nocookie.net/ashenempires/images/a/a9/Fishing_Trophy.PNG/revision/latest?cb=20241001032251",
+   "by": "Slayer21",
+   "key": "wfdfeca53e280",
+   "w": 49,
+   "h": 105
   }
  ]
 }

@@ -17,6 +17,7 @@ It is written for somebody who has never played. If you only want the order, rea
 | How to get a creature to fight for you | [Followers](#followers-taming-and-leadership) |
 | What the hardest quests ask for, to plan a character | [What all the quests ask of you](#what-all-the-quests-ask-of-you) |
 | How anything in the game is done | [How do I ...?](#how-do-i) and [Things a beginner has to know](#things-a-beginner-has-to-know) |
+| Which of the server's events are worth it at your level, and when they are | [Events through the year](#events-through-the-year) |
 
 ## Trades: how they work
 
@@ -265,7 +266,8 @@ cannot be reached until you subscribe again.
 
 - A **server Power Hour** raises experience for everybody for one hour. Players start it at the altar in Teylan
   (Talazar's Revenge) for 5 million gold or items worth 500,000 by their tooltips; the quest "Mushroom Land"
-  starts one as well, and the game masters run them at events. No source says by how much experience rises.
+  starts one as well, and the game masters run them at events and over [every weekend](#every-weekend-power-hour-and-spawn-increase),
+  Friday 6 AM to Monday 6 AM Eastern. No source says by how much experience rises.
 - A **Personal Power Hour** is a store item: 40 tokens by the wiki, 25% more experience for you for one hour. It
   stacks with a server Power Hour, and the subscription's 10% stacks with both.
 - No source says in so many words that either applies to trade experience. The wiki says "all experience". Our
@@ -1627,7 +1629,7 @@ Stag, and stand north-east of Autumn and in the Temple of Sabal east of Parian.
 | 23 | Ghost | 23 | 299 to 345 | Pierce; 18 to 39 | Silvest: the village by Dalvon Mine (1336,1256). The building site of "Haunted House" north-west of Dawat. Mnemmon Gaol | Landed 160 of 167 blows on our archer. Takes a quarter less of nature, soul and mind damage |
 | 26 | **Orc Warmonger** | 26 | 475 to 512 | Blunt; 18 to 71 | Between Krog and Dawat (2952,3480). South-west of Silvest (808,1544) | By far the most health of the band, and the heaviest single blows. Dragoneer's Den and AE Database still give it level 22 and 346 health; the game's table is the newer |
 | 27 | Deep Shadow | 27 | 421 to 486 | Soul; 30 to 56 | Whisperdale: by the estate (440,3224). Silvest: south-east (1320,1448) | Soul damage, where every other pick of the band is physical |
-| 30 | Wild Turkey | 30 | 488 to 563 | Pierce; 17 to 59 | In the open by every town, when they are about (by Dawat 3096,3416) | Dragoneer's Den marks it as an event creature. They were about in October 2026, and landed three of four blows on us |
+| 30 | Wild Turkey | 30 | 488 to 563 | Pierce; 17 to 59 | In the open by every town, when they are about (by Dawat 3096,3416) | Dragoneer's Den marks it as an event creature: [Thanksgiving](#thanksgiving-gobbler-canuck-and-gobbler-amuck). They were about in October 2026, and landed three of four blows on us |
 
 Also in this band, for those who are there: the Large Fire Ant (25, 325 to 375) at the ant hill south of Krog,
 Pirates (25, 325 to 375) south of Varg, and the Familiar (28, 364 to 420) north of Whisperdale.
@@ -1807,9 +1809,9 @@ November. They are not equally sure.
 | Source | What it is | Used for |
 |---|---|---|
 | The game itself | Its quest list and the text of every stage, its items and creatures, where creatures roam | Which quests exist, kill counts, creature levels, what a reward item does and from which level it can be worn |
-| [AE Guides](https://bofur24.github.io/AEGuides) | A player's walk through Valinor, the three starting regions and the Highlands | Who starts a quest, the steps, gold and experience rewards |
-| [Ashen Empires Wiki](https://ashenempires.fandom.com/wiki/Quests) | A page for most quests, the patch notes of 2020 to 2026 | Steps, coordinates, what changed since the guides were written |
-| [AE Database](https://www.aedatabase.com) | A players' database: the bestiary, the list of quest rewards | A second opinion on creature levels and on what each reward is, which slot it takes and from which level it is worn |
+| [AE Guides](https://bofur24.github.io/AEGuides) | A player's walk through Valinor, the three starting regions and the Highlands, and its page on the Thanksgiving event | Who starts a quest, the steps, gold and experience rewards; the turkeys and their totems |
+| [Ashen Empires Wiki](https://ashenempires.fandom.com/wiki/Quests) | A page for most quests, the patch notes of 2020 to 2026, the [Events](https://ashenempires.fandom.com/wiki/Events) and [Hell Siege](https://ashenempires.fandom.com/wiki/Hell_Siege) pages, and the staff's event calendar on its front page | Steps, coordinates, what changed since the guides were written; what each event is and when it runs |
+| [AE Database](https://www.aedatabase.com) | A players' database: the bestiary, the list of quest rewards | A second opinion on creature levels and on what each reward is, which slot it takes and from which level it is worn; the event creatures and what they drop |
 | The community map | 1,308 markers | Where banks, gates, portals and shops are |
 | [Dragoneer's Den](https://aedragoneers.com/) | A guild's own pages | The Trading Mercenary's level requirements, followers |
 | Our own play | Two characters run through Valinor, one archer played from level 10 to 35 in Whisperdale, with the game's chat logs | What the game says today |
@@ -3255,7 +3257,7 @@ A rank comes from a number of kills of one kind of creature: Master is 2,500.
 - **A Lair of Minos Access Ticket**, for Celis's Secret.
 - **A fishing tournament trophy**, for Fishing for Friends: win one (event tickets from the store), or buy one
   from the Fishing Event Judge for 10 million gold.
-- **The Hell Event**, the only time Return to Hell is offered.
+- **The Hell Event**, the only time Return to Hell is offered. See [Hell Siege](#hell-siege-four-times-a-year).
 
 ### Faction and standing
 
@@ -3476,7 +3478,8 @@ they offer, both press the lock, both confirm. Know what a thing is worth first;
 
 Every piece has health and a most health. Fights and failed skill checks wear down the first; Potions of Repair,
 a tradesman's repair tools or a spell bring it back. A worn piece gives less of its bonuses. Deaths outside a
-safe zone wear down the second, and only a tool from the store restores that. At nothing, the piece is destroyed.
+safe zone wear down the second, and only a restoration tool brings that back: from the store, or for Rune
+Fragments after a [Knight of Talazar](#knight-of-talazar-every-month) fight. At nothing, the piece is destroyed.
 
 ### ... keep my stamina up?
 
@@ -3544,7 +3547,8 @@ wiki The Map.PNG | The map window | Game_Interface
   towards Dawat from Krog, the guard gate towards Varg from Silvest, and the river before Darkfell from
   Whisperdale.
 - **Outside a safe zone, each death lowers the most health your weapons and armor can have**, by 5 (by 10 on the
-  Legends server). At nothing, the item is gone. Only a purchase from the store restores it. Ordinary wear is
+  Legends server). At nothing, the item is gone. Only a restoration tool restores it: from the store, or for the
+  Rune Fragments of the [Knight of Talazar](#knight-of-talazar-every-month) event. Ordinary wear is
   mended with potions, tools or spells.
 - **Your backpack.** On the Legends server it stays with you. On the others, outside a no-drop zone, it stays in
   a grave where you fell; after a while anyone can loot it. Go back for it.
@@ -3639,12 +3643,335 @@ Darushk, Rahura, Meroven) are the other way round and attack characters of good 
 - **VIP** is the game's subscription: 10% more experience, four more places in the backpack, a stone that
   returns you to Lotor's Summer Palace, and automatic looting when you are alone. The game is fully playable
   without it. Prices are under [The expansions](#the-expansions-what-each-one-opens).
-- A **Power Hour** is an hour of extra experience for the whole server, set off by players. The experience
-  figures on the wiki were measured during one, which is one more reason to read them as rough.
+- A **Power Hour** is an hour of extra experience for the whole server, set off by players, and run by the
+  staff over every weekend. The experience figures on the wiki were measured during one, which is one more
+  reason to read them as rough.
+- **Events** run all year: turkeys at Thanksgiving, eggs in spring, a dungeon at Halloween, double experience
+  at Christmas, and a boss fight every month. Which suit a new character, and when they are, is under
+  [Events through the year](#events-through-the-year).
 - **Quests marked with a golden chalice** are small errands that fail if you log out or talk to somebody else.
   They pay little.
 - **Guilds** take new players gladly; joining needs an invitation, nothing more. Founding one is a long quest
   and 250,000 gold.
+
+## Events through the year
+
+The game's staff run events all year round: boss fights every month, hunts at the holidays, and weekends of
+extra experience. Almost all of them are free and open to every server. For a new character, three things are
+worth planning around:
+
+1. **Every weekend is a Power Hour weekend.** From Friday 6 AM to Monday 6 AM, the whole server earns more
+   experience. If you can only play some days of the week, make the weekend one of them.
+2. **Christmas brings double experience**, for about two weeks from mid-December. No fortnight of the year is
+   better for levelling.
+3. **The turkey and egg hunts suit you from about level 25.** Their creatures are level 30, they roam near every
+   town, and they drop food, gear and totems you keep.
+
+The great fights (the Knights of Talazar, Hell Siege, the Snow Elves) are for level 100 and up. Go and watch one
+if you like; you will get little out of it yet.
+
+Times on this page are US Eastern time (GMT-5), as the staff give them: add 5 hours for UTC, 6 for central
+Europe. Dates move. The staff keep the current ones in the Events calendar and the Game Announcements channel of
+the [Discord](https://discord.gg/hfewEHmfYg), and the front page of the
+[wiki](https://ashenempires.fandom.com/wiki/Ashen_Empires_Wiki) repeats them.
+
+### Which events are worth your time
+
+| Event | When | Suits | You need | Go as a new player? |
+|---|---|---|---|---|
+| [Power Hour weekend](#every-weekend-power-hour-and-spawn-increase) | Every weekend | Everyone | Nothing | **Yes.** Do your levelling then |
+| [Spawn Increase](#every-weekend-power-hour-and-spawn-increase) | Third weekend of the month | Everyone | Nothing | **Yes**, for "kill 50 of ..." quests |
+| [Double experience](#christmas-double-experience-snow-elves-and-the-grinch) | About two weeks over Christmas | Everyone | Nothing | **Yes.** The best fortnight of the year |
+| [Gobbler Canuck, Gobbler Amuck](#thanksgiving-gobbler-canuck-and-gobbler-amuck) | October, and late November | From level 25: turkeys are 30, their boss 80 | Nothing | **Yes** |
+| [Spring Fling](#spring-fling-festive-eggs) | Two weeks in spring | From level 25: the egg-carriers are 30 | Nothing | **Yes** |
+| [Spooky Dungeon](#halloween-the-spooky-dungeon) | Mid-October to 1 November | From 20 or 30 in its easier parts, up to 110 | The way to Parian | **Yes** |
+| [Knight of Talazar](#knight-of-talazar-every-month) | Once or twice a month | 100 and up: the Knights are 200 | VIP, to loot | To watch |
+| [The Gauntlet](#the-gauntlet) | When it is open | Level 50 | 5 event tickets | Later |
+| [Fishing Tournament](#the-fishing-tournament) | Whenever a player starts one | Anglers | 10 event tickets | If you fish |
+| [Hell Siege](#hell-siege-four-times-a-year) | Four times a year, two weeks each | 110 and up | VIP, for the spires' loot | **No.** Keep out of towns under siege |
+| [Snow Elves and the Grinch](#christmas-double-experience-snow-elves-and-the-grinch) | December into January | 120 and up: creatures of 117 to 200 | Talazar's Revenge | **No**, apart from one quest |
+
+"Suits" is our judgment from the levels of the creatures; no source gives one.
+
+### Coming up this winter
+
+As the wiki's announcements gave them on 23 November 2026, in Eastern time.
+
+| Date | Event |
+|---|---|
+| Tuesday 24 November, 6 PM, to Monday 30 November, 6 PM | **Gobbler Amuck**: turkeys for US Thanksgiving |
+| Saturday 5 December, 6 PM, to Monday 4 January, 6 PM | **Snow Elves and the Grinch** |
+| Saturday 12 December, 10 AM | **Knight of Talazar** |
+| Friday 18 December to Saturday 2 January, 6 PM | **Double experience**, all servers. The hour it starts is not given |
+| Thursday 31 December, 9 PM, to midnight | **New Year's Eve Blowout** |
+| Saturday 9 January, 1 PM | **Knight of Talazar** |
+| Saturday 9 January, 2 PM, to Monday 25 January, 2 PM | **Hell Siege** |
+| Wednesday 27 January, 8 PM | **Knight of Talazar**, one of the rare midweek ones |
+| Saturday 13 February, 4 PM | **Knight of Talazar** |
+
+"Papa Grinch, Zehag style" is announced for near Christmas too, with its time and rules to follow. What it is,
+and what the New Year's Eve Blowout holds, the announcements do not say.
+
+Already past this autumn: Gobbler Canuck (10 to 13 October), the Spooky Dungeon (16 October to 1 November) and a
+Hell Siege (10 to 18 October).
+
+### The rules during an event
+
+- **Two accounts at most.** During the announced events you may have no more than two accounts logged in.
+- **No idling.** A character found away from the keyboard, or not answering, during an event is suspended until
+  the event is over, at the least. The announcement calls it automatic.
+- **The great bosses' loot needs VIP.** A Knight of Talazar or a Demon Spire of Hell Siege gives its drops only
+  to subscribers who have hit it.
+- **Death is usually cheap at the Knights.** The game masters normally turn off backpack drops and gear damage
+  for that fight. Elsewhere the [usual rules of death](#death) hold.
+- **Do not sell event prizes to a shop.** Their tooltips say "Event", and an ordinary shop pays a pittance for
+  them. A VIP Resale Lock (10,000 gold for 100 uses, at the VIP vendor of Lotor's Summer Palace) stops a piece
+  from being sold by mistake, and from being traded as well.
+
+### Every weekend: Power Hour and Spawn Increase
+
+- **Power Hour weekend, every weekend**: Friday 6 AM to Monday 6 AM. Everybody on the server earns more
+  experience, from creatures and quests alike. No source says by how much. VIP's 10% and a Personal Power Hour
+  from the store add to it (see [Power Hours](#power-hours)).
+- **Spawn Increase weekend, the third of each month**: 48 hours from 6 AM, then 48 hours without. More creatures
+  appear, so a quest that wants 50 or 100 of one kind goes faster. Hunt the rare ones then: the wiki's page for
+  "50 Angry Snowmen" says as much.
+- **Double experience weekends** have been held twice so far, by the announcements, and are expected again.
+
+What to do with this as a new player: gather, craft and travel in the week, and keep the hunting and the quest
+turn-ins for the weekend, the third one best of all.
+
+### Thanksgiving: Gobbler Canuck and Gobbler Amuck
+
+Twice each autumn, Wild Turkeys overrun the mainland: around Canadian Thanksgiving in October (Gobbler Canuck,
+three days) and over US Thanksgiving in November (Gobbler Amuck, six days). It is the friendliest event for a new
+character, and the easiest to join: there is nobody to talk to and nowhere to sign up.
+
+1. **Hunt turkeys near your town.** Wild Turkeys are level 30 with 488 to 563 health and appear in the open near
+   every town (we met them by Dawat, 3096,3416). They hit often: in October 2026 they landed three blows in four
+   on us. Below 30, bring food and potions, or a friend.
+2. **Pick up what they drop**: corn and corn seed, Cornbread (+6 Str +4 Con, see
+   [Baking](#cooking-roasting-mixing-and-baking)), Traditional Honey Mead (+6 Con), pumpkins and pumpkin dishes,
+   and now and then the Totem of Thanksgiving.
+3. **Watch the chat for Gobble Wobble.** The boss turkey is level 80 with nearly 39,000 health. A system message
+   says roughly where he is ("Gobble Wobble has been spotted near Chlera!"), and another tells everyone when he
+   falls. Players race to find him; join them and land a blow if you can. He drops one of the four totems and
+   a few pieces of gear: the Battle Armor of Waking, the Lotorian Battle Helm, Royal Steel Gauntlets, the
+   Robe of the Starlight and Sandals of the Fleet among others, by AE Database.
+
+Each of the four totems makes a food when clicked, on a timer. All are no-drop and weigh 2, by their tooltips
+on AE Guides.
+
+| Totem | Makes | Dropped by |
+|---|---|---|
+| Totem of Thanksgiving | A Pumpkin | Wild Turkeys and Gobble Wobble |
+| Totem of the Indian Harvest | Pumpkin Snacks | Gobble Wobble |
+| Totem of the Turkey Slayer | Pumpkin Pie | Gobble Wobble |
+| Turkey Trot Totem | Pumpkin Bread | Gobble Wobble |
+
+The Turkey Trot and Turkey Slayer totems have kept separate timers since 2020, so both can be used one after the
+other. AE Database marks the Wild Turkey as tamable.
+
+::: pictures
+aeguides Images/NPC/Monsters/Wild_Turkey.png | A Wild Turkey, level 30 | https://bofur24.github.io/AEGuides/events.html
+aeguides Images/SystemMessage/Thanksgiving_System_Message.png | The hint where Gobble Wobble is | https://bofur24.github.io/AEGuides/events.html
+aeguides Images/NPC/Monsters/Gobble_Wobble.png | Gobble Wobble, level 80 | https://bofur24.github.io/AEGuides/events.html
+aeguides Images/Items/Totem_of_the_Turkey_Slayer_Stats.png | The Totem of the Turkey Slayer | https://bofur24.github.io/AEGuides/events.html
+:::
+
+### Spring Fling: Festive Eggs
+
+Two weeks of egg hunting in spring. In 2026 it began on 21 March; the patch note calls its egg-carrying Festive
+Walkers "the usual", so an Easter hunt of this kind has run before.
+
+1. **Get your basket.** Take the portal from Lotor's Summer Palace to Parian and talk to the **Wise Rabbit** in
+   the town's east garden for a free event basket, one per character: no-drop, for small things, 40% off their
+   weight, and usable at sea.
+2. **Hunt Festive Walkers.** They are level 30, roam most of the mainland and some lands of Talazar's Revenge
+   and Sands of Creation, and drop Festive Eggs, gold and Golden Eggs. By AE Database they also drop pies and a
+   long list of mid-level weapons and armor.
+3. **Forage and harvest.** Now and then a **Wild Helper** springs up while you do. It is fast and runs from you;
+   catch it for eggs.
+4. **Trade the eggs.** The **Egg Collector** in Parian's east farm gives prizes and Golden Eggs for Festive Eggs.
+   A Golden Egg opens into a random reward that the event's store does not sell, and that sometimes nothing else
+   in the game gives.
+
+Golden Walkers, level 110, roam the Newtown Savannah for the strong; a Spawn Increase brings more of them.
+
+Prizes named in the patch notes and AE Database: the **Carrot Stick**, a mage's staff for level 45 and 45 Int
+(Magic Missile, 30 to 50 damage, six rune slots); the **Aspect of the Hen**, which turns you into a chicken; the
+**Beady Eyed Helm** for level 110; and seeds for onions and greens from the event store. The patch gives two new
+recipes for them: the Shamrock Swirl (1 greens, 2 bananas, 1 milk, 1 sugar, 1 carrot) and the Spring Salad (2
+greens, 1 tomato, 1 carrot, 1 onion, 1 mushroom).
+
+### Halloween: the Spooky Dungeon
+
+From mid-October to All Saints' Day, 1 November, a dungeon opens under Parian's graveyard. It is free. The patch
+of 2022 calls it an event "for levels 20/30 – 110", and a patch of 2021 gave it areas for lower levels; the
+wiki's Events page calls it a place for mid to high levels. Take that to mean: worth a visit from about 25, in
+its easier parts.
+
+1. **Go to Parian** by the portal from Lotor's Summer Palace. The dungeon's portal is in the cemetery, south of
+   the spawn gate (3469,3025).
+2. **Collect your Halloween Bag.** The first room is a safe zone, and the **Pumpkin Collector** waits there.
+   Ask for the bag: it is free.
+3. **Walk the corridors.** The dungeon turns you into other creatures of the world as you go; that is part of
+   the fun.
+4. **Kill for Candy Corn.** The Spooky Trees (level 30) and Moldy Mummies (50) were added for the lower levels;
+   the Black Cats (85) had their corn raised in 2022. Then there are two bosses, the Hungry Pumpkin (130) and the
+   Great Pumpkin (180), whose loot goes to those who hurt it. Stronger creatures drop more corn.
+5. **Spend it with the Pumpkin Collector**, or keep it: Candy Corn lasts until next year.
+
+Leave your follower outside. You cannot summon one in the dungeon, and its creatures kill followers. The dungeon
+is a no-drop zone, so if you die your backpack stays with you.
+
+| Prize | Candy Corn | What it is |
+|---|---|---|
+| Mask of the Pumpkin | 50 | A mask that changes your look for a while |
+| Ghost and Goblin Choker | 200 | A necklace |
+| Trick or Treat Band | 500 | A ring |
+| Haunted Hollows Totem | Not known | Summons a Spooky Tree to fight for you. Level 30 (40 by Dragoneer's Den) and Leadership 10 |
+| Army of Pumpkins Totem | Not known | Summons three Pumpkin Slaves (level 73). Level 70 and Leadership 30 |
+| Frightful Cloak | 10,000 | Level 100: +10 Str, Dex, Int and Con, protection 20, 3% to seven resistances |
+| Cavendish's Cauldron | 20,000 | A bag of 128 places that takes 65% off the weight |
+
+Prices from the patches of 2021 and 2022; they may have changed. The Great Pumpkin also drops masks of its own
+(Frump, the Eye, the Ghost, the Spooky Tree, the Witch) and the Jack O' Lantern Blade.
+
+### Christmas: double experience, Snow Elves and the Grinch
+
+December has something for everyone, and something for veterans.
+
+**Double experience, for everyone.** In 2026 it runs from Friday 18 December to Saturday 2 January, on all
+servers. If you have days off over the holidays, this is the time to level.
+
+**Snow Elves and the Grinch, for level 120 and up with Talazar's Revenge.** In the story, the Christmas Grinch
+has turned the hard-working Snow Elves and Reindeer of the frozen north into "evil, lazy creatures".
+
+- Snow Elves (level 130) and Reindeer (117) drop **Gifts**, which open into a random prize, and **Lumps of
+  Coal**.
+- Kill enough Snow Elves and the **Christmas Grinch** himself appears: level 200, 450,000 health, with Helpers
+  of level 150 at his side. Among his drops are Santa's Big Sack (a bag of 128 places, 75% off the weight),
+  Grinch's Black Heart (a shield for level 105: +30 Str, +30 Dex, +50 Int, +250 health), the Ring of Sleighing
+  and a Santa Hat.
+- Trade the coal with **Blizzard Stonebiter** in Meroven. Meroven's guards attack characters of good standing;
+  see [Faction and standing](#faction-and-standing).
+
+The one part for lower levels: the Angry Snowmen (level 42) are about as always and drop no holiday prizes, but
+while the event runs, Jo Cashig in Hammerfist counts the event's snowmen as well as the ordinary ones for his
+quest "50 Angry Snowmen" (reward: the Ring of the Northwind). Hammerfist is in Tundria, so this too needs
+Talazar's Revenge.
+
+### Knight of Talazar, every month
+
+The monthly fight of the whole server against one enemy.
+
+- **What.** Several Knights of Talazar appear, each level 200 with 1.5 million health, with hordes of hell
+  creatures around them. Everyone online fights them together. Afterwards the game masters sometimes add more:
+  demon spires, dragons, other bosses, and now and then a Power Hour, a Spawn Increase or better drops.
+- **When.** Once a month, at a different hour each time to suit other time zones, and now and then a second time
+  midweek. The current announcements put it on the second Saturday of the month; the wiki's Events page and AE
+  Database still say the third.
+- **Where.** It starts at Lotor's Castle (258,1151), moves to Josody, and ends at Parian. If you are not sure
+  where to go, follow the crowd.
+- **Can a new player come?** Yes, everyone is welcome, and with backpack drops and gear damage usually off,
+  dying costs you little. But the creatures are far above you: stay at the back and watch how it is done.
+- **Who gets loot.** To have a chance at a Knight's drop you must hit that Knight at least once, not die, and
+  have VIP.
+- **Rune Fragments** drop from the Knights and from the creatures around them. Trade them in Lotor's Summer Palace
+  with Wizard Blunderstone and Wizard Swishwitch (the Events page spells it Swishwhich) for Knight's armor (10
+  fragments a piece, by a patch of 2021), item restoration tools, travel scrolls and stones, gold and Runeshards.
+  The restoration tools give back the most health that deaths took from your gear; otherwise only the store sells
+  them.
+
+The Knights' drops include, by AE Database, the **Tradesman's Cloak** (level 50: +10 to ten trades, +15 Str, Dex
+and Int), the **Gatherer's Cloak** (more from mining, lumberjacking, foraging and fishing), the **Refiner's Helm**
+(faster smelting, sawing, spinning, weaving and tanning), the Soul Pact ring, and the Knight's weapons and
+armor. The cloak alone is worth a crafter's attention, and a reason to come back to this fight with VIP later.
+
+### Hell Siege, four times a year
+
+The end-game event, about two weeks long each time; the next runs from 9 to 25 January 2027. Not for you yet, but
+it can reach you: during a Hell Siege, demons attack towns you may be using.
+
+- **What.** Ancient Demons (level 115) and Ancient Balrons (130) take over Hell Island and the Badlands. Demon
+  Spires rise beside towns, and while one stands, hordes of demons attack that town.
+- **Which towns.** Arda, Chlera, Hammerfist, Duremar, Newtown and New Royale, and Hothbra by the wiki (a patch of
+  June 2022 took Hothbra and Jeel off the list). The game announces each spire at the top of the screen and in
+  chat. Players can also raise a spire of their own from an altar in Hell, with 5 Evil Totems: near Parian,
+  Josody, and Lotor's Castle or Jeel (the wiki's two pages differ). Those come without a siege.
+
+**What it means for you:**
+
+- If a spire is announced in a town you are in or travelling to (Arda lies on the way through the Highlands), go
+  somewhere else until it falls. Spires can stand for hours, overnight especially; look before you go in.
+- In a town under siege, do not swing at anything near the guards. Hit a guard by mistake and you are Wanted, and
+  the guards come for you.
+
+**For later.** Ancients and spires drop Evil Trinkets (the event's money), Wicked Dice (a random gift) and Evil
+Totems; three armor sets of level 108 to 110 (Calamity, Soul Forged, Evil Council) and the Rune set of level 100;
+and the game's most expensive weapon, Evil's Accomplice, which only Wicked Dice give. "Return to Hell" (Gareth
+Demonhunter in Vrethpool: 250 Ancient Demons for 5 Trinkets, then 150 Ancient Balrons for 10) is offered only
+during a siege. The Mage Merlin's
+[Hell Siege page](https://ashenempires.fandom.com/wiki/Hell_Siege) on the wiki covers the gear, the hunting spots
+and the maps.
+
+::: pictures
+wiki Ancient Demon HH.PNG | An Ancient Demon, level 115, in the Hunter's Handbook | Hell_Siege
+wiki Spire Spawn Announcement.PNG | A spire's announcement: stay away from that town | Hell_Siege
+:::
+
+### The Gauntlet
+
+A challenge for one in Parian: go in with nothing and see how far you get.
+
+- **Where.** The Armsmaster in south Parian, just east of the south Parian bank, near the weapons shop. A deck,
+  signs and banners mark the place.
+- **Cost.** 5 event tickets. The store sells them at 5 tokens each, so a run costs 25 tokens, about 1.25 US
+  dollars at the price given under [The expansions](#the-expansions-what-each-one-opens).
+- **The rules.** Nothing worn and nothing in the backpack, not even your boat; no buffs and no followers. You are
+  given a few potions, bandages and "one very brave flame arrow". One player at a time, ten minutes at most.
+- **The prize.** The farther you get through the maze of ever harder creatures, the more you win. The end pays 10
+  million gold, and an Adventurer's Pack is among the rewards.
+- **Level.** When it opened in late 2022 it was for level 50 only. The later notes do not say whether that still
+  holds. Since 2024 it can be run whenever you like, without a game master; it was repaired in August 2025.
+
+### The Fishing Tournament
+
+- The **Fishing Event Judge** stands in Lotor's Summer Palace (794,622).
+- Since 2024, any player can start a two-hour contest for 10 event tickets (50 tokens). It is announced, and
+  those who sign up are told how long is left.
+- Wins are recorded; you collect your prize whenever you like afterwards.
+- Why bother: one stage of [Fishing for Friends](https://ashenempires.fandom.com/wiki/Fishing_for_Friends) asks
+  for a tournament prize. Win one, or buy a trophy from the judge for 10 million gold.
+
+::: pictures
+wiki Event Ticket.png | An event ticket, 5 tokens in the store | Template:Items_Store
+wiki Fishing Trophy.PNG | A fishing tournament trophy | Fishing_for_Friends
+:::
+
+### The Mining Tournament and the rest
+
+- The wiki's Events page lists a **Mining Tournament**, but no source describes it yet.
+- **Shadow of Chaos** is a mini-boss added in 2025 for the game masters' events.
+- For smaller holidays the game masters run smaller things: Power Hour weekends, days of more spawns and more
+  loot, and whatever suits the occasion. They are announced on Discord.
+- The store sells holiday packs for tokens: masks, clothes and house decorations for Halloween, Thanksgiving,
+  Christmas and Valentine's Day.
+
+### What to spend the event money on
+
+| Money | Event | Spend it with | Good buys |
+|---|---|---|---|
+| Candy Corn | Halloween | The Pumpkin Collector, in the first room of the Spooky Dungeon | A mask (50), the Choker (200) and the Band (500) early; save up for the Cauldron (20,000) |
+| Festive Eggs | Spring Fling | The Egg Collector, in Parian's east farm | Golden Eggs |
+| Rune Fragments | Knight of Talazar | Wizard Blunderstone and Wizard Swishwitch, Lotor's Summer Palace | Item restoration tools and travel stones; Knight's armor at 10 a piece |
+| Lumps of Coal | Christmas | Blizzard Stonebiter, Meroven | Holiday prizes |
+| Evil Trinkets | Hell Siege | Gallos, in Vrethpool beside the spawn gate | Stones to Duremar or Newtown (10, 20 uses each), Wicked Dice (25), Hell's Gate Hammer (50, +30 Iron Forging), Totem of Siege (100) |
+| Event tickets | The Gauntlet, the Fishing Tournament | The store, 5 tokens each | Nothing else to buy with them |
+
+Gallos takes the trinkets from your bank, so you need not carry them; whether the other event shops do the same
+is not said.
 
 ## What nobody could tell us
 
@@ -3688,6 +4015,16 @@ Things this guide would like to say and cannot, because no source says them and 
   the tanning vats, the new main quest of Whisperdale, Chella's in Roycroft, Greg Grapple's in Newtown and the
   Crystal Knight's in Farstead Keep. The wiki has no page for them yet.
 
+**Events**
+- What the Mining Tournament is, how a Fishing Tournament is won, and what the New Year's Eve Blowout and "Papa
+  Grinch, Zehag style" hold.
+- Whether Rune Fragments, Candy Corn and the other event money need VIP to pick up, as the Knights' and the
+  spires' loot does, and whether every event shop takes them from your bank as Gallos does.
+- In which months Hell Siege falls besides October and January, and whether the Gauntlet still asks for level 50.
+- What the Candy Corn prices of the two Halloween totems are, and what the pumpkin foods of the Thanksgiving
+  totems and the two spring recipes do.
+- By how much a Spawn Increase raises the number of creatures, and whether double experience adds to a Power Hour.
+
 **Everywhere**
 - Whether a town's one-off quests are open to characters aligned with another town. We believe so; we only
   tried it in Whisperdale, aligned with Whisperdale.
@@ -3700,11 +4037,14 @@ If you find out, the guide's source is a single text file: corrections are welco
 This guide stands on other people's work.
 
 - **[AE Guides](https://bofur24.github.io/AEGuides)** by Keith Heffington (bofur24): the walk through every
-  quest of Valinor, the three starting regions and the Highlands. Each quest here links to its walk there.
+  quest of Valinor, the three starting regions and the Highlands, and the Thanksgiving event. Each quest here
+  links to its walk there.
 - **[Ashen Empires Wiki](https://ashenempires.fandom.com)** and its editors, The Mage Merlin first among them: a
-  page for most quests, and the patch notes. Its text and pictures are licensed
+  page for most quests, the patch notes, and the Events and Hell Siege pages with the staff's calendar of
+  events. Its text and pictures are licensed
   [CC BY-SA](https://www.fandom.com/licensing).
-- **[AE Database](https://www.aedatabase.com)** and its contributors: the bestiary and the list of quest rewards.
+- **[AE Database](https://www.aedatabase.com)** and its contributors: the bestiary, the event creatures' drops and
+  the list of quest rewards.
 - **The [interactive map](https://gork3n.github.io/ashen-empires-map/openlayers.html)** by gork3n and Sir
   Chris: where banks, gates, portals and shops are.
 - **[Dragoneer's Den](https://aedragoneers.com/)**, a guild's site, with Grat Rochord's pages foremost: the
