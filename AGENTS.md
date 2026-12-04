@@ -63,6 +63,21 @@ The two source folders already exist locally in `../ae-sources-archive/`: `aegui
 (`<Title>.wiki`). Quests with no entry in the manifest still work; their row simply has no links or pictures. To
 link such a quest anyway, write its name as a Markdown link to its wiki page.
 
+## The game's own pictures
+
+Spells, feats, items and creatures named in the guide get the game's own picture beside them: in a table cell that
+begins with the name, and wherever the name is in bold. `tools/fetch_icons.py` takes them from the installed game
+(through `~/Development/RE/tools/ae_assets.py`, needs Pillow) into `docs/icons/` and `images/icons.json`, keeping
+only names that occur in `guide.md`. Run it after naming new things, then `tools/build.py`:
+
+```sh
+nice -n 19 python3 tools/fetch_icons.py
+python3 tools/build.py
+```
+
+A quest's name never gets a picture (several quests share a name with an item), nor do the general words in
+`NOT_PICTURED` in `tools/build.py` ("Ring", "Cloak", "Guard" ...), whose plain picture would mislead.
+
 ## Sources
 
 `../ae-sources-archive/` (outside this repo) is a local copy of every source the guide was written from: the

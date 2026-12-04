@@ -108,3 +108,8 @@ footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line);
   .tw { border: 0; overflow: visible; }
 }
 th:empty { padding: 0; border: 0; }
+
+/* The game's own pictures beside what they show (tools/fetch_icons.py): pixel art, never smoothed. */
+img.gi { image-rendering: pixelated; vertical-align: middle; max-height: 32px; width: auto; margin: -6px .4rem -4px 0; }
+img.gi-creatures { max-height: 40px; }
+p img.gi, li img.gi { max-height: 24px; margin: -4px .3rem -2px 0; }

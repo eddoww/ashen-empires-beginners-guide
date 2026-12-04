@@ -127,6 +127,70 @@ def quest_tables(body, page, quests, index):
     return re.sub(r"<table>[\s\S]*?</table>", table, body)
 
 
+# Names too general to take the game's picture of the same name: a patron's "Ring" is not the plain Ring.
+NOT_PICTURED = {"Amulet", "Ash", "Boots", "Cape", "Cloak", "Cloth", "Crystal", "Gem", "Helm", "Leather", "Mortar",
+                "Necklace", "Pants", "Pendant", "Plank", "Pole", "Ring", "Rose", "Shield", "Staff", "String", "Tunic",
+                "Blacksmith", "Guard", "King", "Mage", "Man"}
+
+
+def load_icons():
+    """images/icons.json (tools/fetch_icons.py) as {name: (kind, file)}; a spell wins over a feat, an item, a creature."""
+    path = os.path.join(ROOT, "images", "icons.json")
+    if not os.path.exists(path):
+        return {}
+    found = json.load(open(path, encoding="utf-8"))
+    icons = {}
+    for kind in ("creatures", "items", "feats", "spells"):
+        for name, file in found.get(kind, {}).items():
+            if name not in NOT_PICTURED:
+                icons[name] = (kind, file)
+    return icons
+
+
+def with_icons(body, icons, quests):
+    """Put the game's own picture before a name: a table cell that begins with it, or a bold name anywhere.
+    A quest table's first column names quests, not things, and is left alone; so is a cell that begins with the
+    name of a quest (several quests share their name with an item)."""
+    if not icons:
+        return body
+    names = sorted(icons, key=len, reverse=True)
+    starts = re.compile(r"(%s)(?=$|[,;:.]| \()" % "|".join(re.escape(n) for n in names))
+
+    def img(name):
+        kind, file = icons[name]
+        return '<img class="gi gi-%s" src="icons/%s" alt="" title="%s">' % (kind, file, html.escape(name, True))
+
+    def bold(found):
+        name = strip(found.group(1))
+        return (img(name) if name in icons else "") + found.group(0)
+
+    body = re.sub(r"<strong>([\s\S]*?)</strong>", bold, body)
+
+    def table(found):
+        whole = found.group(0)
+        heads = re.findall(r"<th[^>]*>([\s\S]*?)</th>", whole)
+        skip_first = bool(heads) and strip(heads[0]) == "Quest"
+
+        def row(found_row):
+            at = [0]
+
+            def cell(found_cell):
+                index, inner = at[0], found_cell.group(2)
+                at[0] += 1
+                if (skip_first and index == 0) or inner.startswith('<img class="gi'):
+                    return found_cell.group(0)
+                match = starts.match(strip(inner))
+                if not match or match.group(1) in quests:
+                    return found_cell.group(0)
+                return "%s%s%s</td>" % (found_cell.group(1), img(match.group(1)), inner)
+
+            return re.sub(r"(<td[^>]*>)([\s\S]*?)</td>", cell, found_row.group(0))
+
+        return re.sub(r"<tr>[\s\S]*?</tr>", row, whole)
+
+    return re.sub(r"<table>[\s\S]*?</table>", table, body)
+
+
 def cut(whole):
     """The guide's HTML as {second-level heading: its part}, "" being what comes before the first."""
     parts, marks = {}, list(re.finditer(r'<h2 id="([^"]+)">([\s\S]*?)</h2>', whole))
@@ -206,11 +270,16 @@ def main():
     count = {s: len([p for p in shown.values() if p["from"] == s]) for s in SOURCE}
     people = sorted({p["by"] for p in shown.values() if p.get("by")})
     credits_line = ('Ashen Empires is the work of Iron Will Games. Pictures: <a href="https://bofur24.github.io/AEGuides">'
-                    'AE Guides</a> and the <a href="https://ashenempires.fandom.com">Ashen Empires Wiki</a> (CC BY-SA). '
+                    'AE Guides</a> and the <a href="https://ashenempires.fandom.com">Ashen Empires Wiki</a> (CC BY-SA); '
+                    'icons and creatures from the game itself. '
                     '<a href="about.html#credits">Credits</a>.')
     tally = ("<p>These pages show %d pictures from AE Guides and %d from the wiki, the latter uploaded there by %s. "
              "Each opens with its source named and linked.</p>") % (count["aeguides"], count["wiki"], ", ".join(people))
 
+    icons = load_icons()
+    icon_file = os.path.join(ROOT, "images", "icons.json")
+    quest_names = set(manifest["quests"]) | set(json.load(open(icon_file, encoding="utf-8")).get("quests", [])
+                                                 if os.path.exists(icon_file) else [])
     index = []
     for at, (name, label, heads) in enumerate(PAGES):
         body = "".join(parts[h] for h in heads)
@@ -219,6 +288,7 @@ def main():
         body = re.sub(r'href="#([^"]+)"',
                       lambda m: 'href="%s#%s"' % ("" if home.get(m.group(1), name) == name else home[m.group(1)] + ".html",
                                                   m.group(1)), body)
+        body = with_icons(body, icons, quest_names)
         body = quest_tables(body, name, manifest["quests"], index)
         sections = [(int(level), anchor, strip(title)) for level, anchor, title in
                     re.findall(r'<h([23]) id="([^"]+)">([\s\S]*?)</h\1>', body)]

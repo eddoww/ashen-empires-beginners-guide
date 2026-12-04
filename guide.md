@@ -4745,5 +4745,6 @@ This guide stands on other people's work.
   are on Dragoneer's Den's spell pages, credited to Urglab Stonecleava, Grat Rochord, Silca and Aaron Korr. They
   are the ground of the Magic, patron creatures and veterans' pages, retold in this guide's words.
 - **Ashen Empires** itself is the work of Iron Will Games. Every name, quest and picture of the game is theirs.
+  The small pictures beside spells, feats, items and creatures are the game's own art, taken from its data files.
 
 Each picture on these pages names where it comes from and links back to it.
