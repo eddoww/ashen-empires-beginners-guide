@@ -113,3 +113,16 @@ th:empty { padding: 0; border: 0; }
 img.gi { image-rendering: pixelated; vertical-align: middle; max-height: 32px; width: auto; margin: -6px .4rem -4px 0; }
 img.gi-creatures { max-height: 40px; }
 p img.gi, li img.gi { max-height: 24px; margin: -4px .3rem -2px 0; }
+img.gi-gui { max-height: 28px; }
+img.gi-glow { background: #1d1b19; border-radius: 5px; padding: 2px; max-height: 40px; }
+h2 img.gi { max-height: 44px; margin-right: .55rem; vertical-align: -10px; }
+h3 img.gi, h4 img.gi { max-height: 32px; margin-right: .45rem; vertical-align: -6px; }
+h2 img.gi-gui, h3 img.gi-gui { max-height: 30px; }
+h2 img.gi-portrait, h3 img.gi-portrait { max-height: 48px; border-radius: 4px; vertical-align: -14px; }
+.gamerow { display: flex; flex-wrap: wrap; gap: 1rem 1.4rem; margin: 1rem 0 1.4rem; }
+.gp { display: inline-flex; flex-direction: column; align-items: center; gap: .35rem; }
+.gp img.gi { max-height: none; margin: 0; }
+.gp img.gi-portrait { width: 92px; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+.gp img.gi-banner { max-height: 120px; }
+.gp small { font-size: .82rem; color: var(--muted, #6b6258); }
+h2 img.gi[title^="Plr_"], h3 img.gi[title^="Plr_"] { max-height: 52px; vertical-align: -16px; }

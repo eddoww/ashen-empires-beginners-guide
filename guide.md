@@ -1457,15 +1457,15 @@ Guidebook, the wiki and Dragoneer's Den:
 
 | Order | What the follower does |
 |---|---|
-| Follow | Walks with you and defends itself, but not you. This is the order it starts with |
-| Protect | Attacks anything that attacks you |
+| {{gui:Follower Follow}} Follow | Walks with you and defends itself, but not you. This is the order it starts with |
+| {{gui:Follower Protect}} Protect | Attacks anything that attacks you |
 | Assist | Attacks what you attack with a melee or ranged weapon. Spells do not count |
-| Attack | You pick a target, and it attacks that |
-| Guard Location | Stands where it is and attacks whatever comes near |
-| Stay | Stands where it is and does nothing, not even defend itself |
+| {{gui:Follower Attack}} Attack | You pick a target, and it attacks that |
+| {{gui:Follower Guard Loc}} Guard Location | Stands where it is and attacks whatever comes near |
+| {{gui:Follower Stay}} Stay | Stands where it is and does nothing, not even defend itself |
 | Flee | Walks with you without stopping to fight. For running away |
-| Inventory | Opens its pack, if it can carry anything. Few can; the camel is the known one |
-| Dismiss | Sends it away for good |
+| {{gui:Follower Inventory}} Inventory | Opens its pack, if it can carry anything. Few can; the camel is the known one |
+| {{gui:Follower Dismiss}} Dismiss | Sends it away for good |
 
 Protect is the order for everyday hunting. Use Flee before you run, or the follower stops to fight everything on
 the way.
@@ -2576,6 +2576,8 @@ question, and the game does not make it obvious:
 | Krog | Orcs | +1 Strength | Lord Targon | +40 Str, +14 Con, +295 health |
 | Silvest | Humans | +1 Intelligence | Lord Aelfwyn | +40 Int, +14 Str, +295 health |
 | Whisperdale | Night elves | +1 Dexterity | Lord Vezryl | +40 Dex, +14 Str, +295 health |
+
+<p class="gamerow">{{portrait:Race_Orc_Male|Krog: the orcs}} {{portrait:Race_Human_Male|Silvest: the humans}} {{portrait:Race_Astari_Male|Whisperdale: the night elves}}</p>
 
 **Align by your main attribute, whatever your race.** The extra orb is the only way to reach 101 in an attribute,
 and some of the last gear in the game asks for 101 Strength, 101 Intelligence or 101 Dexterity. That is a long
@@ -3721,11 +3723,13 @@ A new account has to wait a week before it can buy tokens. Prices are the wiki's
 
 | Expansion | Tokens | What it opens | Worth it for a beginner |
 |---|---|---|---|
-| Tides of Fate | 150 | The sea, boats, the islands of Roycroft, Newtown and New Royale, the Trading Mercenary. Level cap 110. Feats from level 100 | **Yes, at 40**, for the mercenary |
-| Talazar's Revenge | 100 | The snow lands north of Valmond. Soulstones. Jewelry Making and the salvage skills. Level cap 105. The Chaos Knights. Six advanced combat skills | At 40 with Tides of Fate, for the Soulstone and the short way to Roycroft. Its own land is for level 60 and up |
-| Sands of Creation | 100 | The deserts of Khafra and Rahura. Runecrafting, which makes totems. Level cap 108 | Not before 70, except a handful of early quests around Khafra |
-| Construction | 100 | Building a house or a guild hall. Needs Sands of Creation, and a subscription to keep the house | No |
+| {{gui:newui_productname_TOF}} Tides of Fate | 150 | The sea, boats, the islands of Roycroft, Newtown and New Royale, the Trading Mercenary. Level cap 110. Feats from level 100 | **Yes, at 40**, for the mercenary |
+| {{gui:Talazar_Expansion_Small}} Talazar's Revenge | 100 | The snow lands north of Valmond. Soulstones. Jewelry Making and the salvage skills. Level cap 105. The Chaos Knights. Six advanced combat skills | At 40 with Tides of Fate, for the Soulstone and the short way to Roycroft. Its own land is for level 60 and up |
+| {{gui:Sands_Expansion_Small}} Sands of Creation | 100 | The deserts of Khafra and Rahura. Runecrafting, which makes totems. Level cap 108 | Not before 70, except a handful of early quests around Khafra |
+| {{gui:Construction_Small}} Construction | 100 | Building a house or a guild hall. Needs Sands of Creation, and a subscription to keep the house | No |
 | All four together | 400 | | Cheaper than the four bought singly (450) |
+
+<p class="gamerow">{{banner:Talazar_Expansion_large|Talazar's Revenge}} {{banner:Sands_Expansion_Large|Sands of Creation}} {{banner:Construction_Large|Construction}}</p>
 
 A **subscription (VIP)** is separate: 120 tokens for a month, 345 for three, 660 for six. It gives 10% more
 experience, four more places in the backpack, a shared bank between your characters, automatic looting when

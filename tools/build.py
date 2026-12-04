@@ -134,17 +134,52 @@ NOT_PICTURED = {"Amulet", "Ash", "Boots", "Cape", "Cloak", "Cloth", "Crystal", "
 
 
 def load_icons():
-    """images/icons.json (tools/fetch_icons.py) as {name: (kind, file)}; a spell wins over a feat, an item, a creature."""
+    """images/icons.json (tools/fetch_icons.py) -> ({name: (kind, file)} for names found in the text, where a
+    spell wins over a feat, an item, a creature; the whole file as read)."""
     path = os.path.join(ROOT, "images", "icons.json")
     if not os.path.exists(path):
-        return {}
+        return {}, {}
     found = json.load(open(path, encoding="utf-8"))
+    glowing = set(found.get("glow", []))
     icons = {}
     for kind in ("creatures", "items", "feats", "spells"):
         for name, file in found.get(kind, {}).items():
             if name not in NOT_PICTURED:
-                icons[name] = (kind, file)
-    return icons
+                icons[name] = ("glow" if name in glowing else kind, file)
+    return icons, found
+
+
+TAG = re.compile(r"\{\{(\w+):([^}|]+)(?:\|([^}]*))?\}\}")
+POOL = {"gui": "gui", "portrait": "gui", "banner": "gui", "item": "items", "creature": "creatures",
+        "spell": "spells", "feat": "feats"}
+
+
+def picture_tag(kind, name, found, caption=None):
+    """The <img> of one picture asked for by kind and name ("" when the game has none)."""
+    file = found.get(POOL.get(kind, ""), {}).get(name)
+    if not file:
+        return ""
+    look = "glow" if kind == "creature" and name in found.get("glow", []) else kind
+    img = '<img class="gi gi-%s" src="icons/%s" alt="" title="%s">' % (look, file, html.escape(name, True))
+    if caption:
+        return '<span class="gp">%s<small>%s</small></span>' % (img, html.escape(caption))
+    return img
+
+
+def picture_tags(text, found):
+    """{{kind:Name}} and {{kind:Name|caption}} in the guide's text -> the game's picture."""
+    return TAG.sub(lambda m: picture_tag(m.group(1), m.group(2).strip(), found, m.group(3)), text)
+
+
+def heading_pictures(body, found, headings):
+    """images/pictures.json: a picture before the heading of each anchor named there."""
+    def put(m):
+        spec = headings.get(m.group(2))
+        if not spec:
+            return m.group(0)
+        kind, name = spec.split(":", 1)
+        return m.group(0) + picture_tag(kind, name, found)
+    return re.sub(r'<h([234]) id="([^"]+)">', put, body)
 
 
 def with_icons(body, icons, quests):
@@ -251,6 +286,8 @@ def main():
     text = open(os.path.join(ROOT, "guide.md"), encoding="utf-8").read()
     text = re.sub(r"^# .*\n", "", text, count=1)  # each page has its own title
     text = prose_galleries(text, manifest.get("extra", []))
+    icons, found = load_icons()
+    text = picture_tags(text, found)
     whole = markdown.markdown(text, extensions=["tables", "toc", "sane_lists"])
     whole = whole.replace("<li>[ ] ", '<li class="tick"><input type="checkbox"> ')
     whole = re.sub(r"<ul>\s*(?=<li class=\"tick\">)", '<ul class="ticks">', whole)
@@ -276,10 +313,8 @@ def main():
     tally = ("<p>These pages show %d pictures from AE Guides and %d from the wiki, the latter uploaded there by %s. "
              "Each opens with its source named and linked.</p>") % (count["aeguides"], count["wiki"], ", ".join(people))
 
-    icons = load_icons()
-    icon_file = os.path.join(ROOT, "images", "icons.json")
-    quest_names = set(manifest["quests"]) | set(json.load(open(icon_file, encoding="utf-8")).get("quests", [])
-                                                 if os.path.exists(icon_file) else [])
+    quest_names = set(manifest["quests"]) | set(found.get("quests", []))
+    placed = json.load(open(os.path.join(ROOT, "images", "pictures.json"), encoding="utf-8")).get("headings", {})
     index = []
     for at, (name, label, heads) in enumerate(PAGES):
         body = "".join(parts[h] for h in heads)
@@ -289,6 +324,7 @@ def main():
                       lambda m: 'href="%s#%s"' % ("" if home.get(m.group(1), name) == name else home[m.group(1)] + ".html",
                                                   m.group(1)), body)
         body = with_icons(body, icons, quest_names)
+        body = heading_pictures(body, found, placed)
         body = quest_tables(body, name, manifest["quests"], index)
         sections = [(int(level), anchor, strip(title)) for level, anchor, title in
                     re.findall(r'<h([23]) id="([^"]+)">([\s\S]*?)</h\1>', body)]

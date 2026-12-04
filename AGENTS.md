@@ -75,6 +75,18 @@ nice -n 19 python3 tools/fetch_icons.py
 python3 tools/build.py
 ```
 
+Beyond names found in the text, two ways to ask for a picture:
+
+- **In `guide.md`**, a tag: `{{item:Name}}`, `{{creature:Name}}`, `{{spell:Name}}`, `{{gui:Name}}` (an entry of
+  the game's interface archive, Gui, by its name, such as `Follower Stay` or `Talazar_Expansion_Small`), and
+  `{{portrait:Name|caption}}` / `{{banner:Name|caption}}` for a large one with a caption; put several in
+  `<p class="gamerow">` for a row. Never put a tag in a heading: it would change the heading's anchor.
+- **Beside a heading**: `images/pictures.json` maps a heading's anchor to `kind:Name`.
+
+A creature the game draws only with particles (Marsh Light, Firefly Swarm, Baneshine) is simulated the way the
+client runs its emitter (`tools/particles.py`, after the RE notes on the particle system) and shown on a dark tile.
+`fetch_icons.py` prints every picture asked for that the game does not have.
+
 A quest's name never gets a picture (several quests share a name with an item), nor do the general words in
 `NOT_PICTURED` in `tools/build.py` ("Ring", "Cloak", "Guard" ...), whose plain picture would mislead.
 
