@@ -42,6 +42,9 @@ PAGES = [
     ("tradesgear", "Trades: making gear", ["Trades: making gear"]),
     ("tradesrest", "Trades: potions and food", ["Trades: potions, food and the rest"]),
     ("followers", "Followers and taming", ["Followers: taming and Leadership"]),
+    ("magic", "Magic: every spell", ["Magic: every spell, school by school"]),
+    ("patroncreatures", "Where patron creatures live", ["Where the patron creatures live"]),
+    ("veterans", "Builds, Warlords, veterans' tips", ["Advice from veterans: builds, the Warlords and the rest"]),
     ("about", "Sources and credits", ["How far to trust this", "What nobody could tell us", "Credits"]),
 ]
 

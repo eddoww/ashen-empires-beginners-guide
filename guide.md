@@ -18,6 +18,9 @@ It is written for somebody who has never played. If you only want the order, rea
 | What the hardest quests ask for, to plan a character | [What all the quests ask of you](#what-all-the-quests-ask-of-you) |
 | How anything in the game is done | [How do I ...?](#how-do-i) and [Things a beginner has to know](#things-a-beginner-has-to-know) |
 | Which of the server's events are worth it at your level, and when they are | [Events through the year](#events-through-the-year) |
+| What every spell does, and which are worth casting | [Magic: every spell](#magic-every-spell-school-by-school) |
+| Where the creature of a patron mission lives | [Where the patron creatures live](#where-the-patron-creatures-live) |
+| Which build to aim for, the Parian Warlords, and veterans' tips | [Advice from veterans](#advice-from-veterans-builds-the-warlords-and-the-rest) |
 
 ## Trades: how they work
 
@@ -1801,10 +1804,649 @@ counts bonuses too is not stated. If it does, a Shepherd's Staff and a little sk
 - Whether Words of Binding needs Leadership 35, as the wiki says, or nothing, as its tooltip suggests.
 - Where the Bull Whip, Chains of War, Cruel Master and Stone Stew come from.
 
+## Magic: every spell, school by school
+
+Every spell of the four schools, what it does and whether it is worth casting, followed by a mage's advice on
+casting fast, on buffs, and on what to take from level 100. How to cast a spell at all is under
+[How do I cast a spell?](#cast-a-spell).
+
+Where it comes from. The verdicts ("worth casting?") are a veteran mage's, from the Mage Spells spreadsheet;
+the same notes are on Dragoneer's Den (see [Credits](#credits)). What a spell does is held against the game's
+own spell table and its spellbook texts, and against the patch notes. Where the player's figures and the game's
+differ, both are given, and the game's text is the one to trust for durations. The player's figures for
+damage and healing are what they saw; they rise with your Intelligence.
+
+### How the spells are arranged
+
+- **Four schools**: Body (heals and strength), Soul (drains, curses, constitution), Nature (heals over time,
+  speed, frost and lightning) and Mind (the hardest-hitting attacks, intelligence, calming creatures). A spell
+  needs the school's own rune, and only one school rune fits in the rune case at a time.
+- **Runes: 1 to 8.** A spell of tier 3 needs the school rune and two more runes beside it, so your wand must have
+  three slots. The table's **Runes** column is the game's own count.
+- **Skill: 0 to 70.** Each tier wants 10 more in the school's skill: 0 for one rune, 10 for two, up to 70 for
+  eight. The spreadsheet and the Dragoneers give these steps; the game's mage trainers say the same of the
+  first step ("reaching level 10 in skill" to cast the higher spells, by the patch of July 2022).
+- **Six spells share one cooldown.** Holy Strike, Call of the Gods and Sustaining Heal (Body), Dark Matter
+  (Soul), Thunder Bolt (Nature) and Smashing Fist (Mind) all wait on the same 15-second timer: cast one and none
+  of the others is ready.
+- **Four calm spells** (Calm, Pacify, Soothe of Mind; Soothe the Soul of Soul) lower a creature's hate for you so
+  that it turns on someone else who has hate for it too. All need several casts; Soothe is the strongest.
+
+### Body
+
+The healer's school, and the strength and armor buffs.
+
+| Spell | Runes | Skill | What it does | Worth casting? |
+|---|---|---|---|---|
+| Strike | 1 | 0 | Quick, cheap direct damage | Better than it looks, because it casts so fast. The Body attack to use |
+| Replenish | 1 | 0 | Heals yourself only, up to 75 | Cheaper than Minor Heal when you only heal yourself |
+| Minor Heal | 1 | 0 | Heals you, another player or your follower, up to 75 | Costs a lot of stamina for what it heals |
+| Protect | 1 | 0 | +10 armor for 10 minutes (by the game) | Very minor |
+| Charisma of Ulthian | 2 | 10 | By the game's own text, a spell "to gain followers": Body's taming spell. It says the creatures around you are dazzled | The player could not tell what it does and saw no drop in hate. See [Followers](#followers-taming-and-leadership) for taming |
+| Remedy | 2 | 10 | Heal over time on you or another player. The game says up to 480 over 2 minutes; the player measured 12 a second for 10 seconds | Not much use |
+| Holy Word | 2 | 10 | Direct damage, by the game strongest against undead | Not worth it over Strike: a little more damage for a slower cast and more stamina |
+| Repair Iron | 2 | 10 | Mends damaged iron items, magical ones too, but not while worn | Saves carrying repair potions |
+| Healing | 3 | 20 | Heals you or another player, up to 125 | Costs a lot of stamina |
+| Fortify | 3 | 20 | +30 armor for 2 hours by the game (the player wrote 1 hour). Can also be cast on creatures, your follower included | Minor, but it slips past Holy Aura (see [buffs](#buffs-which-strips-which)) |
+| Might | 3 | 20 | +10 Strength for 1 hour | Minor |
+| Mage Storm | 4 | 30 | Damages everything in an area | Weak. Only for creatures that resist both Nature and Mind |
+| Major Heal | 4 | 30 | Heals you or another player, up to 250 | Costs a lot of stamina |
+| Recoup Health | 4 | 30 | Heal over time on you or another player. The game says up to 1,440 over 2 minutes; the player measured 25 a second for 10 seconds | Decent |
+| Valor | 4 | 30 | +50 armor; the player says for 1 hour | Strong |
+| Enchant Thrallenite | 4 | 30 | Enchants Thrallenite for Iron Forging recipes | For forgers |
+| Stalwart Might | 5 | 40 | +30 Strength for 1 hour | Strong |
+| Smite | 5 | 40 | Direct damage, by the game strongest against undead | Mediocre. Only when the target resists Nature, Mind and Soul |
+| Resuscitate | 5 | 40 | Brings a dead player back to their corpse with a little health. Stand next to the corpse |  |
+| Starve | 5 | 40 | By the game, takes away the benefit of food and drink. It used to empty the hunger bar | The player calls it useless since hunger left the game. Whether it now strips food buffs, nobody told us |
+| Superior Heal | 5 | 40 | Heals you or another player, up to 500. Slow to cast | The heal used most. Easy on stamina |
+| Touch of Ulthian | 6 | 50 | Heal over time: 25 a second for 20 seconds, 500 in all | The best Body heal over time |
+| Blessing of Arna | 6 | 50 | Heals the target to full. Needs an Idol of Arna. Slow, costly, and it can fizzle | Do not rely on it |
+| Mass Healing | 7 | 60 | Heals every player in an area, up to 400 each |  |
+| Resurrect | 7 | 60 | Brings a dead player back to their corpse with a good deal of health. Stand next to the corpse |  |
+| Holy Strike | 7 | 60 | Direct damage, useful against undead. Shares a 15-second cooldown with Dark Matter, Smashing Fist, Thunder Bolt, Sustaining Heal and Call of the Gods | Decent, held back by the cooldown |
+| Call of the Gods | 7 | 60 | A very fast heal of up to 600 that also cures poison and disease (not the werewolf curse). Same shared cooldown | Excellent in an emergency |
+| Bulwark Might | 8 | 70 | +35 Strength for 2 hours by the game (the player guessed 70 minutes) | Very strong |
+| Holy Aura | 8 | 70 | +70 armor for 1 hour | Very strong |
+| Sustaining Heal | 8 | 70 | The biggest single heal, up to 600, and quick to cast. Eats rune charges and stamina. Same shared cooldown (the sheet says 5 seconds in one place and 15 in another) | For when it has to land now |
+| Repentenance | 8 | 70 | Direct damage, by the game more against undead and demons | Terrible: low damage for many runes and much stamina |
+
+### Soul
+
+Drains, curses and the strongest damage over time; Constitution and armor buffs; bringing the dead back from a
+distance.
+
+| Spell | Runes | Skill | What it does | Worth casting? |
+|---|---|---|---|---|
+| Faith | 1 | 0 | +7 Dexterity and armor for 15 minutes (10 armor by the game, 15 by the player) | Minor; see [buffs](#buffs-which-strips-which) for its quirk |
+| Light | 1 | 0 | Lights up the one you cast it on for a short time (35 seconds by the player). Since 2025 it works in safe areas too |  |
+| Bite of the Mosquito | 1 | 0 | Damage over time: 12 a second for 10 seconds, 120 in all. Casts fast | Good for killing many weak things on the move. Uses a lot of stamina |
+| Soulburn | 1 | 0 | Cheap direct damage | The only Soul attack until Soul Melt. Decent |
+| Refresh | 2 | 10 | Gives stamina back to another player (not yourself). Fast and cheap | Your friends will love you for it |
+| Vitality | 2 | 10 | +8 Constitution for 1 hour | Minor |
+| Soul Drain | 2 | 10 | Damage over time: 30 a second for 6 seconds, 180 in all. Slow to cast. By the game, best against demons | Stacks with other damage over time |
+| Cannibalize | 2 | 10 | Cast on a creature's corpse to heal yourself, up to 250. Very fast | Some corpses do not take it |
+| Enchant Leather | 3 | 20 | Enchants leather for Leatherworking recipes | For leatherworkers |
+| Repair Leather | 3 | 20 | Mends damaged leather and cloth items, magical ones too, but not while worn | Saves carrying repair potions |
+| Leech | 3 | 20 | 500 damage over 20 seconds, and half of it back to you as health | Excellent at low level and good experience, but heavy on stamina |
+| Gloom | 3 | 20 | A pool of darkness (35 seconds by the player) | Cast on a wall, the player found, it makes the wall see-through: a bug |
+| Enchant Talenite | 4 | 30 | Enchants Talenite for Iron Forging recipes | For forgers |
+| Weakness | 4 | 30 | -10 Constitution to a creature or player for 1 minute | Against creatures the player thought it slowed their healing, without being sure |
+| Transfusion | 4 | 30 | Heals another player or a follower by hurting yourself as much (250 by the player). Once every 30 seconds | Not very useful |
+| Soothe the Soul | 4 | 30 | Lowers the creature's hate for you, so it turns on someone else who has hate too | Takes several casts |
+| Fortitude | 4 | 30 | +16 Constitution for 1 hour |  |
+| Blood of the Viper | 5 | 40 | Heal over time for 60 seconds (16 a second, 960 in all, by the player) and poison resistance for 30 minutes. It may poison you; then you get half | Long, strong heal |
+| Exposure | 5 | 40 | -100 armor to a creature or player for 1 minute | Extremely useful: hard-to-hit bosses become easy to hit |
+| Kiss of the Vampire | 5 | 40 | Drains the target and heals you, up to 600 over 20 seconds | Strong |
+| Misery | 5 | 40 | Since 2024 a damage spell that heals you a little, with better experience. It used to drain stamina in PvP | The player's "PvP only" is out of date |
+| Degrade | 5 | 40 | By the game, makes the target weaker to Soul magic. Since August 2025 it stacks with Exposure, because they do different things | The player called it a weaker Exposure (-50 armor) and a waste; the game and the patch notes disagree |
+| Raise the Dead | 6 | 50 | Brings a dead player back from a distance, with little health | Very useful |
+| Blessing of Malax | 6 | 50 | -5 Intelligence, +10 Constitution, +5 Dexterity and +45 armor for 1 hour (the player's figures) | Strong. Counts as four buffs |
+| Wrath of Malax | 7 | 60 | Damage over time: 60 a second for 30 seconds, 1,800 in all | Very strong, but often resisted |
+| Soul Melt | 7 | 60 | Strong direct damage | The second-best damage spell once you have the Soul feats |
+| Summon Spectre | 7 | 60 | Summons a spectre at your feet. Since October 2022 it needs Soul 60 and no Leadership, and the spectre goes by your level | The player found the spectre weak and not usable beside another follower; that was before the change |
+| Dark Matter | 7 | 60 | Very strong direct damage, raised by the Soul feats and a feat of its own. Shares the 15-second cooldown with Holy Strike, Thunder Bolt, Smashing Fist, Sustaining Heal and Call of the Gods | Hits very hard, once every 15 seconds |
+| Blood Harvest | 7 | 60 | Trades your health for stamina. It cannot kill you | For a Constitution mage, who heals the health back easily |
+| Aegis of Arna | 8 | 70 | +20 Constitution for 1 hour by the game (the player wrote 2 hours) | Strong |
+| Parasitic Leech | 8 | 70 | Damage over time that also heals you. The Tome of Demonic Inspiration adds 10% (patch of January 2023) | Worse than Wrath of Malax, and often resisted |
+| Dark Prayer | 8 | 70 | +15 Dexterity and +30 armor for 2 hours by the game (the player wrote 30 minutes) | Strong; see [buffs](#buffs-which-strips-which) |
+| Curse of Malax | 8 | 70 | Damage over 60 seconds | Worse than Wrath of Malax, and often resisted |
+
+### Nature
+
+The best heals in the game (heals over time, which Intelligence makes stronger), speed, frost and lightning,
+and the farmer's spells.
+
+| Spell | Runes | Skill | What it does | Worth casting? |
+|---|---|---|---|---|
+| Bless Fields | 1 | 0 | Cast on crops just planted: by the game, they grow a little faster | For farmers |
+| Ignite | 1 | 0 | A flame on the ground that gives light, regains stamina and roasts meat like a campfire | Handy away from town |
+| Plague | 1 | 0 | Damage over time, up to 33 seconds by the game (the player measured 3 a second for 9 seconds) | Worthless |
+| Enchant Flora | 1 | 0 | Enchants Bloodroot for Alchemy | Every alchemist needs it (see [Alchemy](#alchemy-with-foraging)) |
+| Flamestrike | 1 | 0 | Cheap, basic direct damage | Where Nature starts |
+| Photosynthesis | 2 | 10 | Heal over time on you or another: 20 a second for 20 seconds, 400 in all | Shows how good Nature's heals are. Needs good Intelligence |
+| Enchant Wood | 2 | 10 | Enchants wood for Carpentry recipes | For carpenters |
+| Alacrity | 3 | 20 | +10 Dexterity for 2 hours | Cast it before Grandeur (see [buffs](#buffs-which-strips-which)) |
+| Grow | 3 | 20 | Crops just planted grow faster | For farmers |
+| Lightfoot | 3 | 20 | Walking speed 5 on you or another, like the Sandals of the Fleet |  |
+| Repair Wood | 3 | 20 | Mends damaged wooden items, magical ones too, but not while worn | Saves carrying repair potions |
+| Ice Bolt | 3 | 20 | Direct damage, cheap | A good step up from Flamestrike |
+| Cure | 4 | 30 | Removes poison and disease, but not strong ones |  |
+| Chloroblast | 4 | 30 | Heal over time: 20 a second for 20 seconds, 400 in all | Very good at low level. Needs high Intelligence to heal fully |
+| Flurry | 4 | 30 | Damages everything in an area | The Nature area spell to use: decent damage, few runes, little stamina |
+| Flourish | 4 | 30 | Crops just planted grow very fast. A 4-rune spell since 2024 (the sheet files it under 5) | For farmers |
+| Cleanse | 5 | 40 | Removes strong poison and disease, but not the strongest |  |
+| Ensnare | 5 | 40 | Slows a creature or player to a crawl for 30 seconds | Good, in PvP too |
+| Venom | 5 | 40 | Poison: 400 damage over 50 seconds | See the Tome of Wild Magic below |
+| Speed of the Deer | 5 | 40 | Walking speed 6, like the Boots of the Deer, for 30 minutes |  |
+| Thunder Strike | 6 | 50 | Solid direct damage, easy on stamina and runes | Very good. The Totem of Thunderstrike may add 10%; the player was not sure |
+| Hungry Vines | 6 | 50 | Holds a creature in place for up to 50 seconds (by the game) | A longer Ensnare |
+| Twisting Roots | 6 | 50 | Roots a creature or player for 3 to 10 seconds. Needs Oozing Sap | Often resisted; not worth it |
+| Haste | 6 | 50 | Faster weapon attacks for up to 25 minutes, like the wolf totems (-0.25 attack time by the player). Ends when you log out | Good |
+| Chloroplast | 6 | 50 | Heal over time for 25 seconds: 35 a second, 875 in all, by the player (the game's text says 30) | Very good. Needs high Intelligence |
+| Celerity | 6 | 50 | +30 Dexterity for 1 hour |  |
+| Speed of the Herd | 7 | 60 | Speed of the Deer for everyone in an area |  |
+| Ice Storm | 7 | 60 | Area damage, more than Flurry | Costs far more runes and stamina; the player sticks with Flurry |
+| Thunder Bolt | 7 | 60 | Solid direct damage. Shares the 15-second cooldown with Dark Matter, Smashing Fist, Sustaining Heal, Holy Strike and Call of the Gods |  |
+| Grandeur | 8 | 70 | +35 Dexterity for 2 hours | Strong |
+| Lightning Strike | 8 | 70 | Direct damage | Useless: too costly for too little |
+| Chlorojet | 8 | 70 | Heal over time: 50 a second for 25 seconds, 1,250 in all. With the Continuum feat and a critical heal the player saw 75 a second for 35 seconds, 2,625 | The best heal in the game. Needs very high Intelligence to land well |
+| Speed of the Gazelle | 8 | 70 | Walking speed 7, like the Boots of the Stag, for 2 hours |  |
+| Cloud Burst | 8 | 70 | Poison clouds damage the target | Like Lightning Strike, mostly useless; some use in PvP |
+
+### Mind
+
+The hardest-hitting single-target spell in the game (Mind Flay), area damage, Intelligence buffs, and spells
+that slow a creature's attacks.
+
+| Spell | Runes | Skill | What it does | Worth casting? |
+|---|---|---|---|---|
+| Runesight | 1 | 0 | Since 2022 it shows alignment; the spellbook's old text was wrong, by the patch notes. The player used it to judge another player's magic | Of little use |
+| Lacerate | 1 | 0 | Cheap, basic direct damage | Where Mind starts |
+| Cerebral Thought | 1 | 0 | +3 Intelligence | Tiny, but every point of Intelligence adds damage |
+| Calm | 1 | 0 | Lowers the creature's hate for you, so it turns on someone else who has hate too | Takes several casts |
+| Nullify | 1 | 0 | Removes helpful spells from yourself or a party member. Not in the player's sheet |  |
+| Brain Freeze | 2 | 10 | Direct damage | Not worth it: more stamina than Lacerate for little more damage |
+| Claw of the Wolf | 2 | 10 | Slows a creature's attacks a little. Needs a Wolf Claw |  |
+| Mind Blast | 3 | 20 | Direct damage, a good deal more than Lacerate | Decent, but costs stamina |
+| Claw of the Bear | 3 | 20 | Slows a creature's attacks. Needs a Bear Claw |  |
+| Pacify | 3 | 20 | Lowers the creature's hate for you | Takes several casts |
+| Ice Shock | 4 | 30 | Direct damage, cheap in stamina and runes | Very solid. The player kept using it for a long time |
+| Enchant Brimidian | 4 | 30 | Enchants Brimidian for Iron Forging recipes | For forgers |
+| Brilliance | 4 | 30 | +10 Intelligence for 1 hour (since 2022; it used to last 30 minutes) |  |
+| Recharge | 5 | 40 | Mends damaged jewelry, magical too, but not while worn | Saves carrying repair potions |
+| Claw of the Warg | 5 | 40 | Slows a creature's attacks. Needs a Warg Claw |  |
+| Hammer of Malax | 5 | 40 | Direct damage, by the game strongest against humanoids | Bad; stay with Ice Shock |
+| Insanity | 5 | 40 | PvP: -1 Intelligence, strips Intelligence buffs and blocks new ones. Needs a Sylvian Fissure | Buggy, by the player |
+| Insight | 5 | 40 | +20 Intelligence for 1 hour |  |
+| Paralyze | 6 | 50 | Stops a creature for 25 seconds or a player for 15. Needs a Deadwillow Branch | Too short to be worth it |
+| Mind Field | 6 | 50 | Solid damage to everything in an area | The spell for killing many at once. Heavy on runes and stamina, and hard to aim (see [targeting](#casting-fast-and-aiming)) |
+| Transmute | 6 | 50 | Turns an item into gold, up to 25,000 by the game | Selling to a shop pays better, or give it to an altar |
+| Psychic Scream | 6 | 50 | Direct damage | Bad; stay with Ice Shock |
+| Claw of the Werewolf | 7 | 60 | The strongest attack slow, for 2 minutes (4 with the Cynosure armor). Needs a Werewolf Claw. Often says nothing when it wears off | Varies a lot; amazing when it works. Cast it on a boss just before it goes berserk |
+| Mind Flay | 7 | 60 | Very strong direct damage, raised by two feats | The best damage in the game against anything that does not resist Mind |
+| Smashing Fist | 7 | 60 | Strong direct damage that casts very fast. Shares the 15-second cooldown with Dark Matter, Call of the Gods, Thunder Bolt, Holy Strike and Sustaining Heal |  |
+| Disruption | 7 | 60 | Strips simple buffs from an enemy player, with a chance to silence its casting. Mind resistance resists it. Not on players in Lotor's lands | Unknown on creatures |
+| Soothe | 7 | 60 | Lowers your hate by a fair amount | Very useful when a boss turns on you. Still takes several casts |
+| Mystic Ward | 8 | 70 | +50% to Mind, Soul, Body, Nature and blunt resistance for 10 seconds (the player's figures) | Too slow to cast for so short a time |
+| Anarchy | 8 | 70 | Removes helpful spells from a creature or player (resisted by Mind resistance); on creatures it also makes them easier to hit | Useful, but creatures can resist it |
+| Resplendence | 8 | 70 | +25 Intelligence for 2 hours | The big Intelligence buff |
+| Electrical Shock | 8 | 70 | Damage that chains to hostile targets next to yours | Useless: no feat raises it, and it is costly |
+
+### Casting fast and aiming
+
+- **Cast from the keyboard, not the hot bar.** Put each school's spells on a hot bar and pick them with the `F`
+  keys. Put your runes on a hot bar too (the player keeps them on `Shift`+`F1` to `F8`), so you can change
+  school in two key presses. Keep one school's bar open at a time.
+- **Let go of a spell while it is still casting.** Press `Esc` once during the cast to deselect it; then press
+  the next spell's key the moment the cast ends. Press `Esc` only once, or the options menu opens. If you pick a
+  new spell before the cast is over, the game often keeps the old one until you move the cursor off the target.
+  An unsteady connection makes the timing harder.
+- **Corpses steal your aim.** The targeting cursor snaps to things lying on the ground (corpses, chairs,
+  lamps) before it finds a creature. Area spells like Mind Field suffer most; the player's answer is to click
+  repeatedly while moving the mouse until it lands.
+- **Creatures that pounce** onto a player are hard to pick out when they are about a player's size.
+- **Let your staff hit too.** Put your weapon on the same creature as your spells and the staff strikes after
+  every cast. With a staff like the Staff of Elemental Mastery that is a good deal of extra damage.
+
+### Buffs: which strips which
+
+Buffs come in tiers. A stronger buff usually removes the weaker ones of its kind, and you cannot cast a weaker
+one over a stronger one. Not all of them behave. The player's order for buffing someone alone:
+
+| School | Order | What happens |
+|---|---|---|
+| Body | Bulwark Might, Holy Aura, then Fortify | Bulwark Might removes Might and Stalwart Might, Holy Aura removes Valor and Fortify. Fortify can still be cast after Holy Aura: 30 armor extra |
+| Soul | Blessing of Malax, Aegis of Arna, Faith, then Dark Prayer | Aegis removes the weaker Constitution buffs. Faith must go before Dark Prayer, which removes only one of Faith's two parts |
+| Nature | Alacrity, then Grandeur | Grandeur (and Celerity) do not remove Alacrity, so both stay |
+| Mind | Resplendence, then Cerebral Thought | Resplendence removes Brilliance and Insight, not Cerebral Thought. Cerebral Thought can go before or after |
+
+To take buffs off a target with Anarchy: Blessing of Malax counts as four buffs and Dark Prayer as two, so each
+needs that many casts.
+
+**Two mages, one buff each.** The player describes a trick: two mages begin casting buffs of the same kind at
+the same moment, both land, and the target keeps the weak and the strong together. Done with every school, a
+warrior had over 1,000 armor, and bosses such as Der Schlaechter in Hell became easy to heal through. The
+buffs the player stacked this way: Body: Bulwark Might, Stalwart Might, Holy Aura, Valor, Fortify. Soul:
+Blessing of Malax, Aegis of Arna, Fortitude, Faith, Dark Prayer. Nature: Alacrity, Grandeur, Celerity. Mind:
+Cerebral Thought, Resplendence, Insight. **This may no longer work**: the patch of 16 August 2025 "fixed an
+issue with stacking of spells". The same patch let Degrade and Exposure stand together on purpose.
+
+Since January 2023 every stat buff casts as fast as Holy Aura, and every buff prints what it gave in the chat.
+
+### Feats from level 100
+
+From level 100 you can send part of your experience into **feat points** (up to all of it). The player's advice
+for a mage: send half from level 100, all of it from 105, until you have the important ones below. The effects
+are the game's own (its feat table); each feat takes five points.
+
+| Feat | What it does | When to take it |
+|---|---|---|
+| Deep Flay | Mind Flay: +10% damage against creatures per point, +50% at five | First. Mind Flay is your main attack |
+| Psycokinetics | All Mind damage against creatures: +5% per point, +25% at five | Next. Adds to Deep Flay, and makes Mind Field kill crowds fast |
+| Dark Amplify | Soul damage and damage over time against creatures: +10% per point | Second in importance: Soul Melt is the attack for what resists Mind, and much does |
+| Continuum | Nature heals over time and buffs last 10% longer per point, +50% at five | Easy to overlook, and very strong for Chlorojet and the others |
+| Lay Hands | Body heals: +5% per point, +25% at five | After the Mind, Soul and Nature ones |
+| Amplified Matter | Dark Matter: +10% per point against creatures | Not before 110: Dark Matter's 15-second cooldown limits it |
+| Divine Calling | Holy Strike: +10% per point against creatures | Wait for 110 |
+| Mystic Bolt | A magic missile of 1 to 5 damage per point | Only to open the next one |
+| Boost Magic Missile | Every magic missile does 1 to 5 more damage per point, which no resistance stops | Not needed before 110 |
+
+The player's complaint: the damage feats raise only the 7-rune spells. That leaves the 8-rune attack spells,
+added with the feats, costing more runes and stamina for less damage, so nobody casts them.
+
+### The tomes of magic
+
+Four tomes came with the rebuilt dungeon of the Horned One, one per school; each makes some spells of its school
+stronger. You wear them from level 106 (since a patch lowered it). The game does not say which spells, so this
+is what the player found:
+
+| Tome | School | What the player found it does |
+|---|---|---|
+| Tome of Perseverance | Body | Superior Heal about 10% more; Touch of Ulthian from 20 to 31 a second |
+| Tome of Demonic Inspiration | Soul | Cannibalize up to 350 instead of 250. Parasitic Leech +10% (by the patch notes of January 2023, after a fix); the player saw Wrath of Malax rise a little too, perhaps from skill |
+| Tome of Wild Magic | Nature | Thunder Strike +25% (good with the Totem of Thunderstrike); Venom from 12 to 35 a second, for 75 seconds |
+| Tome of Maniacal Thoughts | Mind | Mind Flay about 10% more |
+
+## Where the patron creatures live
+
+The patron's missions name a creature picked for your level, and the creature is always one that lives near the
+town whose patron you serve. This page says, town by town, where each of those creatures can be found, so that a
+mission never sends you searching.
+
+The lists are a veteran player's, from the Tips and Tricks spreadsheet (see [Credits](#credits)); they built
+them on the Dragoneers' map of 2021 and their own hunting. The **level** is the game's own, from its creature
+table; the rows are sorted by it, so the creatures you will be sent after now are close together. Where the
+player names a place, so do we; we have not walked every one of these spawns.
+
+Before you go looking, open the **Hunter's Handbook** (`H`). Once you have killed a creature and explored the
+place where it lives, the handbook marks that place on the map for you, and that is the quickest answer of all.
+
+Two words the player uses throughout:
+
+- **Mixed**: the place spawns several kinds of creature at random, so you also kill the ones you do not need.
+  A mixed spawn of five kinds gives you your creature one time in five, more or less.
+- **Scattered**: no spawn to speak of; single creatures wander over the whole region.
+
+The player's lists follow an older order: they put the Orc Renegade and the Orc Renegade Soldier among the
+creatures of 11 to 16, the levels AE Database still gives. The game has had them at 20 and 22 since a patch of
+2025. The patron goes by the game.
+
+### Silvest
+
+| Creature | Level | Where | How good |
+|---|---|---|---|
+| Bat | 1 | Wandering all over the valley | No real spawn |
+| Snake | 2 | The Silvest snake pit, or anywhere around town | Good |
+| Spider | 3 | The Cliffside mines, or anywhere around town | Good |
+| Black Adder | 4 | The Silvest snake pit | Few elsewhere |
+| Sonic Flyer | 6 | A small spawn north-east of Silvest along the mountains | The best of poor ones |
+| Green Slime | 6 | The west side of the lake north-east of Silvest | Mixed |
+| Skeletal Pup | 6 | North-east and south-east of the first outpost north-east of Silvest | Mixed, poor |
+| Brown Triddle | 7 | The player found them only around Krog | |
+| Rancid Zombie | 7 | North-east and south-east of the first outpost north-east of Silvest | Mixed, very poor |
+| Marsh Light | 8 | North of Lotor's Summer Palace; a smaller mixed spawn north-east of Silvest | Very good north of the Palace |
+| Small Grizzly Bear | 8 | All over the valley | Scattered |
+| Firefly Swarm | 8 | All over the valley | Scattered |
+| Skeletal Apprentice | 8 | North-east and south-east of the first outpost north-east of Silvest | Mixed, very poor |
+| Lizard Man | 8 | South of Varg | Good, but deadly at low level |
+| Fire Ant | 8 | A small spawn north of Silvest | Fair |
+| Green Triddle | 9 | Around Silvest | Poor |
+| Cultist | 9 | The Cultist Hideout west of Silvest | Good |
+| Rotten Zombie | 10 | North-east and south-east of the first outpost north-east of Silvest | Mixed, very poor |
+| Skeleton | 10 | Many north of Valmond; a few by the first outpost north-east of Silvest | Very good north of Valmond |
+| Plague Toad | 11 | Around Kobold Lake and inside the Cultist Hideout | Small |
+| Kobold | 12 | Kobold Lake, north-east of Silvest | Good |
+| Skeletal Mage | 12 | All over the land north of Varg | Mixed, very poor |
+| Dragoon | 12 | Only by the pirates | Careful: the pirates are far above this level |
+| Zombie | 13 | The Valley of the Dead | Mixed, poor |
+| Warg | 14 | North-east of Silvest, and north-west of Varg | Small |
+| Thief | 16 | North of Varg (mixed), scattered around Varg, north of Hothbra | Fair north of Hothbra |
+| Goblin | 16 | All along the east coast of the valley | Mixed with the other goblins |
+| Kobold Brigand | 16 | Kobold Lake and Karzak Cove | Good |
+| Cult Leader | 16 | Inside the Cultist Hideout | Mixed, very poor |
+| Shadow | 17 | The Valley of the Dead, with the ghosts | Mixed; can take a while |
+| Kobold Mage | 17 | With the kobolds | Mixed, but many places |
+| Skeleton Warrior | 17 | Inside the Silvest Mine; the Valley of the Dead | Good in the mine |
+| Astari Spy | 18 | East of Hothbra, and a little west of it | Mixed, poor |
+| Goblin Mystic | 18 | All along the east coast of the valley | Mixed with the other goblins |
+| Fighter | 19 | Around Varg and Hothbra, with the thieves | Mixed |
+| Goblin Warrior | 19 | All along the east coast of the valley | Mixed with the other goblins |
+| Orc Renegade | 20 | The cave east of Silvest, by the imps; a small mixed spawn south-west of Cliffside | Decent in the cave |
+| Astari Assassin | 20 | North of Hothbra | Decent, and the only place |
+| Shade | 20 | East of Hothbra, among four kinds | Mixed; luck decides |
+| Termigon Worker | 20 | North of the Kobold Fort | Decent, mixed |
+| Kobold Miner | 21 | Inside the Kobold mines | Mixed |
+| Orc Renegade Soldier | 22 | The cave east of Silvest and the Cultist Hideout; by Cliffside | Mixed |
+| Orc Renegade Shaman | 23 | North of Varg, with the orc warmongers | Mixed |
+| Ghost | 23 | South of Fort Eastwatch | Very good |
+| Squalid Ghost | 23 | East of Hothbra, among four kinds; east of Jeel | Mixed and unlucky; deadly east of Jeel |
+| Orc Renegade Warrior | 24 | The cave east of Silvest and the Cultist Hideout; by Cliffside | Mixed |
+| Termigon Warrior | 24 | North of the Kobold Fort | Decent, mixed |
+| Dark Mage | 25 | North of Hothbra, and south-west of it | Decent, mixed |
+| Pirate | 25 | The pirates' land | Mixed, and the most dangerous of the pirates |
+| Pirate Scallywag | 25 | North of the other pirates | Not bad |
+| Orc Warmonger | 26 | North of Varg | Mixed |
+| Deep Shadow | 27 | Inside the Flataga Mines; east of Hothbra | Very good in the mines |
+| Fright | 27 | Lopal (many); the Flataga Mines; a few north of Hell | Good |
+| Familiar | 28 | Inside the Flataga Mines; north of Hothbra | Very good in the mines |
+| Skeleton Wolf | 32 | The Flataga Mines; the Valley of the Dead and north of Varg | Decent in the mines |
+| Glutton | 32 | East of Hothbra, and north-east of Parian | Mixed |
+| Wasp | 32 | The wasp nest south of Hothbra | Good |
+| Female Glutton | 34 | East of Hothbra, and north-east of Parian | Mixed |
+| Ogre | 35 | North of the Josody portal; west of Hothbra along the mountains; the lake at Arda | Good by the portal, but not too far north: storm giants |
+| Imp | 35 | Lopal; east of Silvest; New Korelth | Fair in Lopal. New Korelth is hard for this level |
+| Black Death | 37 | North of Hell, and around Silvest | Scattered |
+| Raging Spirit | 38 | Inside the Crypt of Kargoth; west of Chlera | Mixed, rough |
+| Minotaur | 40 | By the Emporium Abbey; north of Silvest and Jeel | Very good at the Abbey |
+| Injured Minotaur | 40 | With the minotaurs; a few east of Vrethpool | Mixed with the others |
+| Darkbone Skeleton | 41 | North of Chlera, with wraiths; the Crypt of Kargoth | Mixed, and dangerous |
+| Mummy | 44 | Inside the Crypt of Kargoth | Mixed |
+| Wasp Warrior | 47 | The wasp nest south of Hothbra | Good |
+| Minion | 51 | New Korelth; a few in the cave north of Jeel | Scattered |
+| Golem | 52 | The Crypt of Kargoth, the Josody portal, east of Arda | |
+
+### Whisperdale
+
+| Creature | Level | Where | How good |
+|---|---|---|---|
+| Bat | 1 | Around Whisperdale | Very poor |
+| Snake | 2 | The Whisperdale snake pit, or anywhere in the woods | Good |
+| Black Adder | 4 | The snake pit (mixed), or anywhere in the woods | |
+| Slimy Ooze | 4 | East of Whisperdale, with the other slimes | Small, mixed |
+| Green Slime | 6 | East of Whisperdale, with the other slimes | Small, mixed |
+| Skeletal Pup | 6 | North of Whisperdale, with the other undead | Mixed |
+| Brown Triddle | 7 | The player could hardly find any | |
+| Large Slime | 7 | East of Whisperdale, with the other slimes | Small, mixed |
+| Rancid Zombie | 7 | North of Whisperdale, with the other undead | Mixed |
+| Filthy Sludge | 7 | East of Whisperdale, with the other slimes; east of Lord Vezryl's estate | Small, mixed |
+| Skeletal Apprentice | 8 | North of Whisperdale, with the other undead; north of the spawn gate north of Autumn | Mixed |
+| Lizard Man | 8 | North of Whisperdale, along the water | Good |
+| Black Widow Hatchling | 9 | East of the Hunting Lodge; anywhere in the woods | Decent by the lodge |
+| Cultist | 9 | Around the Rune Shelter; inside the Bone Temple; east of Darkfell | Scattered |
+| Rotten Zombie | 10 | North of Whisperdale, with the other undead | Mixed |
+| Skeleton | 10 | North of Whisperdale, with the other undead | Mixed |
+| Plague Toad | 11 | South of the Hunting Lodge, along the water | |
+| Kobold | 12 | Around the Astari Rune Shelter | Small |
+| Skeletal Mage | 12 | North of the spawn gate north of Autumn; north of Darkfell along the water | Small, mixed |
+| Dragoon | 12 | Dragoon Island | Decent |
+| Termigon Larva | 13 | Inside the Termigon Hive | Mixed |
+| Zombie | 13 | North-east of Darkfell | Mixed |
+| Warg | 14 | North-east of Whisperdale | Scattered |
+| Undead Warrior | 15 | North-west of Darkfell; inside Mnemmon Gaol | Mixed in the gaol |
+| Thief | 16 | West of Darkfell | Mixed |
+| Goblin | 16 | North of the Hunting Lodge; south-east of it | Mixed with the other goblins |
+| Kobold Brigand | 16 | Around the Astari Rune Shelter | Small |
+| Cult Leader | 16 | Around the Rune Shelter; inside the Bone Temple; east of Darkfell | Scattered |
+| Shadow | 17 | West of Lord Vezryl's estate | Mixed |
+| Kobold Mage | 17 | Around the Astari Rune Shelter | Small |
+| Astari Spy | 18 | Around Redwake (mixed); east of Darkfell | |
+| Flesh Blob | 18 | East of Lord Vezryl's estate | Mixed |
+| Goblin Mystic | 18 | North of the Hunting Lodge; south-east of it | Mixed with the other goblins |
+| Fighter | 19 | West of Darkfell | Mixed |
+| Goblin Warrior | 19 | North of the Hunting Lodge; south-east of it | Mixed with the other goblins |
+| Astari Assassin | 20 | None in the Darkwoods: go north of Hothbra, or south of Samad near Krog | |
+| Shade | 20 | North of Darkfell, along the water | Mixed |
+| Termigon Worker | 20 | The Termigon Hive | |
+| Orc Renegade Soldier | 22 | Inside Tuvok (mixed); west of Darkfell | |
+| Shambler | 22 | West of Lord Vezryl's estate, east of Darkfell, north of the Hunting Lodge | Small |
+| Orc Renegade Shaman | 23 | North-east of the Hunting Lodge, around the portal to the mainland, inside Tuvok | |
+| Ghost | 23 | Inside Mnemmon Gaol; inside the Bone Temple | Mixed |
+| Orc Renegade Warrior | 24 | Inside Tuvok (mixed); west of Darkfell | |
+| Termigon Warrior | 24 | The Termigon Hive | |
+| Orc Renegade Mage | 25 | North-east and south-east of Tuvok; around the portal to the mainland | |
+| Orc Warmonger | 26 | North-east of the Hunting Lodge, around the portal to the mainland, inside Tuvok | |
+| Deep Shadow | 27 | West of Lord Vezryl's estate, and north of it | |
+| Swamp Slug | 27 | North-east of Autumn, along the river | Small |
+| Familiar | 28 | South of Redwake, along the water | Decent |
+| Astari Inquisitor | 30 | East of Redwake | |
+| Skeleton Wolf | 32 | West of Darkfell, and north-east of it | |
+| Glutton | 32 | North-east of Redwake | |
+| Wasp | 32 | The wasp hive south of Hothbra, or the one north-east of Dunmarrow | |
+| Female Glutton | 34 | North-east of Redwake | |
+| Black Death | 37 | North-east of Darkfell; the Necropolis | |
+| Hell Hound | 38 | New Korelth; very rarely west of Darkfell, with the skeleton wolves | Rare in the Darkwoods |
+| Deadwillow | 38 | West of the portal to the mainland; east of Darkfell along the water, towards Dunmarrow | |
+| Darkbone Skeleton | 41 | North of Darkfell along the water; the Necropolis | Mixed |
+| Mummy | 44 | North-east of Darkfell; the Necropolis | Mixed |
+| Haunting | 48 | The Necropolis | Mixed |
+
+### Krog
+
+| Creature | Level | Where | How good |
+|---|---|---|---|
+| Bat | 1 | Around Krog | Scattered, no good spawn |
+| Snake | 2 | Around Krog, or inside the Krog snake pit | Good |
+| Spider | 3 | Around Krog; inside the Krog sewers | Mixed in the sewers |
+| Black Adder | 4 | Inside the Krog snake pit (mixed); all over the swamp | |
+| Slimy Ooze | 4 | Around the Krog sewers, and further in | Mixed |
+| Scorpion | 5 | Around Krog, or inside the scorpion nest | Good |
+| Green Slime | 6 | Around the Krog sewers, and further in | Mixed |
+| Skeletal Pup | 6 | North of Krog along the mountains; a few west of Krog | Mixed |
+| Brown Triddle | 7 | Small groups all around Krog | |
+| Rancid Zombie | 7 | Drakken, and north of the southern orc outpost | Mixed, poor |
+| Filthy Sludge | 7 | Around the Krog sewers, and further in | Mixed |
+| Marsh Light | 8 | North of Samad (mixed); around Krog | Decent north of Samad |
+| Cave Spider | 8 | Inside the Sogrun Mines (the cave at the top right of Krog) and Ivogur's Mines | Mixed |
+| Skeletal Apprentice | 8 | Drakken | Mixed, poor |
+| Lizard Man | 8 | Along the water south of Samad | Mixed |
+| Fire Ant | 8 | The Krog ant hills; east of Lake Dresta | Small |
+| Cultist | 9 | Inside the Shadow Temple. You need the Kobold Prisoner's quest to get in | |
+| Green Triddle | 9 | West and north of Krog | Small |
+| Skeleton | 10 | Drakken, and east of the southern orc outpost | Mixed, poor |
+| Krog Rat | 11 | Inside the Krog sewers; around town; a few in the Shadow Temple | Decent in the sewers |
+| Cave Slug | 11 | Inside the Sogrun Mines, Ivogur's Mines and the Krog sewers | Mixed |
+| Plague Toad | 11 | Deep inside the Krog sewers (mixed); south and west of Krog | |
+| Kobold | 12 | Around the Kobold Outpost and Kobold City | |
+| Skeletal Mage | 12 | Drakken | Mixed |
+| Viscous Mold | 12 | Deep inside the Krog sewers | Mixed |
+| Dragoon | 12 | South of Samad; east of Maraket and by the snake pit | Mixed |
+| Zombie | 13 | North of Samad, Drakken, around the southern orc outpost | Mixed |
+| Warg | 14 | East of Maraket; south of Samad | Small or mixed |
+| Undead Warrior | 15 | Drakken; a few at Canis Lake | Mixed |
+| Thief | 16 | The Old Ale Warehouse; east of Samad | Decent at the warehouse |
+| Goblin | 16 | Lake Dresta and west of it | Mixed with the other goblins |
+| Kobold Brigand | 16 | The Kobold Outpost and Kobold City | Mixed |
+| Cult Leader | 16 | West of Dawat | Mixed, not great |
+| Kobold Mage | 17 | The Kobold Outpost and Kobold City | Mixed |
+| Skeleton Warrior | 17 | North of Samad | Mixed |
+| Flesh Blob | 18 | Deep inside the Krog sewers | Mixed |
+| Goblin Mystic | 18 | Lake Dresta and west of it | Mixed with the other goblins |
+| Fighter | 19 | East of Samad | Mixed |
+| Goblin Warrior | 19 | Lake Dresta and west of it | Mixed with the other goblins |
+| Orc Renegade | 20 | East of the Kobold Outpost and a little north; east of Samad across the bridge | Mixed |
+| Orc Renegade Soldier | 22 | East of Samad | Mixed |
+| Shambler | 22 | Key Marsh, and west of Lake Dresta | Mixed |
+| Ghost | 23 | Drakken and Canis Lake | Mixed |
+| Orc Renegade Mage | 25 | East of the Kobold Outpost and a little north; east of Samad across the bridge | Mixed |
+| Deep Shadow | 27 | West of Samad, and east of Chlera | Mixed |
+| Swamp Slug | 27 | Key Marsh, and west of Lake Dresta | Mixed |
+| Fright | 27 | West of Samad, and east of Chlera | Mixed |
+| Skeleton Wolf | 32 | North of Samad | Mixed |
+| Spectral Orc Forager | 33 | Outside Valekar's Fortress | Mixed |
+| Ogre | 35 | East of the Kobold Outpost and a little north; east of Arda | |
+| Spectral Orc Footman | 37 | Outside Valekar's Fortress | Mixed |
+| Deadwillow | 38 | Around Grell (mixed); a few north-west of Chlera | |
+| Raging Spirit | 38 | East of Chlera (mixed); by the portal to Proudblood Valley west of Chlera, where Greater Skeletons can spawn instead | |
+| Minotaur | 40 | All around the Emporium Abbey | Good |
+| Injured Minotaur | 40 | All around the Emporium Abbey | Good |
+| Darkbone Skeleton | 41 | Around the lake of Eagle Pass | Mixed |
+| Mummy | 44 | Around the lake of Eagle Pass | Mixed |
+| Spectral Orc Warrior | 45 | Inside Valekar's Fortress | Mixed and very hard to reach |
+| Haunting | 48 | The lake east of Desprail, and the lake north of it | |
+| Hobgoblin | 49 | North of Arda, outside the cave to Veldran | |
+| Golem | 52 | East of Arda, along the mountains | |
+
+## Advice from veterans: builds, the Warlords and the rest
+
+What a veteran player wrote down for newcomers in the Tips and Tricks spreadsheet (see [Credits](#credits)): the
+builds people play at the top, the Parian Warlords from start to finish, and the smaller things that save you
+time and gold. Their advice is held against the game's own data, the wiki and the patch notes; where they
+disagree, this page says so.
+
+### The builds people play at the end
+
+There are no classes. What you are is where your orbs went, and the town you align with gives the one extra orb
+that takes an attribute to 101 (see [Which town](#which-town)). These are the builds players settle on, as the
+player describes them, with their orbs at the end:
+
+| Build | Orbs | What it is |
+|---|---|---|
+| **Zule** | 101 Str, 100 Con, 30 Dex | The tank. The most health of any build; very poor at range |
+| **Agon** | 101 Str, 70 Con, 50 Dex | Heavy damage with a two-handed weapon. Can tank and does well at range, but has fewer choices of gear for tanking |
+| **Constitution mage** | 101 Int, 100 Con, 30 Dex or 30 Str | The pure caster. Some toughness from its health, but not for long fights |
+| **Dexterity mage** | 101 Dex, 100 Int, 30 Str or 30 Con | Support and damage at once, because it can shoot a bow between spells. Fragile, and short of gear. Strong at crafting, since Intelligence and Dexterity drive most trades. 101 Dex is chosen over 101 Int for the gear at the end |
+| **Battle mage** | 101 Str, 100 Int, 30 Dex or 30 Con | The hardest to play well: very little defence. Mastered, it does more alone than most builds, and works as support, melee or pure caster. Rarely seen as 101 Int, 100 Str |
+| **Strength and Dexterity** | 101 Str, 100 Dex, 30 Con, or 100 Str, 101 Dex, 30 Con | With 101 Str: more melee damage and more gear, so it levels better from 105 to 110. With 101 Dex: the stronger bow and better archer's gear |
+| **Pure archer** (Constitution and Dexterity) | 101 Dex, 100 Con, 30 Str | The most ranged damage and the toughest of the Dexterity builds, but the fewest choices of gear: a small set of weapons that go with a shield, and too little Strength for its damage to keep up. Some weapons at the end make it very self-sufficient |
+| **Druid** | 77 Str, 77 Dex, 77 Int | The newest build, and only for the very end: there is almost no gear for it while levelling, and its gear at the end takes long to gather. Magic, ranged weapons and a strong pet; good support, weak damage from spells |
+
+What to make of it now:
+
+- **Look at the gear first.** Before you align, look at the weapons and armor of levels 105 to 110 you would
+  like to wear and what they ask for. The town decides which attribute can reach 101. The choice can be undone,
+  once for free, and then for tokens from the store.
+- **Gear checks your base orbs only.** Buffs, food and gear do not let you wear anything sooner, and the same
+  goes for skills: a buffed skill does not let you gather or craft anything sooner.
+- **Reset your orbs on Valinor if you need to.** It is free there as often as you like, and costly later (see
+  [Orbs](#orbs)). Most players put everything into their main attribute until it is 100 rather than splitting
+  early.
+- **A mage plays differently from the other two.** Runes are scarce at first and the high spells need many of
+  them, so it takes a while to get going. Some creatures drop runes often, and you can make them yourself with
+  [Runecrafting](#runecrafting). See [Magic](#magic-every-spell-school-by-school) for every spell.
+
+The [Gear Optimizer's ready builds](#ready-builds-by-level) give gear for four of these shapes at every level.
+
+### The Parian Warlords, from start to finish
+
+The longest quest line before the expansions, and a full set of gear for your build. Three warlords stand in the
+government hall of Parian, and you may serve only one: **Warlord Uerog** (warrior: the Defender's set), **Warlord
+Cheroth** (mage: the War Mage's set) or **Warlord Isbraen** (archer: the Archer's set). It opens at **level 50**.
+
+The kills below are the game's own counts. The rewards are the wiki's.
+
+| Step | What | Reward |
+|---|---|---|
+| 1 | 500 Hunters (50), in the woods east of Parian | Glowing Storage Crate (32 slots), about 440,000 pool |
+| 2 | The ghost of a dead warrior east of Parian: hug the left wall of the U-shaped mountains south of the hunters. He wants to know of the occupation: read the book in the red room of the government hall's basement (a ladder in the back rooms), and go back to him | |
+| 3 | The ghost's enemy: **The Adversary**, a Haunting boss north of him | About 200,000 pool, and a buried treasure: **bring a shovel** (the player says up to three) and dig around the U until you find it. What it holds is random |
+| 4 | Back to your warlord | The helm |
+| 5 | Horibus, on the north shore of Glutton Lake north of Parian: **20 Parian Stout** for his workers, then **200 Gluttons** (32) | About 300,000 pool |
+| 6 | Horibus's stone: show it to Gabryll in Dunmarrow (follow the inside of the town wall on the right), then to the priest Warrog in Krog's temple. Bring Horibus **5 Heartwood Planks, 1 Bolt of Malacinth Fabric and 30 Rubies** | About 135,000 pool twice |
+| 7 | Back to your warlord | The boots, about 75,000 pool |
+| 8 | 300 Undead Priests (55), in the mountains north of Parian | The gauntlets |
+| 9 | Anton Darushk, in the government building of Darushk (east of Parian): 150 Greater Skeletons (70), north of town by the coast | Pool from Anton; then the cape from your warlord |
+| 10 | 250 Liches (64) | The leggings, about 90,000 pool |
+| 11 | 500 Sickly Trolls (65) | The belt, about 90,000 pool |
+| 12 | 500 Chiromorphs (68) | The ring and the necklace, about 90,000 pool |
+| 13 | 250 Death Tyrants (72) | The chest |
+| 14 | 1,000 Elite Fighters (75) | The shield |
+
+**Count every kill twice.** If you have Tides of Fate, take a [Trading Mercenary](#level-40-on-the-trading-mercenary)
+mission of the right kind before each block of kills, and the same kills pay both. The game files the creatures
+so:
+
+| Steps | Kind | Kills | Mercenary mission to take |
+|---|---|---|---|
+| 1 and 5 | Humanoids (Hunters, Gluttons) | 700 | Humanoids, about 700. The player says 750, counting 250 Gluttons; the game asks 200 |
+| 8 to 10 | Undead (Undead Priests, Greater Skeletons, Liches) | 700 | Undead, 700 to 750 |
+| 11 | Giants (Sickly Trolls) | 500 | Giants (from level 45), 500 |
+| 12 and 13 | Demons (Chiromorphs, Death Tyrants) | 750 | Demons, 750, if you are 75 by then (the mercenary's demons need it) |
+| 14 | Humanoids (Elite Fighters) | 1,000 | Humanoids, 1,000 |
+
+**Things to bring along the way**: a shovel or three, 20 Parian Stout, 5 Heartwood Planks, a Bolt of Malacinth
+Fabric and 30 Rubies.
+
+**Darushk and your standing.** Darushk is an evil town and turns away characters of good standing. The player
+advises keeping your standing from turning green early so that the town lets you in. The wiki says that this
+used to need an evil name but that **neutral or even slightly good is now enough**: speak to Anton before you
+change anything. If you must lower it, the wiki's fastest way is to join the temple in Lopal. The player's advice
+is to let your standing move freely again once the quests that need it are done.
+
+Not part of the line, but on the way: the patron's missions stop paying well at about level 42, by the player's
+account, so the Warlords and the mercenary take over from there.
+
+### Advanced combat skills
+
+Six skills are not learned by use but bought, for **250,000 gold each**, from teachers in the towns of the north
+and the west. Where the player found them:
+
+| Skill | Where it is taught |
+|---|---|
+| Double Attack | Valmond, Teylan, Syldural |
+| Critical Hit | Duremar, Meroven, Syldural |
+| Critical Blast | Duremar, Syldural |
+| Block | Duremar, Meroven, Syldural |
+| Dodge | Hammerfist, Syldural |
+| Critical Heal | Hammerfist, Meroven |
+
+Syldural teaches five of the six. Once learned, they can be raised with the experience pool (a patch of 2022
+mended that).
+
+### Stamina, armor and resistances
+
+- **Stamina is a warrior's and an archer's too.** It pays for every swing and every spell, and at 0 you can
+  neither attack nor cast. It comes back on its own, at half the speed while your weapon is up or a spell is
+  selected. So between fights, put your weapon away (attack mode off), and as a mage also deselect your spell.
+  Food, potions and some gear raise how fast it returns.
+- **Constitution** gives 7 health a point (by the player) and more health regeneration, and with Intelligence it sets your
+  stamina. **Dexterity** gives 1 armor for every 2 points and a better chance to avoid a blow. **Strength**
+  gives melee and ranged damage, accuracy, and how much you carry.
+- **Armor** decides how often a blow misses you, weighed against the attacker's attack rating.
+- **Resistances** come mostly from armor and jewelry. By the player: up to 50% they count in full; past that a
+  soft cap applies, and it takes 85% on your gear to reach the hard cap of 65%. The character window then shows
+  something like "90% (65%)": the first number is what your gear adds up to, the second what you really get.
+  At low level take what protects most and keeps your resistances even; near the top, dress for the creature
+  you are about to fight: you take far more from a kind of damage you do not resist.
+
+### Setting up the game
+
+The player's sensible start:
+
+- Movement on `W` `A` `S` `D`.
+- Three chat windows: world chat (Help, and Legends or Heroes), combat, and everything else.
+- Two hot bars side by side, both open.
+- Transparent interface as you like it.
+- `H` opens the Hunter's Handbook, `L` the quest log, `K` your skills. See [the keys](#find-my-way-around-the-keys).
+
+### Smaller things worth knowing
+
+- **Repair after dying.** Each death damages what you wear: armor protects less, weapons hit softer and slower.
+  Mend it with a spell, or with repair potions from a shop or a creature. See [Death](#death).
+- **A cheap sail.** Captain Rictor, by the docks in Valmond, gives a quest whose end is a sail that makes your
+  boat faster. The same captain starts you on the way to the Trading Mercenary.
+- **A storage crate for 50,000 gold.** Rella, at the woodworking shop by the east bank of Parian, sells one. You
+  can also [make one](#lumberjacking-milling-and-carpentry) or earn one from [Farming](#trades-worth-an-early-look).
+- **Quests for 40 to 55** the player recommends: the Abbey west of Parian (Maid Nelly, the Ragged Traveller),
+  Arda (Jenn Talbot, Zack Juiluin, Russel Pikeman, Bucky Brown), Dawat (Hapuna, Sweetness), Desprail (Morgan El)
+  and Dunmarrow (Henian). Most of them are in [the table for level 20 to 50](#the-rest-of-the-world-in-one-table).
+- **The Taskmasters** in Lotor's Summer Palace level your trades from 10 on, for subscribers (see
+  [Taskmasters](#taskmasters)).
+- **AE Buddy** ([aebuddy.com](https://aebuddy.com/)) is a companion app made by a player.
+
 ## How far to trust this
 
 The guide was put together in October 2026 from seven sources, the Gear Optimizer's builds were added in
-November, and two players' spreadsheets were linked in December. They are not equally sure.
+November, and two players' spreadsheets were turned into three pages in December. They are not equally sure.
 
 | Source | What it is | Used for |
 |---|---|---|
@@ -1816,7 +2458,7 @@ November, and two players' spreadsheets were linked in December. They are not eq
 | [Dragoneer's Den](https://aedragoneers.com/) | A guild's own pages | The Trading Mercenary's level requirements, followers |
 | Our own play | Two characters run through Valinor, one archer played from level 10 to 35 in Whisperdale, with the game's chat logs | What the game says today |
 | [Gear Optimizer](https://imperialrose.app/gear-optimizer/) (added November 2026) | A guild's tool: the game's own item data, AE Database's listings and bestiary for where a piece comes from, the wiki's quest pages for how hard a quest is, and this guide's reading of the patron's prices | The [ready builds by level](#ready-builds-by-level). They are worked out, not played, and nothing else in the guide rests on them |
-| Two players' spreadsheets (added December 2026): [Mage Spells](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0) and [Tips and Tricks](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=0#gid=0) | One player's verdict on every spell; another's tips, endgame builds, patron creature spawns and Warlord notes | Linked as further reading where they fit. Nothing in the guide rests on them, and they were not checked against the game |
+| Two players' spreadsheets (added December 2026): [Mage Spells](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0) and [Tips and Tricks](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=0#gid=0) | A veteran mage's verdict on every spell, casting tips, buffs, feats and tomes; another veteran's builds, patron creature spawns, the Parian Warlords and general tips | [Magic](#magic-every-spell-school-by-school), [Where the patron creatures live](#where-the-patron-creatures-live) and [Advice from veterans](#advice-from-veterans-builds-the-warlords-and-the-rest). Held against the game's spell, feat, creature and quest tables and the patch notes; where they disagree, those pages give both |
 
 Where they disagree, the game's data wins on what it holds, the newest patch note wins on rules, and our own logs
 win on what was seen. Three things follow from that, and you will meet them all through the guide:
@@ -1918,11 +2560,7 @@ The Help Menu names four builds. They are a good place to start:
 | Versatile Mage | Intelligence and Dexterity | Silvest |
 | Archer (not named in the Help Menu) | Dexterity and Strength | Whisperdale |
 
-For where these lead at level 100 and beyond, a player's spreadsheet,
-[Ashen Empires Tips and Tricks](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=899208776#gid=899208776), describes the endgame builds
-players commonly play (Zule, Agon, the three kinds of mage, the archers and the druid) with their orbs. Its tab
-[New Player Considerations](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=1219873727#gid=1219873727) says the same as this page: look at the gear of levels 105 to
-110 you want to wear before you settle your orbs. Those are a player's views, not checked against the game.
+For where these lead at level 100 and beyond, see [the builds people play at the end](#the-builds-people-play-at-the-end).
 
 ### Which town
 
@@ -2123,9 +2761,8 @@ Each town's lord gives missions to those aligned with the town: "slay 20 of this
 picked for your level, somewhere near town. You can repeat them without end.
 
 To find the creature a mission names, open the Hunter's Handbook (`H`): it marks where a creature lives once you
-have killed one and explored the place. For a creature you have not met yet, a player's spreadsheet lists where
-each patron creature spawns near each town, and which spawns are poor or split:
-[Silvest](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=81353712#gid=81353712), [Whisperdale](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=128729979#gid=128729979), [Krog](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=1919142912#gid=1919142912).
+have killed one and explored the place. For one you have not met yet, see
+[Where the patron creatures live](#where-the-patron-creatures-live), town by town.
 
 They are worth more than any other single thing you can do below level 50. Our archer went from level 10 to 35 in
 four days of play, mostly on missions. What one mission paid, as experience **and the same again as experience
@@ -2884,10 +3521,9 @@ aeguides Images/Maps/Abbey.png | The Emporium Abbey | https://bofur24.github.io/
 
 Three of these deserve a word.
 
-- **The Parian Warlords are a long line; plan the kill ranks ahead.** A player's
-  [Parian Warlord Tips](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=1829814039#gid=1829814039) lists what to bring and which Death to Monsters (DTM) quests to
-  take alongside so the same kills count twice: humanoids, undead, giants, demons. Read the
-  [wiki's page](https://ashenempires.fandom.com/wiki/Parian_Warlords) for the steps themselves.
+- **The Parian Warlords are a long line; plan the kills ahead.** See
+  [the Parian Warlords, from start to finish](#the-parian-warlords-from-start-to-finish): every step, what to
+  bring, and which Trading Mercenary missions to take so that the same kills count twice.
 - **Friend of the Earth is the best early quest in the game for a mage, and good for anyone.** Nothing else gives
   +3 to every attribute at level 10. The wiki advises the hood or the gloves, since a better cloak comes sooner
   than a better hat.
@@ -3429,13 +4065,7 @@ or Agon, dropped by creatures or sold in magic shops), and some want an ingredie
 used up slowly; when it runs out, put in another. Spells use stamina, which Intelligence gives you. Set up
 [rune shortcuts](#refresh-my-runes-quickly) before a long hunt to make replacement quick.
 
-Which spells are worth casting is a mage player's call, and one of them has written it down:
-[Ashen Empires Mage Spells](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0) goes through every spell of
-[Body](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0), [Soul](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=640877250#gid=640877250), [Nature](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=1758074137#gid=1758074137) and
-[Mind](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=549272367#gid=549272367) by the level it opens at, with a verdict on each. Its other tabs cover
-[casting fast with the F keys and targeting](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=1805715812#gid=1805715812), [which buffs strip which](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=1508078767#gid=1508078767)
-and [the feats and tomes a mage takes from level 100](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=1512762396#gid=1512762396). Durations it marks `???` are
-unknown to its author too.
+Which spell does what, and which are worth casting: [Magic: every spell](#magic-every-spell-school-by-school).
 
 ### ... refresh my runes quickly?
 
@@ -3562,8 +4192,7 @@ a hall full of spare gear for their members.
 | [Gear Optimizer](https://imperialrose.app/gear-optimizer/) | The best gear for your level, orbs and expansions, and [ready builds by level](#ready-builds-by-level) |
 | [Interactive map](https://gork3n.github.io/ashen-empires-map/openlayers.html) | Shops, banks, gates and portals |
 | [Dragoneer's Den](https://aedragoneers.com/) | A guild's pages on trades, magic, followers and sailing |
-| [Ashen Empires Mage Spells](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0) | A player's spreadsheet: every spell of the four schools with a verdict, buffs, feats and tomes, casting tips |
-| [Ashen Empires Tips and Tricks](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=0#gid=0) | A player's spreadsheet: tips, the endgame builds, where each patron creature spawns near each town, the Parian Warlords |
+| [AE Buddy](https://aebuddy.com/) | A player-made companion app |
 
 ## Things a beginner has to know
 
@@ -4032,6 +4661,14 @@ Things this guide would like to say and cannot, because no source says them and 
   given above are read off the game's item table.
 - Which creatures the patron sends a level 8 to 15 character after. Our archer took a first mission at 16.
 
+**Magic**
+- Whether two mages can still stack buffs of one kind by casting at the same moment, after the patch of August
+  2025 that "fixed an issue with stacking of spells".
+- What Starve does now that hunger is gone: whether it takes away food buffs, as the game's text suggests.
+- How long Valor, Lightfoot and Cerebral Thought last; the game's texts do not say.
+- Whether the "level" of each spell tier is your skill in the school, as the mage trainers' words suggest, or
+  your character's level.
+
 **Valinor**
 - Why "Frump the Cook" was offered to neither of our characters.
 - What the Blacksmith, Carpenter, Leatherworking, Tailor and Cooking trainers give at the end, and what the
@@ -4102,9 +4739,11 @@ This guide stands on other people's work.
   followers work, the skill chart and much of what is known about the trades.
 - **The [Gear Optimizer](https://imperialrose.app/gear-optimizer/)** of the Imperial Order of the Rose, a guild:
   the best gear for any level, and the [ready builds by level](#ready-builds-by-level).
-- **Two players' spreadsheets**, [Ashen Empires Mage Spells](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0) and
-  [Ashen Empires Tips and Tricks](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=0#gid=0): a mage's notes on every spell, and tips, builds, patron
-  creature spawns and the Parian Warlords. They are linked, not copied.
+- **Two players' spreadsheets**: [Ashen Empires Mage Spells](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0), a veteran mage's notes on every
+  spell, on casting, buffs, feats and tomes, and [Ashen Empires Tips and Tricks](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=0#gid=0), a veteran's
+  builds, patron creature spawns, the Parian Warlords and tips. Neither names its author. The same spell notes
+  are on Dragoneer's Den's spell pages, credited to Urglab Stonecleava, Grat Rochord, Silca and Aaron Korr. They
+  are the ground of the Magic, patron creatures and veterans' pages, retold in this guide's words.
 - **Ashen Empires** itself is the work of Iron Will Games. Every name, quest and picture of the game is theirs.
 
 Each picture on these pages names where it comes from and links back to it.
