@@ -1803,8 +1803,8 @@ counts bonuses too is not stated. If it does, a Shepherd's Staff and a little sk
 
 ## How far to trust this
 
-The guide was put together in October 2026 from seven sources, and the Gear Optimizer's builds were added in
-November. They are not equally sure.
+The guide was put together in October 2026 from seven sources, the Gear Optimizer's builds were added in
+November, and two players' spreadsheets were linked in December. They are not equally sure.
 
 | Source | What it is | Used for |
 |---|---|---|
@@ -1816,6 +1816,7 @@ November. They are not equally sure.
 | [Dragoneer's Den](https://aedragoneers.com/) | A guild's own pages | The Trading Mercenary's level requirements, followers |
 | Our own play | Two characters run through Valinor, one archer played from level 10 to 35 in Whisperdale, with the game's chat logs | What the game says today |
 | [Gear Optimizer](https://imperialrose.app/gear-optimizer/) (added November 2026) | A guild's tool: the game's own item data, AE Database's listings and bestiary for where a piece comes from, the wiki's quest pages for how hard a quest is, and this guide's reading of the patron's prices | The [ready builds by level](#ready-builds-by-level). They are worked out, not played, and nothing else in the guide rests on them |
+| Two players' spreadsheets (added December 2026): [Mage Spells](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0) and [Tips and Tricks](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=0#gid=0) | One player's verdict on every spell; another's tips, endgame builds, patron creature spawns and Warlord notes | Linked as further reading where they fit. Nothing in the guide rests on them, and they were not checked against the game |
 
 Where they disagree, the game's data wins on what it holds, the newest patch note wins on rules, and our own logs
 win on what was seen. Three things follow from that, and you will meet them all through the guide:
@@ -1916,6 +1917,12 @@ The Help Menu names four builds. They are a good place to start:
 | Classic Mage | Intelligence and Constitution | Silvest |
 | Versatile Mage | Intelligence and Dexterity | Silvest |
 | Archer (not named in the Help Menu) | Dexterity and Strength | Whisperdale |
+
+For where these lead at level 100 and beyond, a player's spreadsheet,
+[Ashen Empires Tips and Tricks](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=899208776#gid=899208776), describes the endgame builds
+players commonly play (Zule, Agon, the three kinds of mage, the archers and the druid) with their orbs. Its tab
+[New Player Considerations](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=1219873727#gid=1219873727) says the same as this page: look at the gear of levels 105 to
+110 you want to wear before you settle your orbs. Those are a player's views, not checked against the game.
 
 ### Which town
 
@@ -2114,6 +2121,11 @@ been a safe zone since 2022, so the first levels are forgiving. See [Death](#dea
 
 Each town's lord gives missions to those aligned with the town: "slay 20 of this creature". The creature is
 picked for your level, somewhere near town. You can repeat them without end.
+
+To find the creature a mission names, open the Hunter's Handbook (`H`): it marks where a creature lives once you
+have killed one and explored the place. For a creature you have not met yet, a player's spreadsheet lists where
+each patron creature spawns near each town, and which spawns are poor or split:
+[Silvest](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=81353712#gid=81353712), [Whisperdale](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=128729979#gid=128729979), [Krog](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=1919142912#gid=1919142912).
 
 They are worth more than any other single thing you can do below level 50. Our archer went from level 10 to 35 in
 four days of play, mostly on missions. What one mission paid, as experience **and the same again as experience
@@ -2872,6 +2884,10 @@ aeguides Images/Maps/Abbey.png | The Emporium Abbey | https://bofur24.github.io/
 
 Three of these deserve a word.
 
+- **The Parian Warlords are a long line; plan the kill ranks ahead.** A player's
+  [Parian Warlord Tips](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=1829814039#gid=1829814039) lists what to bring and which Death to Monsters (DTM) quests to
+  take alongside so the same kills count twice: humanoids, undead, giants, demons. Read the
+  [wiki's page](https://ashenempires.fandom.com/wiki/Parian_Warlords) for the steps themselves.
 - **Friend of the Earth is the best early quest in the game for a mage, and good for anyone.** Nothing else gives
   +3 to every attribute at level 10. The wiki advises the hood or the gloves, since a better cloak comes sooner
   than a better hat.
@@ -3413,6 +3429,14 @@ or Agon, dropped by creatures or sold in magic shops), and some want an ingredie
 used up slowly; when it runs out, put in another. Spells use stamina, which Intelligence gives you. Set up
 [rune shortcuts](#refresh-my-runes-quickly) before a long hunt to make replacement quick.
 
+Which spells are worth casting is a mage player's call, and one of them has written it down:
+[Ashen Empires Mage Spells](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0) goes through every spell of
+[Body](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0), [Soul](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=640877250#gid=640877250), [Nature](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=1758074137#gid=1758074137) and
+[Mind](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=549272367#gid=549272367) by the level it opens at, with a verdict on each. Its other tabs cover
+[casting fast with the F keys and targeting](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=1805715812#gid=1805715812), [which buffs strip which](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=1508078767#gid=1508078767)
+and [the feats and tomes a mage takes from level 100](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=1512762396#gid=1512762396). Durations it marks `???` are
+unknown to its author too.
+
 ### ... refresh my runes quickly?
 
 **Put spare runes on a hot bar beside your spells.** Clicking a rune icon equips a replacement from your
@@ -3538,6 +3562,8 @@ a hall full of spare gear for their members.
 | [Gear Optimizer](https://imperialrose.app/gear-optimizer/) | The best gear for your level, orbs and expansions, and [ready builds by level](#ready-builds-by-level) |
 | [Interactive map](https://gork3n.github.io/ashen-empires-map/openlayers.html) | Shops, banks, gates and portals |
 | [Dragoneer's Den](https://aedragoneers.com/) | A guild's pages on trades, magic, followers and sailing |
+| [Ashen Empires Mage Spells](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0) | A player's spreadsheet: every spell of the four schools with a verdict, buffs, feats and tomes, casting tips |
+| [Ashen Empires Tips and Tricks](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=0#gid=0) | A player's spreadsheet: tips, the endgame builds, where each patron creature spawns near each town, the Parian Warlords |
 
 ## Things a beginner has to know
 
@@ -4076,6 +4102,9 @@ This guide stands on other people's work.
   followers work, the skill chart and much of what is known about the trades.
 - **The [Gear Optimizer](https://imperialrose.app/gear-optimizer/)** of the Imperial Order of the Rose, a guild:
   the best gear for any level, and the [ready builds by level](#ready-builds-by-level).
+- **Two players' spreadsheets**, [Ashen Empires Mage Spells](https://docs.google.com/spreadsheets/d/1b7qCnrOs587tN8vL7erWV3IeRWEUliHRWRs6wUzyO-4/edit?gid=0#gid=0) and
+  [Ashen Empires Tips and Tricks](https://docs.google.com/spreadsheets/d/1OUE-pzQtZueK2dTgi6REiPUkgXKSFk1nFnGsNYHXX8k/edit?gid=0#gid=0): a mage's notes on every spell, and tips, builds, patron
+  creature spawns and the Parian Warlords. They are linked, not copied.
 - **Ashen Empires** itself is the work of Iron Will Games. Every name, quest and picture of the game is theirs.
 
 Each picture on these pages names where it comes from and links back to it.
