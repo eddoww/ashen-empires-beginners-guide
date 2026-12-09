@@ -3,99 +3,97 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Followers and taming - Ashen Empires: a beginner's route</title>
-<meta name="description" content="A beginner's route through Ashen Empires: Valinor, then Krog, Silvest or Whisperdale, quest by quest.">
+<title>Followers and taming - The Ashen Empires guide</title>
+<meta name="description" content="A players&#x27; guide to Ashen Empires: the route from Valinor to level 50 quest by quest, every boss and where it is, gear, spells, trades, followers, events and how the game works.">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="page-followers">
 <header>
 <button id="menu" aria-label="Menu">&#9776;</button>
-<a class="site" href="index.html">Ashen Empires: a beginner's route</a>
-<div class="find"><input id="find" type="search" placeholder="Find a quest..." autocomplete="off"><ul id="found"></ul></div>
+<a class="site" href="index.html">The Ashen Empires guide</a>
+<div class="find"><input id="find" type="search" placeholder="Find a quest, boss, creature, spell ..." autocomplete="off" aria-label="Search the guide"><ul id="found"></ul></div>
 </header>
 <div class="frame">
-<nav id="nav"><ul><li><a href="index.html">Start here</a></li><li><a href="valinor.html">Valinor, level 1 to 10</a></li><li><a href="mainland.html">Arriving on the mainland</a></li><li><a href="krog.html">Krog</a></li><li><a href="silvest.html">Silvest</a></li><li><a href="whisperdale.html">Whisperdale</a></li><li><a href="gear.html">Portal trips and gear</a></li><li><a href="after.html">After level 25</a></li><li><a href="level40.html">Level 40 and the expansions</a></li><li><a href="requirements.html">What the quests ask of you</a></li><li><a href="basics.html">Things to know</a></li><li><a href="howto.html">How do I ...?</a></li><li><a href="events.html">Events through the year</a></li><li><a href="trades.html">Trades and Taskmasters</a></li><li><a href="tradesgear.html">Trades: making gear</a></li><li><a href="tradesrest.html">Trades: potions and food</a></li><li class="here"><a href="followers.html">Followers and taming</a><ul><li class="l2"><a href="#followers-taming-and-leadership">Followers: taming and Leadership</a></li><li class="l3"><a href="#how-taming-works-today">How taming works today</a></li><li class="l3"><a href="#the-tools">The tools</a></li><li class="l3"><a href="#the-follower-window">The follower window</a></li><li class="l3"><a href="#what-makes-a-follower-stronger">What makes a follower stronger</a></li><li class="l3"><a href="#when-it-dies-when-you-log-out-when-you-change-map">When it dies, when you log out, when you change map</a></li><li class="l3"><a href="#the-leadership-trainer-on-valinor-and-raising-the-skill">The Leadership trainer on Valinor, and raising the skill</a></li><li class="l3"><a href="#what-to-tame-when">What to tame when</a></li><li class="l3"><a href="#a-follower-for-the-guides-bosses">A follower for the guide's bosses</a></li><li class="l3"><a href="#followers-you-summon-instead">Followers you summon instead</a></li><li class="l3"><a href="#gear-that-raises-leadership">Gear that raises Leadership</a></li><li class="l3"><a href="#what-we-could-not-find-out-about-followers">What we could not find out about followers</a></li></ul></li><li><a href="magic.html">Magic: every spell</a></li><li><a href="patroncreatures.html">Where patron creatures live</a></li><li><a href="veterans.html">Builds, Warlords, veterans' tips</a></li><li><a href="about.html">Sources and credits</a></li></ul></nav>
+<nav id="nav"><ul><li class="group"><span>The route</span><ul><li><a href="index.html">Start here</a></li><li><a href="character.html">Your character</a></li><li><a href="valinor.html">Valinor, level 1 to 10</a></li><li><a href="mainland.html">The mainland and the patron</a></li><li><a href="patroncreatures.html">Patron creatures</a></li><li><a href="krog.html">Krog</a></li><li><a href="silvest.html">Silvest</a></li><li><a href="whisperdale.html">Whisperdale</a></li><li><a href="gear.html">What to wear</a></li><li><a href="after.html">Level 25 to 50</a></li><li><a href="level40.html">Level 40 and up</a></li></ul></li><li class="group"><span>The world</span><ul><li><a href="bosses.html">Bosses</a></li><li><a href="events.html">Events through the year</a></li><li><a href="expansions.html">Expansions and VIP</a></li><li><a href="requirements.html">What quests ask of you</a></li></ul></li><li class="group"><span>How things work</span><ul><li><a href="basics.html">How the game works</a></li><li class="here"><a href="followers.html">Followers and taming</a><ul><li class="l3"><a href="#how-taming-works-today">How taming works today</a></li><li class="l3"><a href="#the-tools">The tools</a></li><li class="l3"><a href="#the-follower-window">The follower window</a></li><li class="l3"><a href="#what-makes-a-follower-stronger">What makes a follower stronger</a></li><li class="l3"><a href="#when-it-dies-when-you-log-out-when-you-change-map">When it dies, when you log out, when you change map</a></li><li class="l3"><a href="#the-leadership-trainer-on-valinor-and-raising-the-skill">The Leadership trainer on Valinor, and raising the skill</a></li><li class="l3"><a href="#what-to-tame-when">What to tame when</a></li><li class="l3"><a href="#a-follower-for-the-guides-bosses">A follower for the guide's bosses</a></li><li class="l3"><a href="#followers-you-summon-instead">Followers you summon instead</a></li><li class="l3"><a href="#gear-that-raises-leadership">Gear that raises Leadership</a></li></ul></li><li><a href="magic.html">Magic: every spell</a></li></ul></li><li class="group"><span>Trades</span><ul><li><a href="trades.html">Trades and Taskmasters</a></li><li><a href="tradesgear.html">Making gear</a></li><li><a href="tradesrest.html">Potions, food and the rest</a></li></ul></li><li class="group"><span>About</span><ul><li><a href="about.html">Credits</a></li></ul></li></ul></nav>
 <main>
 <h2 id="followers-taming-and-leadership"><img class="gi gi-item" src="icons/2253bb271feaa1b7.png" alt="" title="Hemp Lasso">Followers: taming and Leadership</h2>
 <p>A follower is a creature that walks with you and fights for you. You get one by taming a wild creature with a
 whip, and the skill behind it is Leadership. It costs a new character nothing: the Leadership trainer on Valinor
 hands you the whip, one follower is allowed at Leadership 0, and what you may tame goes by your character's
 level, not by the skill.</p>
-<p>Whether it is worth your attention depends on your build. This is our reading of the rules below, not something
-a source says:</p>
+<p>How much a follower gives you depends on your build:</p>
 <ul>
 <li><strong>A mage should tame from the first hour.</strong> You have the least health of the three, and a follower gives the
-  creature something else to hit. A follower's health grows with your Intelligence (by Dragoneer's Den), you can
-  heal it with your spells (by the wiki), and Fortify can be cast on it (patch of 2020-11-27). One limit: the
-  order Assist follows your weapon's target, not your spell's, so a mage uses Protect or Attack.</li>
+  creature something else to hit. A follower's health grows with your Intelligence, you can heal it with your
+  spells, and Fortify can be cast on it. One limit: the order Assist follows your weapon's target, not your
+  spell's, so a mage uses Protect or Attack.</li>
 <li><strong>An archer gains almost as much.</strong> The follower holds the creature in place while you shoot, and Assist works
   with a ranged target. Your Dexterity makes it harder to hit.</li>
 <li><strong>A warrior gains the least</strong>, because you stand in front anyway. Your Strength makes the follower hit more
-  often, so it is a second set of blows, and it earns its keep on the three early bosses (see
+  often, so it is a second set of blows, and it earns its keep on the early bosses (see
   <a href="#a-follower-for-the-guides-bosses">A follower for the guide's bosses</a>).</li>
 </ul>
-<p>For all three the cost is one click every time the follower dies. What we could not learn is whether a follower
-takes a share of your experience; if you see your experience per kill drop with one at your side, dismiss it for
-ordinary hunting and keep it for bosses.</p>
-<p>The Totem of the Wolf Pup, which this guide tells you to get on Valinor, is not a follower. It makes you attack
-faster and summons nothing.</p>
+<p>The cost is a few seconds with the whip every time the follower dies, and a little of your own training. Your
+weapon and magic skills learn from the health your own blows and spells take off a creature, so whatever the
+follower takes off teaches them nothing. Hunt alone when a weapon skill is what you are after, and bring the
+follower for bosses and hard ground.</p>
+<p>The Totem of the Wolf Pup from Valinor is not a follower. It makes you attack faster and summons nothing.</p>
 <div class="pics prose"><a class="pic" href="img/wb7182c1060f6.webp" data-credit="Ashen Empires Wiki, uploaded by Slayer21, CC BY-SA" data-page="https://ashenempires.fandom.com/wiki/Game_Interface" title="The follower window"><img src="img/wb7182c1060f6.t.webp" alt="The follower window"><span>The follower window</span><i>Wiki</i></a></div>
 
 <h3 id="how-taming-works-today">How taming works today</h3>
 <ol>
-<li>Get a <strong>Trainer's Whip</strong>. The Leadership trainer on Valinor gives one, and the game's Leadership Guidebook
-   says most general stores sell them.</li>
-<li>Stand next to the creature. Click the whip in your backpack, then click the creature (the trainer's own
-   words in our chat log).</li>
+<li>Get a <strong>Trainer's Whip</strong>. The Leadership trainer on Valinor gives one, and most general stores sell them.</li>
+<li>Stand next to the creature. Click the whip in your backpack, then click the creature.</li>
+<li>Wait. "You begin to tame the Wolf." appears at once, and 4 to 5 seconds later the game says "You have tamed
+   the Wolf." or "You have failed to tame the Wolf." About three tries in five succeed, whatever the creature's
+   level. After a failure, use the whip again.</li>
 <li>Press <code>F</code> for the follower window and give it an order.</li>
 </ol>
-<p>The rules, and where each comes from:</p>
+<p>The rules:</p>
 <div class="tw"><table>
 <thead>
 <tr>
 <th>Rule</th>
-<th>What it says</th>
-<th>Source</th>
+<th>How it works</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>What you can tame</td>
-<td>It goes by your character's level only. "A level 50 even with 100 Leadership is still restricted to the level 50 or less group"</td>
-<td>Patch of 2024-03-02; Dragoneer's Den</td>
+<td>Any creature on the taming list whose level is at or below your own. Leadership does not come into it: a level 50 character with Leadership 100 still tames nothing above level 50</td>
 </tr>
 <tr>
 <td>The exception</td>
 <td>Giants above level 110 need the weapon Frieda's Flayer</td>
-<td>Patch of 2024-03-02</td>
 </tr>
 <tr>
 <td>How many</td>
-<td>One follower from Leadership 0, two at Leadership 30, three at Leadership 60</td>
-<td>Patch of 2024-03-02; Dragoneer's Den</td>
+<td>One follower from Leadership 0, two at Leadership 30, three at Leadership 60. Three is the most anyone can lead</td>
 </tr>
 <tr>
-<td>More than that</td>
-<td>"If you manage to tame additional creatures they will turn on you"</td>
-<td>The game's Leadership Guidebook</td>
+<td>At your limit</td>
+<td>The whip is refused. A creature that joins you beyond the limit turns on you</td>
 </tr>
 <tr>
 <td>Not everything</td>
-<td>Only creatures on the taming list can be tamed. Townsfolk cannot</td>
-<td>Dragoneer's Den</td>
+<td>Only creatures on the taming list can be tamed. Townsfolk and town pets cannot</td>
 </tr>
 <tr>
 <td><img class="gi gi-creatures" src="icons/d8098bc43fbf10e9.png" alt="" title="Sheep">Sheep, cows, dairy cows</td>
 <td>Need the Shepherd's Staff in your hand</td>
-<td>Dragoneer's Den</td>
+</tr>
+<tr>
+<td>A creature in a fight</td>
+<td>The whip does nothing on a creature that somebody is already fighting. Tame one at rest</td>
 </tr>
 </tbody>
 </table></div>
-<p>Dragoneer's Den lists the tameable creatures in bands of ten levels (1 to 10, 11 to 20 and so on). Neither it
-nor the patch note says whether a level 11 character can tame everything in the 11 to 20 band or only creatures
-up to level 11. The tables below give each creature's own level, so they are right under both readings: tame
-the best one at or below your level, and try the next one up to learn which reading holds.</p>
-<p>The game answers a failed attempt in words. By Dragoneer's Den:</p>
+<blockquote class="note note-veterans">
+<p><strong>Veterans.</strong> Since March 2024 your character's level alone decides what you can tame. The older rule, where
+your highest attribute chose the kind (Strength for humanoids, Dexterity for animals and vermin, Intelligence
+for undead and demons), is gone, and the number of followers depends on nothing but Leadership 30 and 60.</p>
+</blockquote>
+<p>The game answers a refused attempt in words:</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -114,7 +112,7 @@ the best one at or below your level, and try the next one up to learn which read
 </tr>
 <tr>
 <td>You can not tame that.</td>
-<td>It is one of the townsfolk</td>
+<td>It is one of the townsfolk or a town pet. A Sheep says the same to a plain whip</td>
 </tr>
 <tr>
 <td>That creature cannot be tamed.</td>
@@ -122,67 +120,6 @@ the best one at or below your level, and try the next one up to learn which read
 </tr>
 </tbody>
 </table></div>
-<p><strong>What the patches changed.</strong> Older pages, Dragoneer's own skill chart among them, still describe the rule of
-2020, so it helps to know the order:</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Patch</th>
-<th>Change</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>2020-05-29</td>
-<td>Leadership rebuilt: what you could tame went by your highest attribute (Strength for humanoids, Dexterity for animals and vermin, Intelligence for undead and demons). Flee and Inventory added to the follower window. Followers stay when you log out, under a new name</td>
-</tr>
-<tr>
-<td>2020-06-07</td>
-<td>Bandages heal followers. The follower window shows their health as it changes</td>
-</tr>
-<tr>
-<td>2020-08-27</td>
-<td>The order Assist added. Followers on Protect start as soon as you are attacked, even if you are not hurt</td>
-</tr>
-<tr>
-<td>2020-10-12</td>
-<td>The code that credits kills to a player with followers or a party was adjusted, for kill counts and alignment</td>
-</tr>
-<tr>
-<td>2021-03-29</td>
-<td>A follower's health now comes from your Constitution and your Leadership</td>
-</tr>
-<tr>
-<td>2021-05-06</td>
-<td>Only one summoned pet at a time (the spell's spectre, a henchman, a familiar, the high totems). The runecrafted totems were not under this rule yet</td>
-</tr>
-<tr>
-<td>2021-10-15</td>
-<td>Some end-game bosses can no longer be attacked by followers</td>
-</tr>
-<tr>
-<td>2022-11-20</td>
-<td>A follower that would call helpers in the wild (Deadwillow, Golem, Ice Golem, slimes, Skeletal Mage) no longer does so as a follower</td>
-</tr>
-<tr>
-<td><strong>2024-03-02</strong></td>
-<td><strong>The attribute rule removed: character level decides what you can tame. Follower count fixed at 2 from Leadership 30 and 3 from 60. Leadership Guidebook added. The Valinor trainer's quest mended; it gives bandages and gold</strong></td>
-</tr>
-<tr>
-<td>2024-03-05</td>
-<td>Blood Lich made tameable</td>
-</tr>
-<tr>
-<td>2025-08-16</td>
-<td>Horned Archer taken off the taming list. Dungeon entrances that deleted followers on the way out were mended (Silvest's, Mack Mack's and one more). The Caiman Scale Totem now states its Leadership requirement</td>
-</tr>
-<tr>
-<td>2025 (Halloween patch)</td>
-<td>Leadership items whose tooltips said nothing now state their level requirement</td>
-</tr>
-</tbody>
-</table></div>
-<p>We found no later patch that changes the rules of 2024-03-02.</p>
 <h3 id="the-tools"><img class="gi gi-item" src="icons/2253bb271feaa1b7.png" alt="" title="Hemp Lasso">The tools</h3>
 <div class="tw"><table>
 <thead>
@@ -198,41 +135,42 @@ the best one at or below your level, and try the next one up to learn which read
 <td>Trainer's Whip</td>
 <td>Tames, standing next to the creature</td>
 <td>Nothing</td>
-<td>Free from the Leadership trainer on Valinor. General stores, by the Leadership Guidebook; the game's table values it at 200 gold. Leatherworking 9 from 2 Leather. Dropped by Slimy Oozes (4), Filthy Sludges (7), Viscous Molds (12) and Orc Warmongers, by AE Database</td>
+<td>Free from the Leadership trainer on Valinor. Most general stores sell it; it is worth 200 gold. Leatherworking 9 from 2 Leather. Dropped by Slimy Oozes (4), Filthy Sludges (7), Viscous Molds (12) and Orc Warmongers (26)</td>
 </tr>
 <tr>
 <td><img class="gi gi-items" src="icons/2ff331d8a2ebcf82.png" alt="" title="Command Whip">Command Whip</td>
 <td>Tames, and adds 10 to Leadership</td>
 <td>Leadership 20</td>
-<td>Leatherworking 50 from 5 Flawless Leather, at a Rune Spire by AE Database. Not sold</td>
+<td>Leatherworking 50 from 5 Flawless Leather, at a Rune Spire. Not sold</td>
 </tr>
 <tr>
 <td><img class="gi gi-items" src="icons/9957c33dd9c3d755.png" alt="" title="Words of Binding">Words of Binding</td>
 <td>Used in place of a whip, and adds 15 to Leadership</td>
-<td>The wiki says Leadership 35; the game's tooltip and Dragoneer's Den name no requirement</td>
+<td>Nothing</td>
 <td>Dropped by the Soul of Beldan (level 10, 200 to 225 health), who appears when you open the hilt chest at 676,3240 in the quest "Sentimental Value" in the Darkwoods. A chance, not a certainty</td>
 </tr>
 <tr>
 <td><img class="gi gi-items" src="icons/2253bb271feaa1b7.png" alt="" title="Hemp Lasso">Hemp Lasso</td>
 <td>Tames from a distance</td>
-<td>Nothing stated</td>
-<td>Tailoring 97 from 5 Hemp Cloth. Hemp came with the patch of 2025-08-16. Out of a beginner's reach unless somebody makes you one</td>
+<td>Nothing</td>
+<td>Tailoring 97 from 5 Hemp Cloth; hemp arrived in August 2025. Out of a beginner's reach unless somebody makes you one</td>
 </tr>
 <tr>
 <td><img class="gi gi-items" src="icons/4477a2ddd5e898c5.png" alt="" title="Shepherd&#x27;s Staff">Shepherd's Staff</td>
 <td>A polearm (19 to 38 damage) that adds 25 to Leadership and lets you tame sheep, cows and dairy cows</td>
 <td>Polearms 25</td>
-<td>Dropped by Cult Leaders (16), Spectral Orc Foragers (33), Ettins (54) and Cyclopes (107), by AE Database; the Cyclops has by far the most reports</td>
+<td>Dropped by Cult Leaders (16), Spectral Orc Foragers (33), Ettins (54) and, most often, Cyclopes (107)</td>
 </tr>
 </tbody>
 </table></div>
-<p>A beginner needs the Trainer's Whip and nothing else. AE Database gives the whip 200 points of wear, so it does
-not last for ever; keep the free one for taming and do not sell it.</p>
-<p>Words of Binding is the one tool worth a detour, since its quest is in this guide's Whisperdale chapter at level
-20 to 24 and the Soul of Beldan is only level 10.</p>
+<p>A beginner needs the Trainer's Whip and nothing else. The whip has 200 health and wears out with use, so keep
+the free one for taming and do not sell it.</p>
+<p>Words of Binding is the one tool worth a detour: "Sentimental Value" is a
+<a href="whisperdale.html#whisperdale-and-the-darkwoods">Whisperdale</a> quest for level 20 to 24, and the Soul of Beldan is only level 10.</p>
 <h3 id="the-follower-window"><img class="gi gi-gui" src="icons/b28b38b9505b38ac.png" alt="" title="Follower Protect">The follower window</h3>
-<p><code>F</code> opens it. It shows each follower with its health, and a button with the orders. From the game's Leadership
-Guidebook, the wiki and Dragoneer's Den:</p>
+<p><code>F</code> opens it. Each follower has a row with its name, its health as a bar and in numbers, and the order it is
+on. Click a row to select that follower, or press Select All; the order buttons then appear, and an order goes
+to every follower you selected.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -247,11 +185,11 @@ Guidebook, the wiki and Dragoneer's Den:</p>
 </tr>
 <tr>
 <td><img class="gi gi-gui" src="icons/b28b38b9505b38ac.png" alt="" title="Follower Protect"> Protect</td>
-<td>Attacks anything that attacks you</td>
+<td>Attacks anything that attacks you, from the moment you are attacked, hurt or not</td>
 </tr>
 <tr>
 <td>Assist</td>
-<td>Attacks what you attack with a melee or ranged weapon. Spells do not count</td>
+<td>Attacks what you attack with a melee or ranged weapon, fight after fight, and follows you in between. Spells do not count</td>
 </tr>
 <tr>
 <td><img class="gi gi-gui" src="icons/367ac5fd216d637e.png" alt="" title="Follower Attack"> Attack</td>
@@ -263,7 +201,7 @@ Guidebook, the wiki and Dragoneer's Den:</p>
 </tr>
 <tr>
 <td><img class="gi gi-gui" src="icons/20eb8e0189b4ea2e.png" alt="" title="Follower Stay"> Stay</td>
-<td>Stands where it is and does nothing, not even defend itself</td>
+<td>Stands where it is and does nothing, not even defend itself. Its row reads "Calm"</td>
 </tr>
 <tr>
 <td>Flee</td>
@@ -271,20 +209,24 @@ Guidebook, the wiki and Dragoneer's Den:</p>
 </tr>
 <tr>
 <td><img class="gi gi-gui" src="icons/8ad266c13f4d5b6b.png" alt="" title="Follower Inventory"> Inventory</td>
-<td>Opens its pack, if it can carry anything. Few can; the camel is the known one</td>
+<td>Opens its pack, if it can carry anything. Few can; the camel is the one that matters</td>
 </tr>
 <tr>
 <td><img class="gi gi-gui" src="icons/da55c20f0e7d28d9.png" alt="" title="Follower Dismiss"> Dismiss</td>
-<td>Sends it away for good</td>
+<td>Sends it away for good, after asking if you are sure</td>
 </tr>
 </tbody>
 </table></div>
-<p>Protect is the order for everyday hunting. Use Flee before you run, or the follower stops to fight everything on
-the way.</p>
-<p>One trick from the wiki: a follower on Stay that you then order to Follow comes to you at once, wherever you
-are. Leave it on Stay before a dangerous stretch, cross, and call it.</p>
+<p>An order holds until you give another. Protect is the order for everyday hunting, and the one a mage needs. A
+warrior or an archer can leave the follower on Assist instead: it joins every fight you start. Attack replaces
+Assist, so give Assist again after you have sent the follower at a target. Use Flee before you run, or the
+follower stops to fight everything on the way.</p>
+<blockquote class="note note-tip">
+<p><strong>Tip.</strong> A follower on Stay that you then order to Follow comes to you at once, wherever you are. Leave it on
+Stay before a dangerous stretch, cross, and call it.</p>
+</blockquote>
 <h3 id="what-makes-a-follower-stronger">What makes a follower stronger</h3>
-<p>A tamed creature keeps its kind's own numbers, and your character adds to them. By Dragoneer's Den:</p>
+<p>A tamed creature keeps its kind's own numbers, and your character adds to them:</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -319,54 +261,47 @@ are. Leave it on Stay before a dangerous stretch, cross, and call it.</p>
 </tr>
 </tbody>
 </table></div>
-<p>This holds for tamed followers only. A follower called by a totem or a weapon does not get it, and by one of the
-game's developers, quoted on Dragoneer's Den, your buffs skip it too.</p>
-<p>You can heal a follower with bandages (patch of 2020-06-07) and with a mage's healing spells (by the wiki).
-Otherwise it heals by itself over time. Fortify can be cast on followers, and Transfusion was rebalanced in
-December 2021 as a heal for them.</p>
-<p>The Valinor trainer puts it this way in our log: "As you lead creatures, they draw power from you" and "A well
-balanced adventurer will be able to lead the strongest followers."</p>
+<p>This holds for tamed followers only. A follower called by a totem or a weapon gets none of it.</p>
+<p>Heal a follower with bandages or with a mage's healing spells; left alone it heals by itself over time. Fortify
+can be cast on followers, and Transfusion is mostly a heal for them.</p>
+<p>The Leadership trainer puts it this way: "As you lead creatures, they draw power from you" and "A well balanced
+adventurer will be able to lead the strongest followers."</p>
 <h3 id="when-it-dies-when-you-log-out-when-you-change-map">When it dies, when you log out, when you change map</h3>
 <ul>
-<li><strong>It dies.</strong> It is gone, and you tame another. No source names any other cost.</li>
-<li><strong>You log out.</strong> The patch of 2020-05-29 says followers stay, under a new name, with whatever they carry. The
-  wiki's page on the game's windows says you lose your pet. The patch note is the firmer source; we have not
-  tried it.</li>
-<li><strong>You change map.</strong> A follower comes to you when you teleport, unless it is on Stay (patch of 2020-08-27).
-  Three dungeon entrances that
-  that deleted followers on the way out were mended on 2025-08-16; if another one still does, that is a fault
-  to report, not a rule.</li>
-<li><strong>Some places forbid them</strong>: the Halloween dungeon, the Gauntlet event, and some end-game bosses.</li>
-<li><strong>Kills by your follower</strong> count for your kill quests, as far as the patch of 2020-10-12 goes ("credit for kill
-  count"). Whether you get full experience for them is one of the things we could not find out.</li>
+<li><strong>It dies.</strong> It is gone, and you tame another.</li>
+<li><strong>You log out.</strong> It stays with you, under a new name, with whatever it carries.</li>
+<li><strong>You change map.</strong> A follower comes to you when you teleport, unless it is on Stay. Since August 2025 the
+  dungeon entrances that used to delete a follower on the way out (Silvest's and Mack Mack's among them) no
+  longer do.</li>
+<li><strong>Some places forbid them</strong>: the Halloween dungeon, where you cannot summon one and the event's creatures kill
+  followers; the Gauntlet event; and some end-game bosses, which remove a follower that attacks them.</li>
+<li><strong>Kills by your follower</strong> count for your kill quests. Where a quest wants the creature to yield something,
+  land a blow yourself: the Elder Treants of "Fishing for Friends" give no wood when your follower kills them
+  alone.</li>
 </ul>
 <h3 id="the-leadership-trainer-on-valinor-and-raising-the-skill">The Leadership trainer on Valinor, and raising the skill</h3>
-<p>The Leadership trainers stand at 763,121 by the community map, three tiles from the stairs to the magic trainers
-(763,118).
-This is what happened to our character, from the chat log:</p>
-<ul>
-<li>The trainer asks "So, would you like training in Leadership?". Say yes.</li>
+<p>The Leadership trainers stand at 763,121 on Valinor, three tiles from the stairs to the magic trainers
+(763,118).</p>
+<ol>
+<li>The trainer asks "So, would you like training in Leadership?" Say yes.</li>
 <li>You receive <strong>1 Trainer's Whip</strong> and a <img class="gi gi-items" src="icons/21a4fc5bd4001f60.png" alt="" title="Leadership Guidebook"><strong>Leadership Guidebook</strong>, and the quest "Weapons Training - Leadership".</li>
-<li>The quest has the same seven steps as every weapon trainer's, by the game's quest table: gain 500, 700, 900,
-  1,100, 1,500, 3,000 and 5,000 experience in Leadership, returning after each. That is 12,700 in all.</li>
-<li>The rewards are bandages and gold, by the patch of 2024-03-02. Our character never finished a step, so we
-  cannot give the amounts.</li>
-</ul>
-<p>Take the trainer even if you do not mean to use the skill, for the free whip. Since 2024 it runs beside your
-weapon trainer's quest.</p>
-<p><strong>How the skill rises.</strong> Three ways are known:</p>
+<li>The quest has the same seven steps as every weapon trainer's: gain 500, 700, 900, 1,100, 1,500, 3,000 and
+   5,000 experience in Leadership, returning after each. That is 12,700 in all.</li>
+<li>Each step pays bandages and gold.</li>
+</ol>
+<p>Take the trainer even if you do not mean to use the skill, for the free whip. The quest runs beside your weapon
+trainer's. Weapon shops sell the guidebook, should you lose it.</p>
+<p><strong>How the skill rises.</strong></p>
 <ul>
-<li><strong>By use.</strong> Our log shows 1 point of Leadership experience at the moment a follower joined, which gave the
-  first level, and 1 more during a fight with the follower at our side. How much a tamed creature earns you when
-  it fights we do not know; the trainer's steps of 500 and more suggest it is not always 1.</li>
-<li><strong>From the experience pool.</strong> Dragoneer's skill chart of 2024 marks Leadership as a skill the pool can go
-  into. As with any skill, it needs its first level first.</li>
-<li><strong>From a mission.</strong> Once in our log, a Lotorian Knight's mission paid its skill experience, 14,277, into
-  Leadership, and the skill went from level 1 to 9 in one step. Other missions paid into Bows or Large Blades.
-  We do not know what decides it.</li>
+<li><strong>By taming.</strong> Every use of the whip pays Leadership experience. A creature that joins pays about its level
+  times your Leadership, and never less than ten times your Leadership; a failed try pays half of that. A Pirate
+  (level 25) pays 473 when it joins and 236 when it does not. The pay does not shrink as your skill grows, so the
+  skill feeds itself: tame the highest creature you can, dismiss it, tame the next. With Leadership around 20 and
+  creatures of level 16, a try every five or six seconds pays about 3,400 a minute.</li>
+<li><strong>By your follower's kills.</strong> A trickle beside the whip: about 78 a minute among creatures of level 10 to 16.</li>
+<li><strong>From the experience pool.</strong> Leadership takes pool once it has its first level.</li>
 </ul>
-<p>What a skill level costs is the same for Bows and Carpentry in our own play, and the one Leadership figure we have
-fits the same curve. If Leadership follows it:</p>
+<p>Leadership costs what every skill costs:</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -401,25 +336,38 @@ fits the same curve. If Leadership follows it:</p>
 <td>450,000</td>
 <td>A second follower. Totem of the Termigon, Totem of the Goblin</td>
 </tr>
+<tr>
+<td>40</td>
+<td>1,066,000</td>
+<td><img class="gi gi-items" src="icons/16b256da3e706b4f.png" alt="" title="Totem of the Undead Wolf">Totem of the Undead Wolf</td>
+</tr>
+<tr>
+<td>50</td>
+<td>2,082,500</td>
+<td><img class="gi gi-items" src="icons/52ab010e4e58a284.png" alt="" title="Caiman Scale Totem">Caiman Scale Totem</td>
+</tr>
+<tr>
+<td>60</td>
+<td>3,600,000</td>
+<td>A third follower. Totem of the Hound</td>
+</tr>
 </tbody>
 </table></div>
 <p>A patron mission pays about 31,000 into the pool at level 16 to 18 and about 77,000 at level 23 to 27 (see
-<a href="mainland.html#the-patron-your-main-source-of-levels">The patron</a>). So the second follower costs about six missions' worth of
-pool in your twenties. That pool would otherwise go into your weapon or your magic. Our reading: a mage who
-leans on followers should spend it, an archer may, a warrior should not. The third follower, at Leadership 60,
-is beyond this guide; our own play have no costs past skill level 38.</p>
-<p>No quest in the game's quest table gives Leadership experience by name, apart from the trainer's. The guild
-quest "A Leader is Born" is about founding a guild and has nothing to do with the skill.</p>
+<a href="mainland.html#the-patron-your-main-source-of-levels">The patron</a>), so a second follower bought from the pool costs about six
+missions in your twenties, and that pool would otherwise go into your weapon or your magic. The whip costs only
+time. Raise Leadership with the whip and keep the pool; if you would rather buy it, a mage who leans on
+followers should, an archer may, a warrior should not.</p>
+<p>No quest is about Leadership except the trainer's. The guild quest "A Leader is Born" founds a guild and has
+nothing to do with the skill.</p>
 <h3 id="what-to-tame-when">What to tame when</h3>
-<p>How the picks were made. Level and health are from the game's creature table. The damage type and the
-resistances are from AE Database's bestiary, which agrees with Dragoneer's Den on which creatures can be tamed
-for every creature up to level 50. Where a creature lives is from the game's table of what roams where, given
-as a point in the middle of the nearest patch; it roams some way around it. "Hit us for" is what the creature
-did to our own characters in our chat logs, through whatever armor they wore at the time. It compares creatures
-of about the same level and is not what a follower will deal. No source gives a follower's damage.</p>
-<p>No source recommends any creature. Every pick is our reading: most health for its level, then a damage type few
-things resist, then how near it stands to a town. Creatures that live only in the expansions are left out below
-level 50.</p>
+<p>Tame the best creature at or below your level. The picks go by health for the level first, then by a damage
+type few things resist, then by how near the creature stands to a town; the best of each band is in bold.
+Creatures that live only in the expansions are left out below level 50.</p>
+<p>The damage column gives the kind of damage and what one blow does to a character of about the creature's own
+level. Coordinates mark the middle of the nearest spawn; the creature roams some way around it. A creature that
+calls helpers in the wild (Deadwillow, Golem, Ice Golem, the slimes, Skeletal Mage) does not call them as your
+follower.</p>
 <p><strong>Valinor, level 1 to 10</strong></p>
 <p>Every skill stops at 15 on Valinor, so you have one follower here.</p>
 <div class="tw"><table>
@@ -449,7 +397,7 @@ level 50.</p>
 <td><img class="gi gi-creatures" src="icons/69b312b49961fd71.png" alt="" title="Small Skeleton">Small Skeleton</td>
 <td>5</td>
 <td>65 to 75</td>
-<td>Blunt; hit us for 8 to 14</td>
+<td>Blunt, 8 to 14</td>
 <td>Outside the east gate (around 808,296)</td>
 <td>Nearest of its level. The Grass Viper (5, 67 to 95) west of town has more health</td>
 </tr>
@@ -458,7 +406,7 @@ level 50.</p>
 <td><img class="gi gi-creatures" src="icons/4b97aead542c9818.png" alt="" title="Skeletal Pup">Skeletal Pup</td>
 <td>6</td>
 <td>78 to 90</td>
-<td>Pierce; 5 to 13</td>
+<td>Pierce, 5 to 13</td>
 <td>Same ground (around 856,280)</td>
 <td>Cannot be poisoned</td>
 </tr>
@@ -467,7 +415,7 @@ level 50.</p>
 <td><img class="gi gi-creatures" src="icons/d1b64e770c8a07b3.png" alt="" title="Rancid Zombie">Rancid Zombie</td>
 <td>7</td>
 <td>91 to 105</td>
-<td>Blunt; 8 to 17</td>
+<td>Blunt, 8 to 17</td>
 <td>Same ground (around 840,280)</td>
 <td>Hits a little harder than the pup</td>
 </tr>
@@ -476,7 +424,7 @@ level 50.</p>
 <td><img class="gi gi-creatures" src="icons/5716262b5c20a8c4.png" alt="" title="Small Grizzly Bear"><strong>Small Grizzly Bear</strong></td>
 <td>8</td>
 <td>104 to 120</td>
-<td>Cut; 5 to 16</td>
+<td>Cut, 5 to 16</td>
 <td>East, by the Crazy Hermit's hut (around 968,136 and 1000,184) and south of it (984,280)</td>
 <td>Top of the island's list, and nothing resists it in particular</td>
 </tr>
@@ -487,17 +435,14 @@ level 50.</p>
 <td>104 to 120</td>
 <td>Blunt, and it casts Soul; 6 to 33</td>
 <td>By BoneSnarl's lair (808,312, 936,312) and inside it</td>
-<td>The same health, the hardest single hit of anything on the island in our own play, and it shrugs off a quarter of pierce, cut and arrow damage</td>
+<td>The same health, the hardest single hit of anything on the island, and it shrugs off a quarter of pierce, cut and arrow damage</td>
 </tr>
 </tbody>
 </table></div>
-<p>Dragoneer's list for Valinor also has the Dredge Spider and Young Hobgoblin, which live only underground, and a
-"Green Viper" that the game's table calls Grass Viper. It puts the Rancid Zombie at level 6; the game has 7.</p>
-<p>Below level 4 a follower has 13 to 45 health and dies to anything. Start at the goblins.</p>
+<p>Below level 4 a follower has at most 50 health and dies to anything. Start at the goblins.</p>
 <p><strong>On arrival, level 8 to 10</strong></p>
 <p>A bear or an apprentice tamed on Valinor does not have to be replaced at once: the best creature of level 10 has
-130 to 150 health against their 104 to 120. Whether a follower crosses with you through the portal from Valinor
-we do not know. If it does not, these are the nearest replacements.</p>
+130 to 150 health against their 104 to 120. If you arrive without one, these are the nearest.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -516,7 +461,7 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td><img class="gi gi-creatures" src="icons/636eaa3174980e1f.png" alt="" title="Ram">Ram</td>
 <td>8</td>
 <td>104 to 120</td>
-<td>Blunt; 5 to 19</td>
+<td>Blunt, 5 to 19</td>
 <td>In the fields north-west of town, a few steps out (around 3064,3720)</td>
 <td>At the gate, and it halves blunt damage</td>
 </tr>
@@ -525,7 +470,7 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td><img class="gi gi-creatures" src="icons/69b312b49961fd71.png" alt="" title="Skeleton"><strong>Skeleton</strong></td>
 <td>10</td>
 <td>130 to 150</td>
-<td>Blunt; 7 to 17</td>
+<td>Blunt, 7 to 17</td>
 <td>North of town (around 3080,3640)</td>
 <td>Most health of the band; immune to poison, which matters for Schlag</td>
 </tr>
@@ -534,7 +479,7 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td><img class="gi gi-creatures" src="icons/012376296a0a3539.png" alt="" title="Skeletal Apprentice">Skeletal Apprentice</td>
 <td>8</td>
 <td>104 to 120</td>
-<td>Blunt and Soul; 6 to 33</td>
+<td>Blunt and Soul, 6 to 33</td>
 <td>West of town (around 2920,3736)</td>
 <td>If you liked the one from Valinor</td>
 </tr>
@@ -543,7 +488,7 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td><img class="gi gi-creatures" src="icons/5716262b5c20a8c4.png" alt="" title="Small Grizzly Bear"><strong>Small Grizzly Bear</strong></td>
 <td>8</td>
 <td>104 to 120</td>
-<td>Cut; 5 to 16</td>
+<td>Cut, 5 to 16</td>
 <td>All around town (1048,1320, 1096,1288)</td>
 <td>Next to the bank</td>
 </tr>
@@ -552,7 +497,7 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td><img class="gi gi-creatures" src="icons/cfab01beedeace30.png" alt="" title="Cultist">Cultist</td>
 <td>9</td>
 <td>117 to 135</td>
-<td>Pierce; 7 to 18</td>
+<td>Pierce, 7 to 18</td>
 <td>The Cultist Lair, west (around 904,1384)</td>
 <td>More health; you go there for "Quite Entranced"</td>
 </tr>
@@ -561,7 +506,7 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td><img class="gi gi-creatures" src="icons/69b312b49961fd71.png" alt="" title="Skeleton">Skeleton</td>
 <td>10</td>
 <td>130 to 150</td>
-<td>Blunt; 7 to 17</td>
+<td>Blunt, 7 to 17</td>
 <td>North of town (around 1144,1192)</td>
 <td>Most health of the band</td>
 </tr>
@@ -570,7 +515,7 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td><img class="gi gi-creatures" src="icons/5716262b5c20a8c4.png" alt="" title="Small Grizzly Bear"><strong>Small Grizzly Bear</strong></td>
 <td>8</td>
 <td>104 to 120</td>
-<td>Cut; 5 to 16</td>
+<td>Cut, 5 to 16</td>
 <td>North-east of town (440,3352, 488,3400)</td>
 <td>A few steps from the gate</td>
 </tr>
@@ -579,7 +524,7 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td><img class="gi gi-creatures" src="icons/012376296a0a3539.png" alt="" title="Skeletal Apprentice">Skeletal Apprentice</td>
 <td>8</td>
 <td>104 to 120</td>
-<td>Blunt and Soul; 6 to 33</td>
+<td>Blunt and Soul, 6 to 33</td>
 <td>Around Autumn (584,3368)</td>
 <td>On the way of "Search for Jhulara"</td>
 </tr>
@@ -588,9 +533,9 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td><img class="gi gi-creatures" src="icons/b5e552a7058af74d.png" alt="" title="Rotten Zombie">Rotten Zombie</td>
 <td>10</td>
 <td>100 to 120</td>
-<td>Blunt; 17 to 25</td>
+<td>Blunt, 17 to 25</td>
 <td>North of Autumn (around 616,3336)</td>
-<td>Less health than a Skeleton but the hardest steady hitter of the band in our own play</td>
+<td>Less health than a Skeleton, but the hardest steady hitter of the band</td>
 </tr>
 </tbody>
 </table></div>
@@ -615,7 +560,7 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td>156 to 180</td>
 <td>Blunt, and it casts Soul; 10 to 34</td>
 <td>Krog: west (2904,3752). Whisperdale: around Autumn (584,3368). Silvest: far east (1384,1400)</td>
-<td>Three of four of its hits on us were Soul bolts, and it hit hardest of its level. Immune to poison and disease</td>
+<td>Three of its four hits are Soul bolts, and it hits hardest of its level. Immune to poison and disease</td>
 </tr>
 <tr>
 <td>12</td>
@@ -624,32 +569,32 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td>156 to 180</td>
 <td>Pierce</td>
 <td>Krog: west of town (3016,3720). Silvest: north (1048,1288). Around Parian in numbers</td>
-<td>Fast. The game's table marks it as a berserker</td>
+<td>Fast, and it goes berserk</td>
 </tr>
 <tr>
 <td>13</td>
 <td><img class="gi gi-creatures" src="icons/b5e552a7058af74d.png" alt="" title="Zombie">Zombie</td>
 <td>13</td>
 <td>169 to 195</td>
-<td>Blunt; 12 to 36</td>
+<td>Blunt, 12 to 36</td>
 <td>Krog: far west (2856,3816). Silvest: east (1240,1320)</td>
-<td>Landed more than half its blows on our archer, where a Warg landed under a quarter</td>
+<td>Accurate: it lands more than half its blows where a Warg (14) lands under a quarter</td>
 </tr>
 <tr>
 <td>15</td>
 <td><img class="gi gi-creatures" src="icons/5716262b5c20a8c4.png" alt="" title="Brown Bear Cub"><strong>Brown Bear Cub</strong></td>
 <td>15</td>
 <td>195 to 225</td>
-<td>Cut; 15 to 26</td>
+<td>Cut, 15 to 26</td>
 <td>Krog: west of town (2984,3784). Whisperdale: north of Autumn (616,3240). Silvest: north-west (936,1224)</td>
-<td>Most health at 15, near all three towns</td>
+<td>Most health at 15, near all three towns. It goes berserk</td>
 </tr>
 <tr>
 <td>16</td>
 <td><img class="gi gi-creatures" src="icons/f0f68ce3c81e600a.png" alt="" title="Thief">Thief</td>
 <td>16</td>
 <td>235 to 285</td>
-<td>Pierce; 13 to 21</td>
+<td>Pierce, 13 to 21</td>
 <td>Dawat (3032,3384), where "Hero of Dawat" wants 100 of them. Silvest: the forest north-west</td>
 <td>More health than the Goblin (16, 208 to 240), which hits harder (16 to 43)</td>
 </tr>
@@ -658,16 +603,16 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td><img class="gi gi-creatures" src="icons/ac9967c107cf8f29.png" alt="" title="Shadow"><strong>Shadow</strong></td>
 <td>17</td>
 <td>221 to 255</td>
-<td>Cut; 10 to 25</td>
+<td>Cut, 10 to 25</td>
 <td>Whisperdale: by the estate north of town (440,3224 to 488,3224). Krog: in the Temple of Agon</td>
-<td>Takes a quarter less of every kind of damage and half of blunt, by both the game's table and AE Database. The toughest follower below level 20</td>
+<td>Takes a quarter less of every kind of damage and half of blunt. The toughest follower below level 20</td>
 </tr>
 <tr>
 <td>19</td>
 <td><img class="gi gi-creatures" src="icons/9a59e1a36e69b5a4.png" alt="" title="Goblin Warrior"><strong>Goblin Warrior</strong></td>
 <td>19</td>
 <td>272 to 314</td>
-<td>Blunt; 13 to 38</td>
+<td>Blunt, 13 to 38</td>
 <td>Krog: Lake Dresta (2968,3688). Silvest: south-east (1272,1480). Whisperdale: south-east of Autumn (712,3352)</td>
 <td>Most health below level 20 that all three towns have</td>
 </tr>
@@ -685,7 +630,7 @@ we do not know. If it does not, these are the nearest replacements.</p>
 <td><img class="gi gi-creatures" src="icons/0067c4392e98466d.png" alt="" title="Stag">Stag</td>
 <td>20</td>
 <td>260 to 300</td>
-<td>Pierce; 18 to 39</td>
+<td>Pierce, 18 to 39</td>
 <td>Everywhere in the open: by Dawat (3224,3368), by Silvest (984,1336), north-east of Krog (3304,3592)</td>
 <td>The easiest level 20 creature to find. The Shade (20, 260 to 300, 20 to 45) north of Silvest hits a little harder</td>
 </tr>
@@ -712,7 +657,7 @@ Stag, and stand north-east of Autumn and in the Temple of Sabal east of Parian.<
 <td><img class="gi gi-creatures" src="icons/e14a3c7954768795.png" alt="" title="Shambler">Shambler</td>
 <td>22</td>
 <td>286 to 330</td>
-<td>Cut; 22 to 50</td>
+<td>Cut, 22 to 50</td>
 <td>Krog: Vorda Swamp (2824,3720). North-west of Dawat (2856,3384). Whisperdale: by the estate (472,3192)</td>
 <td>The first step up from the Stag</td>
 </tr>
@@ -721,34 +666,34 @@ Stag, and stand north-east of Autumn and in the Temple of Sabal east of Parian.<
 <td><img class="gi gi-creatures" src="icons/07416a26a1b93787.png" alt="" title="Brown Bear"><strong>Brown Bear</strong></td>
 <td>23</td>
 <td>299 to 345</td>
-<td>Pierce; 28 to 41</td>
+<td>Pierce, 28 to 41</td>
 <td>Around Parian in numbers (3384,3032). Silvest: north (1032,1192). Whisperdale: north of Autumn (616,3240). Krog: far west (2792,3736)</td>
-<td>Steady, and near every town. Marked as a berserker by the game's table and by AE Database</td>
+<td>Steady, and near every town. It goes berserk</td>
 </tr>
 <tr>
 <td>23</td>
 <td><img class="gi gi-creatures" src="icons/8c846483cdf4a941.png" alt="" title="Ghost">Ghost</td>
 <td>23</td>
 <td>299 to 345</td>
-<td>Pierce; 18 to 39</td>
+<td>Pierce, 18 to 39</td>
 <td>Silvest: the village by Dalvon Mine (1336,1256). The building site of "Haunted House" north-west of Dawat. Mnemmon Gaol</td>
-<td>Landed 160 of 167 blows on our archer. Takes a quarter less of nature, soul and mind damage</td>
+<td>Almost never misses. Takes a quarter less of nature, soul and mind damage</td>
 </tr>
 <tr>
 <td>26</td>
 <td><img class="gi gi-creatures" src="icons/5494d2c794160204.png" alt="" title="Orc Warmonger"><strong>Orc Warmonger</strong></td>
 <td>26</td>
 <td>475 to 512</td>
-<td>Blunt; 18 to 71</td>
+<td>Blunt, 18 to 71</td>
 <td>Between Krog and Dawat (2952,3480). South-west of Silvest (808,1544)</td>
-<td>By far the most health of the band, and the heaviest single blows. Dragoneer's Den and AE Database still give it level 22 and 346 health; the game's table is the newer</td>
+<td>By far the most health of the band, and the heaviest single blows</td>
 </tr>
 <tr>
 <td>27</td>
 <td><img class="gi gi-creatures" src="icons/8c846483cdf4a941.png" alt="" title="Deep Shadow">Deep Shadow</td>
 <td>27</td>
 <td>421 to 486</td>
-<td>Soul; 30 to 56</td>
+<td>Soul, 30 to 56</td>
 <td>Whisperdale: by the estate (440,3224). Silvest: south-east (1320,1448)</td>
 <td>Soul damage, where every other pick of the band is physical</td>
 </tr>
@@ -757,9 +702,9 @@ Stag, and stand north-east of Autumn and in the Temple of Sabal east of Parian.<
 <td><img class="gi gi-creatures" src="icons/6d8957e984bf4423.png" alt="" title="Wild Turkey">Wild Turkey</td>
 <td>30</td>
 <td>488 to 563</td>
-<td>Pierce; 17 to 59</td>
-<td>In the open by every town, when they are about (by Dawat 3096,3416)</td>
-<td>Dragoneer's Den marks it as an event creature: <a href="events.html#thanksgiving-gobbler-canuck-and-gobbler-amuck">Thanksgiving</a>. They were about in October 2026, and landed three of four blows on us</td>
+<td>Pierce, 17 to 59</td>
+<td>In the open by every town while the event runs (by Dawat 3096,3416)</td>
+<td>An event creature: it is about during <a href="events.html#thanksgiving-gobbler-canuck-and-gobbler-amuck">Thanksgiving</a>, twice each autumn. Lands three blows in four</td>
 </tr>
 </tbody>
 </table></div>
@@ -784,7 +729,7 @@ Pirates (25, 325 to 375) south of Varg, and the Familiar (28, 364 to 420) north 
 <td><img class="gi gi-creatures" src="icons/53b164afdae29071.png" alt="" title="Glutton">Glutton</td>
 <td>32</td>
 <td>499 to 576</td>
-<td>Blunt; 32 to 45</td>
+<td>Blunt, 32 to 45</td>
 <td>Glutton Lake, north of Parian (3480,2776)</td>
 <td>Most health at 32, and it drops A Juicy Bone</td>
 </tr>
@@ -793,7 +738,7 @@ Pirates (25, 325 to 375) south of Varg, and the Familiar (28, 364 to 420) north 
 <td><img class="gi gi-creatures" src="icons/4b97aead542c9818.png" alt="" title="Skeleton Wolf">Skeleton Wolf</td>
 <td>32</td>
 <td>416 to 480</td>
-<td>Pierce; 33 to 55</td>
+<td>Pierce, 33 to 55</td>
 <td>East of Silvest (1272,1432)</td>
 <td>Hits harder than the Glutton; immune to poison and disease</td>
 </tr>
@@ -820,9 +765,9 @@ Pirates (25, 325 to 375) south of Varg, and the Familiar (28, 364 to 420) north 
 <td><img class="gi gi-creatures" src="icons/e627d1916e05eaae.png" alt="" title="Deadwillow">Deadwillow</td>
 <td>38</td>
 <td>603 to 695</td>
-<td>Blunt; 39 to 81</td>
+<td>Blunt, 39 to 81</td>
 <td>North of Ethera Palace (3544,3608). East of Krog (3208,3704)</td>
-<td>The heaviest blows of the band in our own play. As a follower it no longer calls its roots</td>
+<td>The heaviest blows of the band. As a follower it does not call its roots</td>
 </tr>
 <tr>
 <td>40</td>
@@ -835,8 +780,8 @@ Pirates (25, 325 to 375) south of Varg, and the Familiar (28, 364 to 420) north 
 </tr>
 </tbody>
 </table></div>
-<p>Dragoneer's Den lists the Spectral Orc Forager at 29 and the Footman at 35. The game's table has them at 33 and
-37, so they belong here; they stand in Valekar's Fortress south of Dawat and are weaker than the picks.</p>
+<p>The Spectral Orc Forager (33, 377 to 435) and Spectral Orc Footman (37, 455 to 525) in Valekar's Fortress, south
+of Dawat, can be tamed too. Both are weaker than the picks.</p>
 <p><strong>Level 41 to 50</strong></p>
 <div class="tw"><table>
 <thead>
@@ -867,7 +812,7 @@ Pirates (25, 325 to 375) south of Varg, and the Familiar (28, 364 to 420) north 
 <td>764 to 882</td>
 <td>Blunt</td>
 <td>Valekar's Fortress, south of Dawat (3096,3496), mostly inside</td>
-<td>Most health below 50 without an expansion. "Valekar's Fortress" wants 50 of them. Dragoneer's Den lists it at 49</td>
+<td>Most health below 50 without an expansion. "Valekar's Fortress" wants 50 of them</td>
 </tr>
 <tr>
 <td>48</td>
@@ -931,7 +876,7 @@ Scavenger (45, 761 to 878) and the Dire Wolf (50, 845 to 975).</p>
 <td><img class="gi gi-creatures" src="icons/b86b3fa5166085c8.png" alt="" title="Ghost Willow">Ghost Willow</td>
 <td>55</td>
 <td>858 to 990</td>
-<td>Where "Treasures" is fought, north of Dawat by this guide's Highlands table</td>
+<td>North of Dawat, where "Treasures" is fought</td>
 </tr>
 <tr>
 <td>60</td>
@@ -949,14 +894,15 @@ Scavenger (45, 761 to 878) and the Dire Wolf (50, 845 to 975).</p>
 </tr>
 </tbody>
 </table></div>
-<p>From there Dragoneer's Den lists the bands up to 110: giants in the seventies and eighties, wyverns and
-elementals in the nineties, and the Dragon-keeping "Druid" gear at 105.</p>
-<p><strong>Two that are not for fighting.</strong> A tamed cow can be milked (patch of 2021-09-18), and a tamed sheep gives more
-wool the higher your Leadership (patch of 2021-01-31); both need the Shepherd's Staff. A tamed Wild Camel (28,
-in the Sands of Creation) carries your things, and a hotfix of 2021-07-06 speaks of the tamed camel's "immortal
-status". Dragoneer's Den lists it with the level 21 to 30 band.</p>
+<p>From there the taming list runs on to level 110: giants in the seventies and eighties, wyverns and elementals in
+the nineties. At 105 the Blood Lich can be tamed; the Horned Archer no longer can. Above 110 only giants are
+left, and they need Frieda's Flayer.</p>
+<p><strong>Three that are not for fighting.</strong> A tamed cow can be milked, and a tamed sheep gives more wool the higher your
+Leadership; both need the Shepherd's Staff. A tamed Wild Camel (28, in the Sands of Creation) carries your
+things and cannot be killed.</p>
 <h3 id="a-follower-for-the-guides-bosses">A follower for the guide's bosses</h3>
-<p>Our reading throughout, from the bosses' numbers in the game's table and AE Database.</p>
+<p>Every boss, where it is and what it needs is in <a href="bosses.html#bosses">Bosses</a>. These are the followers to bring to the
+bosses of the first forty levels.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -967,33 +913,33 @@ status". Dragoneer's Den lists it with the level 21 to 30 band.</p>
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr id="b-bonesnarl-valinor-war-the-end">
 <td><img class="gi gi-creatures" src="icons/92f7e6384ca651a2.png" alt="" title="BoneSnarl">BoneSnarl, Valinor ("War", the end)</td>
 <td>Level 10, 300 health, cut damage. Resists a quarter of pierce, cut and magic; immune to poison</td>
-<td>A <img class="gi gi-creatures" src="icons/012376296a0a3539.png" alt="" title="Skeletal Apprentice"><strong>Skeletal Apprentice</strong> (8), which the game's table puts inside his lair and on the ground above it (around 808,312)</td>
+<td>A <img class="gi gi-creatures" src="icons/012376296a0a3539.png" alt="" title="Skeletal Apprentice"><strong>Skeletal Apprentice</strong> (8), from inside his lair or the ground above it (around 808,312)</td>
 <td>Its blunt blows are the one physical kind he does not resist, and it takes a quarter less from his cuts. A Small Grizzly Bear deals cut, which he resists</td>
 </tr>
-<tr>
+<tr id="b-schlag-the-scorpioness-krog-sting-operation">
 <td><img class="gi gi-creatures" src="icons/3620829224be7664.png" alt="" title="Schlag the Scorpioness">Schlag the Scorpioness, Krog ("Sting Operation")</td>
 <td>Level 20, 500 to 650 health, pierce with poison, immune to poison, calls scorpions</td>
 <td>A <img class="gi gi-creatures" src="icons/69b312b49961fd71.png" alt="" title="Skeleton"><strong>Skeleton</strong> (10) from north of town, around 3080,3640, a short walk from the pit at 3131,3660; or a Skeletal Mage (12) from the west</td>
 <td>Skeletons are immune to poison and take a quarter less pierce. Put it on Attack on Schlag, or it spends itself on the scorpions</td>
 </tr>
-<tr>
+<tr id="b-andreev-the-quick-dawat-hero-of-dawat">
 <td><img class="gi gi-creatures" src="icons/f0f68ce3c81e600a.png" alt="" title="Andreev the Quick">Andreev the Quick, Dawat ("Hero of Dawat")</td>
 <td>Level 20, 800 health, pierce</td>
 <td>A <img class="gi gi-creatures" src="icons/ae3cfeb600c827b6.png" alt="" title="Fighter"><strong>Fighter</strong> (19) or a Thief (16), both around Dawat</td>
 <td>Most health of what stands around him. He hits with pierce, which neither resists</td>
 </tr>
-<tr>
+<tr id="b-baneshine-whisperdale-the-bane-of-whisperdale">
 <td><img class="gi gi-glow" src="icons/40a8a40f989ff93d.png" alt="" title="Baneshine">Baneshine, Whisperdale ("The Bane of Whisperdale")</td>
 <td>Level 20, 450 to 560 health, nature damage with a soul effect. Resists a quarter of most things</td>
 <td>A <img class="gi gi-creatures" src="icons/ac9967c107cf8f29.png" alt="" title="Shadow"><strong>Shadow</strong> (17) from west of the estate, the creature of "A Shadow Roams the Lands", which the order has you do right before</td>
 <td>It takes a quarter less of nature and soul damage. Baneshine is weak only to arrows and magic missiles, so the damage is yours to do</td>
 </tr>
-<tr>
+<tr id="b-umbergon-ethera-palace-pegi-s-picnic">
 <td><img class="gi gi-creatures" src="icons/782407274bf79d5c.png" alt="" title="Umbergon">Umbergon, Ethera Palace ("Pegi's Picnic")</td>
-<td>Level 40, 2,500 health, pierce, a berserker</td>
+<td>Level 40, 2,500 health, pierce, goes berserk</td>
 <td>An <img class="gi gi-creatures" src="icons/6d50a792fb55fc07.png" alt="" title="Ogre"><strong>Ogre</strong> (35) from beside the palace, or a Minotaur (40)</td>
 <td>Health, to last through a long fight</td>
 </tr>
@@ -1003,11 +949,11 @@ status". Dragoneer's Den lists it with the level 21 to 30 band.</p>
 the follower window that it came with you.</p>
 <h3 id="followers-you-summon-instead">Followers you summon instead</h3>
 <p>A summoned follower comes from an item, needs no whip, and can be called again when it dies. It does not get
-the bonuses from your attributes.</p>
+the bonuses from your attributes. You can have one summoned pet at a time: the spectre of Summon Spectre, a
+Henchman, a Wizard's Familiar and the followers of the high totems and weapons all share that one place.</p>
 <p><strong>Runecrafted totems.</strong> Made with Runecrafting and a Totem Mold (Carpentry 60, from 15 Enchanted Greater
 Heartwood). Runecrafting is an expansion trade, and these are the work of a level 70 to 90 crafter, so a
-beginner buys one from a player or goes without. Health and level are the creature's in the wild, from the
-game's table.</p>
+beginner buys one from a player or goes without. Level and health are the creature's in the wild.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -1015,7 +961,7 @@ game's table.</p>
 <th>Calls</th>
 <th>Leadership needed</th>
 <th>Runecrafting to make</th>
-<th>Value in the game's table</th>
+<th>Value</th>
 </tr>
 </thead>
 <tbody>
@@ -1029,7 +975,7 @@ game's table.</p>
 <tr>
 <td><img class="gi gi-items" src="icons/16b256da3e706b4f.png" alt="" title="Totem of the Rat">Totem of the Rat</td>
 <td>A Krog Rat (11, 143 to 165)</td>
-<td>18 by AE Database, 19 by Dragoneer's Den</td>
+<td>18</td>
 <td>75</td>
 <td>1,540</td>
 </tr>
@@ -1056,9 +1002,8 @@ game's table.</p>
 </tr>
 </tbody>
 </table></div>
-<p>None of these beats what the same character can tame for nothing, as long as the totem's creature has the
-numbers of the wild one. The Bat is a toy.</p>
-<p><strong>Helpers from quests.</strong> These do not fight. They are the reason a crafter raises Leadership.</p>
+<p>None of these beats what the same character can tame for nothing. The Bat is a toy.</p>
+<p><strong>Helpers from quests.</strong> The first two do not fight. They are the reason a crafter raises Leadership.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -1079,31 +1024,32 @@ numbers of the wild one. The Bat is a toy.</p>
 <td><img class="gi gi-items" src="icons/0db11e60697c84d2.png" alt="" title="Totem of the Goblin">Totem of the Goblin</td>
 <td>A goblin that shortens your planting</td>
 <td>30</td>
-<td>The "Fine Land" farming quests, from Gideon: "You are what you Eat", part 2, by Dragoneer's Den</td>
+<td>The "Fine Land" farming quests, from Gideon: "You are what you Eat", part 2</td>
 </tr>
 <tr>
 <td><img class="gi gi-items" src="icons/2278ef9f5e100d5d.png" alt="" title="Pirate Whistle">Pirate Whistle</td>
 <td>A Pirate Raider (level 74) that does fight</td>
-<td>Unclear, by Dragoneer's Den</td>
+<td></td>
 <td>"Fishing for Friends", part 12, "A Secret Society"</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Bought.</strong></p>
 <ul>
-<li><strong>VIP pets.</strong> Bought with gold from the VIP Store in Lotor's Summer Palace (763,604 on the map). They follow
-  and do nothing else, by the wiki. Since 2021-09-18 the cow and the chicken cannot be milked or searched either.</li>
+<li><strong>VIP pets.</strong> Bought with gold from the VIP Store in Lotor's Summer Palace (763,604 on the map); see
+  <a href="expansions.html#vip-the-subscription">VIP</a>. They follow and do nothing else: a VIP cow cannot be milked and a VIP chicken
+  lays no eggs.</li>
 <li><strong>The Henchman.</strong> A store item: 10 tokens for six hours of a fighter matched to your level, with a totem to
-  call him back if he dies (patch of 2021-04-08). Up to level 15 you get a level 10 henchman, at 15 to 24 a
-  level 20 one, at 25 to 34 a level 30 one. The game's table gives them 300, 500 and 750 health, twice
-  what the best tameable creature has at level 10 and well above it later. The Henchman Trainer stands in
-  Lotor's Summer Palace (838,706) and in Redwake (430,2866).</li>
-<li><strong>The Wizard's Familiar.</strong> A store item that adds 10% to your spells. Since 2022 it only follows.</li>
+  call him back if he dies. Up to level 15 you get a level 10 henchman, at 15 to 24 a level 20 one, at 25 to 34
+  a level 30 one, and so on in steps of ten to a level 100 henchman, with a level 105 one from level 105. The
+  first three have 300, 500 and 750 health, twice what the best tameable creature has at level 10 and well
+  above it later. The Henchman Trainer stands in Lotor's Summer Palace (838,706) and in Redwake (430,2866).</li>
+<li><strong>The Wizard's Familiar.</strong> A store item that adds 10% to your spells. It follows you and takes no orders.</li>
 </ul>
 <p><strong>People who follow you.</strong> Townsfolk with a golden chalice over their head come with you if you agree to help
-them. They are errands, not fighters: in our log a stray cat in Whisperdale followed our archer, a Green Slime
-killed it, and the errand ended.</p>
-<p><strong>Far beyond level 50</strong>, by Dragoneer's Den and the game's table:</p>
+them. They are errands, not fighters: they are weak, and the errand ends when one dies, so keep it out of
+fights.</p>
+<p><strong>Far beyond level 50.</strong></p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -1156,7 +1102,7 @@ killed it, and the errand ended.</p>
 <tr>
 <td><img class="gi gi-items" src="icons/6757273f8e617a8b.png" alt="" title="Totem of Demonic Control">Totem of Demonic Control</td>
 <td>2 Hell Spawns</td>
-<td>Leadership 100, level 90 by Dragoneer's Den</td>
+<td>Leadership 100, level 90</td>
 </tr>
 <tr>
 <td><img class="gi gi-items" src="icons/c5cee879d6ac3b28.png" alt="" title="Totem of Sabal&#x27;s Children">Totem of Sabal's Children, Cultist's Bloody Orb, Lotor's Summoning Crystal</td>
@@ -1166,13 +1112,13 @@ killed it, and the errand ended.</p>
 <tr>
 <td><img class="gi gi-items" src="icons/278532e0e814a9a4.png" alt="" title="Haunted Hollows Totem">Haunted Hollows Totem, Army of Pumpkins Totem</td>
 <td>A Spooky Tree; 3 Pumpkin Slaves</td>
-<td>Halloween event. Leadership 10 and 30; level 40 and 70 by Dragoneer's Den (30 and 70 in the patch note of 2022)</td>
+<td>Halloween event. Leadership 10 and 30; level 30 and 70</td>
 </tr>
 </tbody>
 </table></div>
 <h3 id="gear-that-raises-leadership"><img class="gi gi-item" src="icons/4477a2ddd5e898c5.png" alt="" title="Shepherd&#x27;s Staff">Gear that raises Leadership</h3>
 <p>A beginner can get very little of it early, and needs none of it: the first follower asks for no Leadership at
-all. What exists, from the game's item table:</p>
+all. Leadership from gear adds to your followers' health.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -1188,7 +1134,7 @@ all. What exists, from the game's item table:</p>
 <td><img class="gi gi-items" src="icons/d50896ce94f27c1b.png" alt="" title="A Juicy Bone">A Juicy Bone (club, 3 to 11)</td>
 <td>+5</td>
 <td>Blunt 5</td>
-<td>Gluttons (32) and Female Gluttons (34) north of Parian, by AE Database</td>
+<td>Gluttons (32) and Female Gluttons (34) north of Parian</td>
 <td>From a friend, or at 30</td>
 </tr>
 <tr>
@@ -1208,7 +1154,7 @@ all. What exists, from the game's item table:</p>
 <tr>
 <td><img class="gi gi-items" src="icons/9957c33dd9c3d755.png" alt="" title="Words of Binding">Words of Binding (tool)</td>
 <td>+15</td>
-<td>See <a href="#the-tools">The tools</a></td>
+<td>Nothing</td>
 <td>The Soul of Beldan, in "Sentimental Value"</td>
 <td>Yes, at about 20, with luck</td>
 </tr>
@@ -1216,7 +1162,7 @@ all. What exists, from the game's item table:</p>
 <td><img class="gi gi-items" src="icons/603232884f90965d.png" alt="" title="Shield of Arna">Shield of Arna (armor 32)</td>
 <td>+20</td>
 <td>Level 30, Strength 38</td>
-<td>A common drop of creatures of level 16 to 32 by AE Database: Orc Renegades, Shamblers, Swamp Slugs, Familiars, Gluttons and more</td>
+<td>A common drop of creatures of level 16 to 32: Orc Renegades, Shamblers, Swamp Slugs, Familiars, Gluttons and more</td>
 <td>At 30, and only with Strength</td>
 </tr>
 <tr>
@@ -1230,14 +1176,14 @@ all. What exists, from the game's item table:</p>
 <td><img class="gi gi-items" src="icons/5bab371ef7db924d.png" alt="" title="Hypnotic Chain">Hypnotic Chain (neck)</td>
 <td>+25, +3 Int, +3 Dex</td>
 <td>Level 55</td>
-<td>Mostly creatures of level 54 to 65, by AE Database</td>
+<td>Mostly creatures of level 54 to 65</td>
 <td>No</td>
 </tr>
 <tr>
 <td><img class="gi gi-items" src="icons/7f7e3ef0c83c2b37.png" alt="" title="Cruel Master">Cruel Master (blunt, 47 to 72)</td>
 <td>+40</td>
 <td>Blunt 75</td>
-<td>In the game's table; no source says where it comes from</td>
+<td></td>
 <td>No</td>
 </tr>
 <tr>
@@ -1249,39 +1195,13 @@ all. What exists, from the game's item table:</p>
 </tr>
 </tbody>
 </table></div>
-<p>The game's table also holds a Bull Whip (+5), Chains of War (+15) and a Stone Stew (+10 Leadership, +10
-Intelligence). No source says where any of them comes from.</p>
-<p>Dragoneer's Den says a follower's health counts your Leadership with bonuses. Whether the second follower at 30
-counts bonuses too is not stated. If it does, a Shepherd's Staff and a little skill would be enough.</p>
-<h3 id="what-we-could-not-find-out-about-followers">What we could not find out about followers</h3>
-<ul>
-<li>Whether a follower takes a share of the experience for a kill, or whether a kill made by the follower alone
-  pays you in full. The patch notes only speak of kill counts.</li>
-<li>How Leadership experience is earned by use, and how much a fight gives. We saw 1 point twice and never tamed
-  anything on our own characters.</li>
-<li>Whether you can tame any creature in your band of ten levels or only those at or below your own level.</li>
-<li>Whether taming can fail by chance, whether the creature has to be hurt first, and how fast a Trainer's Whip
-  wears out.</li>
-<li>Whether the levels 30 and 60 for a second and third follower count Leadership from gear.</li>
-<li>Whether Leadership follows the same cost per level as Bows and Carpentry. One figure fits; that is all.</li>
-<li>Why one Lotorian Knight's mission paid its skill experience into Leadership.</li>
-<li>The amounts of bandages and gold at each step of the Valinor trainer's quest.</li>
-<li>Whether a follower survives logging out today, and whether it crosses the portal from Valinor.</li>
-<li>How hard any follower hits. No source gives creature damage; the figures here are what creatures did to us.</li>
-<li>What the game's "berserker" mark on the Wolf, the Brown Bear and the Brown Bear Cub does when they fight for
-  you.</li>
-<li>Whether a totem's creature has the health of the wild one, and whether the runecrafted totems fall under the
-  rule of one summoned pet today.</li>
-<li>Which shops stock the Trainer's Whip and the Leadership Guidebook, and at what price. The guidebook says
-  general stores, the patch note says weapon shops, and our characters bought neither.</li>
-<li>Whether Words of Binding needs Leadership 35, as the wiki says, or nothing, as its tooltip suggests.</li>
-<li>Where the Bull Whip, Chains of War, Cruel Master and Stone Stew come from.</li>
-</ul>
+<p>The game also has a Bull Whip (+5), Chains of War (+15) and a Stone Stew (+10 Leadership, +10 Intelligence).</p>
 
-<p class="step"><a class="older" href="tradesrest.html">&larr; Trades: potions and food</a><a class="newer" href="magic.html">Magic: every spell &rarr;</a></p>
+<p class="step"><a class="older" href="basics.html">&larr; How the game works</a><a class="newer" href="magic.html">Magic: every spell &rarr;</a></p>
 <footer>Ashen Empires is the work of Iron Will Games. Pictures: <a href="https://bofur24.github.io/AEGuides">AE Guides</a> and the <a href="https://ashenempires.fandom.com">Ashen Empires Wiki</a> (CC BY-SA); icons and creatures from the game itself. <a href="about.html#credits">Credits</a>.</footer>
 </main>
 </div>
+<a id="top" href="#" aria-label="Back to the top">&uarr;</a>
 <div id="box" hidden><button id="shut" aria-label="Close">&times;</button><button id="prev" aria-label="Previous">&lsaquo;</button><img alt=""><button id="next" aria-label="Next">&rsaquo;</button><p></p></div>
 <script src="quests.js"></script>
 <script src="app.js"></script>

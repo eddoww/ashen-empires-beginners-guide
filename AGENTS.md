@@ -1,8 +1,9 @@
-# Working on the beginner's guide
+# Working on the Ashen Empires guide
 
-This repo is a guide to the MMO Ashen Empires, published with GitHub Pages at
+This repo is a players' guide to the MMO Ashen Empires, for new players and for veterans who want to look
+something up, published with GitHub Pages at
 https://eddoww.github.io/ashen-empires-beginners-guide/. Pages publishes `docs/` from `main` about 30 seconds
-after a push. There is no CI and no other branch.
+after a push. There is no CI.
 
 ## Repository workflow
 
@@ -17,15 +18,22 @@ Include the generated changes under `docs/` in the commit.
 
 - `guide.md` is the whole guide as one text, and the only file to write in. Never edit `docs/*.html` or
   `docs/quests.js` by hand: `tools/build.py` regenerates them.
-- `tools/build.py` cuts `guide.md` into pages at its `## ` headings. `PAGES` near the top of the script says which
-  heading goes on which page and in what order. A `## ` heading that no page claims stops the build.
+- `tools/build.py` cuts `guide.md` into pages at its `## ` headings. `MENU` near the top of the script says which
+  heading goes on which page, in which group of the menu and in what order. A `## ` heading that no page claims
+  stops the build. `MOVED` names pages that were merged away and where their old address now leads.
 - `docs/app.js` and `docs/style.css` are written by hand. When you add a page, add it in three places: an entry
-  in `PAGES`, its short name in the `names` map at the top of `docs/app.js`, and a row in the "If you want to
-  know | Read" table at the top of `guide.md`.
+  in `MENU`, its short name in the `names` map at the top of `docs/app.js`, and a card on the home page (the
+  `<div class="cards">` blocks at the top of `guide.md`).
 - A Markdown table whose first column is headed `Quest` is special. Each row gets an anchor, a search entry,
   the quest's walkthrough links and its pictures, looked up by name in `images/manifest.json`. A column headed
   `Level` goes into the search too. Head other tables differently, or every row ends up in the search as a quest.
-- A `::: pictures` block becomes a row of pictures; the README shows the format.
+- A table whose first column is headed `Boss`, `Creature`, `Spell` or `Feat` gets an anchor and a search entry
+  per row as well (`FOUND` in the script), so the search box finds any of them by name.
+- A `::: pictures` block becomes a row of pictures; the README shows the format. A line is matched to its
+  picture by the file it names, so blocks can be moved freely.
+- A quotation that starts with a bold `Warning.`, `Tip.` or `Veterans.` becomes a coloured box:
+  `> **Warning.** Do not kill him before his step.` Use `Veterans.` for something that changed and that a
+  returning player would get wrong. A few per page at most.
 
 ## Build and check
 
@@ -33,19 +41,12 @@ Include the generated changes under `docs/` in the commit.
 python3 tools/build.py            # needs the Python package "markdown"
 ```
 
-The script prints the number of pages, quest rows and pictures. Before you commit, check that no internal link
-points at an anchor that does not exist:
+The script prints the number of pages, quest rows and pictures. It stops, and lists them, when an internal link
+points at a page or an anchor that does not exist.
 
-```sh
-cd docs && python3 -c "
-import re,glob
-ids={f:set(re.findall(r'id=\"([^\"]+)\"',open(f).read())) for f in glob.glob('*.html')}
-bad=[(f,h) for f in ids for h in re.findall(r'href=\"([^\"#:]*\.html)?#([^\"]+)\"',open(f).read()) if h[1] not in ids.get(h[0] or f,set())]
-print('broken anchors:',bad)"
-```
-
-Anchors are the heading text in lower case, with runs of other characters turned into `-`. Leave apostrophes
-out of headings you mean to link to.
+Anchors are the heading text in lower case, with runs of other characters turned into `-`; an apostrophe simply
+vanishes ("Talazar's Revenge: the north" is `#talazars-revenge-the-north`). Other pages link to headings by
+anchor, so when you rename a heading, search `guide.md` and `images/pictures.json` for the old anchor.
 
 To look at the site locally, run `python3 -m http.server 8000 -d docs` and open http://localhost:8000/.
 
@@ -103,19 +104,34 @@ Fandom answers scripts with 403 on article pages. Use the API instead, for examp
 
 ## Writing for the guide
 
-- The reader has never played. Say what to do, in which order, and why, in plain sentences. Lead with the
-  answer.
-- Trust the sources in this order: the game's own data on what it holds, the newest patch note on rules, then
-  our own play. Where sources disagree, say so on the page rather than picking one in silence. Where nobody
-  knows, add a line under "What nobody could tell us" (in `guide.md`, on the Sources page) instead of guessing.
-- Give a place as sextant coordinates, `x,y`. Give a level for a quest as a judgment, and mark experience
-  figures as rough.
-- New sources go into "How far to trust this" and "Credits".
+The guide is a reference. It says how the game works and what to do, plainly and with confidence.
+
+- **State facts.** Lead with the answer, in plain sentences, to a reader who may never have played. Give advice
+  as advice: "Take the cap."
+- **Never talk about sources, or about the guide, on the page.** No "by the wiki", "AE Database says", "the
+  patch notes say", "a veteran says", "our reading", "we found", "we could not find out", "no source says",
+  "unknown", "the sources disagree". The reader wants the fact, not its history.
+- **Settle disagreements before you write, and print only the winner.** Trust the sources in this order: the
+  game's own data (`~/Development/RE/docs/data/*.tsv`), the newest patch note, AE Database, the wiki, AE Guides,
+  Dragoneer's Den. A value read off the game's data is the guide's value.
+- **What cannot be established is left out.** No lists of open questions, no "not recorded" in a table cell
+  (leave the cell empty). Confidence never licenses invention: do not make up a number, a name, a place, a
+  price or a rule that no source gives.
+- **Say each thing once.** Every topic has one home (the patron set, VIP, Power Hours, death, travel, the
+  experience pool, Taskmasters ...). Elsewhere, a sentence and a link.
+- **Link to what helps the reader**: a quest's walkthrough, an item's page, a tool, the map. Never link to
+  prove a statement.
+- **Something that changed** and that a returning player would get wrong gets one clause or a `Veterans.` box
+  with today's rule. No history beyond that.
+- Give a place as sextant coordinates, `x,y`. Give a level for a quest as the level to do it at. Experience
+  figures are for comparing quests, and the home page says so once.
+- New sources go into "Credits".
 
 When adding gameplay tips, research the relevant sources and make the advice actionable. For quests, verify
 the names, prerequisites, NPCs, objectives, locations and rewards, recommend a useful order, and explain the
-steps a player must follow. Link the supporting sources and distinguish player recommendations from verified
-quest details. Resolve misleading item names and source disagreements before publishing.
+steps a player must follow. Resolve misleading item names and source disagreements before publishing. For
+bosses, take level and health from the game's data, the place and the way it appears from AE Database, and
+what it takes to get in from the wiki's quest pages.
 
 ## Git
 

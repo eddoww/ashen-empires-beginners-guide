@@ -17,36 +17,57 @@ import markdown
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs")
-TITLE = "Ashen Empires: a beginner's route"
 
-# file name, name in the menu, the guide's second-level headings that go on it ("" is what precedes the first)
-PAGES = [
-    ("index", "Start here", ["", "The route in one page", "Before you start: build and town"]),
-    ("valinor", "Valinor, level 1 to 10", ["Valinor, level 1 to 10"]),
-    ("mainland", "Arriving on the mainland", ["Your first ten minutes on the mainland",
-                                              "The patron: your main source of levels"]),
-    ("krog", "Krog", ["Krog and the Black Swamp"]),
-    ("silvest", "Silvest", ["Silvest and the Silvest Valley"]),
-    ("whisperdale", "Whisperdale", ["Whisperdale and the Darkwoods"]),
-    ("gear", "Portal trips and gear", ["Worth a portal trip, whichever town you chose",
-                                       "What to wear from level 8 to 25",
-                                       "What to wear at any level: the Gear Optimizer"]),
-    ("after", "After level 25", ["After your starting region"]),
-    ("level40", "Level 40 and the expansions", ["Level 40 on: the Trading Mercenary",
-                                                "The expansions: what each one opens"]),
-    ("requirements", "What the quests ask of you", ["What all the quests ask of you"]),
-    ("basics", "Things to know", ["Things a beginner has to know"]),
-    ("howto", "How do I ...?", ["How do I ...?"]),
-    ("events", "Events through the year", ["Events through the year"]),
-    ("trades", "Trades and Taskmasters", ["Trades: how they work"]),
-    ("tradesgear", "Trades: making gear", ["Trades: making gear"]),
-    ("tradesrest", "Trades: potions and food", ["Trades: potions, food and the rest"]),
-    ("followers", "Followers and taming", ["Followers: taming and Leadership"]),
-    ("magic", "Magic: every spell", ["Magic: every spell, school by school"]),
-    ("patroncreatures", "Where patron creatures live", ["Where the patron creatures live"]),
-    ("veterans", "Builds, Warlords, veterans' tips", ["Advice from veterans: builds, the Warlords and the rest"]),
-    ("about", "Sources and credits", ["How far to trust this", "What nobody could tell us", "Credits"]),
+# The site's name, and what a search engine shows under it.
+TITLE = "The Ashen Empires guide"
+ABOUT = ("A players' guide to Ashen Empires: the route from Valinor to level 50 quest by quest, every boss and "
+         "where it is, gear, spells, trades, followers, events and how the game works.")
+
+# The menu, group by group: (group, [(file name, name in the menu, the guide's second-level headings that go on
+# the page; "" is what precedes the first)]).
+MENU = [
+    ("The route", [
+        ("index", "Start here", ["", "The route in one page"]),
+        ("character", "Your character", ["Your character: build and town"]),
+        ("valinor", "Valinor, level 1 to 10", ["Valinor, level 1 to 10"]),
+        ("mainland", "The mainland and the patron", ["Your first ten minutes on the mainland",
+                                                     "The patron: your main source of levels"]),
+        ("patroncreatures", "Patron creatures", ["Where the patron creatures live"]),
+        ("krog", "Krog", ["Krog and the Black Swamp"]),
+        ("silvest", "Silvest", ["Silvest and the Silvest Valley"]),
+        ("whisperdale", "Whisperdale", ["Whisperdale and the Darkwoods"]),
+        ("gear", "What to wear", ["Worth a portal trip, whichever town you chose",
+                                  "What to wear from level 8 to 25",
+                                  "What to wear at any level: the Gear Optimizer"]),
+        ("after", "Level 25 to 50", ["After your starting region"]),
+        ("level40", "Level 40 and up", ["Level 40 on: the Trading Mercenary",
+                                        "The Parian Warlords, from start to finish"]),
+    ]),
+    ("The world", [
+        ("bosses", "Bosses", ["Bosses"]),
+        ("events", "Events through the year", ["Events through the year"]),
+        ("expansions", "Expansions and VIP", ["The expansions: what each one opens"]),
+        ("requirements", "What quests ask of you", ["What all the quests ask of you"]),
+    ]),
+    ("How things work", [
+        ("basics", "How the game works", ["How the game works"]),
+        ("followers", "Followers and taming", ["Followers: taming and Leadership"]),
+        ("magic", "Magic: every spell", ["Magic: every spell, school by school"]),
+    ]),
+    ("Trades", [
+        ("trades", "Trades and Taskmasters", ["Trades: how they work"]),
+        ("tradesgear", "Making gear", ["Trades: making gear"]),
+        ("tradesrest", "Potions, food and the rest", ["Trades: potions, food and the rest"]),
+    ]),
+    ("About", [
+        ("about", "Credits", ["Credits"]),
+    ]),
 ]
+PAGES = [page for _, pages in MENU for page in pages]
+# Pages that were merged into others: their old addresses lead to where the content went.
+MOVED = {"howto": "basics", "veterans": "character"}
+# Besides quests, the first cell of a table with one of these headings can be found by the search.
+FOUND = {"Boss": "boss", "Creature": "creature", "Spell": "spell", "Feat": "feat"}
 
 SOURCE = {"aeguides": "AE Guides", "wiki": "Ashen Empires Wiki"}
 
@@ -73,15 +94,26 @@ def figure(picture):
 
 
 def prose_galleries(text, extra):
-    """Each "::: pictures" block of the guide -> a row of pictures, taken in order from the manifest's extras."""
-    at = [0]
+    """Each "::: pictures" block of the guide -> a row of pictures. A line names its picture the way
+    tools/collect_images.py noted it in the manifest's extras: the wiki's file name, or the path in AE Guides."""
+    known = {}
+    for picture in extra:
+        name = picture.get("file") or picture.get("url", "").split("/Images/", 1)[-1].replace("%20", " ")
+        known.setdefault((picture["from"], name), picture)
 
     def gallery(block):
-        lines = [line for line in block.group(1).strip().split("\n") if line.strip()]
-        mine = extra[at[0]:at[0] + len(lines)]
-        at[0] += len(lines)
-        row = "".join(figure(p) for p in mine if not p.get("missing")).replace(' loading="lazy"', "")
-        return '\n<div class="pics prose">%s</div>\n' % row
+        row = []
+        for line in block.group(1).strip().split("\n"):
+            if not line.strip():
+                continue
+            source, rest = line.strip().split(" ", 1)
+            name, caption = [part.strip() for part in rest.split("|")][:2]
+            picture = known.get((source, name.split("Images/", 1)[-1] if source == "aeguides" else name))
+            if picture is None:
+                raise SystemExit("no picture in the manifest for: %s (run tools/collect_images.py)" % line.strip())
+            if not picture.get("missing"):
+                row.append(figure(dict(picture, caption=caption)))
+        return '\n<div class="pics prose">%s</div>\n' % "".join(row).replace(' loading="lazy"', "")
 
     return re.sub(r"^::: pictures\n([\s\S]*?)\n:::$", gallery, text, flags=re.M)
 
@@ -92,6 +124,8 @@ def quest_tables(body, page, quests, index):
     def table(found):
         whole = found.group(0)
         heads = re.findall(r"<th[^>]*>([\s\S]*?)</th>", whole)
+        if heads and strip(heads[0]) in FOUND:
+            return '<div class="tw">%s</div>' % re.sub(r"<tr>([\s\S]*?)</tr>", named(FOUND[strip(heads[0])], heads), whole)
         if not heads or strip(heads[0]) != "Quest":
             return '<div class="tw">%s</div>' % whole
         level_at = next((i for i, h in enumerate(heads) if strip(h) == "Level"), None)
@@ -123,8 +157,35 @@ def quest_tables(body, page, quests, index):
 
         return '<div class="tw">%s</div>' % re.sub(r"<tr>([\s\S]*?)</tr>", row, whole)
 
+    def named(kind, heads):
+        """A row of a table of bosses, creatures or spells: an anchor, and an entry in the search."""
+        level_at = next((i for i, h in enumerate(heads) if strip(h) == "Level"), None)
+
+        def row(found_row):
+            cells = re.findall(r"<td[^>]*>([\s\S]*?)</td>", found_row.group(1))
+            name = strip(cells[0]) if cells else ""
+            if not name:
+                return found_row.group(0)
+            anchor = kind[0] + "-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+            if anchor in seen:  # named a second time on the page: the first one is the one to find
+                return found_row.group(0)
+            seen.add(anchor)
+            index.append({"n": name, "p": page, "a": anchor, "k": kind,
+                          "l": strip(cells[level_at]) if level_at is not None and level_at < len(cells) else ""})
+            return '<tr id="%s">%s</tr>' % (anchor, found_row.group(1))
+
+        return row
+
     seen = set()
     return re.sub(r"<table>[\s\S]*?</table>", table, body)
+
+
+def callouts(body):
+    """A quotation that begins with a bold word ("Warning.", "Tip.", "Veterans.") is a box of that kind."""
+    def box(found):
+        kind = re.sub(r"[^a-z]", "", found.group(1).lower())
+        return '<blockquote class="note note-%s">\n<p><strong>' % kind + found.group(1)
+    return re.sub(r"<blockquote>\s*<p><strong>(Warning|Tip|Veterans)", box, body)
 
 
 # Names too general to take the game's picture of the same name: a patron's "Ring" is not the plain Ring.
@@ -203,8 +264,10 @@ def with_icons(body, icons, quests):
 
     def table(found):
         whole = found.group(0)
-        heads = re.findall(r"<th[^>]*>([\s\S]*?)</th>", whole)
-        skip_first = bool(heads) and strip(heads[0]) == "Quest"
+        heads = [strip(h) for h in re.findall(r"<th[^>]*>([\s\S]*?)</th>", whole)]
+        skip_first = bool(heads) and heads[0] == "Quest"
+        named_first = bool(heads) and heads[0] in FOUND  # a boss or a creature, even when a quest bears its name
+        kinds = {i for i, h in enumerate(heads) if h.startswith("Kind")}  # "Goblin" there is a kind, not a creature
 
         def row(found_row):
             at = [0]
@@ -212,10 +275,10 @@ def with_icons(body, icons, quests):
             def cell(found_cell):
                 index, inner = at[0], found_cell.group(2)
                 at[0] += 1
-                if (skip_first and index == 0) or inner.startswith('<img class="gi'):
+                if (skip_first and index == 0) or index in kinds or inner.startswith('<img class="gi'):
                     return found_cell.group(0)
                 match = starts.match(strip(inner))
-                if not match or match.group(1) in quests:
+                if not match or (match.group(1) in quests and not (named_first and index == 0)):
                     return found_cell.group(0)
                 return "%s%s%s</td>" % (found_cell.group(1), img(match.group(1)), inner)
 
@@ -237,31 +300,35 @@ def cut(whole):
 
 def layout(page, title, body, sections, older, newer, credits_line):
     menu = []
-    for name, label, _ in PAGES:
-        here = name == page
-        menu.append('<li%s><a href="%s.html">%s</a>' % (' class="here"' if here else "", name, label))
-        if here and sections:
-            menu.append("<ul>%s</ul>" % "".join('<li class="l%d"><a href="#%s">%s</a></li>' % s for s in sections))
-        menu.append("</li>")
+    for group, pages in MENU:
+        menu.append('<li class="group"><span>%s</span><ul>' % group)
+        for name, label, _ in pages:
+            here = name == page
+            menu.append('<li%s><a href="%s.html">%s</a>' % (' class="here"' if here else "", name, label))
+            if here and sections:
+                menu.append("<ul>%s</ul>" % "".join('<li class="l%d"><a href="#%s">%s</a></li>' % s for s in sections))
+            menu.append("</li>")
+        menu.append("</ul></li>")
     step = ""
     if older:
         step += '<a class="older" href="%s.html">&larr; %s</a>' % older
     if newer:
         step += '<a class="newer" href="%s.html">%s &rarr;</a>' % newer
+    home = page == "index"
     return """<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>%(title)s - %(site)s</title>
-<meta name="description" content="A beginner's route through Ashen Empires: Valinor, then Krog, Silvest or Whisperdale, quest by quest.">
+<title>%(head_title)s</title>
+<meta name="description" content="%(about)s">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="page-%(page)s">
 <header>
 <button id="menu" aria-label="Menu">&#9776;</button>
 <a class="site" href="index.html">%(site)s</a>
-<div class="find"><input id="find" type="search" placeholder="Find a quest..." autocomplete="off"><ul id="found"></ul></div>
+<div class="find"><input id="find" type="search" placeholder="Find a quest, boss, creature, spell ..." autocomplete="off" aria-label="Search the guide"><ul id="found"></ul></div>
 </header>
 <div class="frame">
 <nav id="nav"><ul>%(menu)s</ul></nav>
@@ -271,14 +338,45 @@ def layout(page, title, body, sections, older, newer, credits_line):
 <footer>%(credits)s</footer>
 </main>
 </div>
+<a id="top" href="#" aria-label="Back to the top">&uarr;</a>
 <div id="box" hidden><button id="shut" aria-label="Close">&times;</button><button id="prev" aria-label="Previous">&lsaquo;</button><img alt=""><button id="next" aria-label="Next">&rsaquo;</button><p></p></div>
 <script src="quests.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
-""" % {"title": html.escape(title), "site": TITLE, "menu": "".join(menu), "body": body, "step": step,
-       "credits": credits_line,
+""" % {"head_title": html.escape(TITLE if home else "%s - %s" % (title, TITLE)), "site": TITLE, "page": page,
+       "about": html.escape(ABOUT, True), "menu": "".join(menu), "body": body, "step": step, "credits": credits_line,
        "head": "" if body.lstrip().startswith("<h2") else "<h1>%s</h1>\n" % html.escape(title)}
+
+
+def moved(name, to):
+    """A page that is gone: its address sends the reader on to where its content went."""
+    return """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>%(site)s</title>
+<meta http-equiv="refresh" content="0; url=%(to)s.html">
+<link rel="canonical" href="%(to)s.html">
+</head>
+<body><p>This page has moved: <a href="%(to)s.html">%(to)s.html</a>.</p></body>
+</html>
+""" % {"site": html.escape(TITLE), "to": to}
+
+
+def broken_links():
+    """Every link inside the site whose page or anchor does not exist, as (page, link)."""
+    pages = {name + ".html": open(os.path.join(OUT, name + ".html"), encoding="utf-8").read() for name, _, _ in PAGES}
+    ids = {name: set(re.findall(r'\bid="([^"]+)"', text)) for name, text in pages.items()}
+    lost = []
+    for name, text in pages.items():
+        for target, anchor in re.findall(r'href="([^"#:]*\.html)?#([^"]*)"', text):
+            if anchor and anchor not in ids.get(target or name, set()):
+                lost.append((name, (target or "") + "#" + anchor))
+        for target in re.findall(r'href="([^"#:/]+\.html)"', text):
+            if target not in pages and target[:-5] not in MOVED:
+                lost.append((name, target))
+    return sorted(set(lost))
 
 
 def main():
@@ -326,25 +424,38 @@ def main():
         body = with_icons(body, icons, quest_names)
         body = heading_pictures(body, found, placed)
         body = quest_tables(body, name, manifest["quests"], index)
+        body = callouts(body)
         sections = [(int(level), anchor, strip(title)) for level, anchor, title in
                     re.findall(r'<h([23]) id="([^"]+)">([\s\S]*?)</h\1>', body)]
         for level, anchor, title in sections:
             index.append({"n": title, "p": name, "a": anchor, "l": "", "h": 1})
+        if body.lstrip().startswith("<h2") and len([s for s in sections if s[0] == 2]) == 1:
+            sections = sections[1:]  # the page's one chapter is its title: the menu need not name it twice
         older = (PAGES[at - 1][0], PAGES[at - 1][1]) if at else None
         newer = (PAGES[at + 1][0], PAGES[at + 1][1]) if at + 1 < len(PAGES) else None
-        page = layout(name, label if name != "index" else "A beginner's route through Ashen Empires", body, sections,
-                      older, newer, credits_line)
+        page = layout(name, label if name != "index" else TITLE, body, sections, older, newer, credits_line)
         with open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8") as file:
             file.write(page)
     with open(os.path.join(OUT, "quests.js"), "w", encoding="utf-8") as file:
         file.write("var QUESTS=%s;\n" % json.dumps(index, separators=(",", ":")))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
+    for name, to in MOVED.items():
+        with open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8") as file:
+            file.write(moved(name, to))
+    kept = {name + ".html" for name, _, _ in PAGES} | {name + ".html" for name in MOVED}
+    for name in os.listdir(OUT):
+        if name.endswith(".html") and name not in kept:
+            os.remove(os.path.join(OUT, name))
+    lost = broken_links()
+    if lost:
+        raise SystemExit("links to anchors that do not exist:\n" + "\n".join("  %s -> %s" % pair for pair in lost))
     used = {key for key in shown}
     stray = [f for f in os.listdir(os.path.join(OUT, "img")) if f.split(".")[0] not in used]
     for name in stray:
         os.remove(os.path.join(OUT, "img", name))
-    print(len(PAGES), "pages,", len([i for i in index if not i.get("h")]), "quest rows,", len(shown), "pictures,",
-          len(stray), "stray files removed")
+    print(len(PAGES), "pages,", len([i for i in index if not i.get("h") and not i.get("k")]), "quest rows,",
+          len([i for i in index if i.get("k")]), "other named rows,", len(shown), "pictures,", len(stray),
+          "stray files removed")
 
 
 main()

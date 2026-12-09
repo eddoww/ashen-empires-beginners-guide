@@ -1,10 +1,13 @@
-# A beginner's route through Ashen Empires
+# The Ashen Empires guide
 
 **Read it here: https://eddoww.github.io/ashen-empires-beginners-guide/**
 
-From the beach of Valinor to about level 30: what to do, in which order, and why, for each of the three towns a
-new character can go to after Valinor (Krog, Silvest, Whisperdale), and what comes after. Every quest links to its
-walkthrough on AE Guides and on the wiki, and shows the pictures those walkthroughs have.
+A players' guide to Ashen Empires, for new players and veterans alike. The route from the beach of Valinor to
+level 50, quest by quest, for each of the three towns a new character can go to (Krog, Silvest, Whisperdale);
+then the reference: every boss with where it is and what it needs, what to wear, every spell, the trades,
+followers, events, expansions, and how the game works. Every quest links to its walkthrough on AE Guides and on
+the wiki and shows the pictures those walkthroughs have, and the search box finds any quest, boss, creature or
+spell by name.
 
 ## What is in here
 
@@ -46,8 +49,8 @@ python3 tools/fetch_images.py
 python3 tools/build.py
 ```
 
-Corrections are welcome: open an issue or a pull request against `guide.md`. The guide lists what it does not
-know under "What nobody could tell us".
+Corrections are welcome: open an issue or a pull request against `guide.md`. `AGENTS.md` says how the guide is
+written: it states facts plainly, and leaves out what cannot be established.
 
 ## Whose work this is
 
@@ -58,7 +61,8 @@ know under "What nobody could tell us".
 - **[Ashen Empires Wiki](https://ashenempires.fandom.com)** and its editors: a page for most quests, the patch
   notes, and the rest of the pictures. Text and pictures there are licensed CC BY-SA; each picture here names its
   uploader.
-- **[AE Database](https://www.aedatabase.com)** and its contributors: the bestiary and the list of quest rewards.
+- **[AE Database](https://www.aedatabase.com)** and its contributors: the bestiary with every boss, its place
+  and its drops, and the list of quest rewards.
 - **The [interactive map](https://gork3n.github.io/ashen-empires-map/openlayers.html)** by gork3n and Sir Chris.
 - **Ashen Empires** is the work of Iron Will Games. Every name, quest and picture of the game is theirs. This is
   a players' guide and is not affiliated with them.
