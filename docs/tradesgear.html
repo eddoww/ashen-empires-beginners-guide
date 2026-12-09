@@ -3,20 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Making gear - The Ashen Empires guide</title>
-<meta name="description" content="A players&#x27; guide to Ashen Empires: the route from Valinor to level 50 quest by quest, every boss and where it is, gear, spells, trades, followers, events and how the game works.">
+<meta name="description" content="Five trades turn raw material into things you wear, shoot or carry: Iron Forging, Carpentry, Leatherworking, Sewing and Jewelry Making. Each sits at the ...">
+<meta property="og:title" content="Making gear - The Ashen Empires guide">
+<meta property="og:description" content="Five trades turn raw material into things you wear, shoot or carry: Iron Forging, Carpentry, Leatherworking, Sewing and Jewelry Making. Each sits at the ...">
+<meta property="og:type" content="article">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%238a4b12' transform='rotate(45 16 16)'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<noscript><style>#menu, .find, #top { display: none } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 }</style></noscript>
 </head>
 <body class="page-tradesgear">
+<a class="skip" href="#main">Skip to the text</a>
 <header>
-<button id="menu" aria-label="Menu">&#9776;</button>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#9776;</button>
 <a class="site" href="index.html">The Ashen Empires guide</a>
-<div class="find"><input id="find" type="search" placeholder="Find a quest, boss, creature, spell ..." autocomplete="off" aria-label="Search the guide"><ul id="found"></ul></div>
+<div class="find"><input id="find" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" placeholder="Find a quest, boss, creature, spell, item ..." autocomplete="off" aria-label="Search the guide" aria-controls="found"><ul id="found" role="listbox" aria-label="Search results"></ul></div>
 </header>
 <div class="frame">
-<nav id="nav"><ul><li class="group"><span>The route</span><ul><li><a href="index.html">Start here</a></li><li><a href="character.html">Your character</a></li><li><a href="valinor.html">Valinor, level 1 to 10</a></li><li><a href="mainland.html">The mainland and the patron</a></li><li><a href="patroncreatures.html">Patron creatures</a></li><li><a href="krog.html">Krog</a></li><li><a href="silvest.html">Silvest</a></li><li><a href="whisperdale.html">Whisperdale</a></li><li><a href="gear.html">What to wear</a></li><li><a href="after.html">Level 25 to 50</a></li><li><a href="level40.html">Level 40 and up</a></li></ul></li><li class="group"><span>The world</span><ul><li><a href="bosses.html">Bosses</a></li><li><a href="events.html">Events through the year</a></li><li><a href="expansions.html">Expansions and VIP</a></li><li><a href="requirements.html">What quests ask of you</a></li></ul></li><li class="group"><span>How things work</span><ul><li><a href="basics.html">How the game works</a></li><li><a href="followers.html">Followers and taming</a></li><li><a href="magic.html">Magic: every spell</a></li></ul></li><li class="group"><span>Trades</span><ul><li><a href="trades.html">Trades and Taskmasters</a></li><li class="here"><a href="tradesgear.html">Making gear</a><ul><li class="l3"><a href="#mining-smelting-and-iron-forging">Mining, Smelting and Iron Forging</a></li><li class="l3"><a href="#lumberjacking-milling-and-carpentry">Lumberjacking, Milling and Carpentry</a></li><li class="l3"><a href="#skinning-tanning-and-leatherworking">Skinning, Tanning and Leatherworking</a></li><li class="l3"><a href="#sewing">Sewing</a></li><li class="l3"><a href="#jewelry-making">Jewelry Making</a></li><li class="l3"><a href="#salvage">Salvage</a></li><li class="l3"><a href="#construction">Construction</a></li></ul></li><li><a href="tradesrest.html">Potions, food and the rest</a></li></ul></li><li class="group"><span>About</span><ul><li><a href="about.html">Credits</a></li></ul></li></ul></nav>
-<main>
-<h2 id="trades-making-gear"><img class="gi gi-item" src="icons/1cbcdfac1c485aa6.png" alt="" title="Blacksmith Hammer">Trades: making gear</h2>
+<nav id="nav" aria-label="The guide's pages"><ul><li class="group"><span>The route</span><ul><li><a href="index.html">Start here</a></li><li><a href="character.html">Your character</a></li><li><a href="valinor.html">Valinor, level 1 to 10</a></li><li><a href="mainland.html">The mainland and the patron</a></li><li><a href="krog.html">Krog</a></li><li><a href="silvest.html">Silvest</a></li><li><a href="whisperdale.html">Whisperdale</a></li><li><a href="after.html">Level 25 to 50</a></li><li><a href="level40.html">Level 40 and up</a></li></ul></li><li class="group"><span>Look it up</span><ul><li><a href="gear.html">What to wear</a></li><li><a href="patroncreatures.html">Patron creatures</a></li><li><a href="bosses.html">Bosses</a></li><li><a href="events.html">Events through the year</a></li><li><a href="expansions.html">Expansions and VIP</a></li><li><a href="requirements.html">What quests ask of you</a></li></ul></li><li class="group"><span>How things work</span><ul><li><a href="basics.html">How the game works</a></li><li><a href="followers.html">Followers and taming</a></li><li><a href="magic.html">Magic: every spell</a></li></ul></li><li class="group"><span>Trades</span><ul><li><a href="trades.html">Trades and Taskmasters</a></li><li class="here"><a href="tradesgear.html" aria-current="page">Making gear</a><ul><li class="l3"><a href="#mining-smelting-and-iron-forging">Mining, Smelting and Iron Forging</a></li><li class="l3"><a href="#lumberjacking-milling-and-carpentry">Lumberjacking, Milling and Carpentry</a></li><li class="l3"><a href="#skinning-tanning-and-leatherworking">Skinning, Tanning and Leatherworking</a></li><li class="l3"><a href="#sewing">Sewing</a></li><li class="l3"><a href="#jewelry-making">Jewelry Making</a></li><li class="l3"><a href="#salvage">Salvage</a></li><li class="l3"><a href="#construction">Construction</a></li></ul></li><li><a href="tradesrest.html">Potions, food and the rest</a></li></ul></li><li class="group"><span>About</span><ul><li><a href="about.html">Credits</a></li></ul></li></ul></nav>
+<main id="main">
+<h1 id="trades-making-gear"><img class="gi gi-item" src="icons/1cbcdfac1c485aa6.png" alt="" width="48" height="28" style="height:28px;max-height:none" title="Blacksmith Hammer">Trades: making gear</h1>
 <p>Five trades turn raw material into things you wear, shoot or carry: Iron Forging, Carpentry, Leatherworking,
 Sewing and Jewelry Making. Each sits at the end of a chain of three skills: one gathers, one refines, one makes.</p>
 <p>The short advice:</p>
@@ -32,7 +39,7 @@ Sewing and Jewelry Making. Each sits at the end of a chain of three skills: one 
 <li><strong>Jewelry Making waits.</strong> It needs the Talazar's Revenge expansion, and its silver is mined in that expansion's
   lands.</li>
 </ul>
-<div class="tw"><table>
+<div class="tw c4 stack"><table>
 <thead>
 <tr>
 <th>Trade</th>
@@ -44,33 +51,33 @@ Sewing and Jewelry Making. Each sits at the end of a chain of three skills: one 
 <tbody>
 <tr>
 <td>Iron Forging</td>
-<td>Mining, Iron Smelting</td>
-<td>Tools at skill 1 to 16, the steel set (level 10) at skill 15 to 30</td>
-<td>Character level 10</td>
+<td data-label="Gathering, refining">Mining, Iron Smelting</td>
+<td data-label="Best early product">Tools at skill 1 to 16, the steel set (level 10) at skill 15 to 30</td>
+<td data-label="Starts to pay">Character level 10</td>
 </tr>
 <tr>
 <td>Carpentry</td>
-<td>Lumberjacking, Milling</td>
-<td>Arrows and bolts at skill 0, an 8-slot crate at 5</td>
-<td>Level 1 for an archer</td>
+<td data-label="Gathering, refining">Lumberjacking, Milling</td>
+<td data-label="Best early product">Arrows and bolts at skill 0, an 8-slot crate at 5</td>
+<td data-label="Starts to pay">Level 1 for an archer</td>
 </tr>
 <tr>
 <td>Leatherworking</td>
-<td>Skinning, Tanning</td>
-<td>An 8-slot bag at skill 1, the leather set (level 10) at 0 to 12</td>
-<td>Level 1</td>
+<td data-label="Gathering, refining">Skinning, Tanning</td>
+<td data-label="Best early product">An 8-slot bag at skill 1, the leather set (level 10) at 0 to 12</td>
+<td data-label="Starts to pay">Level 1</td>
 </tr>
 <tr>
 <td>Sewing</td>
-<td>Spinning, Weaving</td>
-<td>Bandages at skill 0, an 8-slot bag at 3, the wool set (level 10) at 2 to 27</td>
-<td>Level 1 for bandages, level 10 for a mage</td>
+<td data-label="Gathering, refining">Spinning, Weaving</td>
+<td data-label="Best early product">Bandages at skill 0, an 8-slot bag at 3, the wool set (level 10) at 2 to 27</td>
+<td data-label="Starts to pay">Level 1 for bandages, level 10 for a mage</td>
 </tr>
 <tr>
 <td>Jewelry Making</td>
-<td>Mining, Iron Smelting</td>
-<td>Rings and amulets worn from level 10</td>
-<td>When you can get silver</td>
+<td data-label="Gathering, refining">Mining, Iron Smelting</td>
+<td data-label="Best early product">Rings and amulets worn from level 10</td>
+<td data-label="Starts to pay">When you can get silver</td>
 </tr>
 </tbody>
 </table></div>
@@ -83,11 +90,11 @@ experience, whatever the level of the recipe. So the fastest way up is the recip
 piece of material that you can make, and you stay on it until a better one opens. Each ladder below names that
 recipe for every stretch of skill. The counts of material are for a run with no failures and no bonus
 experience.</p>
-<h3 id="mining-smelting-and-iron-forging"><img class="gi gi-item" src="icons/ab6565202b361f02.png" alt="" title="Pick Axe">Mining, Smelting and Iron Forging</h3>
+<h3 id="mining-smelting-and-iron-forging"><img class="gi gi-item" src="icons/ab6565202b361f02.png" alt="" width="38" height="23" title="Pick Axe">Mining, Smelting and Iron Forging</h3>
 <p><strong>Worth it?</strong> Forging makes the iron armor with the highest armor class a level 10 character can wear, the tools
 of every other trade, and plain weapons. It suits a Strength character: Mining and Forging both use Strength and
 most pieces ask for 5 to 10 of it. It pays from character level 10, and it is the slowest trade to raise: about
-700 ingots to skill 16.</p>
+680 ingots to skill 16.</p>
 <p><strong>How to start.</strong> On Valinor the Blacksmith Trainer (753,112) gives a Pick Axe, a Blacksmith Hammer and the
 Blacksmith Guidebook. From then on:</p>
 <ol>
@@ -99,9 +106,9 @@ Blacksmith Guidebook. From then on:</p>
 </ol>
 <p>Merchants sell forging tools, and a smith forges a new Blacksmith Hammer at skill 5.</p>
 <p><strong>The fastest ladder.</strong> The figure per ingot is nearly the same for every weapon and tool of one or two ingots
-(about 4,250, plus 42 a recipe level), and far lower for most armor; the chainmail pieces were cut in 2022. So
+(about 4,250, plus 42 a recipe level), and far lower for most armor; the chainmail pieces among them. So
 make the highest small weapon or tool you can until skill 16, then Scissors, and make armor only to wear it.</p>
-<div class="tw"><table>
+<div class="tw c5 stack"><table>
 <thead>
 <tr>
 <th>Forging skill</th>
@@ -114,76 +121,76 @@ make the highest small weapon or tool you can until skill 16, then Scissors, and
 <tbody>
 <tr>
 <td>0</td>
-<td><img class="gi gi-items" src="icons/33c3e0ea2a64fda9.png" alt="" title="Small Dagger">Small Dagger</td>
-<td>1 Iron Ingot</td>
-<td>4,253</td>
-<td>The only recipe</td>
+<td data-label="Make">Small Dagger</td>
+<td data-label="Needs">1 Iron Ingot</td>
+<td data-label="Figure per ingot">4,253</td>
+<td data-label="Why">The only recipe</td>
 </tr>
 <tr>
 <td>1 to 2</td>
-<td><img class="gi gi-items" src="icons/f0aab60fbafec5c3.png" alt="" title="Hatchet">Hatchet, then Dagger (2)</td>
-<td>1</td>
-<td>4,295, 4,337</td>
-<td>One ingot a try. The Skinning Knife (1) takes 3 ingots; make one for yourself</td>
+<td data-label="Make">Hatchet, then Dagger (2)</td>
+<td data-label="Needs">1</td>
+<td data-label="Figure per ingot">4,295, 4,337</td>
+<td data-label="Why">One ingot a try. The Skinning Knife (1) takes 3 ingots; make one for yourself</td>
 </tr>
 <tr>
 <td>2 to 5</td>
-<td><img class="gi gi-items" src="icons/ab6565202b361f02.png" alt="" title="Pick Axe">Pick Axe (2), Leatherworking Tools or Light Axe (3), Saw or Great Dagger (4)</td>
-<td>2</td>
-<td>4,274 to 4,316</td>
-<td>Three of these are tools you will use</td>
+<td data-label="Make">Pick Axe (2), Leatherworking Tools or Light Axe (3), Saw or Great Dagger (4)</td>
+<td data-label="Needs">2</td>
+<td data-label="Figure per ingot">4,274 to 4,316</td>
+<td data-label="Why">Per ingot the Dagger still leads; these take two ingots a try, so they are twice as fast, and three of them are tools you will use</td>
 </tr>
 <tr>
 <td>5 to 9</td>
-<td>Blacksmith Hammer or Small Mace (5), Axe or Sword (6)</td>
-<td>2</td>
-<td>4,337 to 4,358</td>
-<td>Helm (7) and Battle Helm (8) give the same per ingot with 3 and 4 a try</td>
+<td data-label="Make">Blacksmith Hammer or Small Mace (5), Axe or Sword (6)</td>
+<td data-label="Needs">2</td>
+<td data-label="Figure per ingot">4,337 to 4,358</td>
+<td data-label="Why">Helm (7) and Battle Helm (8) give the same per ingot with 3 and 4 a try</td>
 </tr>
 <tr>
 <td>9 to 13</td>
-<td><img class="gi gi-items" src="icons/78457b14a3d85284.png" alt="" title="Mace">Mace (9), Rapier or Carpenters Tools (10), Battle Axe (11), Short Stiletto (12)</td>
-<td>2</td>
-<td>4,421 to 4,484</td>
-<td></td>
+<td data-label="Make">Mace (9), Rapier or Carpenters Tools (10), Battle Axe (11), Short Stiletto (12)</td>
+<td data-label="Needs">2</td>
+<td data-label="Figure per ingot">4,421 to 4,484</td>
+<td data-label="Why"></td>
 </tr>
 <tr>
 <td>13 to 16</td>
-<td>Dirk or Flail</td>
-<td>2</td>
-<td>4,506</td>
-<td>The last of the full-figure weapons</td>
+<td data-label="Make">Dirk or Flail</td>
+<td data-label="Needs">2</td>
+<td data-label="Figure per ingot">4,506</td>
+<td data-label="Why">The last of the full-figure weapons</td>
 </tr>
 <tr>
 <td>16 on</td>
-<td><img class="gi gi-items" src="icons/ba5b2c8063e9c0d0.png" alt="" title="Scissors"><strong>Scissors</strong></td>
-<td>1</td>
-<td>7,600</td>
-<td>The best figure per ingot of any iron recipe, and tailors need them. The next small weapon, the Sabre (22), gives 4,148</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/ba5b2c8063e9c0d0.png" alt="" width="18" height="12" title="Scissors"><strong>Scissors</strong></td>
+<td data-label="Needs">1</td>
+<td data-label="Figure per ingot">7,600</td>
+<td data-label="Why">The best figure per ingot of any iron recipe, and tailors need them. The next small weapon, the Sabre (22), gives 4,148</td>
 </tr>
 <tr>
 <td>25 to 36, with thrallenite</td>
-<td>Keen Hatchet (25), Keen Axe or Light Axe (26), Keen Small Dagger or Small Mace (27)</td>
-<td>2 Thrallenite Ingot</td>
-<td>4,737</td>
-<td>Needs Mining 30. The best use of thrallenite; per ingot, Scissors teach more</td>
+<td data-label="Make">Keen Hatchet (25), Keen Axe or Light Axe (26), Keen Small Dagger or Small Mace (27)</td>
+<td data-label="Needs">2 Thrallenite Ingot</td>
+<td data-label="Figure per ingot">4,737</td>
+<td data-label="Why">Needs Mining 30. The best use of thrallenite; per ingot, Scissors teach more</td>
 </tr>
 <tr>
 <td>36 on, with brimidian</td>
-<td>Fine Hatchet or Light Axe (36), Fine Axe (38), Fine Battle Axe (43), Fine Small Mace (45)</td>
-<td>2 Brimidian Ingot</td>
-<td>5,417</td>
-<td>Needs Mining 45 and an Obelisk</td>
+<td data-label="Make">Fine Hatchet or Light Axe (36), Fine Axe (38), Fine Battle Axe (43), Fine Small Mace (45)</td>
+<td data-label="Needs">2 Brimidian Ingot</td>
+<td data-label="Figure per ingot">5,417</td>
+<td data-label="Why">Needs Mining 45 and an Obelisk</td>
 </tr>
 </tbody>
 </table></div>
-<p>Do not level on these: Chain Coif (919 per ingot), Chainmail Gloves (1,826), any armor from skill 14 up (1,100
-to 2,200), Long Sword (3,248).</p>
+<p>Do not level on these: Chain Coif (919 per ingot), Chainmail Gloves (1,826), most armor from skill 14 up (1,100
+to 2,200; the Steel Belt, at 3,120, is the exception), Long Sword (3,248).</p>
 <p>This ladder takes about 410 ingots to skill 13, 680 to 16 and 1,460 to 25. You mine and smelt the ore for them
 yourself, so Mining and Smelting rise alongside.</p>
 <p><strong>Useful gear.</strong> For a weapon, "needs" is the level of its own weapon skill; for armor, your character's level.
 Delay is the weapon's speed; lower is faster.</p>
-<div class="tw"><table>
+<div class="tw c6 stack"><table>
 <thead>
 <tr>
 <th>Item</th>
@@ -195,165 +202,165 @@ Delay is the weapon's speed; lower is faster.</p>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><img class="gi gi-items" src="icons/17139ea0be392b2c.png" alt="" title="Chain Coif">Chain Coif</td>
-<td>2</td>
-<td>3</td>
-<td>Str 8</td>
-<td>Armor 8</td>
-<td>A first helmet</td>
+<tr id="i-chain-coif">
+<td><span class="nm"><img class="gi gi-items" src="icons/17139ea0be392b2c.png" alt="" width="20" height="22" title="Chain Coif"><span>Chain Coif</span></span></td>
+<td data-label="Forging">2</td>
+<td data-label="Ingots">3</td>
+<td data-label="Needs">Str 8</td>
+<td data-label="Stats">Armor 8</td>
+<td data-label="Good for">A first helmet</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/8bba7678b1352fe7.png" alt="" title="Chainmail Gloves">Chainmail Gloves</td>
-<td>10</td>
-<td>4</td>
-<td>none</td>
-<td>Armor 12</td>
-<td>Hands, where the quests give little before 15</td>
+<tr id="i-chainmail-gloves">
+<td><span class="nm"><img class="gi gi-items" src="icons/8bba7678b1352fe7.png" alt="" width="28" height="24" title="Chainmail Gloves"><span>Chainmail Gloves</span></span></td>
+<td data-label="Forging">10</td>
+<td data-label="Ingots">4</td>
+<td data-label="Needs">none</td>
+<td data-label="Stats">Armor 12</td>
+<td data-label="Good for">Hands, where the quests give little before 15</td>
 </tr>
-<tr>
+<tr id="i-shield">
 <td>Shield</td>
-<td>12</td>
-<td>5</td>
-<td>Str 5</td>
-<td>Armor 15</td>
-<td>A first shield</td>
+<td data-label="Forging">12</td>
+<td data-label="Ingots">5</td>
+<td data-label="Needs">Str 5</td>
+<td data-label="Stats">Armor 15</td>
+<td data-label="Good for">A first shield</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/49660115f6b11cd1.png" alt="" title="Steel Battle Helm">Steel Battle Helm</td>
-<td>15</td>
-<td>4</td>
-<td>Level 10, Str 7</td>
-<td>+1 Str, armor 14</td>
-<td>The steel set</td>
+<tr id="i-steel-battle-helm">
+<td><span class="nm"><img class="gi gi-items" src="icons/49660115f6b11cd1.png" alt="" width="25" height="15" title="Steel Battle Helm"><span>Steel Battle Helm</span></span></td>
+<td data-label="Forging">15</td>
+<td data-label="Ingots">4</td>
+<td data-label="Needs">Level 10, Str 7</td>
+<td data-label="Stats">+1 Str, armor 14</td>
+<td data-label="Good for">The steel set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/5b1ef3cb499b510f.png" alt="" title="Chainmail Leggings">Chainmail Leggings</td>
-<td>16</td>
-<td>4</td>
-<td>none</td>
-<td>Armor 16</td>
-<td>Same armor as Shadow Leggings, without the +2 to all</td>
+<tr id="i-chainmail-leggings">
+<td><span class="nm"><img class="gi gi-items" src="icons/5b1ef3cb499b510f.png" alt="" width="14" height="29" title="Chainmail Leggings"><span>Chainmail Leggings</span></span></td>
+<td data-label="Forging">16</td>
+<td data-label="Ingots">4</td>
+<td data-label="Needs">none</td>
+<td data-label="Stats">Armor 16</td>
+<td data-label="Good for">Same armor as Shadow Leggings, without the +2 to all</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/813bd7ef5c748bb4.png" alt="" title="Steel Belt">Steel Belt</td>
-<td>17</td>
-<td>3</td>
-<td>Level 10, Str 7</td>
-<td>+1 Str, armor 5</td>
-<td>The steel set</td>
+<tr id="i-steel-belt">
+<td><span class="nm"><img class="gi gi-items" src="icons/813bd7ef5c748bb4.png" alt="" width="25" height="18" title="Steel Belt"><span>Steel Belt</span></span></td>
+<td data-label="Forging">17</td>
+<td data-label="Ingots">3</td>
+<td data-label="Needs">Level 10, Str 7</td>
+<td data-label="Stats">+1 Str, armor 5</td>
+<td data-label="Good for">The steel set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/0b366ebfbc3c941a.png" alt="" title="Chainmail">Chainmail</td>
-<td>18</td>
-<td>5</td>
-<td>none</td>
-<td>Armor 20</td>
-<td>Chest, against Triddle Shell Armor's 12</td>
+<tr id="i-chainmail">
+<td><span class="nm"><img class="gi gi-items" src="icons/0b366ebfbc3c941a.png" alt="" width="18" height="26" title="Chainmail"><span>Chainmail</span></span></td>
+<td data-label="Forging">18</td>
+<td data-label="Ingots">5</td>
+<td data-label="Needs">none</td>
+<td data-label="Stats">Armor 20</td>
+<td data-label="Good for">Chest, against Triddle Shell Armor's 12</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/68f40df2557e7398.png" alt="" title="War Axe">War Axe</td>
-<td>19</td>
-<td>2</td>
-<td>no skill</td>
-<td>9-44, delay 3</td>
-<td>The hardest hit a new warrior can swing; Sword of the Island Guard is 7-18, delay 1.8</td>
+<tr id="i-war-axe">
+<td><span class="nm"><img class="gi gi-items" src="icons/68f40df2557e7398.png" alt="" width="29" height="16" title="War Axe"><span>War Axe</span></span></td>
+<td data-label="Forging">19</td>
+<td data-label="Ingots">2</td>
+<td data-label="Needs">no skill</td>
+<td data-label="Stats">9-44, delay 3</td>
+<td data-label="Good for">The hardest hit a new warrior can swing; Sword of the Island Guard is 7-18, delay 1.8</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/3d63fed026f9b656.png" alt="" title="Steel Shield">Steel Shield</td>
-<td>19</td>
-<td>7</td>
-<td>Level 8, Str 10</td>
-<td>Armor 23</td>
-<td></td>
+<tr id="i-steel-shield">
+<td><span class="nm"><img class="gi gi-items" src="icons/3d63fed026f9b656.png" alt="" width="30" height="23" title="Steel Shield"><span>Steel Shield</span></span></td>
+<td data-label="Forging">19</td>
+<td data-label="Ingots">7</td>
+<td data-label="Needs">Level 8, Str 10</td>
+<td data-label="Stats">Armor 23</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/e630521b1f6fc8f5.png" alt="" title="Giant Axe">Giant Axe</td>
-<td>20</td>
-<td>3</td>
-<td>Axes 23</td>
-<td>19-41, delay 2.5</td>
-<td></td>
+<tr id="i-giant-axe">
+<td><span class="nm"><img class="gi gi-items" src="icons/e630521b1f6fc8f5.png" alt="" width="15" height="39" title="Giant Axe"><span>Giant Axe</span></span></td>
+<td data-label="Forging">20</td>
+<td data-label="Ingots">3</td>
+<td data-label="Needs">Axes 23</td>
+<td data-label="Stats">19-41, delay 2.5</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/8d251e61ca5290e3.png" alt="" title="Steel Bow">Steel Bow</td>
-<td>20</td>
-<td>2</td>
-<td>Bows 40</td>
-<td>11-27, delay 1.25</td>
-<td>An archer's bow for later, made of iron</td>
+<tr id="i-steel-bow">
+<td><span class="nm"><img class="gi gi-items" src="icons/8d251e61ca5290e3.png" alt="" width="26" height="26" title="Steel Bow"><span>Steel Bow</span></span></td>
+<td data-label="Forging">20</td>
+<td data-label="Ingots">2</td>
+<td data-label="Needs">Bows 40</td>
+<td data-label="Stats">11-27, delay 1.25</td>
+<td data-label="Good for">An archer's bow for later, made of iron</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/1a68d1d31f176b80.png" alt="" title="Platemail">Platemail</td>
-<td>22</td>
-<td>6</td>
-<td>Str 5</td>
-<td>Armor 25</td>
-<td></td>
+<tr id="i-platemail">
+<td><span class="nm"><img class="gi gi-items" src="icons/1a68d1d31f176b80.png" alt="" width="30" height="21" title="Platemail"><span>Platemail</span></span></td>
+<td data-label="Forging">22</td>
+<td data-label="Ingots">6</td>
+<td data-label="Needs">Str 5</td>
+<td data-label="Stats">Armor 25</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/f75866f2fbb80d22.png" alt="" title="Steel Boots">Steel Boots</td>
-<td>22</td>
-<td>6</td>
-<td>Level 10, Str 7</td>
-<td>+1 Str, armor 4</td>
-<td>The steel set</td>
+<tr id="i-steel-boots">
+<td><span class="nm"><img class="gi gi-items" src="icons/f75866f2fbb80d22.png" alt="" width="24" height="25" title="Steel Boots"><span>Steel Boots</span></span></td>
+<td data-label="Forging">22</td>
+<td data-label="Ingots">6</td>
+<td data-label="Needs">Level 10, Str 7</td>
+<td data-label="Stats">+1 Str, armor 4</td>
+<td data-label="Good for">The steel set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/3a45f0b81504d599.png" alt="" title="Rugged Plate">Rugged Plate</td>
-<td>23</td>
-<td>6</td>
-<td>Level 10</td>
-<td>Armor 28</td>
-<td>Chest; Worn Guard Halfplate (level 15) has 22 with +2 Str +2 Dex</td>
+<tr id="i-rugged-plate">
+<td><span class="nm"><img class="gi gi-items" src="icons/3a45f0b81504d599.png" alt="" width="32" height="34" title="Rugged Plate"><span>Rugged Plate</span></span></td>
+<td data-label="Forging">23</td>
+<td data-label="Ingots">6</td>
+<td data-label="Needs">Level 10</td>
+<td data-label="Stats">Armor 28</td>
+<td data-label="Good for">Chest; Worn Guard Halfplate (level 15) has 22 with +2 Str +2 Dex</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/c20add206775672f.png" alt="" title="Steel Gauntlets">Steel Gauntlets</td>
-<td>23</td>
-<td>6</td>
-<td>Level 10, Str 7</td>
-<td>+1 Str, armor 16</td>
-<td>The steel set</td>
+<tr id="i-steel-gauntlets">
+<td><span class="nm"><img class="gi gi-items" src="icons/c20add206775672f.png" alt="" width="29" height="27" title="Steel Gauntlets"><span>Steel Gauntlets</span></span></td>
+<td data-label="Forging">23</td>
+<td data-label="Ingots">6</td>
+<td data-label="Needs">Level 10, Str 7</td>
+<td data-label="Stats">+1 Str, armor 16</td>
+<td data-label="Good for">The steel set</td>
 </tr>
-<tr>
+<tr id="i-broadsword">
 <td>Broadsword</td>
-<td>24</td>
-<td>2</td>
-<td>Large Blades 20</td>
-<td>12-27, delay 1.75</td>
-<td></td>
+<td data-label="Forging">24</td>
+<td data-label="Ingots">2</td>
+<td data-label="Needs">Large Blades 20</td>
+<td data-label="Stats">12-27, delay 1.75</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/3e6689c1d22f8eb3.png" alt="" title="Steel Plate Leggings">Steel Plate Leggings</td>
-<td>27</td>
-<td>8</td>
-<td>Level 10, Str 7</td>
-<td>+1 Str, armor 25</td>
-<td>The steel set</td>
+<tr id="i-steel-plate-leggings">
+<td><span class="nm"><img class="gi gi-items" src="icons/3e6689c1d22f8eb3.png" alt="" width="23" height="33" title="Steel Plate Leggings"><span>Steel Plate Leggings</span></span></td>
+<td data-label="Forging">27</td>
+<td data-label="Ingots">8</td>
+<td data-label="Needs">Level 10, Str 7</td>
+<td data-label="Stats">+1 Str, armor 25</td>
+<td data-label="Good for">The steel set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/ba1b33aefbeed6f0.png" alt="" title="Steel Platemail">Steel Platemail</td>
-<td>30</td>
-<td>10</td>
-<td>Level 10, Str 7</td>
-<td>+1 Str, armor 29</td>
-<td>The steel set</td>
+<tr id="i-steel-platemail">
+<td><span class="nm"><img class="gi gi-items" src="icons/ba1b33aefbeed6f0.png" alt="" width="32" height="33" title="Steel Platemail"><span>Steel Platemail</span></span></td>
+<td data-label="Forging">30</td>
+<td data-label="Ingots">10</td>
+<td data-label="Needs">Level 10, Str 7</td>
+<td data-label="Stats">+1 Str, armor 29</td>
+<td data-label="Good for">The steel set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/1509315eacaa40d8.png" alt="" title="Double Axe">Double Axe</td>
-<td>37</td>
-<td>5</td>
-<td>Axes 30</td>
-<td>33-50, delay 2.5</td>
-<td></td>
+<tr id="i-double-axe">
+<td><span class="nm"><img class="gi gi-items" src="icons/1509315eacaa40d8.png" alt="" width="38" height="24" title="Double Axe"><span>Double Axe</span></span></td>
+<td data-label="Forging">37</td>
+<td data-label="Ingots">5</td>
+<td data-label="Needs">Axes 30</td>
+<td data-label="Stats">33-50, delay 2.5</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/9a9042d5ef569300.png" alt="" title="Greatsword">Greatsword</td>
-<td>38</td>
-<td>5</td>
-<td>Large Blades 19</td>
-<td>21-37, delay 2.5</td>
-<td></td>
+<tr id="i-greatsword">
+<td><span class="nm"><img class="gi gi-items" src="icons/9a9042d5ef569300.png" alt="" width="44" height="23" title="Greatsword"><span>Greatsword</span></span></td>
+<td data-label="Forging">38</td>
+<td data-label="Ingots">5</td>
+<td data-label="Needs">Large Blades 19</td>
+<td data-label="Stats">21-37, delay 2.5</td>
+<td data-label="Good for"></td>
 </tr>
 </tbody>
 </table></div>
@@ -362,12 +369,12 @@ pieces, +6 Strength and 93 armor together, 37 ingots, Forging 30 for the last. A
 level 20 (Plate +4 Str +3 Con with armor 30) it gives the same armor ten levels earlier and much less Strength.
 Forge the cheap pieces (helm, belt) on the way up, and do not chase skill 30 for the plate.</p>
 <p>Further up the skill: the Thrallen set (Forging 38 to 50, enchanted thrallenite, worn from level 15, up
-to +3 Str +2 Con a piece; Talazar's Revenge), the Superior chain and plate pieces (40 to 70, level 20 and
-Strength 25, armor only), the Nightfall set (72 to 87) and ship's cannon. Forging makes no container.</p>
+to +3 Str +2 Con a piece; Talazar's Revenge), the Superior chain and plate pieces (36 to 70, level 20 to 30,
+Strength 25 to 36, armor only), the Nightfall set (72 to 87) and ship's cannon. Forging makes no container.</p>
 <p><strong>Tools a smith makes for the other trades</strong>: Skinning Knife (1), Pick Axe (2), Leatherworking Tools (3), Saw
 (4), Blacksmith Hammer (5), Carpenters Tools (10), Scissors (16), Heavy Mining Pick (35).</p>
 <p><strong>Quests that feed it</strong></p>
-<div class="tw"><table>
+<div class="tw c4 stack"><table>
 <thead>
 <tr>
 <th>Quest</th>
@@ -377,29 +384,29 @@ Strength 25, armor only), the Nightfall set (72 to 87) and ship's cannon. Forgin
 </tr>
 </thead>
 <tbody>
-<tr id="q-blacksmith-training"><td>Blacksmith Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer">AE Guides</a></span></td><td>The Blacksmith Trainer, Valinor (753,112)</td><td>Bring 10 Iron Ore, 10 Iron Ingots, a Small Dagger, a Light Axe (Forging 3), a Small Mace (5), then kill the Hobgoblin Blacksmith in the goblins' lair at Lanore</td><td><img class="gi gi-items" src="icons/ab6565202b361f02.png" alt="" title="Pick Axe">Pick Axe, Blacksmith Hammer and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps</td></tr><tr class="pr"><td colspan="4"><details><summary>13 pictures of Blacksmith Training</summary><div class="pics"><a class="pic" href="img/a6190b7e22ba2.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Pick Axe"><img loading="lazy" src="img/a6190b7e22ba2.t.webp" alt="Pick Axe"><span>Pick Axe</span><i>AE</i></a><a class="pic" href="img/a3ca1ce17ac25.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Blacksmith Hammer"><img loading="lazy" src="img/a3ca1ce17ac25.t.webp" alt="Blacksmith Hammer"><span>Blacksmith Hammer</span><i>AE</i></a><a class="pic" href="img/a9e2c009284ed.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Blacksmith Guidebook"><img loading="lazy" src="img/a9e2c009284ed.t.webp" alt="Blacksmith Guidebook"><span>Blacksmith Guidebook</span><i>AE</i></a><a class="pic" href="img/abc79952d2cf4.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Blacksmith Trainer"><img loading="lazy" src="img/abc79952d2cf4.t.webp" alt="Blacksmith Trainer"><span>Blacksmith Trainer</span><i>AE</i></a><a class="pic" href="img/a5882919387e6.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Iron Ore"><img loading="lazy" src="img/a5882919387e6.t.webp" alt="Iron Ore"><span>Iron Ore</span><i>AE</i></a><a class="pic" href="img/aca34c1b74ec1.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Iron Ingot"><img loading="lazy" src="img/aca34c1b74ec1.t.webp" alt="Iron Ingot"><span>Iron Ingot</span><i>AE</i></a><a class="pic" href="img/ac0786b0bbda8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Forge"><img loading="lazy" src="img/ac0786b0bbda8.t.webp" alt="Forge"><span>Forge</span><i>AE</i></a><a class="pic" href="img/acc953f22c4d5.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Anvil"><img loading="lazy" src="img/acc953f22c4d5.t.webp" alt="Anvil"><span>Anvil</span><i>AE</i></a><a class="pic" href="img/aa10f0b947628.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Small Dagger"><img loading="lazy" src="img/aa10f0b947628.t.webp" alt="Small Dagger"><span>Small Dagger</span><i>AE</i></a><a class="pic" href="img/ae63542cc4069.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Light Axe"><img loading="lazy" src="img/ae63542cc4069.t.webp" alt="Light Axe"><span>Light Axe</span><i>AE</i></a><a class="pic" href="img/a4b233d0eb1c1.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Small Mace"><img loading="lazy" src="img/a4b233d0eb1c1.t.webp" alt="Small Mace"><span>Small Mace</span><i>AE</i></a><a class="pic" href="img/aba41ff05a310.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Hobgoblin Blacksmith"><img loading="lazy" src="img/aba41ff05a310.t.webp" alt="Hobgoblin Blacksmith"><span>Hobgoblin Blacksmith</span><i>AE</i></a><a class="pic" href="img/a31acf739c8a5.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" title="Map of the location of Hobgoblin Blacksmith"><img loading="lazy" src="img/a31acf739c8a5.t.webp" alt="Map of the location of Hobgoblin Blacksmith"><span>Map of the location of Hobgoblin Blacksmith</span><i>AE</i></a></div></details></td></tr>
-<tr id="q-gem-thieves"><td>Gem Thieves<span class="src"><a href="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves">AE Guides</a> · <a href="https://ashenempires.fandom.com/wiki/Gem_Thieves">Wiki</a></span></td><td>The Dalvon Miner, Fort Eastwatch</td><td>See <a href="silvest.html#gem-thieves">Gem Thieves</a>; the last step is Master Blaster (level 40)</td><td><img class="gi gi-items" src="icons/7192963bfb3dc81c.png" alt="" title="Dalvon Miner&#x27;s Ring"><strong>Dalvon Miner's Ring</strong>: +5 Forging, +5 Smelting, +5 Mining, worn from level 14</td></tr><tr class="pr"><td colspan="4"><details><summary>20 pictures of Gem Thieves</summary><div class="pics"><a class="pic" href="img/ae91aa3e406f7.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="10 Diamonds"><img loading="lazy" src="img/ae91aa3e406f7.t.webp" alt="10 Diamonds"><span>10 Diamonds</span><i>AE</i></a><a class="pic" href="img/a8e8f7945ff8d.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="10 Diamonds (tooltip)"><img loading="lazy" src="img/a8e8f7945ff8d.t.webp" alt="10 Diamonds (tooltip)"><span>10 Diamonds (tooltip)</span><i>AE</i></a><a class="pic" href="img/a1d64495e2b41.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Dalvon Miners Ring"><img loading="lazy" src="img/a1d64495e2b41.t.webp" alt="Dalvon Miners Ring"><span>Dalvon Miners Ring</span><i>AE</i></a><a class="pic" href="img/ae7018e64eb49.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Dalvon Miners Ring (tooltip)"><img loading="lazy" src="img/ae7018e64eb49.t.webp" alt="Dalvon Miners Ring (tooltip)"><span>Dalvon Miners Ring (tooltip)</span><i>AE</i></a><a class="pic" href="img/a1d14e6fefd80.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Dalvon Miner"><img loading="lazy" src="img/a1d14e6fefd80.t.webp" alt="Dalvon Miner"><span>Dalvon Miner</span><i>AE</i></a><a class="pic" href="img/af6518ca5e552.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="10 Diamonds"><img loading="lazy" src="img/af6518ca5e552.t.webp" alt="10 Diamonds"><span>10 Diamonds</span><i>AE</i></a><a class="pic" href="img/a2328d1189ddb.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="10 Diamonds (tooltip)"><img loading="lazy" src="img/a2328d1189ddb.t.webp" alt="10 Diamonds (tooltip)"><span>10 Diamonds (tooltip)</span><i>AE</i></a><a class="pic" href="img/a72699dc6ab7f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Dalvon Mine"><img loading="lazy" src="img/a72699dc6ab7f.t.webp" alt="Dalvon Mine"><span>Dalvon Mine</span><i>AE</i></a><a class="pic" href="img/a216aecd7988f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Kobold Miner"><img loading="lazy" src="img/a216aecd7988f.t.webp" alt="Kobold Miner"><span>Kobold Miner</span><i>AE</i></a><a class="pic" href="img/afdbeeb3fef76.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Kobold Miner (tooltip)"><img loading="lazy" src="img/afdbeeb3fef76.t.webp" alt="Kobold Miner (tooltip)"><span>Kobold Miner (tooltip)</span><i>AE</i></a><a class="pic" href="img/a7bd347d192f6.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Kobold Foreman"><img loading="lazy" src="img/a7bd347d192f6.t.webp" alt="Kobold Foreman"><span>Kobold Foreman</span><i>AE</i></a><a class="pic" href="img/a68299b27905c.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Kobold Foreman (tooltip)"><img loading="lazy" src="img/a68299b27905c.t.webp" alt="Kobold Foreman (tooltip)"><span>Kobold Foreman (tooltip)</span><i>AE</i></a><a class="pic" href="img/af096a92672b5.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Master Blaster"><img loading="lazy" src="img/af096a92672b5.t.webp" alt="Master Blaster"><span>Master Blaster</span><i>AE</i></a><a class="pic" href="img/a6c3d36161178.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Master Blaster (tooltip)"><img loading="lazy" src="img/a6c3d36161178.t.webp" alt="Master Blaster (tooltip)"><span>Master Blaster (tooltip)</span><i>AE</i></a><a class="pic" href="img/a6ed9388ee640.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Dalvon Steel Helm"><img loading="lazy" src="img/a6ed9388ee640.t.webp" alt="Dalvon Steel Helm"><span>Dalvon Steel Helm</span><i>AE</i></a><a class="pic" href="img/a3cbede9ab41b.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Dalvon Steel Helm (tooltip)"><img loading="lazy" src="img/a3cbede9ab41b.t.webp" alt="Dalvon Steel Helm (tooltip)"><span>Dalvon Steel Helm (tooltip)</span><i>AE</i></a><a class="pic" href="img/a8093516a7a57.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Dalvon Steel Leggings"><img loading="lazy" src="img/a8093516a7a57.t.webp" alt="Dalvon Steel Leggings"><span>Dalvon Steel Leggings</span><i>AE</i></a><a class="pic" href="img/a7d901e45b2c8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Dalvon Steel Leggings (tooltip)"><img loading="lazy" src="img/a7d901e45b2c8.t.webp" alt="Dalvon Steel Leggings (tooltip)"><span>Dalvon Steel Leggings (tooltip)</span><i>AE</i></a><a class="pic" href="img/a2e43ee5ad2e2.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Dalvon Steel Armor"><img loading="lazy" src="img/a2e43ee5ad2e2.t.webp" alt="Dalvon Steel Armor"><span>Dalvon Steel Armor</span><i>AE</i></a><a class="pic" href="img/ad6b178698706.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" title="Dalvon Steel Armor (tooltip)"><img loading="lazy" src="img/ad6b178698706.t.webp" alt="Dalvon Steel Armor (tooltip)"><span>Dalvon Steel Armor (tooltip)</span><i>AE</i></a></div></details></td></tr>
-<tr id="q-the-ways-of-mining"><td>The Ways of Mining<span class="src"><a href="https://ashenempires.fandom.com/wiki/The_Ways_of_Mining">Wiki</a></span></td><td>Russell, in the Flataga Mines (390,1317)</td><td>Mine the rock at 211,1256 in Ettin Valley, among level 54 Ettins</td><td>4,125 and then 61,000 Mining experience and a Fortified Mining Pick: Mining 15 from nothing</td></tr>
+<tr id="q-blacksmith-training" class="has-pr"><td>Blacksmith Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer">AE Guides</a></span></td><td data-label="Where">The Blacksmith Trainer, Valinor (753,112)</td><td data-label="What">Bring 10 Iron Ore, 10 Iron Ingots, a Small Dagger, a Light Axe (Forging 3), a Small Mace (5), then kill the Hobgoblin Blacksmith in the sewers under Lanore</td><td data-label="Gives">Pick Axe, Blacksmith Hammer and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps</td></tr><tr class="pr"><td colspan="4"><details><summary>13 pictures of Blacksmith Training</summary><div class="pics"><a class="pic" href="img/a6190b7e22ba2.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Pick Axe"><img loading="lazy" src="img/a6190b7e22ba2.t.webp" alt=""><span>Pick Axe</span><i>AE</i></a><a class="pic" href="img/a3ca1ce17ac25.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Blacksmith Hammer"><img loading="lazy" src="img/a3ca1ce17ac25.t.webp" alt=""><span>Blacksmith Hammer</span><i>AE</i></a><a class="pic" href="img/a9e2c009284ed.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Blacksmith Guidebook"><img loading="lazy" src="img/a9e2c009284ed.t.webp" alt=""><span>Blacksmith Guidebook</span><i>AE</i></a><a class="pic" href="img/abc79952d2cf4.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Blacksmith Trainer"><img loading="lazy" src="img/abc79952d2cf4.t.webp" alt=""><span>Blacksmith Trainer</span><i>AE</i></a><a class="pic" href="img/a5882919387e6.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Iron Ore"><img loading="lazy" src="img/a5882919387e6.t.webp" alt=""><span>Iron Ore</span><i>AE</i></a><a class="pic" href="img/aca34c1b74ec1.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Iron Ingot"><img loading="lazy" src="img/aca34c1b74ec1.t.webp" alt=""><span>Iron Ingot</span><i>AE</i></a><a class="pic" href="img/ac0786b0bbda8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Forge"><img loading="lazy" src="img/ac0786b0bbda8.t.webp" alt=""><span>Forge</span><i>AE</i></a><a class="pic" href="img/acc953f22c4d5.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Anvil"><img loading="lazy" src="img/acc953f22c4d5.t.webp" alt=""><span>Anvil</span><i>AE</i></a><a class="pic" href="img/aa10f0b947628.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Small Dagger"><img loading="lazy" src="img/aa10f0b947628.t.webp" alt=""><span>Small Dagger</span><i>AE</i></a><a class="pic" href="img/ae63542cc4069.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Light Axe"><img loading="lazy" src="img/ae63542cc4069.t.webp" alt=""><span>Light Axe</span><i>AE</i></a><a class="pic" href="img/a4b233d0eb1c1.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Small Mace"><img loading="lazy" src="img/a4b233d0eb1c1.t.webp" alt=""><span>Small Mace</span><i>AE</i></a><a class="pic" href="img/aba41ff05a310.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Hobgoblin Blacksmith"><img loading="lazy" src="img/aba41ff05a310.t.webp" alt=""><span>Hobgoblin Blacksmith</span><i>AE</i></a><a class="pic" href="img/a31acf739c8a5.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#blackSmithTrainer" data-cap="Map of the location of Hobgoblin Blacksmith"><img loading="lazy" src="img/a31acf739c8a5.t.webp" alt=""><span>Map of the location of Hobgoblin Blacksmith</span><i>AE</i></a></div></details></td></tr>
+<tr id="q-gem-thieves" class="has-pr"><td>Gem Thieves<span class="src"><a href="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves">AE Guides</a> · <a href="https://ashenempires.fandom.com/wiki/Gem_Thieves">Wiki</a></span></td><td data-label="Where">The Dalvon Miner, Fort Eastwatch</td><td data-label="What">See <a href="silvest.html#gem-thieves">Gem Thieves</a>; the last step is Master Blaster (level 40)</td><td data-label="Gives"><img class="gi gi-items" src="icons/7192963bfb3dc81c.png" alt="" width="9" height="11" title="Dalvon Miner&#x27;s Ring"><strong>Dalvon Miner's Ring</strong>: +5 Forging, +5 Smelting, +5 Mining, worn from level 14</td></tr><tr class="pr"><td colspan="4"><details><summary>20 pictures of Gem Thieves</summary><div class="pics"><a class="pic" href="img/ae91aa3e406f7.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="10 Diamonds"><img loading="lazy" src="img/ae91aa3e406f7.t.webp" alt=""><span>10 Diamonds</span><i>AE</i></a><a class="pic" href="img/a8e8f7945ff8d.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="10 Diamonds (tooltip)"><img loading="lazy" src="img/a8e8f7945ff8d.t.webp" alt=""><span>10 Diamonds (tooltip)</span><i>AE</i></a><a class="pic" href="img/a1d64495e2b41.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Dalvon Miners Ring"><img loading="lazy" src="img/a1d64495e2b41.t.webp" alt=""><span>Dalvon Miners Ring</span><i>AE</i></a><a class="pic" href="img/ae7018e64eb49.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Dalvon Miners Ring (tooltip)"><img loading="lazy" src="img/ae7018e64eb49.t.webp" alt=""><span>Dalvon Miners Ring (tooltip)</span><i>AE</i></a><a class="pic" href="img/a1d14e6fefd80.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Dalvon Miner"><img loading="lazy" src="img/a1d14e6fefd80.t.webp" alt=""><span>Dalvon Miner</span><i>AE</i></a><a class="pic" href="img/af6518ca5e552.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="10 Diamonds"><img loading="lazy" src="img/af6518ca5e552.t.webp" alt=""><span>10 Diamonds</span><i>AE</i></a><a class="pic" href="img/a2328d1189ddb.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="10 Diamonds (tooltip)"><img loading="lazy" src="img/a2328d1189ddb.t.webp" alt=""><span>10 Diamonds (tooltip)</span><i>AE</i></a><a class="pic" href="img/a72699dc6ab7f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Dalvon Mine"><img loading="lazy" src="img/a72699dc6ab7f.t.webp" alt=""><span>Dalvon Mine</span><i>AE</i></a><a class="pic" href="img/a216aecd7988f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Kobold Miner"><img loading="lazy" src="img/a216aecd7988f.t.webp" alt=""><span>Kobold Miner</span><i>AE</i></a><a class="pic" href="img/afdbeeb3fef76.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Kobold Miner (tooltip)"><img loading="lazy" src="img/afdbeeb3fef76.t.webp" alt=""><span>Kobold Miner (tooltip)</span><i>AE</i></a><a class="pic" href="img/a7bd347d192f6.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Kobold Foreman"><img loading="lazy" src="img/a7bd347d192f6.t.webp" alt=""><span>Kobold Foreman</span><i>AE</i></a><a class="pic" href="img/a68299b27905c.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Kobold Foreman (tooltip)"><img loading="lazy" src="img/a68299b27905c.t.webp" alt=""><span>Kobold Foreman (tooltip)</span><i>AE</i></a><a class="pic" href="img/af096a92672b5.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Master Blaster"><img loading="lazy" src="img/af096a92672b5.t.webp" alt=""><span>Master Blaster</span><i>AE</i></a><a class="pic" href="img/a6c3d36161178.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Master Blaster (tooltip)"><img loading="lazy" src="img/a6c3d36161178.t.webp" alt=""><span>Master Blaster (tooltip)</span><i>AE</i></a><a class="pic" href="img/a6ed9388ee640.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Dalvon Steel Helm"><img loading="lazy" src="img/a6ed9388ee640.t.webp" alt=""><span>Dalvon Steel Helm</span><i>AE</i></a><a class="pic" href="img/a3cbede9ab41b.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Dalvon Steel Helm (tooltip)"><img loading="lazy" src="img/a3cbede9ab41b.t.webp" alt=""><span>Dalvon Steel Helm (tooltip)</span><i>AE</i></a><a class="pic" href="img/a8093516a7a57.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Dalvon Steel Leggings"><img loading="lazy" src="img/a8093516a7a57.t.webp" alt=""><span>Dalvon Steel Leggings</span><i>AE</i></a><a class="pic" href="img/a7d901e45b2c8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Dalvon Steel Leggings (tooltip)"><img loading="lazy" src="img/a7d901e45b2c8.t.webp" alt=""><span>Dalvon Steel Leggings (tooltip)</span><i>AE</i></a><a class="pic" href="img/a2e43ee5ad2e2.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Dalvon Steel Armor"><img loading="lazy" src="img/a2e43ee5ad2e2.t.webp" alt=""><span>Dalvon Steel Armor</span><i>AE</i></a><a class="pic" href="img/ad6b178698706.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/silvestValley.html#gemThieves" data-cap="Dalvon Steel Armor (tooltip)"><img loading="lazy" src="img/ad6b178698706.t.webp" alt=""><span>Dalvon Steel Armor (tooltip)</span><i>AE</i></a></div></details></td></tr>
+<tr id="q-the-ways-of-mining"><td>The Ways of Mining<span class="src"><a href="https://ashenempires.fandom.com/wiki/The_Ways_of_Mining">Wiki</a></span></td><td data-label="Where">Russell, in the Flataga Mines (390,1317)</td><td data-label="What">Mine the rock at 211,1256 in Ettin Valley, among level 54 Ettins</td><td data-label="Gives">4,125 and then 61,000 Mining experience and a Fortified Mining Pick: Mining 15 from nothing</td></tr>
 </tbody>
 </table></div>
 <p>Gear that helps and is within reach early: the Kobold Miner's Belt (+4 Str +4 Dex +5 Mining, level 15), which
 Kobold Miners and Foremen drop, so you may get one during Gem Thieves; and the Miners Helm (+5 Str +5 Int +10
 Mining, level 15), which Dragoons (level 12) and many other creatures drop.</p>
-<h3 id="lumberjacking-milling-and-carpentry"><img class="gi gi-item" src="icons/f0aab60fbafec5c3.png" alt="" title="Hatchet">Lumberjacking, Milling and Carpentry</h3>
+<h3 id="lumberjacking-milling-and-carpentry"><img class="gi gi-item" src="icons/f0aab60fbafec5c3.png" alt="" width="44" height="22" style="height:22px;max-height:none" title="Hatchet">Lumberjacking, Milling and Carpentry</h3>
 <p><strong>Worth it?</strong> For an archer, yes, from the first day: arrows and bolts are the first recipe, and bows, crossbows,
 staves and polearms follow. For everybody else it is the trade of boxes: an 8-slot crate at skill 5 and the
 24-slot Storage Crate at 35. It costs nothing but time, since any tree gives logs.</p>
-<p><strong>How to start.</strong> The Carpentry Trainer on Valinor (753,116) gives a Lumberjack Axe, a Saw, Carpenter's Tools and
+<p><strong>How to start.</strong> The Carpentry Trainer on Valinor (753,116) gives a Lumberjack Axe, a Saw, Carpenters Tools and
 the guidebook.</p>
 <ol>
 <li>Click the Lumberjack Axe, then a tree, until "There is nothing to chop here". Dead trees sometimes give
    kindling.</li>
-<li>Click the Carpenter's Tools, then the logs: the first recipes are made of logs.</li>
+<li>Click the Carpenters Tools, then the logs: the first recipes are made of logs.</li>
 <li>For everything from skill 5 on, mill planks first: click the Saw, then the logs.</li>
 </ol>
 <p>Neither milling nor carpentry needs a bench: you work wherever you stand.</p>
 <p><strong>The fastest ladder</strong></p>
-<div class="tw"><table>
+<div class="tw c5 stack"><table>
 <thead>
 <tr>
 <th>Carpentry skill</th>
@@ -412,59 +419,59 @@ the guidebook.</p>
 <tbody>
 <tr>
 <td>0 to 5</td>
-<td><img class="gi gi-items" src="icons/d34ab90ac413202a.png" alt="" title="Torch">Torch</td>
-<td>1 Log</td>
-<td>5,255</td>
-<td>Four times what Arrows give per log (3 logs, 4,158). Make arrows when you need arrows</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/d34ab90ac413202a.png" alt="" width="22" height="22" title="Torch">Torch</td>
+<td data-label="Needs">1 Log</td>
+<td data-label="Figure per piece">5,255</td>
+<td data-label="Why">Four times what Arrows give per log (3 logs, 4,158). Make arrows when you need arrows</td>
 </tr>
 <tr>
 <td>5 to 10</td>
-<td>Small Crate</td>
-<td>1 Plank</td>
-<td>6,275</td>
-<td>An 8-slot box each time; the first plank recipe</td>
+<td data-label="Make">Small Crate</td>
+<td data-label="Needs">1 Plank</td>
+<td data-label="Figure per piece">6,275</td>
+<td data-label="Why">An 8-slot box each time; the first plank recipe</td>
 </tr>
 <tr>
 <td>10 to 14</td>
-<td><img class="gi gi-items" src="icons/0a36850d1dc6f551.png" alt="" title="Music Box">Music Box (10)</td>
-<td>1 Plank</td>
-<td>6,275</td>
-<td>Same figure, also 8 slots</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/0a36850d1dc6f551.png" alt="" width="15" height="14" title="Music Box">Music Box (10)</td>
+<td data-label="Needs">1 Plank</td>
+<td data-label="Figure per piece">6,275</td>
+<td data-label="Why">Same figure, also 8 slots</td>
 </tr>
 <tr>
 <td>14 on</td>
-<td><img class="gi gi-items" src="icons/b4cb32a90c2e7443.png" alt="" title="Farm Scythe">Farm Scythe (14)</td>
-<td>1 Plank</td>
-<td>6,875</td>
-<td>The best plain-plank figure. Footchest (19) gives 6,275 and is a 12-slot box</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/b4cb32a90c2e7443.png" alt="" width="37" height="29" title="Farm Scythe">Farm Scythe (14)</td>
+<td data-label="Needs">1 Plank</td>
+<td data-label="Figure per piece">6,875</td>
+<td data-label="Why">The best plain-plank figure. Footchest (19) gives 6,275 and is a 12-slot box</td>
 </tr>
 <tr>
 <td>25 to 33, with Fine Wood</td>
-<td>Keen Club or Heavy Foraging Stick (25), Alchemist's Mortar (27)</td>
-<td>2 Fine Wood Plank</td>
-<td>4,156 to 4,456</td>
-<td>Needs Lumberjacking 30. The best use of Fine Wood; per plank, the Farm Scythe teaches more</td>
+<td data-label="Make">Keen Club or Heavy Foraging Stick (25), Alchemist's Mortar (27)</td>
+<td data-label="Needs">2 Fine Wood Plank</td>
+<td data-label="Figure per piece">4,156 to 4,456</td>
+<td data-label="Why">Needs Lumberjacking 30. The best use of Fine Wood; per plank, the Farm Scythe teaches more</td>
 </tr>
 <tr>
 <td>33 on, with Heartwood</td>
-<td>Fine Club (33)</td>
-<td>2 Heartwood Plank</td>
-<td>4,940</td>
-<td>Lumberjacking 45 and an Obelisk</td>
+<td data-label="Make">Fine Club (33)</td>
+<td data-label="Needs">2 Heartwood Plank</td>
+<td data-label="Figure per piece">4,940</td>
+<td data-label="Why">Lumberjacking 45 and an Obelisk</td>
 </tr>
 <tr>
 <td>50, with Fine Wood</td>
-<td><img class="gi gi-items" src="icons/0906e8b24e9072c7.png" alt="" title="Lobster Trap">Lobster Trap</td>
-<td>2 Fine Wood Plank</td>
-<td>5,500</td>
-<td>Tides of Fate</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/0906e8b24e9072c7.png" alt="" width="40" height="19" title="Lobster Trap">Lobster Trap</td>
+<td data-label="Needs">2 Fine Wood Plank</td>
+<td data-label="Figure per piece">5,500</td>
+<td data-label="Why">Tides of Fate</td>
 </tr>
 </tbody>
 </table></div>
 <p>Do not level on weapons that eat planks: a Giant Club gives 881 per plank, a Spear 990, a Heavy Crossbow 866.
 The ladder takes about 1,330 logs and planks to skill 25.</p>
 <p><strong>Useful gear</strong></p>
-<div class="tw"><table>
+<div class="tw c6 stack"><table>
 <thead>
 <tr>
 <th>Item</th>
@@ -476,165 +483,165 @@ The ladder takes about 1,330 logs and planks to skill 25.</p>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><img class="gi gi-items" src="icons/01cfd40515044c46.png" alt="" title="Arrows">Arrows, Bolts</td>
-<td>0</td>
-<td>3 Logs</td>
-<td>none</td>
-<td>Damage +1</td>
-<td>Every archer. One try makes three times as many as it did before 2021</td>
+<tr id="i-arrows-bolts">
+<td><span class="nm"><img class="gi gi-items" src="icons/01cfd40515044c46.png" alt="" width="16" height="27" title="Arrows"><span>Arrows, Bolts</span></span></td>
+<td data-label="Carpentry">0</td>
+<td data-label="Needs to make">3 Logs</td>
+<td data-label="Needs to use">none</td>
+<td data-label="Stats">Damage +1</td>
+<td data-label="Good for">Every archer</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/2cca748661b3cd04.png" alt="" title="Short Bow">Short Bow</td>
-<td>11</td>
-<td>2 Planks</td>
-<td>no skill</td>
-<td>4-14, delay 1.75</td>
-<td>Weaker than the Island Archers Bow (5-15, delay 1.5)</td>
+<tr id="i-short-bow">
+<td><span class="nm"><img class="gi gi-items" src="icons/2cca748661b3cd04.png" alt="" width="22" height="22" title="Short Bow"><span>Short Bow</span></span></td>
+<td data-label="Carpentry">11</td>
+<td data-label="Needs to make">2 Planks</td>
+<td data-label="Needs to use">no skill</td>
+<td data-label="Stats">4-14, delay 1.75</td>
+<td data-label="Good for">Weaker than the Island Archers Bow (5-15, delay 1.5)</td>
 </tr>
-<tr>
+<tr id="i-battle-staff">
 <td>Battle Staff</td>
-<td>12</td>
-<td>3 Planks</td>
-<td>no skill</td>
-<td>2-14, delay 1.5</td>
-<td>A first polearm</td>
+<td data-label="Carpentry">12</td>
+<td data-label="Needs to make">3 Planks</td>
+<td data-label="Needs to use">no skill</td>
+<td data-label="Stats">2-14, delay 1.5</td>
+<td data-label="Good for">A first polearm</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/8dcf1ada4d019cf5.png" alt="" title="Elfin Arrows">Elfin Arrows</td>
-<td>14</td>
-<td>3 Enchanted Wood Planks</td>
-<td>none</td>
-<td>Damage 5, +20 Archery</td>
-<td>The planks must be enchanted with the Enchant Wood spell</td>
+<tr id="i-elfin-arrows">
+<td><span class="nm"><img class="gi gi-items" src="icons/8dcf1ada4d019cf5.png" alt="" width="32" height="24" title="Elfin Arrows"><span>Elfin Arrows</span></span></td>
+<td data-label="Carpentry">14</td>
+<td data-label="Needs to make">3 Enchanted Wood Planks</td>
+<td data-label="Needs to use">none</td>
+<td data-label="Stats">Damage 5, +20 Archery</td>
+<td data-label="Good for">The planks must be enchanted with the Enchant Wood spell</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/6116eb0ae15a6064.png" alt="" title="Aspirants Staff">Aspirants Staff</td>
-<td>17</td>
-<td>6 Enchanted Wood Planks</td>
-<td>Mage Weapons 10, Int 15</td>
-<td>+3 Int</td>
-<td>A mage's first crafted staff</td>
+<tr id="i-aspirants-staff">
+<td><span class="nm"><img class="gi gi-items" src="icons/6116eb0ae15a6064.png" alt="" width="45" height="25" title="Aspirants Staff"><span>Aspirants Staff</span></span></td>
+<td data-label="Carpentry">17</td>
+<td data-label="Needs to make">6 Enchanted Wood Planks</td>
+<td data-label="Needs to use">Mage Weapons 10, Int 15</td>
+<td data-label="Stats">+3 Int</td>
+<td data-label="Good for">A mage's first crafted staff</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/c2700b0885544a9e.png" alt="" title="Wooden Bow">Wooden Bow</td>
-<td>18</td>
-<td>3 Planks</td>
-<td>Bows 5</td>
-<td>2-17, delay 1</td>
-<td>The fastest early bow</td>
+<tr id="i-wooden-bow">
+<td><span class="nm"><img class="gi gi-items" src="icons/c2700b0885544a9e.png" alt="" width="26" height="26" title="Wooden Bow"><span>Wooden Bow</span></span></td>
+<td data-label="Carpentry">18</td>
+<td data-label="Needs to make">3 Planks</td>
+<td data-label="Needs to use">Bows 5</td>
+<td data-label="Stats">2-17, delay 1</td>
+<td data-label="Good for">The fastest early bow</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/bee0b375b03466ce.png" alt="" title="Light Crossbow">Light Crossbow</td>
-<td>19</td>
-<td>4 Planks</td>
-<td>no skill</td>
-<td>4-11, delay 1.5</td>
-<td></td>
+<tr id="i-light-crossbow">
+<td><span class="nm"><img class="gi gi-items" src="icons/bee0b375b03466ce.png" alt="" width="20" height="17" title="Light Crossbow"><span>Light Crossbow</span></span></td>
+<td data-label="Carpentry">19</td>
+<td data-label="Needs to make">4 Planks</td>
+<td data-label="Needs to use">no skill</td>
+<td data-label="Stats">4-11, delay 1.5</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/db108d44b0fcda31.png" alt="" title="Fancy Bow">Fancy Bow</td>
-<td>20</td>
-<td>5 Planks</td>
-<td>Bows 15</td>
-<td>7-22, delay 1.45</td>
-<td>The bow for Bows 15 to 25</td>
+<tr id="i-fancy-bow">
+<td><span class="nm"><img class="gi gi-items" src="icons/db108d44b0fcda31.png" alt="" width="28" height="28" title="Fancy Bow"><span>Fancy Bow</span></span></td>
+<td data-label="Carpentry">20</td>
+<td data-label="Needs to make">5 Planks</td>
+<td data-label="Needs to use">Bows 15</td>
+<td data-label="Stats">7-22, delay 1.45</td>
+<td data-label="Good for">The bow for Bows 15 to 25</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/aa228672a722e5d8.png" alt="" title="Oak Bow">Oak Bow</td>
-<td>21</td>
-<td>7 Planks</td>
-<td>Bows 25</td>
-<td>8-33, delay 1.75</td>
-<td></td>
+<tr id="i-oak-bow">
+<td><span class="nm"><img class="gi gi-items" src="icons/aa228672a722e5d8.png" alt="" width="29" height="29" title="Oak Bow"><span>Oak Bow</span></span></td>
+<td data-label="Carpentry">21</td>
+<td data-label="Needs to make">7 Planks</td>
+<td data-label="Needs to use">Bows 25</td>
+<td data-label="Stats">8-33, delay 1.75</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/082b3a90bc6b4f3b.png" alt="" title="Broadhead Arrows">Broadhead Arrows</td>
-<td>21</td>
-<td>3 Enchanted Wood Planks</td>
-<td>none</td>
-<td>Damage 5, extra blunt damage</td>
-<td></td>
+<tr id="i-broadhead-arrows">
+<td><span class="nm"><img class="gi gi-items" src="icons/082b3a90bc6b4f3b.png" alt="" width="30" height="16" title="Broadhead Arrows"><span>Broadhead Arrows</span></span></td>
+<td data-label="Carpentry">21</td>
+<td data-label="Needs to make">3 Enchanted Wood Planks</td>
+<td data-label="Needs to use">none</td>
+<td data-label="Stats">Damage 5, extra blunt damage</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/b9d3f2d54b6fed45.png" alt="" title="Prestidigitators Wand">Prestidigitators Wand</td>
-<td>22</td>
-<td>10 Enchanted Wood Planks</td>
-<td>Mage Weapons 15, Int 15</td>
-<td>+1 Int, +25 health</td>
-<td></td>
+<tr id="i-prestidigitators-wand">
+<td><span class="nm"><img class="gi gi-items" src="icons/b9d3f2d54b6fed45.png" alt="" width="33" height="16" title="Prestidigitators Wand"><span>Prestidigitators Wand</span></span></td>
+<td data-label="Carpentry">22</td>
+<td data-label="Needs to make">10 Enchanted Wood Planks</td>
+<td data-label="Needs to use">Mage Weapons 15, Int 15</td>
+<td data-label="Stats">+1 Int, +25 health</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/262f1c2f79c66d49.png" alt="" title="Pole Axe">Pole Axe</td>
-<td>22</td>
-<td>8 Planks</td>
-<td>Axes 16</td>
-<td>15-36, delay 2.5</td>
-<td></td>
+<tr id="i-pole-axe">
+<td><span class="nm"><img class="gi gi-items" src="icons/262f1c2f79c66d49.png" alt="" width="9" height="41" title="Pole Axe"><span>Pole Axe</span></span></td>
+<td data-label="Carpentry">22</td>
+<td data-label="Needs to make">8 Planks</td>
+<td data-label="Needs to use">Axes 16</td>
+<td data-label="Stats">15-36, delay 2.5</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/44626873faf077b5.png" alt="" title="Crossbow">Crossbow</td>
-<td>23</td>
-<td>7 Planks</td>
-<td>Crossbows 10</td>
-<td>7-26, delay 1.85</td>
-<td></td>
+<tr id="i-crossbow">
+<td><span class="nm"><img class="gi gi-items" src="icons/44626873faf077b5.png" alt="" width="25" height="25" title="Crossbow"><span>Crossbow</span></span></td>
+<td data-label="Carpentry">23</td>
+<td data-label="Needs to make">7 Planks</td>
+<td data-label="Needs to use">Crossbows 10</td>
+<td data-label="Stats">7-26, delay 1.85</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/4fed87923dd39c72.png" alt="" title="Brown Shield">Brown Shield</td>
-<td>23</td>
-<td>4 Planks</td>
-<td>none</td>
-<td>Armor 15</td>
-<td>The same armor as the iron Shield</td>
+<tr id="i-brown-shield">
+<td><span class="nm"><img class="gi gi-items" src="icons/4fed87923dd39c72.png" alt="" width="27" height="21" title="Brown Shield"><span>Brown Shield</span></span></td>
+<td data-label="Carpentry">23</td>
+<td data-label="Needs to make">4 Planks</td>
+<td data-label="Needs to use">none</td>
+<td data-label="Stats">Armor 15</td>
+<td data-label="Good for">The same armor as the iron Shield</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/7563e1c8e71021d8.png" alt="" title="Glaive">Glaive</td>
-<td>24</td>
-<td>10 Planks</td>
-<td>Polearms 11</td>
-<td>15-34, delay 3</td>
-<td>Island Guard Lance is 7-20, delay 1.95</td>
+<tr id="i-glaive">
+<td><span class="nm"><img class="gi gi-items" src="icons/7563e1c8e71021d8.png" alt="" width="47" height="24" title="Glaive"><span>Glaive</span></span></td>
+<td data-label="Carpentry">24</td>
+<td data-label="Needs to make">10 Planks</td>
+<td data-label="Needs to use">Polearms 11</td>
+<td data-label="Stats">15-34, delay 3</td>
+<td data-label="Good for">Island Guard Lance is 7-20, delay 1.95</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/330b5a9d6e306c88.png" alt="" title="Heavy Crossbow">Heavy Crossbow</td>
-<td>25</td>
-<td>12 Planks</td>
-<td>Crossbows 25</td>
-<td>12-47, delay 2.5</td>
-<td></td>
+<tr id="i-heavy-crossbow">
+<td><span class="nm"><img class="gi gi-items" src="icons/330b5a9d6e306c88.png" alt="" width="33" height="28" title="Heavy Crossbow"><span>Heavy Crossbow</span></span></td>
+<td data-label="Carpentry">25</td>
+<td data-label="Needs to make">12 Planks</td>
+<td data-label="Needs to use">Crossbows 25</td>
+<td data-label="Stats">12-47, delay 2.5</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
+<tr id="i-keen-wooden-bow">
 <td>Keen Wooden Bow</td>
-<td>26</td>
-<td>3 Fine Wood Planks</td>
-<td>Bows 22</td>
-<td>7-25, delay 1.7</td>
-<td></td>
+<td data-label="Carpentry">26</td>
+<td data-label="Needs to make">3 Fine Wood Planks</td>
+<td data-label="Needs to use">Bows 22</td>
+<td data-label="Stats">7-25, delay 1.7</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/a510e940face2ce7.png" alt="" title="Piercing Arrows">Piercing Arrows</td>
-<td>26</td>
-<td>3 Enchanted Wood Planks</td>
-<td>none</td>
-<td>Damage 6, extra pierce damage</td>
-<td></td>
+<tr id="i-piercing-arrows">
+<td><span class="nm"><img class="gi gi-items" src="icons/a510e940face2ce7.png" alt="" width="19" height="14" title="Piercing Arrows"><span>Piercing Arrows</span></span></td>
+<td data-label="Carpentry">26</td>
+<td data-label="Needs to make">3 Enchanted Wood Planks</td>
+<td data-label="Needs to use">none</td>
+<td data-label="Stats">Damage 6, extra pierce damage</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/4477a2ddd5e898c5.png" alt="" title="Conjurering Staff">Conjurering Staff</td>
-<td>33</td>
-<td>10 Enchanted Fine Wood</td>
-<td>Mage Weapons 17, Int 25</td>
-<td>+2 Int +2 Con</td>
-<td></td>
+<tr id="i-conjurering-staff">
+<td><span class="nm"><img class="gi gi-items" src="icons/4477a2ddd5e898c5.png" alt="" width="44" height="24" title="Conjurering Staff"><span>Conjurering Staff</span></span></td>
+<td data-label="Carpentry">33</td>
+<td data-label="Needs to make">10 Enchanted Fine Wood</td>
+<td data-label="Needs to use">Mage Weapons 17, Int 25</td>
+<td data-label="Stats">+2 Int +2 Con</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/7dc48c5ae6b3098b.png" alt="" title="Lance">Lance</td>
-<td>41</td>
-<td>12 Planks</td>
-<td>Polearms 15</td>
-<td>19-40, delay 3</td>
-<td></td>
+<tr id="i-lance">
+<td><span class="nm"><img class="gi gi-items" src="icons/7dc48c5ae6b3098b.png" alt="" width="48" height="24" title="Lance"><span>Lance</span></span></td>
+<td data-label="Carpentry">41</td>
+<td data-label="Needs to make">12 Planks</td>
+<td data-label="Needs to use">Polearms 15</td>
+<td data-label="Stats">19-40, delay 3</td>
+<td data-label="Good for"></td>
 </tr>
 </tbody>
 </table></div>
@@ -643,7 +650,7 @@ The ladder takes about 1,330 logs and planks to skill 25.</p>
 (10), Empty Bucket (11), Farm Scythe (14), Alchemist's Mortar (27). Beyond skill 50 come the Heartwood and
 Greater Heartwood weapons, boat repair kits (45, 70, 90) and the mage staves up to the High Priests Staff (70).</p>
 <p><strong>Containers</strong></p>
-<div class="tw"><table>
+<div class="tw c5 stack"><table>
 <thead>
 <tr>
 <th>Container</th>
@@ -654,159 +661,159 @@ Greater Heartwood weapons, boat repair kits (45, 70, 90) and the mage staves up 
 </tr>
 </thead>
 <tbody>
-<tr>
+<tr id="i-small-crate">
 <td>Small Crate</td>
-<td>5</td>
-<td>1 Plank</td>
-<td>8</td>
-<td>Anything</td>
+<td data-label="Carpentry">5</td>
+<td data-label="Needs">1 Plank</td>
+<td data-label="Slots">8</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/0a36850d1dc6f551.png" alt="" title="Music Box">Music Box</td>
-<td>10</td>
-<td>1 Plank</td>
-<td>8</td>
-<td>Anything</td>
+<tr id="i-music-box">
+<td><span class="nm"><img class="gi gi-items" src="icons/0a36850d1dc6f551.png" alt="" width="15" height="14" title="Music Box"><span>Music Box</span></span></td>
+<td data-label="Carpentry">10</td>
+<td data-label="Needs">1 Plank</td>
+<td data-label="Slots">8</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
+<tr id="i-footchest">
 <td>Footchest</td>
-<td>19</td>
-<td>1 Plank</td>
-<td>12</td>
-<td>Anything</td>
+<td data-label="Carpentry">19</td>
+<td data-label="Needs">1 Plank</td>
+<td data-label="Slots">12</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
+<tr id="i-chest">
 <td>Chest</td>
-<td>24</td>
-<td>2 Planks</td>
-<td>16</td>
-<td>Anything</td>
+<td data-label="Carpentry">24</td>
+<td data-label="Needs">2 Planks</td>
+<td data-label="Slots">16</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/8eda5e603695148d.png" alt="" title="Tool Chest">Tool Chest</td>
-<td>26</td>
-<td>6 Planks</td>
-<td>16</td>
-<td>Anything</td>
+<tr id="i-tool-chest">
+<td><span class="nm"><img class="gi gi-items" src="icons/8eda5e603695148d.png" alt="" width="25" height="23" title="Tool Chest"><span>Tool Chest</span></span></td>
+<td data-label="Carpentry">26</td>
+<td data-label="Needs">6 Planks</td>
+<td data-label="Slots">16</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/6a4928b4097bd5ef.png" alt="" title="Storage Crate">Storage Crate</td>
-<td>35</td>
-<td>8 Fine Wood Planks</td>
-<td>24</td>
-<td>Anything</td>
+<tr id="i-storage-crate">
+<td><span class="nm"><img class="gi gi-items" src="icons/6a4928b4097bd5ef.png" alt="" width="40" height="39" title="Storage Crate"><span>Storage Crate</span></span></td>
+<td data-label="Carpentry">35</td>
+<td data-label="Needs">8 Fine Wood Planks</td>
+<td data-label="Slots">24</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/64b27405e19c9110.png" alt="" title="Jewelry Case">Jewelry Case</td>
-<td>40</td>
-<td>6 Enchanted Heartwood</td>
-<td>24</td>
-<td>Jewelry</td>
+<tr id="i-jewelry-case">
+<td><span class="nm"><img class="gi gi-items" src="icons/64b27405e19c9110.png" alt="" width="25" height="23" title="Jewelry Case"><span>Jewelry Case</span></span></td>
+<td data-label="Carpentry">40</td>
+<td data-label="Needs">6 Enchanted Heartwood</td>
+<td data-label="Slots">24</td>
+<td data-label="Holds">Jewelry</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/b0edeee31a0c26e5.png" alt="" title="Scroll Case">Scroll Case</td>
-<td>43</td>
-<td>8 Enchanted Heartwood</td>
-<td>24</td>
-<td>Scrolls</td>
+<tr id="i-scroll-case">
+<td><span class="nm"><img class="gi gi-items" src="icons/b0edeee31a0c26e5.png" alt="" width="33" height="35" title="Scroll Case"><span>Scroll Case</span></span></td>
+<td data-label="Carpentry">43</td>
+<td data-label="Needs">8 Enchanted Heartwood</td>
+<td data-label="Slots">24</td>
+<td data-label="Holds">Scrolls</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/6a4928b4097bd5ef.png" alt="" title="Weapons Cabinet">Weapons Cabinet</td>
-<td>45</td>
-<td>14 Planks</td>
-<td>64</td>
-<td>Melee weapons</td>
+<tr id="i-weapons-cabinet">
+<td><span class="nm"><img class="gi gi-items" src="icons/6a4928b4097bd5ef.png" alt="" width="40" height="39" title="Weapons Cabinet"><span>Weapons Cabinet</span></span></td>
+<td data-label="Carpentry">45</td>
+<td data-label="Needs">14 Planks</td>
+<td data-label="Slots">64</td>
+<td data-label="Holds">Melee weapons</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/4249d957afc797d6.png" alt="" title="Missile Weapons Cabinet">Missile Weapons Cabinet</td>
-<td>47</td>
-<td>14 Planks</td>
-<td>64</td>
-<td>Ranged weapons (Talazar's Revenge)</td>
+<tr id="i-missile-weapons-cabinet">
+<td><span class="nm"><img class="gi gi-items" src="icons/4249d957afc797d6.png" alt="" width="20" height="40" title="Missile Weapons Cabinet"><span>Missile Weapons Cabinet</span></span></td>
+<td data-label="Carpentry">47</td>
+<td data-label="Needs">14 Planks</td>
+<td data-label="Slots">64</td>
+<td data-label="Holds">Ranged weapons (Talazar's Revenge)</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/d6f164e52961ba9c.png" alt="" title="Wooden Trunk">Wooden Trunk</td>
-<td>60</td>
-<td>8 Enchanted Heartwood</td>
-<td>16</td>
-<td>Anything</td>
+<tr id="i-wooden-trunk">
+<td><span class="nm"><img class="gi gi-items" src="icons/d6f164e52961ba9c.png" alt="" width="27" height="28" title="Wooden Trunk"><span>Wooden Trunk</span></span></td>
+<td data-label="Carpentry">60</td>
+<td data-label="Needs">8 Enchanted Heartwood</td>
+<td data-label="Slots">16</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/64b27405e19c9110.png" alt="" title="Alchemy Chest">Alchemy Chest</td>
-<td>64</td>
-<td>6 Enchanted Heartwood</td>
-<td>64</td>
-<td>Alchemy items, half weight (Talazar's Revenge)</td>
+<tr id="i-alchemy-chest">
+<td><span class="nm"><img class="gi gi-items" src="icons/64b27405e19c9110.png" alt="" width="25" height="23" title="Alchemy Chest"><span>Alchemy Chest</span></span></td>
+<td data-label="Carpentry">64</td>
+<td data-label="Needs">6 Enchanted Heartwood</td>
+<td data-label="Slots">64</td>
+<td data-label="Holds">Alchemy items, half weight (Talazar's Revenge)</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/a080784da4a7b532.png" alt="" title="Scholar&#x27;s Trunk">Scholar's Trunk</td>
-<td>69</td>
-<td>15 Enchanted Greater Heartwood</td>
-<td>48</td>
-<td>Scrolls</td>
+<tr id="i-scholar-s-trunk">
+<td><span class="nm"><img class="gi gi-items" src="icons/a080784da4a7b532.png" alt="" width="27" height="26" title="Scholar&#x27;s Trunk"><span>Scholar's Trunk</span></span></td>
+<td data-label="Carpentry">69</td>
+<td data-label="Needs">15 Enchanted Greater Heartwood</td>
+<td data-label="Slots">48</td>
+<td data-label="Holds">Scrolls</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/6a4928b4097bd5ef.png" alt="" title="Glowing Storage Crate">Glowing Storage Crate</td>
-<td>70</td>
-<td>3 Greater Heartwood Planks</td>
-<td>32</td>
-<td>Anything, a quarter of the weight</td>
+<tr id="i-glowing-storage-crate">
+<td><span class="nm"><img class="gi gi-items" src="icons/6a4928b4097bd5ef.png" alt="" width="40" height="39" title="Glowing Storage Crate"><span>Glowing Storage Crate</span></span></td>
+<td data-label="Carpentry">70</td>
+<td data-label="Needs">3 Greater Heartwood Planks</td>
+<td data-label="Slots">32</td>
+<td data-label="Holds">Anything, a quarter of the weight</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/64b27405e19c9110.png" alt="" title="Glowing Jewelry Case">Glowing Jewelry Case</td>
-<td>70</td>
-<td>1 Enchanted Greater Heartwood</td>
-<td>64</td>
-<td>Jewelry</td>
+<tr id="i-glowing-jewelry-case">
+<td><span class="nm"><img class="gi gi-items" src="icons/64b27405e19c9110.png" alt="" width="25" height="23" title="Glowing Jewelry Case"><span>Glowing Jewelry Case</span></span></td>
+<td data-label="Carpentry">70</td>
+<td data-label="Needs">1 Enchanted Greater Heartwood</td>
+<td data-label="Slots">64</td>
+<td data-label="Holds">Jewelry</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/87ddfe7a2e305892.png" alt="" title="Treasure Hunter&#x27;s Chest">Treasure Hunter's Chest</td>
-<td>75</td>
-<td>75 Enchanted Greater Heartwood</td>
-<td>64</td>
-<td>Scrolls and maps</td>
+<tr id="i-treasure-hunter-s-chest">
+<td><span class="nm"><img class="gi gi-items" src="icons/87ddfe7a2e305892.png" alt="" width="33" height="28" title="Treasure Hunter&#x27;s Chest"><span>Treasure Hunter's Chest</span></span></td>
+<td data-label="Carpentry">75</td>
+<td data-label="Needs">75 Enchanted Greater Heartwood</td>
+<td data-label="Slots">64</td>
+<td data-label="Holds">Scrolls and maps</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/b0e8fe4fe2ab2153.png" alt="" title="Feather Box">Feather Box</td>
-<td>82</td>
-<td>10 Fine Wood Planks</td>
-<td>12</td>
-<td>Anything, a quarter of the weight</td>
+<tr id="i-feather-box">
+<td><span class="nm"><img class="gi gi-items" src="icons/b0e8fe4fe2ab2153.png" alt="" width="17" height="17" title="Feather Box"><span>Feather Box</span></span></td>
+<td data-label="Carpentry">82</td>
+<td data-label="Needs">10 Fine Wood Planks</td>
+<td data-label="Slots">12</td>
+<td data-label="Holds">Anything, a quarter of the weight</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/f666b3f744b065b7.png" alt="" title="Armor Cabinet">Armor Cabinet</td>
-<td>86</td>
-<td>9 Enchanted Greater Heartwood</td>
-<td>64</td>
-<td>Armor (Talazar's Revenge)</td>
+<tr id="i-armor-cabinet">
+<td><span class="nm"><img class="gi gi-items" src="icons/f666b3f744b065b7.png" alt="" width="40" height="33" title="Armor Cabinet"><span>Armor Cabinet</span></span></td>
+<td data-label="Carpentry">86</td>
+<td data-label="Needs">9 Enchanted Greater Heartwood</td>
+<td data-label="Slots">64</td>
+<td data-label="Holds">Armor (Talazar's Revenge)</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/4ba096f4e2a26d45.png" alt="" title="Head Case">Head Case</td>
-<td>90</td>
-<td>10 Greater Heartwood Planks</td>
-<td>128</td>
-<td>Player heads</td>
+<tr id="i-head-case">
+<td><span class="nm"><img class="gi gi-items" src="icons/4ba096f4e2a26d45.png" alt="" width="36" height="29" title="Head Case"><span>Head Case</span></span></td>
+<td data-label="Carpentry">90</td>
+<td data-label="Needs">10 Greater Heartwood Planks</td>
+<td data-label="Slots">128</td>
+<td data-label="Holds">Player heads</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/22f194fdb8095a68.png" alt="" title="All Weapons Cabinet">All Weapons Cabinet</td>
-<td>92</td>
-<td>10 Enchanted Greater Heartwood</td>
-<td>64</td>
-<td>All weapons (Talazar's Revenge)</td>
+<tr id="i-all-weapons-cabinet">
+<td><span class="nm"><img class="gi gi-items" src="icons/22f194fdb8095a68.png" alt="" width="32" height="29" title="All Weapons Cabinet"><span>All Weapons Cabinet</span></span></td>
+<td data-label="Carpentry">92</td>
+<td data-label="Needs">10 Enchanted Greater Heartwood</td>
+<td data-label="Slots">64</td>
+<td data-label="Holds">All weapons (Talazar's Revenge)</td>
 </tr>
-<tr>
+<tr id="i-cannon-ball-sail-and-cannon-chests">
 <td>Cannon Ball, Sail and Cannon Chests</td>
-<td>97, 98, 99</td>
-<td>10, 15, 20 Heartwood Planks</td>
-<td>16 each</td>
-<td>Ship's gear, half weight (Tides of Fate)</td>
+<td data-label="Carpentry">97, 98, 99</td>
+<td data-label="Needs">10, 15, 20 Heartwood Planks</td>
+<td data-label="Slots">16 each</td>
+<td data-label="Holds">Ship's gear, half weight (Tides of Fate)</td>
 </tr>
 </tbody>
 </table></div>
 <p>The early ones are cheap: an 8-slot crate for one plank at skill 5, a 16-slot Chest for two at 24. The Storage
 Crate that Valinor's Farming trainer gives away is a skill 35 recipe of Fine Wood. Carpentry makes no quiver.</p>
 <p><strong>Quests that feed it</strong></p>
-<div class="tw"><table>
+<div class="tw c4 stack"><table>
 <thead>
 <tr>
 <th>Quest</th>
@@ -816,12 +823,12 @@ Crate that Valinor's Farming trainer gives away is a skill 35 recipe of Fine Woo
 </tr>
 </thead>
 <tbody>
-<tr id="q-carpenter-training"><td>Carpenter Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer">AE Guides</a></span></td><td>The Carpentry Trainer, Valinor (753,116)</td><td>Bring 10 Logs, 10 Planks, 20 Arrows, a Mixing Bowl (Carpentry 2), a Mixing Spoon (4), then kill the Goblin Carpenter at Lanore</td><td><img class="gi gi-items" src="icons/0671519ad8d76696.png" alt="" title="Axe">Axe, saw, tools and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps</td></tr><tr class="pr"><td colspan="4"><details><summary>11 pictures of Carpenter Training</summary><div class="pics"><a class="pic" href="img/ac24c50021459.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" title="Lumber Jack Axe"><img loading="lazy" src="img/ac24c50021459.t.webp" alt="Lumber Jack Axe"><span>Lumber Jack Axe</span><i>AE</i></a><a class="pic" href="img/a7df7ee80b1bf.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" title="Saw"><img loading="lazy" src="img/a7df7ee80b1bf.t.webp" alt="Saw"><span>Saw</span><i>AE</i></a><a class="pic" href="img/a00c407dc0d50.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" title="Carpenters Tools"><img loading="lazy" src="img/a00c407dc0d50.t.webp" alt="Carpenters Tools"><span>Carpenters Tools</span><i>AE</i></a><a class="pic" href="img/a70b58730d04f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" title="Carpenter Guidebook"><img loading="lazy" src="img/a70b58730d04f.t.webp" alt="Carpenter Guidebook"><span>Carpenter Guidebook</span><i>AE</i></a><a class="pic" href="img/a507a038385ac.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" title="Carpentry Trainer"><img loading="lazy" src="img/a507a038385ac.t.webp" alt="Carpentry Trainer"><span>Carpentry Trainer</span><i>AE</i></a><a class="pic" href="img/a8d76bcd03285.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" title="Plank"><img loading="lazy" src="img/a8d76bcd03285.t.webp" alt="Plank"><span>Plank</span><i>AE</i></a><a class="pic" href="img/a501c70eed4f0.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" title="Arrows"><img loading="lazy" src="img/a501c70eed4f0.t.webp" alt="Arrows"><span>Arrows</span><i>AE</i></a><a class="pic" href="img/a419e83164569.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" title="Mixing Bowl"><img loading="lazy" src="img/a419e83164569.t.webp" alt="Mixing Bowl"><span>Mixing Bowl</span><i>AE</i></a><a class="pic" href="img/a14081aad136a.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" title="Mixing Spoon"><img loading="lazy" src="img/a14081aad136a.t.webp" alt="Mixing Spoon"><span>Mixing Spoon</span><i>AE</i></a><a class="pic" href="img/a817fb6c477ba.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" title="Goblin Carpenter"><img loading="lazy" src="img/a817fb6c477ba.t.webp" alt="Goblin Carpenter"><span>Goblin Carpenter</span><i>AE</i></a><a class="pic" href="img/aad9fd70bdc6e.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" title="Map of the location of Goblin Carpenter"><img loading="lazy" src="img/aad9fd70bdc6e.t.webp" alt="Map of the location of Goblin Carpenter"><span>Map of the location of Goblin Carpenter</span><i>AE</i></a></div></details></td></tr>
-<tr id="q-mukk-the-lumberjack"><td>Mukk The Lumberjack<span class="src"><a href="https://ashenempires.fandom.com/wiki/Mukk_The_Lumberjack">Wiki</a></span></td><td>Mukk, east of the spawn gate west of Vrethpool</td><td>Carry firewood to his wife Renn inside the south wall of Hothbra, and lunch back. No fight; the road passes New Korelith</td><td>About 36,000 and 33,000 experience and 33,000 Lumberjacking experience: Lumberjacking 12 from nothing</td></tr>
-<tr id="q-fellow-archer"><td>Fellow Archer<span class="src"><a href="https://ashenempires.fandom.com/wiki/Fellow_Archer">Wiki</a></span></td><td>Klaresh, Lotor's Castle (258,1151)</td><td>Asks for 12 Planks, which you can now mill yourself</td><td>Archery experience; see <a href="silvest.html#other-skill-quests-on-krythan">Other skill quests on Krythan</a></td></tr>
+<tr id="q-carpenter-training" class="has-pr"><td>Carpenter Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer">AE Guides</a></span></td><td data-label="Where">The Carpentry Trainer, Valinor (753,116)</td><td data-label="What">Bring 10 Logs, 10 Planks, 20 Arrows, a Mixing Bowl (Carpentry 2), a Mixing Spoon (4), then kill the Goblin Carpenter at Lanore</td><td data-label="Gives">Axe, saw, tools and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps</td></tr><tr class="pr"><td colspan="4"><details><summary>11 pictures of Carpenter Training</summary><div class="pics"><a class="pic" href="img/ac24c50021459.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Lumber Jack Axe"><img loading="lazy" src="img/ac24c50021459.t.webp" alt=""><span>Lumber Jack Axe</span><i>AE</i></a><a class="pic" href="img/a7df7ee80b1bf.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Saw"><img loading="lazy" src="img/a7df7ee80b1bf.t.webp" alt=""><span>Saw</span><i>AE</i></a><a class="pic" href="img/a00c407dc0d50.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Carpenters Tools"><img loading="lazy" src="img/a00c407dc0d50.t.webp" alt=""><span>Carpenters Tools</span><i>AE</i></a><a class="pic" href="img/a70b58730d04f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Carpenter Guidebook"><img loading="lazy" src="img/a70b58730d04f.t.webp" alt=""><span>Carpenter Guidebook</span><i>AE</i></a><a class="pic" href="img/a507a038385ac.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Carpentry Trainer"><img loading="lazy" src="img/a507a038385ac.t.webp" alt=""><span>Carpentry Trainer</span><i>AE</i></a><a class="pic" href="img/a8d76bcd03285.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Plank"><img loading="lazy" src="img/a8d76bcd03285.t.webp" alt=""><span>Plank</span><i>AE</i></a><a class="pic" href="img/a501c70eed4f0.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Arrows"><img loading="lazy" src="img/a501c70eed4f0.t.webp" alt=""><span>Arrows</span><i>AE</i></a><a class="pic" href="img/a419e83164569.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Mixing Bowl"><img loading="lazy" src="img/a419e83164569.t.webp" alt=""><span>Mixing Bowl</span><i>AE</i></a><a class="pic" href="img/a14081aad136a.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Mixing Spoon"><img loading="lazy" src="img/a14081aad136a.t.webp" alt=""><span>Mixing Spoon</span><i>AE</i></a><a class="pic" href="img/a817fb6c477ba.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Goblin Carpenter"><img loading="lazy" src="img/a817fb6c477ba.t.webp" alt=""><span>Goblin Carpenter</span><i>AE</i></a><a class="pic" href="img/aad9fd70bdc6e.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Map of the location of Goblin Carpenter"><img loading="lazy" src="img/aad9fd70bdc6e.t.webp" alt=""><span>Map of the location of Goblin Carpenter</span><i>AE</i></a></div></details></td></tr>
+<tr id="q-mukk-the-lumberjack"><td>Mukk The Lumberjack<span class="src"><a href="https://ashenempires.fandom.com/wiki/Mukk_The_Lumberjack">Wiki</a></span></td><td data-label="Where">Mukk, east of the spawn gate west of Vrethpool</td><td data-label="What">Carry firewood to his wife Renn inside the south wall of Hothbra, and lunch back. No fight; the road passes New Korelth</td><td data-label="Gives">About 36,000 and 33,000 experience and 33,000 Lumberjacking experience: Lumberjacking 12 from nothing</td></tr>
+<tr id="q-fellow-archer"><td>Fellow Archer<span class="src"><a href="https://ashenempires.fandom.com/wiki/Fellow_Archer">Wiki</a></span></td><td data-label="Where">Klaresh, Lotor's Castle (258,1151)</td><td data-label="What">Asks for 12 Planks, which you can mill yourself</td><td data-label="Gives">Archery experience; see <a href="silvest.html#other-skill-quests-on-krythan">Other skill quests on Krythan</a></td></tr>
 </tbody>
 </table></div>
-<h3 id="skinning-tanning-and-leatherworking"><img class="gi gi-item" src="icons/0db9181fa5416124.png" alt="" title="Skinning Knife">Skinning, Tanning and Leatherworking</h3>
+<h3 id="skinning-tanning-and-leatherworking"><img class="gi gi-item" src="icons/0db9181fa5416124.png" alt="" width="26" height="28" style="height:28px;max-height:none" title="Skinning Knife">Skinning, Tanning and Leatherworking</h3>
 <p><strong>Worth it?</strong> Yes, for everyone, from level 1. Hides come from the animals you hunt anyway, the first bag is
 made at skill 1, and the leather set for level 10 is finished at skill 12 with 12 pieces of leather. It suits a
 Dexterity character best, since both Skinning and Leatherworking use Dexterity and the sets ask for it.</p>
@@ -839,7 +846,7 @@ and the guidebook.</p>
 around 3064,3708, south-west of Silvest around 1024,1440, and west of Whisperdale around 321,3422. Deer (3) and
 Snakes (2) are all around every town.</p>
 <p><strong>The fastest ladder</strong></p>
-<div class="tw"><table>
+<div class="tw c5 stack"><table>
 <thead>
 <tr>
 <th>Leatherworking skill</th>
@@ -852,31 +859,31 @@ Snakes (2) are all around every town.</p>
 <tbody>
 <tr>
 <td>0 to 22</td>
-<td><img class="gi gi-items" src="icons/7ac0bffd433bbaf5.png" alt="" title="Leather Cap">Leather Cap, the one worn from level 10</td>
-<td>1 Leather</td>
-<td>4,792</td>
-<td>The best figure of any plain-leather recipe, and the first set piece. The seven colored caps (skill 1) take 2 leather for the same figure</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/7ac0bffd433bbaf5.png" alt="" width="14" height="12" title="Leather Cap">Leather Cap, the one worn from level 10</td>
+<td data-label="Needs">1 Leather</td>
+<td data-label="Figure per leather">4,792</td>
+<td data-label="Why">The best figure of any plain-leather recipe, and the first set piece. The seven colored caps (skill 1) take 2 leather for the same figure</td>
 </tr>
 <tr>
 <td>1 on, when you want bags</td>
-<td><img class="gi gi-items" src="icons/4d496ac203e62885.png" alt="" title="Leather Bag">Leather Bag</td>
-<td>1 Leather</td>
-<td>4,192</td>
-<td>An 8-slot bag each time, for seven-eighths of the cap's figure</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/4d496ac203e62885.png" alt="" width="12" height="13" title="Leather Bag">Leather Bag</td>
+<td data-label="Needs">1 Leather</td>
+<td data-label="Figure per leather">4,192</td>
+<td data-label="Why">An 8-slot bag each time, for seven-eighths of the cap's figure</td>
 </tr>
 <tr>
 <td>22 to 50</td>
-<td>Bag of Dimension</td>
-<td>1 Quality Leather</td>
-<td>7,697</td>
-<td>Needs Skinning 30. An 8-slot bag that takes off 54% of the weight. The Rough Scroll (27) gives 7,055</td>
+<td data-label="Make">Bag of Dimension</td>
+<td data-label="Needs">1 Quality Leather</td>
+<td data-label="Figure per leather">7,697</td>
+<td data-label="Why">Needs Skinning 30. An 8-slot bag that takes off 54% of the weight. The Rough Scroll (27) gives 7,055</td>
 </tr>
 <tr>
 <td>50 on</td>
-<td><img class="gi gi-items" src="icons/fab8e90ac7b7aabc.png" alt="" title="Vellum">Vellum</td>
-<td>1 Superior Leather</td>
-<td>11,330</td>
-<td>Skinning 45 and an Obelisk</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/fab8e90ac7b7aabc.png" alt="" width="17" height="22" title="Vellum">Vellum</td>
+<td data-label="Needs">1 Superior Leather</td>
+<td data-label="Figure per leather">11,330</td>
+<td data-label="Why">Skinning 45 and an Obelisk</td>
 </tr>
 </tbody>
 </table></div>
@@ -886,7 +893,7 @@ Padded Cap (10) and Leather Armor of the set (12) 2,757, Leather Leggings 2,457,
 2,423, Padded Armor (21) 2,385, Leather Belt 2,175, Leather Sling 2,157. Do not level on the Small Belt (840 per
 leather) or on anything of Zombie Skin (60 to 130 per skin).</p>
 <p><strong>Useful gear</strong></p>
-<div class="tw"><table>
+<div class="tw c6 stack"><table>
 <thead>
 <tr>
 <th>Item</th>
@@ -898,141 +905,141 @@ leather) or on anything of Zombie Skin (60 to 130 per skin).</p>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><img class="gi gi-items" src="icons/7ac0bffd433bbaf5.png" alt="" title="Leather Cap">Leather Cap</td>
-<td>0</td>
-<td>1 Leather</td>
-<td>Level 10, Dex 7</td>
-<td>+1 Dex, armor 10</td>
-<td>The leather set</td>
+<tr id="i-leather-cap">
+<td><span class="nm"><img class="gi gi-items" src="icons/7ac0bffd433bbaf5.png" alt="" width="14" height="12" title="Leather Cap"><span>Leather Cap</span></span></td>
+<td data-label="Leatherworking">0</td>
+<td data-label="Needs to make">1 Leather</td>
+<td data-label="Needs to wear">Level 10, Dex 7</td>
+<td data-label="Stats">+1 Dex, armor 10</td>
+<td data-label="Good for">The leather set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/11d3af35a4cba38d.png" alt="" title="Leather Gloves">Leather Gloves</td>
-<td>3</td>
-<td>1 Leather</td>
-<td>Level 10, Dex 7</td>
-<td>+1 Dex, armor 13</td>
-<td>The leather set</td>
+<tr id="i-leather-gloves">
+<td><span class="nm"><img class="gi gi-items" src="icons/11d3af35a4cba38d.png" alt="" width="28" height="24" title="Leather Gloves"><span>Leather Gloves</span></span></td>
+<td data-label="Leatherworking">3</td>
+<td data-label="Needs to make">1 Leather</td>
+<td data-label="Needs to wear">Level 10, Dex 7</td>
+<td data-label="Stats">+1 Dex, armor 13</td>
+<td data-label="Good for">The leather set</td>
 </tr>
-<tr>
+<tr id="i-leather-sling">
 <td>Leather Sling</td>
-<td>4</td>
-<td>2 Leather</td>
-<td>no skill</td>
-<td>4-9, delay 1.25</td>
-<td>A thrown weapon; a smith makes Pebbles for it at Forging 1</td>
+<td data-label="Leatherworking">4</td>
+<td data-label="Needs to make">2 Leather</td>
+<td data-label="Needs to wear">no skill</td>
+<td data-label="Stats">4-9, delay 1.25</td>
+<td data-label="Good for">A thrown weapon; a smith makes Pebbles for it at Forging 1</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/d8ce47ea5d2a5ec6.png" alt="" title="Leather Leggings">Leather Leggings</td>
-<td>6</td>
-<td>2 Leather</td>
-<td>Level 10, Dex 7</td>
-<td>+1 Dex, armor 16</td>
-<td>The leather set</td>
+<tr id="i-leather-leggings">
+<td><span class="nm"><img class="gi gi-items" src="icons/d8ce47ea5d2a5ec6.png" alt="" width="12" height="26" title="Leather Leggings"><span>Leather Leggings</span></span></td>
+<td data-label="Leatherworking">6</td>
+<td data-label="Needs to make">2 Leather</td>
+<td data-label="Needs to wear">Level 10, Dex 7</td>
+<td data-label="Stats">+1 Dex, armor 16</td>
+<td data-label="Good for">The leather set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/e889d9ccd5ff1b31.png" alt="" title="Leather Belt">Leather Belt</td>
-<td>8</td>
-<td>2 Leather</td>
-<td>Level 10, Dex 7</td>
-<td>+1 Dex, armor 5</td>
-<td>The leather set</td>
+<tr id="i-leather-belt">
+<td><span class="nm"><img class="gi gi-items" src="icons/e889d9ccd5ff1b31.png" alt="" width="25" height="18" title="Leather Belt"><span>Leather Belt</span></span></td>
+<td data-label="Leatherworking">8</td>
+<td data-label="Needs to make">2 Leather</td>
+<td data-label="Needs to wear">Level 10, Dex 7</td>
+<td data-label="Stats">+1 Dex, armor 5</td>
+<td data-label="Good for">The leather set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/60cdd25dbdb94328.png" alt="" title="Leather Shoes">Leather Shoes</td>
-<td>11</td>
-<td>4 Leather</td>
-<td>Level 10, Dex 7</td>
-<td>+1 Dex, armor 4</td>
-<td>The leather set</td>
+<tr id="i-leather-shoes">
+<td><span class="nm"><img class="gi gi-items" src="icons/60cdd25dbdb94328.png" alt="" width="25" height="23" title="Leather Shoes"><span>Leather Shoes</span></span></td>
+<td data-label="Leatherworking">11</td>
+<td data-label="Needs to make">4 Leather</td>
+<td data-label="Needs to wear">Level 10, Dex 7</td>
+<td data-label="Stats">+1 Dex, armor 4</td>
+<td data-label="Good for">The leather set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/db6174404546d173.png" alt="" title="Leather Armor">Leather Armor</td>
-<td>12</td>
-<td>2 Leather</td>
-<td>Level 10, Dex 7</td>
-<td>+1 Dex, armor 22</td>
-<td>The leather set</td>
+<tr id="i-leather-armor">
+<td><span class="nm"><img class="gi gi-items" src="icons/db6174404546d173.png" alt="" width="22" height="29" title="Leather Armor"><span>Leather Armor</span></span></td>
+<td data-label="Leatherworking">12</td>
+<td data-label="Needs to make">2 Leather</td>
+<td data-label="Needs to wear">Level 10, Dex 7</td>
+<td data-label="Stats">+1 Dex, armor 22</td>
+<td data-label="Good for">The leather set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/2ff04d57209a2167.png" alt="" title="Cestus">Cestus</td>
-<td>15</td>
-<td>4 Leather</td>
-<td>none</td>
-<td>+10 Unarmed, armor 9</td>
-<td>Fist fighters</td>
+<tr id="i-cestus">
+<td><span class="nm"><img class="gi gi-items" src="icons/2ff04d57209a2167.png" alt="" width="27" height="26" title="Cestus"><span>Cestus</span></span></td>
+<td data-label="Leatherworking">15</td>
+<td data-label="Needs to make">4 Leather</td>
+<td data-label="Needs to wear">none</td>
+<td data-label="Stats">+10 Unarmed, armor 9</td>
+<td data-label="Good for">Fist fighters</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/064412ed34e0027a.png" alt="" title="Belt of the Undying">Belt of the Undying</td>
-<td>15</td>
-<td>10 Zombie Skin</td>
-<td>Level 25, Dex 30</td>
-<td>+1 Int +2 Dex +1 Con, +1 Leatherworking, armor 7</td>
-<td>The Undying set</td>
+<tr id="i-belt-of-the-undying">
+<td><span class="nm"><img class="gi gi-items" src="icons/064412ed34e0027a.png" alt="" width="26" height="21" title="Belt of the Undying"><span>Belt of the Undying</span></span></td>
+<td data-label="Leatherworking">15</td>
+<td data-label="Needs to make">10 Zombie Skin</td>
+<td data-label="Needs to wear">Level 25, Dex 30</td>
+<td data-label="Stats">+1 Int +2 Dex +1 Con, +1 Leatherworking, armor 7</td>
+<td data-label="Good for">The Undying set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/a625e4b4ee9478dc.png" alt="" title="Gloves of the Undying">Gloves of the Undying</td>
-<td>15</td>
-<td>15 Zombie Skin</td>
-<td>Level 25, Dex 30</td>
-<td>+3 Int +3 Dex, +1 Tanning, armor 10</td>
-<td>The Undying set</td>
+<tr id="i-gloves-of-the-undying">
+<td><span class="nm"><img class="gi gi-items" src="icons/a625e4b4ee9478dc.png" alt="" width="28" height="24" title="Gloves of the Undying"><span>Gloves of the Undying</span></span></td>
+<td data-label="Leatherworking">15</td>
+<td data-label="Needs to make">15 Zombie Skin</td>
+<td data-label="Needs to wear">Level 25, Dex 30</td>
+<td data-label="Stats">+3 Int +3 Dex, +1 Tanning, armor 10</td>
+<td data-label="Good for">The Undying set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/012eb01e6db4df3f.png" alt="" title="Helm of the Undying">Helm of the Undying</td>
-<td>15</td>
-<td>25 Zombie Skin</td>
-<td>Level 25, Dex 30</td>
-<td>+3 Int +3 Dex, +2 Leatherworking, armor 12</td>
-<td>The Undying set</td>
+<tr id="i-helm-of-the-undying">
+<td><span class="nm"><img class="gi gi-items" src="icons/012eb01e6db4df3f.png" alt="" width="14" height="12" title="Helm of the Undying"><span>Helm of the Undying</span></span></td>
+<td data-label="Leatherworking">15</td>
+<td data-label="Needs to make">25 Zombie Skin</td>
+<td data-label="Needs to wear">Level 25, Dex 30</td>
+<td data-label="Stats">+3 Int +3 Dex, +2 Leatherworking, armor 12</td>
+<td data-label="Good for">The Undying set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/ec96d341aca76b4b.png" alt="" title="Boots of the Undying">Boots of the Undying</td>
-<td>15</td>
-<td>25 Zombie Skin</td>
-<td>Level 25, Dex 30</td>
-<td>+2 Int +2 Dex +2 Con, +1 Tanning, armor 7</td>
-<td>The Undying set</td>
+<tr id="i-boots-of-the-undying">
+<td><span class="nm"><img class="gi gi-items" src="icons/ec96d341aca76b4b.png" alt="" width="22" height="21" title="Boots of the Undying"><span>Boots of the Undying</span></span></td>
+<td data-label="Leatherworking">15</td>
+<td data-label="Needs to make">25 Zombie Skin</td>
+<td data-label="Needs to wear">Level 25, Dex 30</td>
+<td data-label="Stats">+2 Int +2 Dex +2 Con, +1 Tanning, armor 7</td>
+<td data-label="Good for">The Undying set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/004213c6dfdfc702.png" alt="" title="Cloak of the Undying">Cloak of the Undying</td>
-<td>15</td>
-<td>30 Zombie Skin</td>
-<td>Level 25, Dex 30</td>
-<td>+4 Dex +2 Con, +1 Leatherworking, +1 Tanning, armor 7</td>
-<td>The Undying set</td>
+<tr id="i-cloak-of-the-undying">
+<td><span class="nm"><img class="gi gi-items" src="icons/004213c6dfdfc702.png" alt="" width="12" height="24" title="Cloak of the Undying"><span>Cloak of the Undying</span></span></td>
+<td data-label="Leatherworking">15</td>
+<td data-label="Needs to make">30 Zombie Skin</td>
+<td data-label="Needs to wear">Level 25, Dex 30</td>
+<td data-label="Stats">+4 Dex +2 Con, +1 Leatherworking, +1 Tanning, armor 7</td>
+<td data-label="Good for">The Undying set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/518bdd68eccf1d9f.png" alt="" title="Legs of the Undying">Legs of the Undying</td>
-<td>15</td>
-<td>30 Zombie Skin</td>
-<td>Level 25, Dex 30</td>
-<td>+3 Int +3 Dex +2 Con, +2 Tanning, armor 13</td>
-<td>The Undying set</td>
+<tr id="i-legs-of-the-undying">
+<td><span class="nm"><img class="gi gi-items" src="icons/518bdd68eccf1d9f.png" alt="" width="14" height="29" title="Legs of the Undying"><span>Legs of the Undying</span></span></td>
+<td data-label="Leatherworking">15</td>
+<td data-label="Needs to make">30 Zombie Skin</td>
+<td data-label="Needs to wear">Level 25, Dex 30</td>
+<td data-label="Stats">+3 Int +3 Dex +2 Con, +2 Tanning, armor 13</td>
+<td data-label="Good for">The Undying set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/9a5e54a8315443ff.png" alt="" title="Hardened Ribcage">Hardened Ribcage</td>
-<td>15</td>
-<td>30 Zombie Skin</td>
-<td>Level 25, Dex 30</td>
-<td>+2 Int +4 Dex +2 Con, +1 Leatherworking, armor 15</td>
-<td>The Undying set</td>
+<tr id="i-hardened-ribcage">
+<td><span class="nm"><img class="gi gi-items" src="icons/9a5e54a8315443ff.png" alt="" width="31" height="23" title="Hardened Ribcage"><span>Hardened Ribcage</span></span></td>
+<td data-label="Leatherworking">15</td>
+<td data-label="Needs to make">30 Zombie Skin</td>
+<td data-label="Needs to wear">Level 25, Dex 30</td>
+<td data-label="Stats">+2 Int +4 Dex +2 Con, +1 Leatherworking, armor 15</td>
+<td data-label="Good for">The Undying set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/e82076dea18cdb23.png" alt="" title="Staff Sling">Staff Sling</td>
-<td>18</td>
-<td>4 Leather</td>
-<td>Thrown Weapons 3</td>
-<td>6-18, delay 1.75</td>
-<td></td>
+<tr id="i-staff-sling">
+<td><span class="nm"><img class="gi gi-items" src="icons/e82076dea18cdb23.png" alt="" width="25" height="35" title="Staff Sling"><span>Staff Sling</span></span></td>
+<td data-label="Leatherworking">18</td>
+<td data-label="Needs to make">4 Leather</td>
+<td data-label="Needs to wear">Thrown Weapons 3</td>
+<td data-label="Stats">6-18, delay 1.75</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
+<tr id="i-good-leather-sling">
 <td>Good Leather Sling</td>
-<td>26</td>
-<td>2 Quality Leather</td>
-<td>Thrown Weapons 10</td>
-<td>10-23, delay 1.2</td>
-<td></td>
+<td data-label="Leatherworking">26</td>
+<td data-label="Needs to make">2 Quality Leather</td>
+<td data-label="Needs to wear">Thrown Weapons 10</td>
+<td data-label="Stats">10-23, delay 1.2</td>
+<td data-label="Good for"></td>
 </tr>
 </tbody>
 </table></div>
@@ -1041,7 +1048,7 @@ leather) or on anything of Zombie Skin (60 to 130 per skin).</p>
 together, for 12 leather and skill 12. You can wear all of it the day you reach level 10, where the quests give
 one piece at a time: the Hard Leather Cap of Krog (+2 Str +1 Dex +2 Con, armor 15) is better than its cap, the
 Shadow pieces (+1 or +2 to all) better than its gloves and leggings. Wear the leather set until those come in.</p>
-<p><strong>The Undying set</strong> came in January 2026. It is made of Zombie Skin, which needs no tanning, and has seven
+<p><strong>The Undying set</strong> is made of Zombie Skin, which needs no tanning, and has seven
 pieces, one each for head, chest (the Hardened Ribcage), legs, hands, feet, belt and cloak. All are skill 15
 recipes and give +21 Dexterity, +14 Intelligence and +9 Constitution together, for 165 skins, worn from level
 25 with 30 Dexterity. That is more Dexterity than the Night Elf Archer set of level 20 gives (+16). Zombie Skin
@@ -1053,7 +1060,7 @@ armor than the set; skip them. Beyond: the "Superior" pieces of Quality leather 
 Enchanted Quality Leather set (61 to 74, level 45, Str 20, Dex 40), Wyvern Leather (65 to 85, level 70) and the
 dragon sets at 100.</p>
 <p><strong>Containers</strong></p>
-<div class="tw"><table>
+<div class="tw c5 stack"><table>
 <thead>
 <tr>
 <th>Container</th>
@@ -1064,74 +1071,74 @@ dragon sets at 100.</p>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><img class="gi gi-items" src="icons/4d496ac203e62885.png" alt="" title="Leather Bag">Leather Bag</td>
-<td>1</td>
-<td>1 Leather</td>
-<td>8</td>
-<td>Anything</td>
+<tr id="i-leather-bag">
+<td><span class="nm"><img class="gi gi-items" src="icons/4d496ac203e62885.png" alt="" width="12" height="13" title="Leather Bag"><span>Leather Bag</span></span></td>
+<td data-label="Leatherworking">1</td>
+<td data-label="Needs">1 Leather</td>
+<td data-label="Slots">8</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/0281a657ebb06fb3.png" alt="" title="Ore Pouch">Ore Pouch</td>
-<td>5</td>
-<td>3 Leather</td>
-<td>8</td>
-<td>Ore, a quarter off the weight</td>
+<tr id="i-ore-pouch">
+<td><span class="nm"><img class="gi gi-items" src="icons/0281a657ebb06fb3.png" alt="" width="22" height="27" title="Ore Pouch"><span>Ore Pouch</span></span></td>
+<td data-label="Leatherworking">5</td>
+<td data-label="Needs">3 Leather</td>
+<td data-label="Slots">8</td>
+<td data-label="Holds">Ore, a quarter off the weight</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/58e245d0c287816d.png" alt="" title="Leather Purse">Leather Purse</td>
-<td>14</td>
-<td>4 Leather</td>
-<td>12</td>
-<td>Anything</td>
+<tr id="i-leather-purse">
+<td><span class="nm"><img class="gi gi-items" src="icons/58e245d0c287816d.png" alt="" width="16" height="24" title="Leather Purse"><span>Leather Purse</span></span></td>
+<td data-label="Leatherworking">14</td>
+<td data-label="Needs">4 Leather</td>
+<td data-label="Slots">12</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
+<tr id="i-bag-of-dimension">
 <td>Bag of Dimension</td>
-<td>22</td>
-<td>1 Quality Leather</td>
-<td>8</td>
-<td>Anything, 54% off the weight</td>
+<td data-label="Leatherworking">22</td>
+<td data-label="Needs">1 Quality Leather</td>
+<td data-label="Slots">8</td>
+<td data-label="Holds">Anything, 54% off the weight</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/3f537760b00b89a7.png" alt="" title="Potion Bag">Potion Bag</td>
-<td>62</td>
-<td>6 Superior Leather</td>
-<td>24</td>
-<td>Potions, 15% off (Talazar's Revenge)</td>
+<tr id="i-potion-bag">
+<td><span class="nm"><img class="gi gi-items" src="icons/3f537760b00b89a7.png" alt="" width="18" height="22" title="Potion Bag"><span>Potion Bag</span></span></td>
+<td data-label="Leatherworking">62</td>
+<td data-label="Needs">6 Superior Leather</td>
+<td data-label="Slots">24</td>
+<td data-label="Holds">Potions, 15% off (Talazar's Revenge)</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/0281a657ebb06fb3.png" alt="" title="Large Mining Pack">Large Mining Pack</td>
-<td>68</td>
-<td>6 Flawless Leather</td>
-<td>16</td>
-<td>Blacksmith items, 20% off (Talazar's Revenge)</td>
+<tr id="i-large-mining-pack">
+<td><span class="nm"><img class="gi gi-items" src="icons/0281a657ebb06fb3.png" alt="" width="22" height="27" title="Large Mining Pack"><span>Large Mining Pack</span></span></td>
+<td data-label="Leatherworking">68</td>
+<td data-label="Needs">6 Flawless Leather</td>
+<td data-label="Slots">16</td>
+<td data-label="Holds">Blacksmith items, 20% off (Talazar's Revenge)</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/ac920f321c41e291.png" alt="" title="Wyvern Leather Satchel">Wyvern Leather Satchel</td>
-<td>100</td>
-<td>25 Immaculate Wyvern Leather</td>
-<td>16</td>
-<td>Anything, 90% off</td>
+<tr id="i-wyvern-leather-satchel">
+<td><span class="nm"><img class="gi gi-items" src="icons/ac920f321c41e291.png" alt="" width="41" height="31" title="Wyvern Leather Satchel"><span>Wyvern Leather Satchel</span></span></td>
+<td data-label="Leatherworking">100</td>
+<td data-label="Needs">25 Immaculate Wyvern Leather</td>
+<td data-label="Slots">16</td>
+<td data-label="Holds">Anything, 90% off</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/fe1845cf569e829b.png" alt="" title="Wyvern Leather Quiver">Wyvern Leather Quiver</td>
-<td>100</td>
-<td>20 Immaculate Wyvern Leather</td>
-<td>24</td>
-<td><img class="gi gi-items" src="icons/01cfd40515044c46.png" alt="" title="Arrows">Arrows, 99% off</td>
+<tr id="i-wyvern-leather-quiver">
+<td><span class="nm"><img class="gi gi-items" src="icons/fe1845cf569e829b.png" alt="" width="24" height="38" title="Wyvern Leather Quiver"><span>Wyvern Leather Quiver</span></span></td>
+<td data-label="Leatherworking">100</td>
+<td data-label="Needs">20 Immaculate Wyvern Leather</td>
+<td data-label="Slots">24</td>
+<td data-label="Holds">Arrows, 99% off</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/df6a6e7c72bf04e1.png" alt="" title="Adventurer&#x27;s Pack">Adventurer's Pack</td>
-<td>100</td>
-<td>40 Immaculate Wyvern Leather</td>
-<td>48</td>
-<td>Anything, 99% off</td>
+<tr id="i-adventurer-s-pack">
+<td><span class="nm"><img class="gi gi-items" src="icons/df6a6e7c72bf04e1.png" alt="" width="40" height="44" title="Adventurer&#x27;s Pack"><span>Adventurer's Pack</span></span></td>
+<td data-label="Leatherworking">100</td>
+<td data-label="Needs">40 Immaculate Wyvern Leather</td>
+<td data-label="Slots">48</td>
+<td data-label="Holds">Anything, 99% off</td>
 </tr>
 </tbody>
 </table></div>
 <p>The only quiver any trade makes is the Wyvern Leather Quiver at skill 100. A miner should make an Ore Pouch.</p>
 <p><strong>Quests that feed it</strong></p>
-<div class="tw"><table>
+<div class="tw c4 stack"><table>
 <thead>
 <tr>
 <th>Quest</th>
@@ -1141,18 +1148,18 @@ dragon sets at 100.</p>
 </tr>
 </thead>
 <tbody>
-<tr id="q-leatherworking-training"><td>Leatherworking Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer">AE Guides</a></span></td><td>The Leatherworking Trainer, Valinor (753,108)</td><td>Bring 10 Skinned Hides, 10 Leather, a Leather Cap, a Sling (Leatherworking 4), Leather Leggings (6), then kill the Goblin Leatherworker at Lanore</td><td>Knife, tools and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps</td></tr><tr class="pr"><td colspan="4"><details><summary>12 pictures of Leatherworking Training</summary><div class="pics"><a class="pic" href="img/a904a6b138f84.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Skinning Knife"><img loading="lazy" src="img/a904a6b138f84.t.webp" alt="Skinning Knife"><span>Skinning Knife</span><i>AE</i></a><a class="pic" href="img/a85f543ff8ffb.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Leatherworking Tools"><img loading="lazy" src="img/a85f543ff8ffb.t.webp" alt="Leatherworking Tools"><span>Leatherworking Tools</span><i>AE</i></a><a class="pic" href="img/a0e071364ffd8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Leathercrafting Guidebook"><img loading="lazy" src="img/a0e071364ffd8.t.webp" alt="Leathercrafting Guidebook"><span>Leathercrafting Guidebook</span><i>AE</i></a><a class="pic" href="img/a713a454d5a8f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Leatherworking Trainer"><img loading="lazy" src="img/a713a454d5a8f.t.webp" alt="Leatherworking Trainer"><span>Leatherworking Trainer</span><i>AE</i></a><a class="pic" href="img/a269af62972ab.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Carcass"><img loading="lazy" src="img/a269af62972ab.t.webp" alt="Carcass"><span>Carcass</span><i>AE</i></a><a class="pic" href="img/af452b3530da8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Tanning Vat"><img loading="lazy" src="img/af452b3530da8.t.webp" alt="Tanning Vat"><span>Tanning Vat</span><i>AE</i></a><a class="pic" href="img/ab60c29d83cc7.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Leather Workbench"><img loading="lazy" src="img/ab60c29d83cc7.t.webp" alt="Leather Workbench"><span>Leather Workbench</span><i>AE</i></a><a class="pic" href="img/a7ee685451158.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Leather Cap"><img loading="lazy" src="img/a7ee685451158.t.webp" alt="Leather Cap"><span>Leather Cap</span><i>AE</i></a><a class="pic" href="img/ac623a44b3824.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Leather Sling"><img loading="lazy" src="img/ac623a44b3824.t.webp" alt="Leather Sling"><span>Leather Sling</span><i>AE</i></a><a class="pic" href="img/a0e418c520f55.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Leather Leggings"><img loading="lazy" src="img/a0e418c520f55.t.webp" alt="Leather Leggings"><span>Leather Leggings</span><i>AE</i></a><a class="pic" href="img/a66d66ad99f43.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Goblin Leatherworker"><img loading="lazy" src="img/a66d66ad99f43.t.webp" alt="Goblin Leatherworker"><span>Goblin Leatherworker</span><i>AE</i></a><a class="pic" href="img/a7045bf0fc478.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" title="Map of the location of Goblin Leatherworker"><img loading="lazy" src="img/a7045bf0fc478.t.webp" alt="Map of the location of Goblin Leatherworker"><span>Map of the location of Goblin Leatherworker</span><i>AE</i></a></div></details></td></tr>
-<tr id="q-zebra-hide-gear"><td>Zebra Hide Gear</td><td>Patrick Darby, Newtown (Tides of Fate)</td><td>50 Panthers, then 30, 50 and 150 Zebra hides at Skinning 45, 55 and 65</td><td><img class="gi gi-items" src="icons/a6501820bbe8ee46.png" alt="" title="Zebra Hide Leggings">Zebra Hide Leggings, Cloak and Armor</td></tr>
+<tr id="q-leatherworking-training" class="has-pr"><td>Leatherworking Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer">AE Guides</a></span></td><td data-label="Where">The Leatherworking Trainer, Valinor (753,108)</td><td data-label="What">Bring 10 Skinned Hides, 10 Leather, a Leather Cap, a Sling (Leatherworking 4), Leather Leggings (6), then kill the Goblin Leatherworker at Lanore</td><td data-label="Gives">Knife, tools and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps</td></tr><tr class="pr"><td colspan="4"><details><summary>12 pictures of Leatherworking Training</summary><div class="pics"><a class="pic" href="img/a904a6b138f84.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Skinning Knife"><img loading="lazy" src="img/a904a6b138f84.t.webp" alt=""><span>Skinning Knife</span><i>AE</i></a><a class="pic" href="img/a85f543ff8ffb.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leatherworking Tools"><img loading="lazy" src="img/a85f543ff8ffb.t.webp" alt=""><span>Leatherworking Tools</span><i>AE</i></a><a class="pic" href="img/a0e071364ffd8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leathercrafting Guidebook"><img loading="lazy" src="img/a0e071364ffd8.t.webp" alt=""><span>Leathercrafting Guidebook</span><i>AE</i></a><a class="pic" href="img/a713a454d5a8f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leatherworking Trainer"><img loading="lazy" src="img/a713a454d5a8f.t.webp" alt=""><span>Leatherworking Trainer</span><i>AE</i></a><a class="pic" href="img/a269af62972ab.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Carcass"><img loading="lazy" src="img/a269af62972ab.t.webp" alt=""><span>Carcass</span><i>AE</i></a><a class="pic" href="img/af452b3530da8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Tanning Vat"><img loading="lazy" src="img/af452b3530da8.t.webp" alt=""><span>Tanning Vat</span><i>AE</i></a><a class="pic" href="img/ab60c29d83cc7.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Workbench"><img loading="lazy" src="img/ab60c29d83cc7.t.webp" alt=""><span>Leather Workbench</span><i>AE</i></a><a class="pic" href="img/a7ee685451158.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Cap"><img loading="lazy" src="img/a7ee685451158.t.webp" alt=""><span>Leather Cap</span><i>AE</i></a><a class="pic" href="img/ac623a44b3824.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Sling"><img loading="lazy" src="img/ac623a44b3824.t.webp" alt=""><span>Leather Sling</span><i>AE</i></a><a class="pic" href="img/a0e418c520f55.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Leggings"><img loading="lazy" src="img/a0e418c520f55.t.webp" alt=""><span>Leather Leggings</span><i>AE</i></a><a class="pic" href="img/a66d66ad99f43.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Goblin Leatherworker"><img loading="lazy" src="img/a66d66ad99f43.t.webp" alt=""><span>Goblin Leatherworker</span><i>AE</i></a><a class="pic" href="img/a7045bf0fc478.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Map of the location of Goblin Leatherworker"><img loading="lazy" src="img/a7045bf0fc478.t.webp" alt=""><span>Map of the location of Goblin Leatherworker</span><i>AE</i></a></div></details></td></tr>
+<tr id="q-zebra-hide-gear"><td>Zebra Hide Gear</td><td data-label="Where">Patrick Darby, Newtown (Tides of Fate)</td><td data-label="What">50 Panthers, then 30, 50 and 150 Zebra hides at Skinning 45, 55 and 65</td><td data-label="Gives"><img class="gi gi-items" src="icons/a6501820bbe8ee46.png" alt="" width="23" height="46" title="Zebra Hide Leggings">Zebra Hide Leggings, Cloak and Armor</td></tr>
 </tbody>
 </table></div>
-<h3 id="sewing"><img class="gi gi-item" src="icons/ba5b2c8063e9c0d0.png" alt="" title="Scissors">Sewing</h3>
+<h3 id="sewing"><img class="gi gi-item" src="icons/ba5b2c8063e9c0d0.png" alt="" width="36" height="24" style="height:24px;max-height:none" title="Scissors">Sewing</h3>
 <p><strong>Worth it?</strong> For bandages, from the first day: one piece of Cloth makes ten of them at skill 0, and since 2026
 your First Aid bonus counts when you heal with them. Beyond that it is the mage's trade: the wool set gives
 Intelligence at level 10, and the silk robes are as good as a mage's quest robe. The chain is the longest of all
 (grow or find the fibre, spin, weave, sew), so start it after the others. Trainers and Taskmasters call the
 trade Tailoring.</p>
 <p><strong>Where the cloth comes from</strong></p>
-<div class="tw"><table>
+<div class="tw c4 stack"><table>
 <thead>
 <tr>
 <th>Fibre</th>
@@ -1163,34 +1170,34 @@ trade Tailoring.</p>
 </thead>
 <tbody>
 <tr>
-<td><img class="gi gi-items" src="icons/090dc61e7285a2ec.png" alt="" title="Cotton">Cotton</td>
-<td>Grown from Cotton Seed, which farm shops sell; or buy String from the provisioner Whiliam Rosen on Valinor</td>
-<td>String</td>
-<td>Cloth</td>
+<td><span class="nm"><img class="gi gi-items" src="icons/090dc61e7285a2ec.png" alt="" width="13" height="13" title="Cotton"><span>Cotton</span></span></td>
+<td data-label="From">Grown from Cotton Seed, which farm shops sell; or buy String from the provisioner Whiliam Rosen on Valinor</td>
+<td data-label="Spun into">String</td>
+<td data-label="Woven into">Cloth</td>
 </tr>
 <tr>
-<td><img class="gi gi-items" src="icons/385391c79706d308.png" alt="" title="Wool">Wool</td>
-<td>Sheared from Sheep and Rams with Shears. The animal lives and can be sheared again, and a higher Leadership gives more wool. Valinor's Tailoring Trainer explains it if you speak to her again</td>
-<td><img class="gi gi-items" src="icons/a60592cec9106313.png" alt="" title="Woolen Yarn">Woolen Yarn</td>
-<td><img class="gi gi-items" src="icons/fd571dd663180319.png" alt="" title="Woolen Fabric">Woolen Fabric</td>
+<td><span class="nm"><img class="gi gi-items" src="icons/385391c79706d308.png" alt="" width="15" height="12" title="Wool"><span>Wool</span></span></td>
+<td data-label="From">Sheared from Sheep and Rams with Shears. The animal lives and can be sheared again, and a higher Leadership gives more wool. Valinor's Tailoring Trainer explains it if you speak to her again</td>
+<td data-label="Spun into"><img class="gi gi-items" src="icons/a60592cec9106313.png" alt="" width="18" height="17" title="Woolen Yarn">Woolen Yarn</td>
+<td data-label="Woven into"><img class="gi gi-items" src="icons/fd571dd663180319.png" alt="" width="27" height="20" title="Woolen Fabric">Woolen Fabric</td>
 </tr>
 <tr>
-<td><img class="gi gi-items" src="icons/28bfbb99d5ee0b9a.png" alt="" title="Raw Silk">Raw Silk</td>
-<td>Dropped by spiders: Dredge Spider (level 1), Spider (3), Cave Spider (8), Black Widow Hatchling (9). Spiders roam Valinor and the country around Krog and Silvest, Black Widow Hatchlings the woods around Whisperdale</td>
-<td><img class="gi gi-items" src="icons/1088a9bf03595525.png" alt="" title="Silk Thread">Silk Thread</td>
-<td><img class="gi gi-items" src="icons/017d215a155dcb51.png" alt="" title="Silk Cloth">Silk Cloth</td>
+<td><span class="nm"><img class="gi gi-items" src="icons/28bfbb99d5ee0b9a.png" alt="" width="12" height="12" title="Raw Silk"><span>Raw Silk</span></span></td>
+<td data-label="From">Dropped by spiders: Dredge Spider (level 1), Spider (3), Cave Spider (8), Black Widow Hatchling (9). Spiders roam Valinor and the country around Krog and Silvest, Black Widow Hatchlings the woods around Whisperdale</td>
+<td data-label="Spun into"><img class="gi gi-items" src="icons/1088a9bf03595525.png" alt="" width="20" height="10" title="Silk Thread">Silk Thread</td>
+<td data-label="Woven into"><img class="gi gi-items" src="icons/017d215a155dcb51.png" alt="" width="27" height="20" title="Silk Cloth">Silk Cloth</td>
 </tr>
 <tr>
-<td><img class="gi gi-items" src="icons/33f255ef1310a808.png" alt="" title="Malacinth Flax">Malacinth Flax</td>
-<td>A plant grown from seed found with Foraging 25 and planted with Planting 30</td>
-<td><img class="gi gi-items" src="icons/b7091ea364ac2490.png" alt="" title="Malacinth Twine">Malacinth Twine</td>
-<td><img class="gi gi-items" src="icons/1b25f946ebd8233f.png" alt="" title="Malacinth Fabric">Malacinth Fabric</td>
+<td><span class="nm"><img class="gi gi-items" src="icons/33f255ef1310a808.png" alt="" width="29" height="25" title="Malacinth Flax"><span>Malacinth Flax</span></span></td>
+<td data-label="From">A plant grown from seed found with Foraging 25 and planted with Planting 25</td>
+<td data-label="Spun into"><img class="gi gi-items" src="icons/b7091ea364ac2490.png" alt="" width="20" height="10" title="Malacinth Twine">Malacinth Twine</td>
+<td data-label="Woven into"><img class="gi gi-items" src="icons/1b25f946ebd8233f.png" alt="" width="38" height="28" title="Malacinth Fabric">Malacinth Fabric</td>
 </tr>
 <tr>
 <td>Hemp</td>
-<td>Grown from Hemp Seed, a rare find in sea chests</td>
-<td><img class="gi gi-items" src="icons/08121ad021c9d1f5.png" alt="" title="Hemp Yarn">Hemp Yarn</td>
-<td><img class="gi gi-items" src="icons/bcc1810642a29a22.png" alt="" title="Hemp Cloth">Hemp Cloth</td>
+<td data-label="From">Grown from Hemp Seed, a rare find in sea chests</td>
+<td data-label="Spun into"><img class="gi gi-items" src="icons/08121ad021c9d1f5.png" alt="" width="20" height="20" title="Hemp Yarn">Hemp Yarn</td>
+<td data-label="Woven into"><img class="gi gi-items" src="icons/bcc1810642a29a22.png" alt="" width="38" height="28" title="Hemp Cloth">Hemp Cloth</td>
 </tr>
 </tbody>
 </table></div>
@@ -1201,7 +1208,7 @@ of "Oozing on the Job".</p>
 cloth. Provisioners sell Scissors, a smith forges them at skill 16, and the Tailoring Trainer on Valinor
 (736,108) hands a pair out during her quest. Spinning and Weaving are skills of their own and rise as you go.</p>
 <p><strong>The fastest ladder</strong></p>
-<div class="tw"><table>
+<div class="tw c5 stack"><table>
 <thead>
 <tr>
 <th>Sewing skill</th>
@@ -1214,57 +1221,57 @@ cloth. Provisioners sell Scissors, a smith forges them at skill 16, and the Tail
 <tbody>
 <tr>
 <td>0 to 3</td>
-<td>Silk Cap if you have silk; Bandage if you have cotton</td>
-<td>1 Silk Cloth; 1 Cloth</td>
-<td>4,283; 2,483</td>
-<td>Bandages are worth having whatever they teach</td>
+<td data-label="Make">Silk Cap if you have silk; Bandage if you have cotton</td>
+<td data-label="Needs">1 Silk Cloth; 1 Cloth</td>
+<td data-label="Figure per cloth">4,283; 2,483</td>
+<td data-label="Why">Bandages are worth having whatever they teach</td>
 </tr>
 <tr>
 <td>1 to 3</td>
-<td><img class="gi gi-items" src="icons/a625e4b4ee9478dc.png" alt="" title="Cloth Gloves">Cloth Gloves</td>
-<td>1 Cloth</td>
-<td>3,283</td>
-<td>The better cotton recipe</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/a625e4b4ee9478dc.png" alt="" width="28" height="24" title="Cloth Gloves">Cloth Gloves</td>
+<td data-label="Needs">1 Cloth</td>
+<td data-label="Figure per cloth">3,283</td>
+<td data-label="Why">The better cotton recipe</td>
 </tr>
 <tr>
 <td>3 to 4</td>
-<td><img class="gi gi-items" src="icons/50ac8650108304b1.png" alt="" title="Cloth Bag">Cloth Bag</td>
-<td>1 Cloth</td>
-<td>4,230</td>
-<td>An 8-slot bag each time</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/50ac8650108304b1.png" alt="" width="18" height="24" title="Cloth Bag">Cloth Bag</td>
+<td data-label="Needs">1 Cloth</td>
+<td data-label="Figure per cloth">4,230</td>
+<td data-label="Why">An 8-slot bag each time</td>
 </tr>
 <tr>
 <td>4 to 9</td>
-<td><img class="gi gi-items" src="icons/338534fab2053eb7.png" alt="" title="Silk Bandage">Silk Bandage</td>
-<td>1 Silk Cloth</td>
-<td>4,550</td>
-<td></td>
+<td data-label="Make"><img class="gi gi-items" src="icons/338534fab2053eb7.png" alt="" width="14" height="9" title="Silk Bandage">Silk Bandage</td>
+<td data-label="Needs">1 Silk Cloth</td>
+<td data-label="Figure per cloth">4,550</td>
+<td data-label="Why"></td>
 </tr>
 <tr>
 <td>9 to 12</td>
-<td><img class="gi gi-items" src="icons/ab133b16c4639d22.png" alt="" title="Woolen Gloves">Woolen Gloves</td>
-<td>1 Woolen Fabric</td>
-<td>4,539</td>
-<td>A set piece</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/ab133b16c4639d22.png" alt="" width="26" height="20" title="Woolen Gloves">Woolen Gloves</td>
+<td data-label="Needs">1 Woolen Fabric</td>
+<td data-label="Figure per cloth">4,539</td>
+<td data-label="Why">A set piece</td>
 </tr>
 <tr>
 <td>12 on</td>
-<td><img class="gi gi-items" src="icons/45f227be7f0c65ad.png" alt="" title="Woolen Slippers">Woolen Slippers</td>
-<td>1 Woolen Fabric</td>
-<td>4,935</td>
-<td>A set piece. Nothing of two or more cloths comes near: Silk Pants (17) 3,376, Silk Tunic (23) 2,331</td>
+<td data-label="Make"><img class="gi gi-items" src="icons/45f227be7f0c65ad.png" alt="" width="23" height="18" title="Woolen Slippers">Woolen Slippers</td>
+<td data-label="Needs">1 Woolen Fabric</td>
+<td data-label="Figure per cloth">4,935</td>
+<td data-label="Why">A set piece. Nothing of two or more cloths comes near: Silk Pants (17) 3,376, Silk Tunic (23) 2,331</td>
 </tr>
 <tr>
 <td>25 on, with Malacinth</td>
-<td>Superior Cloth Cap (25), Superior Cloth Gloves (34)</td>
-<td>2 Malacinth Fabric</td>
-<td>3,616, 3,839</td>
-<td>The best use of Malacinth Fabric</td>
+<td data-label="Make">Superior Cloth Cap (25), Superior Cloth Gloves (34)</td>
+<td data-label="Needs">2 Malacinth Fabric</td>
+<td data-label="Figure per cloth">3,616, 3,839</td>
+<td data-label="Why">The best use of Malacinth Fabric until the Gem Bag (64), at 5,000 a piece</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Useful gear</strong></p>
-<div class="tw"><table>
+<div class="tw c6 stack"><table>
 <thead>
 <tr>
 <th>Item</th>
@@ -1276,173 +1283,173 @@ cloth. Provisioners sell Scissors, a smith forges them at skill 16, and the Tail
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><img class="gi gi-items" src="icons/999baa017fee0154.png" alt="" title="Bandage">Bandage</td>
-<td>0</td>
-<td>1 Cloth, makes 10</td>
-<td>none</td>
-<td>Heals</td>
-<td>Everyone</td>
+<tr id="i-bandage">
+<td><span class="nm"><img class="gi gi-items" src="icons/999baa017fee0154.png" alt="" width="14" height="9" title="Bandage"><span>Bandage</span></span></td>
+<td data-label="Sewing">0</td>
+<td data-label="Needs to make">1 Cloth, makes 10</td>
+<td data-label="Needs to wear">none</td>
+<td data-label="Stats">Heals</td>
+<td data-label="Good for">Everyone</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/cbdb040a2cd30c34.png" alt="" title="Woolen Cap">Woolen Cap</td>
-<td>2</td>
-<td>1 Woolen Fabric</td>
-<td>Level 10, Int 7</td>
-<td>+1 Int, armor 9</td>
-<td>The wool set</td>
+<tr id="i-woolen-cap">
+<td><span class="nm"><img class="gi gi-items" src="icons/cbdb040a2cd30c34.png" alt="" width="12" height="9" title="Woolen Cap"><span>Woolen Cap</span></span></td>
+<td data-label="Sewing">2</td>
+<td data-label="Needs to make">1 Woolen Fabric</td>
+<td data-label="Needs to wear">Level 10, Int 7</td>
+<td data-label="Stats">+1 Int, armor 9</td>
+<td data-label="Good for">The wool set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/338534fab2053eb7.png" alt="" title="Silk Bandage">Silk Bandage</td>
-<td>4</td>
-<td>1 Silk Cloth, makes 10</td>
-<td>none</td>
-<td>Heals</td>
-<td></td>
+<tr id="i-silk-bandage">
+<td><span class="nm"><img class="gi gi-items" src="icons/338534fab2053eb7.png" alt="" width="14" height="9" title="Silk Bandage"><span>Silk Bandage</span></span></td>
+<td data-label="Sewing">4</td>
+<td data-label="Needs to make">1 Silk Cloth, makes 10</td>
+<td data-label="Needs to wear">none</td>
+<td data-label="Stats">Heals</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/ab133b16c4639d22.png" alt="" title="Woolen Gloves">Woolen Gloves</td>
-<td>9</td>
-<td>1 Woolen Fabric</td>
-<td>Level 10, Int 7</td>
-<td>+1 Int, armor 7</td>
-<td>The wool set</td>
+<tr id="i-woolen-gloves">
+<td><span class="nm"><img class="gi gi-items" src="icons/ab133b16c4639d22.png" alt="" width="26" height="20" title="Woolen Gloves"><span>Woolen Gloves</span></span></td>
+<td data-label="Sewing">9</td>
+<td data-label="Needs to make">1 Woolen Fabric</td>
+<td data-label="Needs to wear">Level 10, Int 7</td>
+<td data-label="Stats">+1 Int, armor 7</td>
+<td data-label="Good for">The wool set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/27d152f4ca46a7ce.png" alt="" title="Woolen Sash">Woolen Sash</td>
-<td>11</td>
-<td>2 Woolen Fabric</td>
-<td>Level 10, Int 7</td>
-<td>+1 Int, +3 Nature, armor 5</td>
-<td>The wool set</td>
+<tr id="i-woolen-sash">
+<td><span class="nm"><img class="gi gi-items" src="icons/27d152f4ca46a7ce.png" alt="" width="26" height="20" title="Woolen Sash"><span>Woolen Sash</span></span></td>
+<td data-label="Sewing">11</td>
+<td data-label="Needs to make">2 Woolen Fabric</td>
+<td data-label="Needs to wear">Level 10, Int 7</td>
+<td data-label="Stats">+1 Int, +3 Nature, armor 5</td>
+<td data-label="Good for">The wool set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/45f227be7f0c65ad.png" alt="" title="Woolen Slippers">Woolen Slippers</td>
-<td>12</td>
-<td>1 Woolen Fabric</td>
-<td>Level 10, Int 7</td>
-<td>+1 Int, armor 4</td>
-<td>The wool set</td>
+<tr id="i-woolen-slippers">
+<td><span class="nm"><img class="gi gi-items" src="icons/45f227be7f0c65ad.png" alt="" width="23" height="18" title="Woolen Slippers"><span>Woolen Slippers</span></span></td>
+<td data-label="Sewing">12</td>
+<td data-label="Needs to make">1 Woolen Fabric</td>
+<td data-label="Needs to wear">Level 10, Int 7</td>
+<td data-label="Stats">+1 Int, armor 4</td>
+<td data-label="Good for">The wool set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/414eda5a13726933.png" alt="" title="Silk Gloves">Silk Gloves</td>
-<td>13</td>
-<td>2 Silk Cloth</td>
-<td>none</td>
-<td>+2 Int +1 Con, armor 8</td>
-<td>A mage's hands from level 1</td>
+<tr id="i-silk-gloves">
+<td><span class="nm"><img class="gi gi-items" src="icons/414eda5a13726933.png" alt="" width="28" height="24" title="Silk Gloves"><span>Silk Gloves</span></span></td>
+<td data-label="Sewing">13</td>
+<td data-label="Needs to make">2 Silk Cloth</td>
+<td data-label="Needs to wear">none</td>
+<td data-label="Stats">+2 Int +1 Con, armor 8</td>
+<td data-label="Good for">A mage's hands from level 1</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/1f2b8b7c7321fcee.png" alt="" title="Woolen Cloak">Woolen Cloak</td>
-<td>15</td>
-<td>3 Woolen Fabric</td>
-<td>Level 10, Int 7</td>
-<td>+1 Int, armor 3</td>
-<td>The wool set</td>
+<tr id="i-woolen-cloak">
+<td><span class="nm"><img class="gi gi-items" src="icons/1f2b8b7c7321fcee.png" alt="" width="10" height="26" title="Woolen Cloak"><span>Woolen Cloak</span></span></td>
+<td data-label="Sewing">15</td>
+<td data-label="Needs to make">3 Woolen Fabric</td>
+<td data-label="Needs to wear">Level 10, Int 7</td>
+<td data-label="Stats">+1 Int, armor 3</td>
+<td data-label="Good for">The wool set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/e70667b6ecaa8f29.png" alt="" title="Woolen Pants">Woolen Pants</td>
-<td>15</td>
-<td>2 Woolen Fabric</td>
-<td>Level 10, Int 7</td>
-<td>+1 Int, armor 10</td>
-<td>The wool set</td>
+<tr id="i-woolen-pants">
+<td><span class="nm"><img class="gi gi-items" src="icons/e70667b6ecaa8f29.png" alt="" width="14" height="30" title="Woolen Pants"><span>Woolen Pants</span></span></td>
+<td data-label="Sewing">15</td>
+<td data-label="Needs to make">2 Woolen Fabric</td>
+<td data-label="Needs to wear">Level 10, Int 7</td>
+<td data-label="Stats">+1 Int, armor 10</td>
+<td data-label="Good for">The wool set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/7656e691169c1904.png" alt="" title="Silk Sash">Silk Sash</td>
-<td>16</td>
-<td>2 Silk Cloth</td>
-<td>none</td>
-<td>+1 Int, armor 6</td>
-<td></td>
+<tr id="i-silk-sash">
+<td><span class="nm"><img class="gi gi-items" src="icons/7656e691169c1904.png" alt="" width="25" height="25" title="Silk Sash"><span>Silk Sash</span></span></td>
+<td data-label="Sewing">16</td>
+<td data-label="Needs to make">2 Silk Cloth</td>
+<td data-label="Needs to wear">none</td>
+<td data-label="Stats">+1 Int, armor 6</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/cfba5f721daddf68.png" alt="" title="Silk Pants">Silk Pants</td>
-<td>17</td>
-<td>2 Silk Cloth</td>
-<td>Level 15</td>
-<td>+1 Str +1 Int, armor 8</td>
-<td></td>
+<tr id="i-silk-pants">
+<td><span class="nm"><img class="gi gi-items" src="icons/cfba5f721daddf68.png" alt="" width="17" height="28" title="Silk Pants"><span>Silk Pants</span></span></td>
+<td data-label="Sewing">17</td>
+<td data-label="Needs to make">2 Silk Cloth</td>
+<td data-label="Needs to wear">Level 15</td>
+<td data-label="Stats">+1 Str +1 Int, armor 8</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/441533e81969819c.png" alt="" title="Long Cape">Long Cape</td>
-<td>18</td>
-<td>2 Silk Cloth</td>
-<td>Level 10, Str 7</td>
-<td>+1 Str, armor 3</td>
-<td>A cloak for the steel set</td>
+<tr id="i-long-cape">
+<td><span class="nm"><img class="gi gi-items" src="icons/441533e81969819c.png" alt="" width="10" height="27" title="Long Cape"><span>Long Cape</span></span></td>
+<td data-label="Sewing">18</td>
+<td data-label="Needs to make">2 Silk Cloth</td>
+<td data-label="Needs to wear">Level 10, Str 7</td>
+<td data-label="Stats">+1 Str, armor 3</td>
+<td data-label="Good for">A cloak for the steel set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/33010076ab9403f1.png" alt="" title="Silk Tunic">Silk Tunic</td>
-<td>23</td>
-<td>3 Silk Cloth</td>
-<td>Level 15</td>
-<td>+1 Str +2 Int +1 Con, armor 11</td>
-<td></td>
+<tr id="i-silk-tunic">
+<td><span class="nm"><img class="gi gi-items" src="icons/33010076ab9403f1.png" alt="" width="19" height="29" title="Silk Tunic"><span>Silk Tunic</span></span></td>
+<td data-label="Sewing">23</td>
+<td data-label="Needs to make">3 Silk Cloth</td>
+<td data-label="Needs to wear">Level 15</td>
+<td data-label="Stats">+1 Str +2 Int +1 Con, armor 11</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/954d8319e225846b.png" alt="" title="Yellow Silk Robe">Yellow Silk Robe</td>
-<td>23</td>
-<td>15 Silk Cloth</td>
-<td>Level 10</td>
-<td>+4 Int, armor 13</td>
-<td></td>
+<tr id="i-yellow-silk-robe">
+<td><span class="nm"><img class="gi gi-items" src="icons/954d8319e225846b.png" alt="" width="14" height="28" title="Yellow Silk Robe"><span>Yellow Silk Robe</span></span></td>
+<td data-label="Sewing">23</td>
+<td data-label="Needs to make">15 Silk Cloth</td>
+<td data-label="Needs to wear">Level 10</td>
+<td data-label="Stats">+4 Int, armor 13</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/e16f5ec92025dae7.png" alt="" title="Woolen Robe">Woolen Robe</td>
-<td>27</td>
-<td>4 Woolen Fabric</td>
-<td>Level 10, Int 7</td>
-<td>+1 Int, armor 15</td>
-<td>The wool set</td>
+<tr id="i-woolen-robe">
+<td><span class="nm"><img class="gi gi-items" src="icons/e16f5ec92025dae7.png" alt="" width="24" height="33" title="Woolen Robe"><span>Woolen Robe</span></span></td>
+<td data-label="Sewing">27</td>
+<td data-label="Needs to make">4 Woolen Fabric</td>
+<td data-label="Needs to wear">Level 10, Int 7</td>
+<td data-label="Stats">+1 Int, armor 15</td>
+<td data-label="Good for">The wool set</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/51140f9e4fd37ff4.png" alt="" title="Silk Dress">Silk Dress</td>
-<td>29</td>
-<td>3 Silk Cloth</td>
-<td>Level 25</td>
-<td>+2 Str +2 Int +1 Con, armor 15</td>
-<td></td>
+<tr id="i-silk-dress">
+<td><span class="nm"><img class="gi gi-items" src="icons/51140f9e4fd37ff4.png" alt="" width="14" height="40" title="Silk Dress"><span>Silk Dress</span></span></td>
+<td data-label="Sewing">29</td>
+<td data-label="Needs to make">3 Silk Cloth</td>
+<td data-label="Needs to wear">Level 25</td>
+<td data-label="Stats">+2 Str +2 Int +1 Con, armor 15</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/7937caada414f897.png" alt="" title="Silken Robe"><strong>Silken Robe</strong></td>
-<td>31</td>
-<td>4 Silk Cloth</td>
-<td>none</td>
-<td>+2 Str +5 Int +2 Con, armor 23</td>
-<td>See below</td>
+<tr id="i-silken-robe">
+<td><span class="nm"><img class="gi gi-items" src="icons/7937caada414f897.png" alt="" width="24" height="35" title="Silken Robe"><span><strong>Silken Robe</strong></span></span></td>
+<td data-label="Sewing">31</td>
+<td data-label="Needs to make">4 Silk Cloth</td>
+<td data-label="Needs to wear">none</td>
+<td data-label="Stats">+2 Str +5 Int +2 Con, armor 23</td>
+<td data-label="Good for">See below</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/e99a229339724871.png" alt="" title="Long Silk Cape">Long Silk Cape</td>
-<td>33</td>
-<td>8 Silk Cloth</td>
-<td>Level 25</td>
-<td>+4 Int +1 Con, armor 11</td>
-<td></td>
+<tr id="i-long-silk-cape">
+<td><span class="nm"><img class="gi gi-items" src="icons/e99a229339724871.png" alt="" width="10" height="26" title="Long Silk Cape"><span>Long Silk Cape</span></span></td>
+<td data-label="Sewing">33</td>
+<td data-label="Needs to make">8 Silk Cloth</td>
+<td data-label="Needs to wear">Level 25</td>
+<td data-label="Stats">+4 Int +1 Con, armor 11</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/834ad6179c2c8f0c.png" alt="" title="Mystic Gloves">Mystic Gloves</td>
-<td>39</td>
-<td>6 Malacinth Fabric</td>
-<td>Level 16, Int 25</td>
-<td>+2 Int, armor 14</td>
-<td></td>
+<tr id="i-mystic-gloves">
+<td><span class="nm"><img class="gi gi-items" src="icons/834ad6179c2c8f0c.png" alt="" width="28" height="24" title="Mystic Gloves"><span>Mystic Gloves</span></span></td>
+<td data-label="Sewing">39</td>
+<td data-label="Needs to make">6 Malacinth Fabric</td>
+<td data-label="Needs to wear">Level 16, Int 25</td>
+<td data-label="Stats">+2 Int, armor 14</td>
+<td data-label="Good for"></td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/8d1c7aef104a4537.png" alt="" title="Mystic Robe">Mystic Robe</td>
-<td>43</td>
-<td>8 Malacinth Fabric</td>
-<td>Level 24</td>
-<td>+10 Int, armor 20</td>
-<td>A mage's chest after the Clockwork Robe</td>
+<tr id="i-mystic-robe">
+<td><span class="nm"><img class="gi gi-items" src="icons/8d1c7aef104a4537.png" alt="" width="14" height="27" title="Mystic Robe"><span>Mystic Robe</span></span></td>
+<td data-label="Sewing">43</td>
+<td data-label="Needs to make">8 Malacinth Fabric</td>
+<td data-label="Needs to wear">Level 24</td>
+<td data-label="Stats">+10 Int, armor 20</td>
+<td data-label="Good for">A mage's chest after the Clockwork Robe</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/a2edadbc822fff89.png" alt="" title="Enchanted Mage&#x27;s Cape">Enchanted Mage's Cape</td>
-<td>48</td>
-<td>12 Imbued Malacinth</td>
-<td>Level 13</td>
-<td>+5 Int, armor 8</td>
-<td></td>
+<tr id="i-enchanted-mage-s-cape">
+<td><span class="nm"><img class="gi gi-items" src="icons/a2edadbc822fff89.png" alt="" width="15" height="33" title="Enchanted Mage&#x27;s Cape"><span>Enchanted Mage's Cape</span></span></td>
+<td data-label="Sewing">48</td>
+<td data-label="Needs to make">12 Imbued Malacinth</td>
+<td data-label="Needs to wear">Level 13</td>
+<td data-label="Stats">+5 Int, armor 8</td>
+<td data-label="Good for"></td>
 </tr>
 </tbody>
 </table></div>
@@ -1454,7 +1461,7 @@ early and the Silken Robe later; one who does not should ask a tailor for the ro
 <p>Further up the skill: the Shadoweave set (47 to 60, level 30 to 50, Int 50 to 100, up to +16 Int on the robe;
 Talazar's Revenge), Shimmering Silk and Verdant Soluri (58 to 92), Moonsilk (81 to 96, level 95), sails.</p>
 <p><strong>Containers</strong></p>
-<div class="tw"><table>
+<div class="tw c5 stack"><table>
 <thead>
 <tr>
 <th>Container</th>
@@ -1465,73 +1472,73 @@ Talazar's Revenge), Shimmering Silk and Verdant Soluri (58 to 92), Moonsilk (81 
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><img class="gi gi-items" src="icons/50ac8650108304b1.png" alt="" title="Cloth Bag">Cloth Bag</td>
-<td>3</td>
-<td>1 Cloth</td>
-<td>8</td>
-<td>Anything</td>
+<tr id="i-cloth-bag">
+<td><span class="nm"><img class="gi gi-items" src="icons/50ac8650108304b1.png" alt="" width="18" height="24" title="Cloth Bag"><span>Cloth Bag</span></span></td>
+<td data-label="Sewing">3</td>
+<td data-label="Needs">1 Cloth</td>
+<td data-label="Slots">8</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/90d840a4b1c566c6.png" alt="" title="Seed Bag">Seed Bag</td>
-<td>15</td>
-<td>2 Woolen Fabric</td>
-<td>28</td>
-<td>Seeds</td>
+<tr id="i-seed-bag">
+<td><span class="nm"><img class="gi gi-items" src="icons/90d840a4b1c566c6.png" alt="" width="22" height="27" title="Seed Bag"><span>Seed Bag</span></span></td>
+<td data-label="Sewing">15</td>
+<td data-label="Needs">2 Woolen Fabric</td>
+<td data-label="Slots">28</td>
+<td data-label="Holds">Seeds</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/d13715040e7d151d.png" alt="" title="Laundry Bag">Laundry Bag</td>
-<td>38</td>
-<td>5 Malacinth Fabric</td>
-<td>24</td>
-<td>Cloth items</td>
+<tr id="i-laundry-bag">
+<td><span class="nm"><img class="gi gi-items" src="icons/d13715040e7d151d.png" alt="" width="15" height="28" title="Laundry Bag"><span>Laundry Bag</span></span></td>
+<td data-label="Sewing">38</td>
+<td data-label="Needs">5 Malacinth Fabric</td>
+<td data-label="Slots">24</td>
+<td data-label="Holds">Cloth items</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/3e802b104fcdc009.png" alt="" title="Cloth Sack">Cloth Sack</td>
-<td>42</td>
-<td>10 Silk Cloth</td>
-<td>16</td>
-<td>Anything</td>
+<tr id="i-cloth-sack">
+<td><span class="nm"><img class="gi gi-items" src="icons/3e802b104fcdc009.png" alt="" width="15" height="26" title="Cloth Sack"><span>Cloth Sack</span></span></td>
+<td data-label="Sewing">42</td>
+<td data-label="Needs">10 Silk Cloth</td>
+<td data-label="Slots">16</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/542d75c59749a979.png" alt="" title="Gem Bag">Gem Bag</td>
-<td>64</td>
-<td>3 Malacinth Fabric</td>
-<td>16</td>
-<td>Gems</td>
+<tr id="i-gem-bag">
+<td><span class="nm"><img class="gi gi-items" src="icons/542d75c59749a979.png" alt="" width="16" height="25" title="Gem Bag"><span>Gem Bag</span></span></td>
+<td data-label="Sewing">64</td>
+<td data-label="Needs">3 Malacinth Fabric</td>
+<td data-label="Slots">16</td>
+<td data-label="Holds">Gems</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/3f537760b00b89a7.png" alt="" title="Rune Bag">Rune Bag</td>
-<td>69</td>
-<td>15 Imbued Malacinth</td>
-<td>24</td>
-<td>Runes, a quarter of the weight</td>
+<tr id="i-rune-bag">
+<td><span class="nm"><img class="gi gi-items" src="icons/3f537760b00b89a7.png" alt="" width="18" height="22" title="Rune Bag"><span>Rune Bag</span></span></td>
+<td data-label="Sewing">69</td>
+<td data-label="Needs">15 Imbued Malacinth</td>
+<td data-label="Slots">24</td>
+<td data-label="Holds">Runes, a quarter of the weight</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/0213226cd03f7f98.png" alt="" title="Bag of Many Things">Bag of Many Things</td>
-<td>70</td>
-<td>6 Malacinth Fabric</td>
-<td>32</td>
-<td>Anything</td>
+<tr id="i-bag-of-many-things">
+<td><span class="nm"><img class="gi gi-items" src="icons/0213226cd03f7f98.png" alt="" width="10" height="20" title="Bag of Many Things"><span>Bag of Many Things</span></span></td>
+<td data-label="Sewing">70</td>
+<td data-label="Needs">6 Malacinth Fabric</td>
+<td data-label="Slots">32</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/c68a56c10b923c55.png" alt="" title="Large Sack">Large Sack</td>
-<td>73</td>
-<td>12 Silk Cloth</td>
-<td>8</td>
-<td>Anything</td>
+<tr id="i-large-sack">
+<td><span class="nm"><img class="gi gi-items" src="icons/c68a56c10b923c55.png" alt="" width="13" height="22" title="Large Sack"><span>Large Sack</span></span></td>
+<td data-label="Sewing">73</td>
+<td data-label="Needs">12 Silk Cloth</td>
+<td data-label="Slots">8</td>
+<td data-label="Holds">Anything</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/6e0c10ce0ffd1983.png" alt="" title="Hemp Sack">Hemp Sack</td>
-<td>100</td>
-<td>20 Hemp Cloth</td>
-<td>72</td>
-<td>Anything (Tides of Fate)</td>
+<tr id="i-hemp-sack">
+<td><span class="nm"><img class="gi gi-items" src="icons/6e0c10ce0ffd1983.png" alt="" width="29" height="36" title="Hemp Sack"><span>Hemp Sack</span></span></td>
+<td data-label="Sewing">100</td>
+<td data-label="Needs">20 Hemp Cloth</td>
+<td data-label="Slots">72</td>
+<td data-label="Holds">Anything (Tides of Fate)</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Quests that feed it</strong></p>
-<div class="tw"><table>
+<div class="tw c4 stack"><table>
 <thead>
 <tr>
 <th>Quest</th>
@@ -1541,12 +1548,12 @@ Talazar's Revenge), Shimmering Silk and Verdant Soluri (58 to 92), Moonsilk (81 
 </tr>
 </thead>
 <tbody>
-<tr id="q-tailor-training"><td>Tailor Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer">AE Guides</a></span></td><td>The Tailoring Trainer, Valinor (736,108)</td><td>Bring 10 Raw Silk, 20 String spun from cotton, 10 Woolen Fabric, 20 Bandages, a Short Cloak (Sewing 4), a Cloth Dress (7) for Lord Trembley's daughter. No fight</td><td>Scissors on the way</td></tr><tr class="pr"><td colspan="4"><details><summary>11 pictures of Tailor Training</summary><div class="pics"><a class="pic" href="img/adb50ac6b7eb9.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" title="Scissors"><img loading="lazy" src="img/adb50ac6b7eb9.t.webp" alt="Scissors"><span>Scissors</span><i>AE</i></a><a class="pic" href="img/a6855b1e66fc8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" title="Tailoring Trainer"><img loading="lazy" src="img/a6855b1e66fc8.t.webp" alt="Tailoring Trainer"><span>Tailoring Trainer</span><i>AE</i></a><a class="pic" href="img/af01449ea0940.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" title="Raw Silk"><img loading="lazy" src="img/af01449ea0940.t.webp" alt="Raw Silk"><span>Raw Silk</span><i>AE</i></a><a class="pic" href="img/adede50ed0770.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" title="Spinning Wheel"><img loading="lazy" src="img/adede50ed0770.t.webp" alt="Spinning Wheel"><span>Spinning Wheel</span><i>AE</i></a><a class="pic" href="img/a5164da786958.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" title="Silk Thread"><img loading="lazy" src="img/a5164da786958.t.webp" alt="Silk Thread"><span>Silk Thread</span><i>AE</i></a><a class="pic" href="img/affa016b8b062.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" title="Loom"><img loading="lazy" src="img/affa016b8b062.t.webp" alt="Loom"><span>Loom</span><i>AE</i></a><a class="pic" href="img/a2cb454e98158.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" title="Silk Cloth"><img loading="lazy" src="img/a2cb454e98158.t.webp" alt="Silk Cloth"><span>Silk Cloth</span><i>AE</i></a><a class="pic" href="img/a07e6c4ef9e8e.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" title=""><img loading="lazy" src="img/a07e6c4ef9e8e.t.webp" alt=""><span></span><i>AE</i></a><a class="pic" href="img/abe0778a99ab0.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" title="Silk Cap"><img loading="lazy" src="img/abe0778a99ab0.t.webp" alt="Silk Cap"><span>Silk Cap</span><i>AE</i></a><a class="pic" href="img/a30899e828f27.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" title="Cloth"><img loading="lazy" src="img/a30899e828f27.t.webp" alt="Cloth"><span>Cloth</span><i>AE</i></a><a class="pic" href="img/a86eab7a933c2.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" title="Cloth Dress"><img loading="lazy" src="img/a86eab7a933c2.t.webp" alt="Cloth Dress"><span>Cloth Dress</span><i>AE</i></a></div></details></td></tr>
-<tr id="q-oozing-on-the-job"><td>Oozing on the Job</td><td>Azulum the Tanner, Whisperdale (394,3479)</td><td>15 Slimy Oozes, 20 Green Slimes, 25 Large Slimes, 30 Viscous Molds</td><td>The slimes drop String and Cloth on the way</td></tr>
+<tr id="q-tailor-training" class="has-pr"><td>Tailor Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer">AE Guides</a></span></td><td data-label="Where">The Tailoring Trainer, Valinor (736,108)</td><td data-label="What">Bring 10 Raw Silk, 20 String spun from cotton, 10 Woolen Fabric, 20 Bandages, a Short Cloak (Sewing 4), a Cloth Dress (7) for Lord Trembley's daughter. No fight</td><td data-label="Gives">Scissors on the way</td></tr><tr class="pr"><td colspan="4"><details><summary>11 pictures of Tailor Training</summary><div class="pics"><a class="pic" href="img/adb50ac6b7eb9.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" data-cap="Scissors"><img loading="lazy" src="img/adb50ac6b7eb9.t.webp" alt=""><span>Scissors</span><i>AE</i></a><a class="pic" href="img/a6855b1e66fc8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" data-cap="Tailoring Trainer"><img loading="lazy" src="img/a6855b1e66fc8.t.webp" alt=""><span>Tailoring Trainer</span><i>AE</i></a><a class="pic" href="img/af01449ea0940.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" data-cap="Raw Silk"><img loading="lazy" src="img/af01449ea0940.t.webp" alt=""><span>Raw Silk</span><i>AE</i></a><a class="pic" href="img/adede50ed0770.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" data-cap="Spinning Wheel"><img loading="lazy" src="img/adede50ed0770.t.webp" alt=""><span>Spinning Wheel</span><i>AE</i></a><a class="pic" href="img/a5164da786958.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" data-cap="Silk Thread"><img loading="lazy" src="img/a5164da786958.t.webp" alt=""><span>Silk Thread</span><i>AE</i></a><a class="pic" href="img/affa016b8b062.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" data-cap="Loom"><img loading="lazy" src="img/affa016b8b062.t.webp" alt=""><span>Loom</span><i>AE</i></a><a class="pic" href="img/a2cb454e98158.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" data-cap="Silk Cloth"><img loading="lazy" src="img/a2cb454e98158.t.webp" alt=""><span>Silk Cloth</span><i>AE</i></a><a class="pic" href="img/a07e6c4ef9e8e.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" data-cap=""><img loading="lazy" src="img/a07e6c4ef9e8e.t.webp" alt=""><span></span><i>AE</i></a><a class="pic" href="img/abe0778a99ab0.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" data-cap="Silk Cap"><img loading="lazy" src="img/abe0778a99ab0.t.webp" alt=""><span>Silk Cap</span><i>AE</i></a><a class="pic" href="img/a30899e828f27.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" data-cap="Cloth"><img loading="lazy" src="img/a30899e828f27.t.webp" alt=""><span>Cloth</span><i>AE</i></a><a class="pic" href="img/a86eab7a933c2.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#tailoringTrainer" data-cap="Cloth Dress"><img loading="lazy" src="img/a86eab7a933c2.t.webp" alt=""><span>Cloth Dress</span><i>AE</i></a></div></details></td></tr>
+<tr id="q-oozing-on-the-job"><td>Oozing on the Job</td><td data-label="Where">Azulum the Tanner, Whisperdale (394,3479)</td><td data-label="What">15 Slimy Oozes, 20 Green Slimes, 25 Large Slimes, 30 Viscous Molds</td><td data-label="Gives">The slimes drop String and Cloth on the way</td></tr>
 </tbody>
 </table></div>
-<p>Tailor Training was redone in 2022. It used to ask for silk at every step; now it takes cotton, wool and silk.</p>
-<h3 id="jewelry-making"><img class="gi gi-item" src="icons/281d1e2e91acf664.png" alt="" title="Jewelers Tools">Jewelry Making</h3>
+<p>Tailor Training takes cotton, wool and silk.</p>
+<h3 id="jewelry-making"><img class="gi gi-item" src="icons/281d1e2e91acf664.png" alt="" width="66" height="36" style="height:36px;max-height:none" title="Jewelers Tools">Jewelry Making</h3>
 <p><strong>Worth it?</strong> Its rings and amulets are the best crafted gear for a low character: +1 to an attribute from level
 10, +2 or +3 with health from 15, +4 from 20. But the trade needs the Talazar's Revenge expansion, and silver ore
 is mined from moss-covered rocks in that expansion's lands, the snow country north of Valmond, far above a
@@ -1555,10 +1562,10 @@ Silver Ingots; until then, ask a player who makes jewelry.</p>
 <p><strong>How to start.</strong> You need Jewelers Tools (worth 1,000 gold) and ingots, smelted at an ordinary forge with Iron
 Smelting. Silver Ore needs no Mining level, Gold Ore needs Mining 45 and Dark Ore Mining 70.</p>
 <p><strong>The fastest ladder.</strong> There is none to choose: every recipe carries 2,000 per Silver Ingot, 2,500 per Gold
-Ingot and 3,000 per Dark Ingot, whatever it makes (one recipe, the Band of the Imp, has 1,900). Make what you or
+Ingot and 3,000 per Dark Ingot, whatever it makes (the Band of the Imp has 1,900, and the Silver Cannon Bomb, a ship's shot, 300). Make what you or
 a buyer will wear. A silver ingot teaches less than half of what an iron ingot teaches a smith.</p>
 <p><strong>Useful gear</strong></p>
-<div class="tw"><table>
+<div class="tw c5 stack"><table>
 <thead>
 <tr>
 <th>Item</th>
@@ -1569,145 +1576,145 @@ a buyer will wear. A silver ingot teaches less than half of what an iron ingot t
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><img class="gi gi-items" src="icons/b6e25a27e7f46f45.png" alt="" title="Ring of Lesser Health">Ring of Lesser Health, Wisdom, Dexterity, Strength</td>
-<td>4, 5, 7, 9</td>
-<td>2 Silver</td>
-<td>Level 10</td>
-<td>+1 Con, Int, Dex or Str</td>
+<tr id="i-ring-of-lesser-health-wisdom-dexterity-strength">
+<td><span class="nm"><img class="gi gi-items" src="icons/b6e25a27e7f46f45.png" alt="" width="9" height="11" title="Ring of Lesser Health"><span>Ring of Lesser Health, Wisdom, Dexterity, Strength</span></span></td>
+<td data-label="Jewelry Making">4, 5, 7, 9</td>
+<td data-label="Ingots">2 Silver</td>
+<td data-label="Needs to wear">Level 10</td>
+<td data-label="Stats">+1 Con, Int, Dex or Str</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/d1d7e3febc943c05.png" alt="" title="Amulet of Lesser Health">Amulet of Lesser Health, Wisdom, Dexterity, Strength</td>
-<td>6, 8, 10, 11</td>
-<td>3 Silver</td>
-<td>Level 10</td>
-<td>+1 Con, Int, Dex or Str</td>
+<tr id="i-amulet-of-lesser-health-wisdom-dexterity-strength">
+<td><span class="nm"><img class="gi gi-items" src="icons/d1d7e3febc943c05.png" alt="" width="13" height="20" title="Amulet of Lesser Health"><span>Amulet of Lesser Health, Wisdom, Dexterity, Strength</span></span></td>
+<td data-label="Jewelry Making">6, 8, 10, 11</td>
+<td data-label="Ingots">3 Silver</td>
+<td data-label="Needs to wear">Level 10</td>
+<td data-label="Stats">+1 Con, Int, Dex or Str</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/30c7745c63a9716a.png" alt="" title="Ring of Vigor">Ring of Vigor</td>
-<td>12</td>
-<td>3 Silver</td>
-<td>Level 15, Con 6</td>
-<td>+2 Con, +5 health</td>
+<tr id="i-ring-of-vigor">
+<td><span class="nm"><img class="gi gi-items" src="icons/30c7745c63a9716a.png" alt="" width="10" height="13" title="Ring of Vigor"><span>Ring of Vigor</span></span></td>
+<td data-label="Jewelry Making">12</td>
+<td data-label="Ingots">3 Silver</td>
+<td data-label="Needs to wear">Level 15, Con 6</td>
+<td data-label="Stats">+2 Con, +5 health</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/18ba0de22f1bb2b5.png" alt="" title="Ring of Focus">Ring of Focus</td>
-<td>14</td>
-<td>3 Silver</td>
-<td>Level 15, Int 6</td>
-<td>+2 Int, +5 health</td>
+<tr id="i-ring-of-focus">
+<td><span class="nm"><img class="gi gi-items" src="icons/18ba0de22f1bb2b5.png" alt="" width="10" height="13" title="Ring of Focus"><span>Ring of Focus</span></span></td>
+<td data-label="Jewelry Making">14</td>
+<td data-label="Ingots">3 Silver</td>
+<td data-label="Needs to wear">Level 15, Int 6</td>
+<td data-label="Stats">+2 Int, +5 health</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/9986eb9e48a5a930.png" alt="" title="Amulet of Vigor">Amulet of Vigor</td>
-<td>15</td>
-<td>4 Silver</td>
-<td>Level 15, Con 6</td>
-<td>+2 Con, +15 health</td>
+<tr id="i-amulet-of-vigor">
+<td><span class="nm"><img class="gi gi-items" src="icons/9986eb9e48a5a930.png" alt="" width="12" height="19" title="Amulet of Vigor"><span>Amulet of Vigor</span></span></td>
+<td data-label="Jewelry Making">15</td>
+<td data-label="Ingots">4 Silver</td>
+<td data-label="Needs to wear">Level 15, Con 6</td>
+<td data-label="Stats">+2 Con, +15 health</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/76ca3e27924dedc1.png" alt="" title="Ring of Balance">Ring of Balance</td>
-<td>16</td>
-<td>3 Silver</td>
-<td>Level 15</td>
-<td>+1 Int +1 Dex, +10 health</td>
+<tr id="i-ring-of-balance">
+<td><span class="nm"><img class="gi gi-items" src="icons/76ca3e27924dedc1.png" alt="" width="9" height="9" title="Ring of Balance"><span>Ring of Balance</span></span></td>
+<td data-label="Jewelry Making">16</td>
+<td data-label="Ingots">3 Silver</td>
+<td data-label="Needs to wear">Level 15</td>
+<td data-label="Stats">+1 Int +1 Dex, +10 health</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/cadb629f5dc9a050.png" alt="" title="Choker of Focus">Choker of Focus</td>
-<td>17</td>
-<td>4 Silver</td>
-<td>Level 15, Int 10</td>
-<td>+3 Int, +15 health</td>
+<tr id="i-choker-of-focus">
+<td><span class="nm"><img class="gi gi-items" src="icons/cadb629f5dc9a050.png" alt="" width="16" height="17" title="Choker of Focus"><span>Choker of Focus</span></span></td>
+<td data-label="Jewelry Making">17</td>
+<td data-label="Ingots">4 Silver</td>
+<td data-label="Needs to wear">Level 15, Int 10</td>
+<td data-label="Stats">+3 Int, +15 health</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/339c8ee716f122d7.png" alt="" title="Silver Torc of Arms">Silver Torc of Arms</td>
-<td>18</td>
-<td>5 Silver</td>
-<td>Level 20, Str 6</td>
-<td>+2 Str, +1 to all melee skills</td>
+<tr id="i-silver-torc-of-arms">
+<td><span class="nm"><img class="gi gi-items" src="icons/339c8ee716f122d7.png" alt="" width="15" height="11" title="Silver Torc of Arms"><span>Silver Torc of Arms</span></span></td>
+<td data-label="Jewelry Making">18</td>
+<td data-label="Ingots">5 Silver</td>
+<td data-label="Needs to wear">Level 20, Str 6</td>
+<td data-label="Stats">+2 Str, +1 to all melee skills</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/e1920b858db55daf.png" alt="" title="Ring of Brawn">Ring of Brawn</td>
-<td>19</td>
-<td>4 Silver</td>
-<td>Level 15, Str 10</td>
-<td>+3 Str, +10 health</td>
+<tr id="i-ring-of-brawn">
+<td><span class="nm"><img class="gi gi-items" src="icons/e1920b858db55daf.png" alt="" width="10" height="13" title="Ring of Brawn"><span>Ring of Brawn</span></span></td>
+<td data-label="Jewelry Making">19</td>
+<td data-label="Ingots">4 Silver</td>
+<td data-label="Needs to wear">Level 15, Str 10</td>
+<td data-label="Stats">+3 Str, +10 health</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/163572d1b30fa024.png" alt="" title="Amulet of the Archer">Amulet of the Archer</td>
-<td>20</td>
-<td>6 Silver</td>
-<td>Level 20, Dex 10</td>
-<td>+3 Dex, +2 Archery</td>
+<tr id="i-amulet-of-the-archer">
+<td><span class="nm"><img class="gi gi-items" src="icons/163572d1b30fa024.png" alt="" width="16" height="17" title="Amulet of the Archer"><span>Amulet of the Archer</span></span></td>
+<td data-label="Jewelry Making">20</td>
+<td data-label="Ingots">6 Silver</td>
+<td data-label="Needs to wear">Level 20, Dex 10</td>
+<td data-label="Stats">+3 Dex, +2 Archery</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/5f995e9d172fa964.png" alt="" title="Amulet of Balance">Amulet of Balance</td>
-<td>21</td>
-<td>5 Silver</td>
-<td>Level 20, Str 6, Dex 6</td>
-<td>+2 Str +2 Dex, +10 health</td>
+<tr id="i-amulet-of-balance">
+<td><span class="nm"><img class="gi gi-items" src="icons/5f995e9d172fa964.png" alt="" width="16" height="17" title="Amulet of Balance"><span>Amulet of Balance</span></span></td>
+<td data-label="Jewelry Making">21</td>
+<td data-label="Ingots">5 Silver</td>
+<td data-label="Needs to wear">Level 20, Str 6, Dex 6</td>
+<td data-label="Stats">+2 Str +2 Dex, +10 health</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/c255837558596f90.png" alt="" title="Amulet of Brawn">Amulet of Brawn</td>
-<td>22</td>
-<td>5 Silver</td>
-<td>Level 20, Str 13</td>
-<td>+4 Str, +15 health</td>
+<tr id="i-amulet-of-brawn">
+<td><span class="nm"><img class="gi gi-items" src="icons/c255837558596f90.png" alt="" width="12" height="19" title="Amulet of Brawn"><span>Amulet of Brawn</span></span></td>
+<td data-label="Jewelry Making">22</td>
+<td data-label="Ingots">5 Silver</td>
+<td data-label="Needs to wear">Level 20, Str 13</td>
+<td data-label="Stats">+4 Str, +15 health</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/e1920b858db55daf.png" alt="" title="Enchanted Ruby Ring">Enchanted Ruby Ring</td>
-<td>23</td>
-<td>5 Silver</td>
-<td>Level 20, Str 10</td>
-<td>+3 Str +1 Int, +10 health</td>
+<tr id="i-enchanted-ruby-ring">
+<td><span class="nm"><img class="gi gi-items" src="icons/e1920b858db55daf.png" alt="" width="10" height="13" title="Enchanted Ruby Ring"><span>Enchanted Ruby Ring</span></span></td>
+<td data-label="Jewelry Making">23</td>
+<td data-label="Ingots">5 Silver</td>
+<td data-label="Needs to wear">Level 20, Str 10</td>
+<td data-label="Stats">+3 Str +1 Int, +10 health</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/c255837558596f90.png" alt="" title="Aura Amulet">Aura Amulet</td>
-<td>24</td>
-<td>7 Silver</td>
-<td>Level 20, Int 13</td>
-<td>+4 Int, +10 health</td>
+<tr id="i-aura-amulet">
+<td><span class="nm"><img class="gi gi-items" src="icons/c255837558596f90.png" alt="" width="12" height="19" title="Aura Amulet"><span>Aura Amulet</span></span></td>
+<td data-label="Jewelry Making">24</td>
+<td data-label="Ingots">7 Silver</td>
+<td data-label="Needs to wear">Level 20, Int 13</td>
+<td data-label="Stats">+4 Int, +10 health</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/7c8006396582a8a8.png" alt="" title="Glowing Pendant">Glowing Pendant</td>
-<td>26</td>
-<td>7 Silver</td>
-<td>Level 22</td>
-<td>+1 to all four, +20 health</td>
+<tr id="i-glowing-pendant">
+<td><span class="nm"><img class="gi gi-items" src="icons/7c8006396582a8a8.png" alt="" width="13" height="19" title="Glowing Pendant"><span>Glowing Pendant</span></span></td>
+<td data-label="Jewelry Making">26</td>
+<td data-label="Ingots">7 Silver</td>
+<td data-label="Needs to wear">Level 22</td>
+<td data-label="Stats">+1 to all four, +20 health</td>
 </tr>
-<tr>
+<tr id="i-golden-rings-of-stamina-intuition-finesse-valor">
 <td>Golden Rings of Stamina, Intuition, Finesse, Valor</td>
-<td>25 to 32</td>
-<td>2 Gold</td>
-<td>Level 25, 10 to 13 of the attribute</td>
-<td>+3 or +4 to one, +15 health</td>
+<td data-label="Jewelry Making">25 to 32</td>
+<td data-label="Ingots">2 Gold</td>
+<td data-label="Needs to wear">Level 25, 10 to 13 of the attribute</td>
+<td data-label="Stats">+3 or +4 to one, +15 health</td>
 </tr>
-<tr>
+<tr id="i-necklaces-of-stamina-intuition-finesse-valor">
 <td>Necklaces of Stamina, Intuition, Finesse, Valor</td>
-<td>29 to 36</td>
-<td>3 Gold</td>
-<td>Level 25, 11 to 20 of the attribute</td>
-<td>+4 to +6 to one, +20 health</td>
+<td data-label="Jewelry Making">29 to 36</td>
+<td data-label="Ingots">3 Gold</td>
+<td data-label="Needs to wear">Level 25, 11 to 20 of the attribute</td>
+<td data-label="Stats">+4 to +6 to one, +20 health</td>
 </tr>
-<tr>
-<td><img class="gi gi-items" src="icons/e82c838a0684ef01.png" alt="" title="Dark Iron Collar">Dark Iron Collar</td>
-<td>33</td>
-<td>1 Dark</td>
-<td>Level 30, Str 6, Int 6</td>
-<td>+2 Str +2 Int +1 Dex +1 Con, +30 health</td>
+<tr id="i-dark-iron-collar">
+<td><span class="nm"><img class="gi gi-items" src="icons/e82c838a0684ef01.png" alt="" width="21" height="13" title="Dark Iron Collar"><span>Dark Iron Collar</span></span></td>
+<td data-label="Jewelry Making">33</td>
+<td data-label="Ingots">1 Dark</td>
+<td data-label="Needs to wear">Level 30, Str 6, Int 6</td>
+<td data-label="Stats">+2 Str +2 Int +1 Dex +1 Con, +30 health</td>
 </tr>
-<tr>
+<tr id="i-auric-rings-and-chokers">
 <td>Auric Rings and Chokers</td>
-<td>37 to 45</td>
-<td>4 or 5 Gold</td>
-<td>Level 30 (one at 25), 14 to 20 of the attribute</td>
-<td>+5 or +6 to one, +15 or +20 health</td>
+<td data-label="Jewelry Making">37 to 45</td>
+<td data-label="Ingots">4 or 5 Gold</td>
+<td data-label="Needs to wear">Level 30 (one at 25), 14 to 20 of the attribute</td>
+<td data-label="Stats">+5 or +6 to one, +15 or +20 health</td>
 </tr>
-<tr>
+<tr id="i-bands-and-pendants-of-the-minotaur-arcane-imp-strength">
 <td>Bands and Pendants of the Minotaur, Arcane, Imp, Strength</td>
-<td>48 to 62</td>
-<td>6 or 8 Gold</td>
-<td>Level 35 or 40, 21 to 25 of the attribute</td>
-<td>+7 or +8 to one, +20 or +25 health</td>
+<td data-label="Jewelry Making">48 to 62</td>
+<td data-label="Ingots">6 or 8 Gold</td>
+<td data-label="Needs to wear">Level 35 or 40, 21 to 25 of the attribute</td>
+<td data-label="Stats">+7 or +8 to one, +20 or +25 health</td>
 </tr>
 </tbody>
 </table></div>
@@ -1716,7 +1723,7 @@ at level 20. A Ring of Brawn or a Choker of Focus gives more of your one main at
 Beyond 50 come the Dark rings and torcs (63 to 79, level 42 to 50) and the Shadowed pieces (80 to 92). Jewelry
 Making makes no container; the Jewelry Case is a carpenter's.</p>
 <p><strong>Quests that feed it</strong></p>
-<div class="tw"><table>
+<div class="tw c4 stack"><table>
 <thead>
 <tr>
 <th>Quest</th>
@@ -1726,17 +1733,16 @@ Making makes no container; the Jewelry Case is a carpenter's.</p>
 </tr>
 </thead>
 <tbody>
-<tr id="q-silver-linings"><td>Silver Linings</td><td>Lyra Silverhand, in the jewelry shop on the east side of Valmond (Talazar's Revenge)</td><td>Bring 10 Silver Ore, then 10 Silver Ingots, then a Silver Ring (Jewelry Making 0, 1 Silver Ingot). No fight</td><td>10,000 Jewelry Making experience, which is skill 8 from nothing, and Jeweler's Mitts: +10 Jewelry Making, armor 10, worn from level 50. <a href="https://ashenempires.fandom.com/wiki/Jeweler%27s_Mitts_Quest">Walkthrough on the wiki</a></td></tr>
+<tr id="q-silver-linings"><td>Silver Linings</td><td data-label="Where">Lyra Silverhand, in the jewelry shop on the east side of Valmond (Talazar's Revenge)</td><td data-label="What">Bring 10 Silver Ore, then 10 Silver Ingots, then a Silver Ring (Jewelry Making 0, 1 Silver Ingot). No fight</td><td data-label="Gives">10,000 Jewelry Making experience, which is skill 8 from nothing, and Jeweler's Mitts: +10 Jewelry Making, armor 10, worn from level 50. <a href="https://ashenempires.fandom.com/wiki/Jeweler's_Mitts_Quest">Walkthrough on the wiki</a></td></tr>
 </tbody>
 </table></div>
-<h3 id="salvage"><img class="gi gi-item" src="icons/d3348a9261442cf4.png" alt="" title="Metal Salvage Tools">Salvage</h3>
+<h3 id="salvage"><img class="gi gi-item" src="icons/d3348a9261442cf4.png" alt="" width="60" height="36" style="height:36px;max-height:none" title="Metal Salvage Tools">Salvage</h3>
 <p>Salvage takes a made or found item apart and gives back up to half of its material, and never more than four
 pieces. There are five skills, one per trade: Metal, Leather, Wood, Cloth and Jewelry Salvage, each with its
-own Salvage Tools (worth 250 gold; 1,250 for jewelry). All of it belongs to Talazar's Revenge. Since 2025 the
-result counts your tools, gear and attributes, and since January 2026 Valinor's provisioner sells Cloth Salvage
-Tools. For a beginner with the expansion it is a way to turn the weapons you forged for skill back into ingots;
+own Salvage Tools (worth 250 gold; 1,250 for jewelry). All of it belongs to Talazar's Revenge. The
+result counts your tools, gear and attributes, and Valinor's provisioner sells Cloth Salvage Tools. For a beginner with the expansion it is a way to turn the weapons you forged for skill back into ingots;
 without the expansion, sell them.</p>
-<h3 id="construction"><img class="gi gi-gui" src="icons/cb812d404bb336db.png" alt="" title="Construction_Small">Construction</h3>
+<h3 id="construction"><img class="gi gi-gui" src="icons/cb812d404bb336db.png" alt="" width="32" height="32">Construction</h3>
 <p>Building a house needs the Construction expansion (which needs Sands of Creation) and VIP to keep it. Houses
 stand on a housing map of their own since March 2024, reached by portals outside Krog, Josody and Parian and in
 Lotor's Summer Palace. It is no beginner's business, but it is what the gathering skills are for later: a
@@ -1744,12 +1750,12 @@ foundation asks for 10,000 gold, 500 Iron Ore and 500 Logs, and every house for 
 material. The first of each kind are within a beginner's skill: Wood Joists (Carpentry 10, 50 Logs), Cinder
 Block (Forging 10, 50 Iron Ingots), Wooden Truss (Carpentry 25, 30 Planks).</p>
 
-<p class="step"><a class="older" href="trades.html">&larr; Trades and Taskmasters</a><a class="newer" href="tradesrest.html">Potions, food and the rest &rarr;</a></p>
+<p class="step"><a class="older" href="trades.html">&larr; Trades and Taskmasters</a><span class="newer"><a href="tradesrest.html">Potions, food and the rest &rarr;</a></span></p>
 <footer>Ashen Empires is the work of Iron Will Games. Pictures: <a href="https://bofur24.github.io/AEGuides">AE Guides</a> and the <a href="https://ashenempires.fandom.com">Ashen Empires Wiki</a> (CC BY-SA); icons and creatures from the game itself. <a href="about.html#credits">Credits</a>.</footer>
 </main>
 </div>
 <a id="top" href="#" aria-label="Back to the top">&uarr;</a>
-<div id="box" hidden><button id="shut" aria-label="Close">&times;</button><button id="prev" aria-label="Previous">&lsaquo;</button><img alt=""><button id="next" aria-label="Next">&rsaquo;</button><p></p></div>
+<div id="box" role="dialog" aria-modal="true" aria-label="Picture" hidden><button id="shut" aria-label="Close">&times;</button><button id="prev" aria-label="Previous">&lsaquo;</button><img alt=""><button id="next" aria-label="Next">&rsaquo;</button><p></p></div>
 <script src="quests.js"></script>
 <script src="app.js"></script>
 </body>

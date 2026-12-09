@@ -7,31 +7,30 @@ veterans look things up.</p>
 ### New to the game? Follow the route
 
 <div class="cards">
+<a class="card" href="#the-keys"><b>First: how to play</b><span>The keys, fighting and your first spell. Five minutes, before anything else</span></a>
 <a class="card" href="#your-character-build-and-town"><b>1. Your character</b><span>Race, orbs, builds, and which town to align with</span></a>
 <a class="card" href="#valinor-level-1-to-10"><b>2. Valinor, level 1 to 10</b><span>The first island, quest by quest, and what to take with you</span></a>
-<a class="card" href="#your-first-ten-minutes-on-the-mainland"><b>3. The mainland and the patron</b><span>Your first ten minutes, and the missions that level you to 40</span></a>
-<a class="card" href="#krog-and-the-black-swamp"><b>4. Krog</b><span>The orcs' town, for Strength</span></a>
-<a class="card" href="#silvest-and-the-silvest-valley"><b>4. Silvest</b><span>The humans' town, for Intelligence</span></a>
-<a class="card" href="#whisperdale-and-the-darkwoods"><b>4. Whisperdale</b><span>The night elves' town, for Dexterity</span></a>
+<a class="card" href="#your-first-ten-minutes-on-the-mainland"><b>3. The mainland and the patron</b><span>Your first ten minutes, the missions that level you to 40, and the quests worth a portal trip</span></a>
+<div class="card pick"><b>4. Your town: one of the three</b><span>Follow the town you aligned with, to about level 25</span><p><a href="#krog-and-the-black-swamp">Krog<small>orcs, Strength</small></a><a href="#silvest-and-the-silvest-valley">Silvest<small>humans, Intelligence</small></a><a href="#whisperdale-and-the-darkwoods">Whisperdale<small>night elves, Dexterity</small></a></p></div>
 <a class="card" href="#after-your-starting-region"><b>5. Level 25 to 50</b><span>The Highlands, Vrethpool and the rest of the world</span></a>
 <a class="card" href="#level-40-on-the-trading-mercenary"><b>6. Level 40 and up</b><span>The Trading Mercenary and the Parian Warlords</span></a>
 </div>
 
 ### Look it up
 
-<div class="cards">
+<div class="cards lookup">
 <a class="card" href="#bosses"><b>Bosses</b><span>Every boss: where it is, how it appears, what you need</span></a>
 <a class="card" href="#what-to-wear-from-level-8-to-25"><b>What to wear</b><span>Gear by level, and the Gear Optimizer's ready builds</span></a>
 <a class="card" href="#where-the-patron-creatures-live"><b>Patron creatures</b><span>Where the creature of your mission lives</span></a>
-<a class="card" href="#events-through-the-year"><b>Events</b><span>Power Hours, holidays, the Knights of Talazar, Hell Siege</span></a>
+<a class="card" href="#events-through-the-year"><b>Events through the year</b><span>Power Hours, holidays, the Knights of Talazar, Hell Siege</span></a>
 <a class="card" href="#the-expansions-what-each-one-opens"><b>Expansions and VIP</b><span>What each one opens, boats, and what a subscription adds</span></a>
-<a class="card" href="#what-all-the-quests-ask-of-you"><b>Quest requirements</b><span>Levels, skills, kill ranks and factions the quests ask for</span></a>
+<a class="card" href="#what-all-the-quests-ask-of-you"><b>What quests ask of you</b><span>Levels, skills, kill ranks and factions the quests ask for</span></a>
 <a class="card" href="#how-the-game-works"><b>How the game works</b><span>Keys, fighting, casting, the bank, travel, death, the pool</span></a>
-<a class="card" href="#followers-taming-and-leadership"><b>Followers</b><span>Taming, Leadership, and what to tame when</span></a>
-<a class="card" href="#magic-every-spell-school-by-school"><b>Magic</b><span>Every spell of the four schools, feats and tomes</span></a>
-<a class="card" href="#trades-how-they-work"><b>Trades</b><span>How skills grow, Taskmasters, and what to start</span></a>
+<a class="card" href="#followers-taming-and-leadership"><b>Followers and taming</b><span>Taming, Leadership, and what to tame when</span></a>
+<a class="card" href="#magic-every-spell-school-by-school"><b>Magic: every spell</b><span>Every spell of the four schools, feats and tomes</span></a>
+<a class="card" href="#trades-how-they-work"><b>Trades and Taskmasters</b><span>How skills grow, Taskmasters, and what to start</span></a>
 <a class="card" href="#trades-making-gear"><b>Making gear</b><span>Forging, carpentry, leather, sewing, jewelry</span></a>
-<a class="card" href="#trades-potions-food-and-the-rest"><b>Potions and food</b><span>Alchemy, cooking, brewing, farming, fishing, runes</span></a>
+<a class="card" href="#trades-potions-food-and-the-rest"><b>Potions, food and the rest</b><span>Alchemy, cooking, brewing, farming, fishing, runes</span></a>
 </div>
 
 ## The route in one page
@@ -86,11 +85,18 @@ the end.
 
 ### Race
 
+::: pictures
+wiki Character_Creation.png | Making a character | Getting_Started
+wiki Human.gif | Human | Getting_Started
+wiki Orc.gif | Orc | Getting_Started
+wiki Night_Elf.gif | Night elf | Getting_Started
+:::
+
 | Race | Home town | One orb every 20 levels (five in all) | Other bonuses |
 |---|---|---|---|
 | Human | Silvest | Intelligence | +5 to the four schools of magic, +10 Mage Weapons, 50% more stamina |
 | Night elf | Whisperdale | Dexterity | +5 to Bows, Crossbows and Thrown Weapons, 10% more armor, 5% resistance to magic, sees further in the dark |
-| Orc | Krog | Strength | 5% more health, 7% resistance to poison and disease, 3% to large and small blades |
+| Orc | Krog | Strength | 5% more health, 7% resistance to poison and disease, 3% resistance to large and small blades |
 
 Pick the race of your build: a human for a mage, a night elf for an archer, an orc for a warrior. Race does not
 tie you to a town, though. A human can align with Whisperdale and gets its patron's missions and its archer
@@ -99,10 +105,6 @@ quests all the same.
 ### The four attributes
 
 ::: pictures
-wiki Character_Creation.png | Making a character | Getting_Started
-wiki Human.gif | Human | Getting_Started
-wiki Orc.gif | Orc | Getting_Started
-wiki Night_Elf.gif | Night elf | Getting_Started
 wiki Attributes.png | The four attributes on the character screen | Orbs_and_Attributes
 wiki Attributes_Description.png | What the game says each one does | Orbs_and_Attributes
 :::
@@ -112,7 +114,7 @@ wiki Attributes_Description.png | What the game says each one does | Orbs_and_At
 | Strength | Damage of melee and ranged attacks, and how much you can carry |
 | Dexterity | Hitting and not being hit. Every 2 points add 1 to your armor |
 | Intelligence | Chance to cast, spell damage, stamina |
-| Constitution | Health (7 a point), health regeneration, stamina |
+| Constitution | Health, health regeneration, stamina |
 
 Every skill leans on one attribute too, the trades included: see [All trades in one view](#all-trades-in-one-view).
 
@@ -123,7 +125,9 @@ craft anything sooner either.
 
 ### Orbs
 
-- You start with 7 orbs to place and get 2 with every level. Your race adds its five on top.
+- Every attribute starts at 5. You have 7 orbs to place at the start and get 2 with every level.
+- Your race's five orbs are bonus orbs: like those of gear, they raise the attribute but do not count where
+  gear asks for orbs.
 - **Fill your main attribute first, to 100**: Strength for a warrior, Intelligence for a mage, Dexterity for an
   archer. The second attribute follows. A character that dies less learns the game faster, so a handful of
   orbs in Constitution early on are not wasted.
@@ -145,29 +149,6 @@ craft anything sooner either.
 A mage plays differently from the other two at first: runes are scarce and the high spells need many, so it
 takes a while to get going. Some creatures drop runes often, and you can make them yourself with
 [Runecrafting](#runecrafting). Every spell is in [Magic](#magic-every-spell-school-by-school).
-
-### The builds people play at the end
-
-These are the builds players settle on at level 105 to 110, with the gear each one is built around. Look at
-the weapons and armor you want to end up in before you align: the town decides which attribute reaches 101.
-
-| Build | Orbs at the end | What it is | Built for |
-|---|---|---|---|
-| **Zule** (Strength and Constitution) | 101 Str, 100 Con, 30 Dex | The tank. The most health of any build, hits hard, carries the most. Low armor, and very poor at range | Zule's Blood Sword; Zule Gear (110), Frost Gear (109), Calamity, Eternium and Blue Revenge Gear (108), Paladin Gear (107) |
-| **Agon** | 101 Str, 80 Con, 50 Dex (or 70 Con, 60 Dex) | Heavy damage with a two-handed sword, and more armor than a Zule. Can tank and does well at range | The Ancient Sword of Agon, which asks for at least 50 Dex and 70 Con; Frost, Calamity, Eternium, Blue Revenge, Paladin and Minotaur Gear |
-| **Strength and Dexterity** | 100 Str, 100 Dex, 30 Con, with the 101st orb in either | Melee and bow in one character, with more armor to choose from than the pure archer. Little health | 101 Str: Frost Gear (109), and it levels better from 105 to 110. 101 Dex: EEO Gear (108) and the Bow of Terror. Ranger Lord Gear (110) either way |
-| **Pure archer** (Dexterity and Constitution) | 101 Dex, 100 Con, 30 Str | The most ranged damage and the toughest of the Dexterity builds, with the fewest choices of gear | Bow of Terror, Archer's Quickshot Bow, Sekhet's Wrath; EEO and Soul Forged Gear (108), Greater Dragon Gear (107), Minotaur and Bloodletter Gear (106) |
-| **Dexterity mage** | 100 Dex, 100 Int, 30 Con, with the 101st orb in either | The most played mage: spells, and a bow or sling between them. Good armor, little health. Strong at crafting, since Intelligence and Dexterity drive most trades | 101 Int: Sabaline (108) and Neptune Gear (109). 101 Dex: EEO Gear, the Icehammer, and with 30 Str in place of Con the Bow of Terror. Ritual and Evil Council Gear (110) either way |
-| **Constitution mage** | 101 Int, 100 Con, 30 Dex | The pure caster, and the mage that survives. Fewer choices of armor; the strongest mage against other players | Sorcerer's and Evil Council Gear (110), Neptune (109), Sabaline (108), Lich Prince (107), Warden Gear (106); Staff of Many Souls |
-| **Battle mage** (Strength and Intelligence) | 100 Str, 100 Int, 30 Dex or 30 Con, with the 101st orb in either | Melee and magic at once: it heals itself while it fights. The hardest build to play well, with very little defence | 101 Str: Frost Gear. 101 Int: Sabaline Gear and the tomes. Cynosure and Evil Council Gear (110), Knightcaster and Eternium (108). 30 Dex opens The Laughing Blade, 30 Con the Battleblood Axe |
-| **Cursestriker** | 101 Str, 80 Dex, 50 Con | An archer who can do everything a little, built around the Cursestriker bow | Cursestriker; Ranger Lord Gear (110), Frost, Calamity, Eternium, Paladin and Minotaur Gear |
-| **Druid** | 77 Str, 77 Dex, 77 Int | Magic, ranged weapons and a strong pet: good support, weak spell damage. Only for the very end and for experienced players, since almost no gear suits it while levelling | Druid's Staff; Ranger Lord Gear (110), Tyrian and Minos Royal Gear (107), Minotaur and Flame Reaver Gear (106) |
-
-- **A first mage** does best as a Dexterity mage with 101 Intelligence.
-- **The town can be changed**, once for free, at Lotor's Steward in Lotor's Castle; after that it costs 60
-  tokens in the store.
-- The [Gear Optimizer's ready builds](#ready-builds-by-level) give the gear for a warrior, an archer, a mage and
-  a tank at every level on the way.
 
 ### Which town
 
@@ -193,6 +174,30 @@ raises your own attribute.
 If you arrived in the wrong town, do not align there. Take the portal to the right town first (see
 [Travel](#travel)).
 
+**The town can be changed**, once for free, at Lotor's Steward in Lotor's Castle. After that it costs 60 tokens
+in the store.
+
+### The builds people play at the end
+
+These are the builds players settle on at level 105 to 110, with the gear each one is built around. Look at
+the weapons and armor you want to end up in before you align: the town decides which attribute reaches 101.
+
+| Build | Orbs at the end | What it is | Built for |
+|---|---|---|---|
+| **Zule** (Strength and Constitution) | 101 Str, 100 Con, 30 Dex | The tank. The most health of any build, hits hard, carries the most. Low armor, and very poor at range | Zule's Blood Sword; Zule Gear (110), Frost Gear (109), Calamity, Eternium and Blue Revenge Gear (108), Paladin Gear (107) |
+| **Agon** | 101 Str, 80 Con, 50 Dex (or 70 Con, 60 Dex) | Heavy damage with a two-handed sword, and more armor than a Zule. Can tank and does well at range | The Ancient Sword of Agon, which asks for at least 50 Dex and 70 Con; Frost, Calamity, Eternium, Blue Revenge, Paladin and Minotaur Gear |
+| **Strength and Dexterity** | 100 Str, 100 Dex, 30 Con, with the 101st orb in either | Melee and bow in one character, with more armor to choose from than the pure archer. Little health | 101 Str: Frost Gear (109), and it levels better from 105 to 110. 101 Dex: EEO Gear (108) and the Bow of Terror. Ranger Lord Gear (110) either way |
+| **Pure archer** (Dexterity and Constitution) | 101 Dex, 100 Con, 30 Str | The most ranged damage and the toughest of the Dexterity builds, with the fewest choices of gear | Bow of Terror, Archer's Quickshot Bow, Sekhet's Wrath; EEO and Soul Forged Gear (108), Greater Dragon Gear (107), Minotaur and Bloodletter Gear (106) |
+| **Dexterity mage** | 100 Dex, 100 Int, 30 Con, with the 101st orb in either | The most played mage: spells, and a bow or sling between them. Good armor, little health. Strong at crafting, since Intelligence and Dexterity drive most trades | 101 Int: Sabaline (108) and Neptune Gear (109). 101 Dex: EEO Gear, the Icehammer, and with 30 Str in place of Con the Bow of Terror. Ritual and Evil Council Gear (110) either way |
+| **Constitution mage** | 101 Int, 100 Con, 30 Dex | The pure caster, and the mage that survives. Fewer choices of armor; the strongest mage against other players | Sorcerer's and Evil Council Gear (110), Neptune (109), Sabaline (108), Lich Prince (107), Warden Gear (106); Staff of Many Souls |
+| **Battle mage** (Strength and Intelligence) | 100 Str, 100 Int, 30 Dex or 30 Con, with the 101st orb in either | Melee and magic at once: it heals itself while it fights. The hardest build to play well, with very little defence | 101 Str: Frost Gear. 101 Int: Sabaline Gear and the tomes. Cynosure and Evil Council Gear (110), Knightcaster and Eternium (108). 30 Dex opens The Laughing Blade, 30 Con the Battleblood Axe |
+| **Cursestriker** | 101 Str, 80 Dex, 50 Con | An archer who can do everything a little. The Cursestriker bow it was built for now asks only for level 99, 30 Str and 75 Dex, so a Strength and Dexterity build, a pure archer or a Druid can carry it too | Cursestriker; Ranger Lord Gear (110), Frost, Calamity, Eternium, Paladin and Minotaur Gear |
+| **Druid** | 77 Str, 77 Dex, 77 Int | Magic, ranged weapons and a strong pet: good support, weak spell damage. Only for the very end and for experienced players, since almost no gear suits it while levelling | Druid's Staff; Ranger Lord Gear (110), Tyrian and Minos Royal Gear (107), Minotaur and Flame Reaver Gear (106) |
+
+- **A first mage** does best as a Dexterity mage with 101 Intelligence.
+- The [Gear Optimizer's ready builds](#ready-builds-by-level) give the gear for a warrior, an archer, a mage and
+  a tank at every level on the way.
+
 ### Advanced combat skills
 
 Six skills are not learned by use but bought, for **250,000 gold each**, from teachers in the towns of the north
@@ -204,10 +209,12 @@ and the west. They belong to the Talazar's Revenge expansion.
 | Critical Hit | Duremar, Maroven, Syldural |
 | Critical Blast (the teacher is called the Advanced Mage Trainer) | Duremar, Syldural |
 | Block | Duremar, Maroven, Syldural |
-| Dodge | Hammerfist, Syldural |
+| Dodge | Hammerfist, Ringhaven Citadel, Syldural |
 | Critical Heal | Hammerfist, Maroven |
 
-Syldural teaches five of the six. Once learned, each is raised with [the experience pool](#the-experience-pool).
+Syldural teaches five of the six. It is an evil town: go with a neutral name, or learn the skills in the other
+towns (see [Lotor, Talazar, or neither](#lotor-talazar-or-neither)). Once learned, each is raised with
+[the experience pool](#the-experience-pool) and by the Chaos Knights' missions.
 
 ## Valinor, level 1 to 10
 
@@ -220,6 +227,8 @@ Valinor is the island every character starts on. Three rules shape everything yo
 So the aim is not to get out fast. It is to leave at level 9 or 10 with the totem, the bags, the gear that is
 still good on the mainland, and your orbs where you want them.
 
+Never played? Read [The keys](#the-keys) and [Fighting](#fighting) first: five minutes.
+
 ::: pictures
 aeguides Images/Valinor/Maps/Valinor_Map.png | The island | https://bofur24.github.io/AEGuides/valinorQuest.html
 aeguides Images/Valinor/Maps/Valinor_Castle.png | The castle, and who stands where | https://bofur24.github.io/AEGuides/valinorQuest.html
@@ -228,7 +237,6 @@ aeguides Images/Valinor/Maps/Valinor_Castle_Outside.png | Outside the walls | ht
 wiki Valinor Island.png | Valinor on the wiki's map | Valinor_Island
 wiki ValinorTrainers.png | The trainers' hall | Skills
 :::
-
 
 > **Warning.** Quests stop paying experience once you are level 10. Hand each quest in as soon as it is done; do
 > not save them up.
@@ -244,7 +252,7 @@ There are six trade trainers as well. Each sets you five tasks of gathering and 
 
 | You are | Take | Why |
 |---|---|---|
-| Warrior | Large Blades, or Polearms | The Sword of the Island Guard (7-18) is the best one-handed reward; the Island Guard Lance (7-20) hits hardest |
+| Warrior | Large Blades, or Polearms | The Sword of the Island Guard (7-18) and the Island Guard Lance (7-20) are the strongest rewards. Both are two-handed: for a weapon that leaves a hand free for a shield, train Blunt Weapons for the Rust Covered Flail (7-14) |
 | Archer | Bows | Island Archers Bow (5-15, fast), and 100 free arrows at every step |
 | Mage | Body first, then the other three schools | Body is the heal. Each school gives 8 runes, a sash (+2 to the school) and an amulet (+3). Having all four at 15 is what the Silvest mage quests ask for later |
 | Anyone | Farming | Its last step gives a **Storage Crate** (24 slots). The other five trades pay experience pool and no item |
@@ -257,15 +265,13 @@ skill you are still being trained in.
 The magic trainers are down the stone stairs at 763,118; the weapon trainers on the right side of the hall, the
 trade trainers on the left.
 
-**The trade trainers' last step.** Five of the six end with a goblin who has stolen the trainer's tool. Each is a
-small [boss](#bosses), level 7, with 114 to 131 health. The **Goblin Farmer** walks the south-east corner of the
-fields outside the walls (791,198). The **Goblin Carpenter**, the **Goblin Leatherworker** and the **Hobgoblin
-Blacksmith** are in the sewers under Lanore (entrance 608,358), and so is the Cooking trainer's thief, **Frump
-the Cook**. Tailoring ends with a Cloth Dress to sew instead.
+**The trade trainers' last step.** Five of the six end with a goblin who has stolen the trainer's tool. Four are
+small [bosses](#bosses) of level 7 with 114 to 131 health: the **Goblin Farmer** walks the south-east corner of
+the fields outside the walls (791,198), and the **Goblin Carpenter**, the **Goblin Leatherworker** and the
+**Hobgoblin Blacksmith** are in the sewers under Lanore (entrance 598,363). The Cooking trainer's thief is
+**Frump the Cook**, in the same sewers. Tailoring ends with a Cloth Dress to sew instead.
 
-### The order
-
-Coordinates are what your Sextant shows.
+### The order on Valinor
 
 **Level 1 to 2: in town, no risk**
 
@@ -294,7 +300,7 @@ quest.
 |---|---|---|---|
 | Kumba's Pendant | Kumba Northern, below the centre of town (758,136) | Spiders (level 3) until it drops | A cloak (armor 3) |
 | Fresh Meat | Roger Duncan, Duncan's Cottage west of town (647,180) | 10 Venison from Deer (level 3; they run, a ranged weapon helps) | A stamina potion; repeatable |
-| The Ring | The Shady Looking Man at a campfire north of the east road (about 826,126) | The evidence locker at the east gate (886,137), a receipt from Sarah Bent (782,120), the locker again | See below |
+| The Ring | The Shady Looking Man at a campfire north of the east road (about 826,126) | The evidence locker at the east gate (886,137), a receipt from Sarah Bent (782,120), the locker again | Sarah's Promise Ring, if you give the ring to Sarah Bent |
 | Hell Hath No Fury | A Young Maid, by the south-east corner of the outer wall (795,157) | Give her Sarah's Promise Ring | 1,050 experience pool |
 | War, first part | The Captain of the Guard, after the welcome quest | Report to Guard Calaway at the southern guard post, fetch Sergeant Dawson's report at the South Bridge | |
 
@@ -325,20 +331,21 @@ A Goblin Problem needs no kills, but the third crate lies through the goblin cam
 
 **Level 9 to 10: Frump and the east**
 
-The creatures east of the gate are level 7 and 8 and more dangerous than that sounds: the Skeletal Apprentices
+The creatures east of the gate are level 5 to 8, with Plague Toads (11) in the swamp, and more dangerous than
+that sounds: the Skeletal Apprentices
 cast hard, the Fire Ants come in groups, the swamp is crowded. Go at 9 or 10, pull one at a time, carry healing
 potions.
 
 | Quest | Who | What | Reward | Worth it |
 |---|---|---|---|---|
-| Frump the Cook | Imeral Lagost, inside the Lanore sewers (entrance at the west of the ruins, 608,358) | Kill Frump (level 7) in the south-east of the sewers, then return to Imeral | **Frump's Amulet** (+1 to all four attributes, +5 health) | Yes |
+| Frump the Cook | Imeral Lagost, inside the Lanore sewers (entrance at the west of the ruins, 598,363) | Kill Frump (level 7) in the south-east of the sewers, then return to Imeral | **Frump's Amulet** (+1 to all four attributes, +5 health) | Yes |
 | Cloaks to Die For | Lorlee Eclain, Eclain's Caravan (about 1082,467). Needs 50 undead killed | 10 Zombie Skins from Rancid Zombies (level 7) | **Zombie Skin Cloak** (+1 to all four, wearable at 5) | Yes |
 | Strange Request | A Strange Looking Man by a bridge south-east of the undead | 15 Strange Dust from Marsh Lights (level 8) | **Marsh Soaked Boots** (+2 Dex +2 Con, wearable at 4) | Yes |
 | Ancient Magic | The Crazy Hermit, hut at 963,125. Needs 6 levels of magic in total | 10 Skeletal Skulls from Skeletal Apprentices (level 8) | A rune of your choice; repeatable | Mages |
 | Veratti | Veratti, in the pub of the southern outpost | 10 Ant Legs from Fire Ants (level 8) | A potion | **Skip** |
 | War, the end | The Lieutenant | BoneSnarl (level 10, 300 health) on the second level of a dungeon of undead at 874,310 | Experience; BoneSnarl himself drops **BoneSnarl's Essence** (a ring: +5 Con, +25% health regeneration) | With help |
 
-**Frump the Cook** has about 200 health and resists a tenth of every kind of damage. The quest starts with Imeral
+**Frump the Cook** has 182 to 210 health and resists a tenth of every kind of damage. The quest starts with Imeral
 Lagost himself, down in the sewers: talk to him, kill Frump, bring him the pie ingredients. The way to Frump runs
 past Goblin Runts (3), Young Hobgoblins (4) and Goblin Shaman Runts (5). If Frump is not there, someone has just
 killed him; he returns about an hour later. The Cooking trainer's last step sends you to the same goblin for a
@@ -375,7 +382,7 @@ The same in all three towns:
 2. **Align at the Steward** who stands next to the gate, if this is the town of your build. You get the extra
    orb, a first batch of experience, and the patron will talk to you.
 3. **Go to the patron** in the town's hall and take a mission.
-4. **Walk the town and take every quest** before you go out. Most can run side by side, and many share a road.
+4. **Walk the town and take every quest** before you go out.
 5. **Find the bank**, and the portal to Lotor's Summer Palace outside town. You will want both later.
 
 ::: pictures
@@ -384,21 +391,21 @@ wiki Silvest Patron.PNG | A town's patron, here Lord Aelfwyn | Entering_Mainland
 wiki Portal.jpg | A granite portal | General_Gameplay
 :::
 
-
 What changes on the mainland is death. The land around each starting town is a safe zone, so the first levels
 are forgiving. Beyond it, every death wears your gear down for good, and on some servers your backpack stays in a
 grave where you fell. See [Death](#death).
 
 ## The patron: your main source of levels
 
-Each town's lord gives missions to those aligned with the town: "slay 20 of this creature". The creature is
+Each town's lord gives missions to those aligned with the town: slay so many of one creature. The creature is
 picked for your level, somewhere near town. You can repeat them without end.
 
 To find the creature a mission names, open the Hunter's Handbook (`H`): it marks where a creature lives once you
 have killed one and explored the place. For one you have not met yet, see
 [Where the patron creatures live](#where-the-patron-creatures-live), town by town.
 
-Missions are worth more than any other single thing you can do below level 50. Each pays experience **and the
+Missions are worth more than any other single thing you can do before the Trading Mercenary takes you on at
+40, and without Tides of Fate they stay the best up to 50. Each pays experience **and the
 same again as experience pool**, and the pay grows with your level:
 
 | Level | Experience per mission |
@@ -449,219 +456,34 @@ for 4 and 5 coins.
 > Whisperdale** costs one coin, takes you to the Lord from wherever you are, and has **200 uses with no
 > cooldown**: your way home, and the quick way to hand a mission in.
 
-## Where the patron creatures live
+## Worth a portal trip, whichever town you chose
 
-A [patron's mission](#the-patron-your-main-source-of-levels) names one creature, picked for your level. Look it
-up here under your town: each row gives the creature's level, the place to hunt it with its sextant coordinates
-(`x,y`), and how good that place is. The rows are sorted by level, so the creatures you are sent after now sit
-close together.
+The three towns are a minute apart: walk to the granite portal outside your town, and in Lotor's Summer Palace
+take the portal of the town you want (see [Travel](#travel)). These are the quests of the other towns worth that
+trip. They are open whichever town you are aligned with.
 
-Use this page for the first trip. Once you have killed a creature and explored the ground, the
-**Hunter's Handbook** (`H`) marks every place it lives on your map, and that is quicker than any list.
-
-Two words in the last column:
-
-- **Mixed**: the place spawns several kinds of creature at random, so you also kill the ones you do not need.
-  A mixed spawn of five kinds gives you your creature one time in five.
-- **Scattered**: no spawn to speak of; single creatures wander over the whole region.
-
-> **Veterans.** Since 2025 the Orc Renegade is level 20 and the Orc Renegade Soldier level 22, and the patron
-> sends you after them at those levels, not at 11 to 16. The spawns between Varg and Hothbra and around the
-> three towns were moved in 2022 and 2025; the places below are today's.
-
-### Silvest
-
-| Creature | Level | Where | How good |
+| Level | Town | Quest | Why |
 |---|---|---|---|
-| Bat | 1 | All around town, thickest just west of it (1014,1302) | Scattered |
-| Snake | 2 | The fields west of town, around the snake pit's entrance (989,1365) | Good |
-| Spider | 3 | Inside the Cliffside Mines (entrance 1097,1184) | Good |
-| Black Adder | 4 | Inside the snake pit west of town (entrance 967,1383) | Good; none above ground |
-| Sonic Flyer | 6 | East of town, along the mountains towards Fort Eastwatch (1168,1328) | Small |
-| Green Slime | 6 | The west shore of Lake Silvest, north-east of town (1232,1239) | Mixed |
-| Rancid Zombie | 7 | Outside Sozal's Cave, north of town (1136,1202) | Mixed with Rotten Zombies |
-| Marsh Light | 8 | Lake Silvest, north-east of town (1262,1232) | Mixed with slimes and Plague Toads |
-| Small Grizzly Bear | 8 | All over the valley, most just north of town (1047,1287) | Scattered |
-| Firefly Swarm | 8 | All over the valley, most north-east of town (1141,1275) | Scattered |
-| Lizard Man | 8 | Scalo's Den, the pirate town south of Varg (821,1286) | Good, but deadly at low level: the Pirates beside them are level 25 |
-| Fire Ant | 8 | The ant mound north-west of town (1025,1265) | Fair |
-| Cultist | 9 | The Cultist Lair, west of town (873,1376) | Good |
-| Rotten Zombie | 10 | Outside Sozal's Cave, north of town (1119,1217) | Mixed with Rancid Zombies |
-| Skeleton | 10 | East of Sozal's Cave, north of town (1169,1184) | Good |
-| Plague Toad | 11 | Around the Cultist Lair, west of town (842,1409) | Small |
-| Kobold | 12 | Between Lake Silvest and the kobold fort, north-east of town (1269,1163) | Good |
-| Skeletal Mage | 12 | Inside the Silvest Mine, north-west of Cliffside (entrance 1015,1110) | Mixed with Skeleton Warriors and Shadows (17) |
-| Dragoon | 12 | Scalo's Den, the pirate town south of Varg (841,1286) | Careful: the Pirates there are level 25 |
-| Zombie | 13 | West of Fort Eastwatch (1268,1320) | Good |
-| Warg | 14 | South-west of town, south-east of the Cultist Lair (927,1439) | Small |
-| Thief | 16 | North-east of Varg, east of Crow Lake (895,1134) | Mixed |
-| Goblin | 16 | The path from Fort Eastwatch north to Karzak Cove (1385,1230) | Mixed with the other goblins |
-| Kobold Brigand | 16 | Karzak Cove, north of Fort Eastwatch (1345,1118) | Good |
-| Shadow | 17 | Inside the Silvest Mine, north-west of Cliffside (entrance 1015,1110) | Good |
-| Kobold Mage | 17 | Karzak Cove, north of Fort Eastwatch (1389,1093) | Mixed with the other kobolds |
-| Skeleton Warrior | 17 | Inside the Silvest Mine, north-west of Cliffside (entrance 1015,1110) | Good |
-| Astari Spy | 18 | West of Varg, on the way to Hothbra (647,1159) | Mixed with Astari Inquisitors (30) |
-| Goblin Mystic | 18 | The path from Fort Eastwatch north to Karzak Cove (1388,1208) | Mixed with the other goblins |
-| Fighter | 19 | North of Cliffside (1077,1115) | Mixed with Dark Mages (25) |
-| Goblin Warrior | 19 | The path from Fort Eastwatch north to Karzak Cove (1390,1183) | Mixed with the other goblins |
-| Orc Renegade | 20 | Inside the Orc Cave, east of town (entrance 1180,1300) | Decent |
-| Astari Assassin | 20 | West of Varg, on the way to Hothbra (694,1144) | Decent |
-| Shade | 20 | North-west of Cliffside, past the Silvest Mine's entrance (966,1098) | Small |
-| Termigon Worker | 20 | North of the kobold fort (1321,1059) | Decent, mixed |
-| Kobold Miner | 21 | Inside the Dalvon Mine, south of Fort Eastwatch (entrance 1441,1398) | Mixed |
-| Orc Renegade Soldier | 22 | Inside the Orc Cave, east of town (entrance 1180,1300) | Mixed |
-| Orc Renegade Shaman | 23 | North-east of Varg, south of the Krythan cemetery (881,1068) | Mixed with Ogres (35) and Orc Renegade Mages (25) |
-| Ghost | 23 | The abandoned village south of Fort Eastwatch (1402,1390) | Very good |
-| Squalid Ghost | 23 | East of Hothbra, towards Varg (647,1078) | Mixed |
-| Orc Renegade Warrior | 24 | North of Varg, north of Crow Lake (833,1096) | Mixed with Orc Warmongers and Orc Renegade Mages |
-| Termigon Warrior | 24 | North of the kobold fort (1281,1067) | Decent, mixed |
-| Dark Mage | 25 | North of Cliffside (1054,1076) | Mixed with Fighters (19) |
-| Pirate | 25 | Scalo's Den, the pirate town south of Varg (831,1296) | Mixed, and the most dangerous of the pirates |
-| Pirate Scallywag | 25 | The north side of Scalo's Den, south of Varg (812,1269) | Not bad |
-| Orc Warmonger | 26 | North of Varg, north of Crow Lake (831,1117) | Mixed with Orc Renegade Warriors and Mages |
-| Deep Shadow | 27 | Inside the Flataga Mines, south-west of Hothbra (entrance 390,1319) | Very good |
-| Fright | 27 | Inside the Flataga Mines, south-west of Hothbra (entrance 390,1319) | Good |
-| Familiar | 28 | Inside the Flataga Mines, south-west of Hothbra (entrance 390,1319) | Very good |
-| Skeleton Wolf | 32 | The Valley of the Dead, south of Fort Eastwatch (1344,1478) | Many, mixed with Deep Shadows and Raging Spirits (38) |
-| Glutton | 32 | North of Varg, west of Holendar's Mansion (734,1039) | Mixed with Female Gluttons |
-| Wasp | 32 | The wasp hive south of Hothbra (499,1300) | Good |
-| Female Glutton | 34 | North of Varg, past Holendar's Mansion (807,952) | Mixed with Gluttons |
-| Ogre | 35 | North of the portal to the Darkwoods, west of New Korelth (185,1298) | Good, but Ettins (level 54) share the ground |
-| Imp | 35 | Outside the Orc Cave, east of town (1222,1383) | Few |
-| Black Death | 37 | The plains south of New Korelth, west of Vrethpool (327,1698) | Many |
-| Raging Spirit | 38 | The Valley of the Dead, south-west of Fort Eastwatch (1303,1406) | Many |
-| Minotaur | 40 | North-east of Jeel (312,743) | Many |
-| Injured Minotaur | 40 | East of Vrethpool (755,1689) | Some |
-| Darkbone Skeleton | 41 | Inside the Crypt of Kargoth, east of Jeel (entrance 436,853) | Mixed, and dangerous |
-| Mummy | 44 | Inside the Crypt of Kargoth, east of Jeel (entrance 436,853) | Mixed |
-| Wasp Warrior | 47 | The wasp hive south of Hothbra (523,1322) | Good |
-| Minion | 51 | New Korelth (326,1440) | Scattered |
-| Golem | 52 | By the portal to the Darkwoods, west of New Korelth (176,1522) | Many |
+| 8 | Whisperdale | Loyal | The Totem of the Wolf Pup, if you left Valinor without it. Level 6 creatures, a short walk from the portal |
+| 8 to 11 | Krog | Reclaiming What's Mine | A level 10 helm, 1,500 gold and a large reward of experience for finding five crates |
+| 8 to 11 | Krog | Tree Trouble | For mages: +7 Int +5 Dex on the legs at level 10, for clicking three trees |
+| 8 to 11 | Krog | Formidable Formicidae | 40 level 8 ants for one of the larger experience rewards of the early game |
+| 8 to 12 | Silvest | Spice It Up | No fighting; it opens the Tackle Box in Whisperdale |
+| 8 to 12 | Silvest | Put Them Down, Nest of Pests | 3,500 gold for level 6 and 8 creatures |
+| 10 to 14 | Krog | Great Disrepair | A second 16-slot knapsack |
+| 10 to 12 | Silvest | Something's Bugging Sozal | A ring with +1 to everything and no requirement |
+| 10 to 14 | Whisperdale | Astari Supplies | A belt with +3 Dex +3 Con at level 7, for any race |
+| 9 to 12 | Krog | Sting Operation, to its second part | 30 Potions of Greater Healing |
+| 12 to 15 | Whisperdale | Noisy Neighbors | A level 15 chest piece without a fight |
+| 16 to 20 | Krog | Agon's Hand, Agon's Test | Four pieces with +1 or +2 to every attribute, wearable at 8 |
+| 14 to 17 | Whisperdale | Foul Beasts | An amulet with +2 to everything for level 20 |
+| 18 to 22 | Krog | Payment in Full | A cap with +2 to everything and +30 health, no requirement |
+| 20 to 27 | Silvest | Gem Thieves, to its second step | +3 Str, +3 Int, +3 Dex in one item, no requirement |
+| 20 to 23 | Silvest | Dalvon's Undead | For mages: +4 Int +5 Con, no requirement |
+| 22 to 26 | Whisperdale | Termigon Armor | Gloves with +3 to everything and +15 health, no requirement. Do both of Varios's quests in Whisperdale first |
 
-### Whisperdale
-
-| Creature | Level | Where | How good |
-|---|---|---|---|
-| Bat | 1 | Around town, most to the east (471,3399) | Few |
-| Snake | 2 | Inside the snake pit east of town (entrance 472,3432) | Good |
-| Black Adder | 4 | Inside the snake pit east of town (entrance 472,3432) | Mixed with Snakes |
-| Slimy Ooze | 4 | South-east of town, towards the Marsh Dungeon (521,3466) | Small |
-| Green Slime | 6 | North-east of town, near the water (474,3321) | Small, mixed |
-| Skeletal Pup | 6 | Just north of town (406,3355) | Some |
-| Brown Triddle | 7 | In the tunnels under the Astari shelter, north-east of Autumn (entrance 813,3221) | Few |
-| Large Slime | 7 | North of the Hunting Lodge (681,3339) | Mixed |
-| Rancid Zombie | 7 | North-east of Autumn (638,3343) | Mixed with Rotten Zombies |
-| Skeletal Apprentice | 8 | Just north of Autumn, below the spawn gate (590,3359) | Mixed with Skeletal Mages |
-| Lizard Man | 8 | North-east of town, along the water (487,3320) | Good |
-| Black Widow Hatchling | 9 | The woods east of town (503,3399) | Decent |
-| Cultist | 9 | Inside the Bone Temple, north of Autumn (entrance 634,3188) | Many, mixed with Skeletons |
-| Rotten Zombie | 10 | North-east of Autumn (675,3314) | Mixed with Rancid Zombies |
-| Skeleton | 10 | Inside the Bone Temple, north of Autumn (entrance 634,3188) | Many, mixed with Cultists |
-| Plague Toad | 11 | South of Autumn, along the water (611,3511) | Many |
-| Kobold | 12 | Around the Astari shelter, north-east of Autumn (814,3199) | Small |
-| Skeletal Mage | 12 | Just north of Autumn, below the spawn gate (583,3352) | Small, mixed with Skeletal Apprentices |
-| Dragoon | 12 | Dragoon Island, off the coast north of town (399,3279) | Decent |
-| Termigon Larva | 13 | The Termigon Hive, the mound south-east of Autumn (663,3562) | Mixed |
-| Zombie | 13 | At Mnemmon, south of Darkfell (891,3250) | Mixed |
-| Warg | 14 | The hills east of Lord Vezryl's estate (661,3113) | Scattered over a wide area |
-| Undead Warrior | 15 | At Mnemmon, south of Darkfell (902,3290) | Mixed |
-| Thief | 16 | West of Darkfell (836,3068) | Small |
-| Goblin | 16 | East of the Hunting Lodge (750,3358) | Mixed with the other goblins |
-| Kobold Brigand | 16 | Around the Astari shelter, north-east of Autumn (836,3221) | Small |
-| Shadow | 17 | West of Lord Vezryl's estate (468,3206) | Mixed with Deep Shadows (27) |
-| Kobold Mage | 17 | Around the Astari shelter, north-east of Autumn (785,3213) | Small |
-| Astari Spy | 18 | East of Redwake (519,2902) | Mixed with Astari Inquisitors (30) |
-| Flesh Blob | 18 | East of Lord Vezryl's estate, by the Bone Temple's entrance (632,3199) | Mixed |
-| Goblin Mystic | 18 | East of the Hunting Lodge (728,3364) | Mixed with the other goblins |
-| Fighter | 19 | Inside the Bone Temple, north of Autumn (entrance 634,3188) | Some |
-| Goblin Warrior | 19 | East of the Hunting Lodge (728,3343) | Mixed with the other goblins |
-| Astari Assassin | 20 | The hills east of Lord Vezryl's estate (673,3147) | Mixed with Thieves and Wargs |
-| Shade | 20 | Around Mnemmon Gaol (886,3407) | Mixed with Ghosts (23) |
-| Termigon Worker | 20 | The Termigon Hive, the mound south-east of Autumn (643,3562) | Many |
-| Orc Renegade Soldier | 22 | Tuvok, by Cairn Lake north-east of Darkfell (973,2892) | Mixed |
-| Shambler | 22 | West of Lord Vezryl's estate (488,3180) | Small |
-| Orc Renegade Shaman | 23 | By the portal to the Highlands, north of Lake Mraya (853,2847) | Mixed with goblins and other orcs |
-| Ghost | 23 | Mnemmon Gaol (867,3414) | Mixed with Shades |
-| Orc Renegade Warrior | 24 | Tuvok, by Cairn Lake north-east of Darkfell (1040,2903) | Many |
-| Termigon Warrior | 24 | The Termigon Hive, the mound south-east of Autumn (683,3562) | Many |
-| Orc Renegade Mage | 25 | Between Lake Mraya and the portal to the Highlands (832,2915) | Mixed |
-| Orc Warmonger | 26 | North-west of the portal to the Highlands (727,2726) | Mixed with Orc Renegade Mages and Shamans |
-| Deep Shadow | 27 | North of Lord Vezryl's estate (588,3024) | Many |
-| Swamp Slug | 27 | North-east of Autumn, along the river (755,3266) | Small |
-| Familiar | 28 | South of Redwake, along the water (464,3029) | Decent |
-| Astari Inquisitor | 30 | East of Redwake (550,2870) | Mixed with Astari Spies |
-| Skeleton Wolf | 32 | West of Darkfell, south of Lake Mraya (734,3021) | Many |
-| Glutton | 32 | North-east of Redwake (518,2775) | Mixed with Female Gluttons |
-| Wasp | 32 | The wasp hive north-east of Dunmarrow (1656,2958) | |
-| Female Glutton | 34 | North-east of Redwake (567,2717) | Mixed with Gluttons |
-| Black Death | 37 | North-east of Darkfell, around the Crypt of Ryonkah (entrance 1028,2981) | Mixed |
-| Hell Hound | 38 | None in the Darkwoods: the nearest are at New Korelth in Krythan (334,1453) | |
-| Deadwillow | 38 | North of Lord Vezryl's estate (527,3063) | Some |
-| Darkbone Skeleton | 41 | The Necropolis, north of Dunmarrow (1365,2918) | Mixed |
-| Mummy | 44 | The Necropolis, north of Dunmarrow (1303,2966) | Mixed |
-| Haunting | 48 | The Necropolis, north of Dunmarrow (1331,2920) | Mixed |
-
-### Krog
-
-| Creature | Level | Where | How good |
-|---|---|---|---|
-| Bat | 1 | All around town (3016,3711) | Scattered |
-| Snake | 2 | Inside the snake pit east of Maraket (entrance 3273,3991) | Good |
-| Spider | 3 | Around town, most by the sewer entrance to the south-west (3015,3783) | Few |
-| Black Adder | 4 | North-east of town, by the scorpion pit (3134,3668) | Mixed with Scorpions |
-| Slimy Ooze | 4 | Inside the Krog sewer (entrance 3019,3816) | Mixed |
-| Scorpion | 5 | Inside the scorpion pit, north-east of town (entrance 3131,3660) | Good |
-| Skeletal Pup | 6 | North of town, along the mountains (3015,3574) | Small |
-| Brown Triddle | 7 | West of town (2983,3766) | Small groups |
-| Rancid Zombie | 7 | Drakkan, west of town (2818,3824) | Mixed with Zombies (13) |
-| Filthy Sludge | 7 | At the sewer entrance south-west of town, and inside (3016,3814) | Mixed |
-| Marsh Light | 8 | Vorda Swamp, west of Lake Dresta (2830,3648) | Mixed with Lizard Men |
-| Cave Spider | 8 | Inside the Sogrun Mine, in the east of town (entrance 3153,3735) | Mixed with Cave Slugs |
-| Skeletal Apprentice | 8 | Around Drakkan, west of town (2845,3742) | Mixed with Skeletal Mages |
-| Lizard Man | 8 | Vorda Swamp, along the water south of Samad (2681,3756) | Many |
-| Fire Ant | 8 | The ant hill south of town (3095,3865) | Good |
-| Cultist | 9 | Inside the Temple of Agon, on the north edge of town (entrance 3114,3638) | Many |
-| Green Triddle | 9 | West of town (2950,3718) | Small, mixed with Krog Rats |
-| Skeleton | 10 | North of town, along the mountains (3070,3616) | Some |
-| Krog Rat | 11 | South-west of town, around the sewer entrance (2998,3863) | Many |
-| Cave Slug | 11 | Inside the Sogrun Mine, in the east of town (entrance 3153,3735) | Mixed with Cave Spiders |
-| Plague Toad | 11 | South-west of town, by the sewer entrance (2959,3807) | Few |
-| Kobold | 12 | The kobold camp south-east of town (3247,3829) | Many |
-| Skeletal Mage | 12 | Around Drakkan, west of town (2878,3759) | Many, mixed with Skeletal Apprentices |
-| Dragoon | 12 | East of Maraket (3164,3991) | Mixed with Lizard Men |
-| Zombie | 13 | Drakkan, west of town (2798,3823) | Mixed with Rancid Zombies |
-| Warg | 14 | North of town, west of Valekar's Fortress (3037,3516) | Small |
-| Undead Warrior | 15 | Inside the crypt at Drakkan (entrance 2793,3834) | Many |
-| Thief | 16 | The Old Ale Warehouse, west of Dawat (2823,3287) | Decent |
-| Goblin | 16 | Lake Dresta, west of town (2951,3654) | Mixed with the other goblins |
-| Kobold Brigand | 16 | The kobold camp south-east of town (3223,3862) | Mixed |
-| Kobold Mage | 17 | The kobold camp south-east of town (3271,3862) | Mixed |
-| Skeleton Warrior | 17 | Inside the crypt at Drakkan (entrance 2793,3834) | Many |
-| Flesh Blob | 18 | Deep inside the Krog sewer (entrance 3019,3816) | Mixed |
-| Goblin Mystic | 18 | Lake Dresta, west of town (2909,3631) | Mixed with the other goblins |
-| Fighter | 19 | East of Samad, north of Canis Lake (2840,3458) | Small |
-| Goblin Warrior | 19 | Lake Dresta, west of town (2951,3607) | Mixed with the other goblins |
-| Orc Renegade | 20 | East of the kobold camp, south-east of town (3335,3803) | Mixed with Orc Renegade Mages (25) |
-| Orc Renegade Soldier | 22 | East of Samad, north of Canis Lake (2820,3408) | Mixed |
-| Shambler | 22 | Key Marsh, south-east of town (3401,3946) | Many, mixed with Marsh Lights |
-| Ghost | 23 | Canis Lake, east of Samad (2846,3504) | Mixed |
-| Orc Renegade Mage | 25 | North-east of town, by Orc Pond west of Grell (3195,3593) | Mixed with Orc Renegade Warriors (24) |
-| Deep Shadow | 27 | East of Chlera, by the lake (2544,3516) | Few |
-| Swamp Slug | 27 | Key Marsh, south-east of town (3413,3913) | Mixed with Shamblers and Marsh Lights |
-| Fright | 27 | Just west of Samad (2559,3488) | Many |
-| Skeleton Wolf | 32 | North of Samad (2670,3472) | Few |
-| Spectral Orc Forager | 33 | Outside Valekar's Fortress, south of Dawat (3094,3494) | Mixed |
-| Ogre | 35 | East of the kobold camp, south of Ethera Palace (3504,3797) | Many |
-| Spectral Orc Footman | 37 | Outside Valekar's Fortress, south of Dawat (3095,3463) | Mixed |
-| Deadwillow | 38 | Around Grell (3303,3622) | Some |
-| Raging Spirit | 38 | East of Chlera, by the lake (2534,3526) | Many |
-| Minotaur | 40 | East of the Emporium Abbey (2951,3098) | Good |
-| Injured Minotaur | 40 | North-west of Grell (3197,3520) | Many |
-| Darkbone Skeleton | 41 | The Battle Plains west of the Emporium Abbey (2560,3104) | Mixed with Mummies and Wraiths (57) |
-| Mummy | 44 | The Battle Plains west of the Emporium Abbey (2560,3104) | Mixed with Darkbone Skeletons and Wraiths (57) |
-| Haunting | 48 | The lake east of Desprail (2351,3237) | |
-| Hobgoblin | 49 | The hobgoblin camp north-west of Arda, by the cave to Vel Dran (3250,3309) | Many |
-| Golem | 52 | East of Arda, along the mountains (3703,3382) | Some |
+The walkthrough of each is in its town's chapter: [Krog](#krog-and-the-black-swamp),
+[Silvest](#silvest-and-the-silvest-valley), [Whisperdale](#whisperdale-and-the-darkwoods).
 
 ## Krog and the Black Swamp
 
@@ -670,18 +492,15 @@ to him; the spawn gate and the Krog Steward are at 3095,3754. South of Krog lies
 north-west Samad, north the road to Dawat.
 
 Krog is the kindest of the three arrivals: six quests can be done at level 8 to 11 on one loop down the road to
-Maraket, three of them without a fight, and together they give two pieces of armor, a 16-slot bag and more
+Maraket, three of them without a fight, and together they give three pieces of armor, a 16-slot bag and more
 experience than everything on Valinor.
 
 ::: pictures
 aeguides Images/BlackSwamp/Black_Swamp_Map.png | The Black Swamp | https://bofur24.github.io/AEGuides/blackSwamp.html
 aeguides Images/BlackSwamp/Krog_Quest_Map_Location.png | Krog: who gives quests, and where | https://bofur24.github.io/AEGuides/blackSwamp.html
-aeguides Images/BlackSwamp/Krog_Quest_Map_Location_1.png | Krog, continued | https://bofur24.github.io/AEGuides/blackSwamp.html
-aeguides Images/BlackSwamp/Krog_Quest_Map_Location_2.png | Krog, continued | https://bofur24.github.io/AEGuides/blackSwamp.html
 aeguides Images/BlackSwamp/Maraket_Quest_Map_Location.png | Maraket | https://bofur24.github.io/AEGuides/blackSwamp.html
 aeguides Images/BlackSwamp/Samad_Quest_Map_Location.png | Samad | https://bofur24.github.io/AEGuides/blackSwamp.html
 :::
-
 
 ### Krog at a glance
 
@@ -704,7 +523,7 @@ aeguides Images/BlackSwamp/Samad_Quest_Map_Location.png | Samad | https://bofur2
 | Swamped | 18 to 22 | Rumpda, by the chicken pen (3141,3763) | 10 each of Swamp Slugs (27), Marsh Lights (8), Lizard Men (8), Shamblers (22), in that order | Bloody Rag of Rumpda (+3 Con +50 health, level 15), 1,650 gold |
 | Favorable Dealings | When you leave | The Ambassador to Krog, in the hall | Carry word to Asicrel in Arda | 500 gold |
 
-### The order
+### The order in Krog
 
 **Level 8 to 11: one loop to Maraket**
 
@@ -777,7 +596,7 @@ have **15 in his skill**. He hands you a Crude Orcish weapon, and **only kills m
 | Honor in Battle | Orzgath Mugzluk, Krog | Large Blades | 40 Krog Rats (11), south-west of Krog | Orcish Warrior Belt (+1 Str +2 Con) |
 | Stick, Jab, Twist | Gar-Gar Mootarhk, Samad | Small Blades | 50 Goblins (16), Lake Dresta | Boots (+1 Str +1 Con) |
 | Never Stop | Ox Juurnuhk, Samad | Unarmed | 100 Goblin Warriors (19), Lake Dresta | Greaves (+3 Str +1 Con, armor 25) |
-| Crush Skulls | Ulver Muurnahknahk, Maraket | Blunt | 50 Orc Renegades (20), north of Krog | Helm (+1 Str +2 Con) |
+| Crush Skulls | Ulver Muurnahknahk, Maraket | Blunt | 50 Orc Renegades (20), east of Krog through the mountain pass (around 3335,3803) | Helm (+1 Str +2 Con) |
 | Stay Back | Umduhk Dumdumuhk, Maraket | Polearms | 50 Ghosts (23), between Samad and Dawat (about 2840,3500) | Cape (+1 Str +1 Con) |
 | Keep it Sharp | Tyugh Bruurshk, Krog | Axes | 50 Orc Renegade Mages (25), by the pond north-north-east of Krog | Gauntlets (+2 Str, armor 20) |
 | The Art of Combat | Bograhk Dargarkh, just east of the spawn gate | | The six above | Plate (+4 Str +3 Con, armor 30) |
@@ -801,8 +620,8 @@ requirement, so an aligned warrior does not need it. The reason to do more of th
 | 11 to 15 | Kobolds (12), with Brigands (16) and Mages (17) among them | The camp east through the pass; the village west of Maraket |
 | 15 to 20 | Goblins (16 to 19) | Lake Dresta, north-west, halfway to Samad |
 | 15 to 20 | Cult Leaders (16), Shadows (17) | Temple of Agon |
-| 20 to 27 | Orc Renegades (20 to 25) | North, towards Dawat and Samad |
-| 20 to 27 | Shamblers (22), Swamp Slugs (27) | Vorda Swamp, north-west |
+| 20 to 27 | Orc Renegades (20), Orc Renegade Mages (25) | The Renegades east through the pass (3335,3803); the Mages by the pond north of town (3182,3600) |
+| 20 to 27 | Shamblers (22), Swamp Slugs (27) | Vorda Swamp, north-west; Key Marsh, south-east of town |
 
 Vorda Swamp is a trap at low level: its level 8 Lizard Men and Marsh Lights share the ground with level 22 and 27
 creatures.
@@ -813,6 +632,9 @@ creatures.
   Whisperdale.
 - The road north leads to Dawat, and from there east to Arda and Parian: the Highlands, where you go next. Take
   Favorable Dealings with you.
+
+Next: [What to wear from level 8 to 25](#what-to-wear-from-level-8-to-25), then
+[the Highlands and level 25 to 50](#after-your-starting-region).
 
 ## Silvest and the Silvest Valley
 
@@ -829,10 +651,7 @@ out of the three towns.
 ::: pictures
 aeguides Images/SilvestValley/Silvest_Valley_Map.png | The Silvest Valley | https://bofur24.github.io/AEGuides/silvestValley.html
 aeguides Images/SilvestValley/Silvest_Quest_NPC_Map1.png | Silvest: who gives quests, and where | https://bofur24.github.io/AEGuides/silvestValley.html
-aeguides Images/SilvestValley/Silvest_Quest_NPC_Map2.png | Silvest, continued | https://bofur24.github.io/AEGuides/silvestValley.html
-aeguides Images/SilvestValley/Silvest_Quest_NPC_Map3.png | Silvest, continued | https://bofur24.github.io/AEGuides/silvestValley.html
 :::
-
 
 ### Silvest at a glance
 
@@ -848,7 +667,7 @@ aeguides Images/SilvestValley/Silvest_Quest_NPC_Map3.png | Silvest, continued | 
 | The Wrong Crowd | 10 to 12 | Howard Kaps, after Nest of Pests | Cultists (9) at the temple west of town (873,1376) until a ring drops | 5,000 gold, about 49,500 pool |
 | Something's Bugging Sozal | 10 to 12 | Sozal, at his cave north-north-east of town (1126,1155) | 40 Cave Slugs (11), then 50 Cave Spiders (8) | **Ring of Sozal** (+1 to all four, +10 health, no requirement), 3,000 gold |
 | The Lake | 12 to 14 | Karter Jons, at the guard post north of town | 50 Kobolds (12) at the lake to the north-east | 3,000 gold, about 27,500 pool |
-| Supply Problems | 12 to 15 | Commander Garwyk, upstairs in Fort Eastwatch (1343,1281) | Errands to Silvest and Cliffside; Spiders (3) in the Cliffside Mines until an amulet drops | About 16,500 pool |
+| Supply Problems | 12 to 15 | Commander Garwyk, upstairs in Fort Eastwatch (1343,1281) | Errands to Silvest and Cliffside; Spiders (3) in the Cliffside Mines until an amulet drops | About 10,000 pool |
 | The Fort | 15 to 17 | Karter Jons, after The Lake | Three pages from Kobold Brigands (16) and Kobold Mages (17), **killed by the fenced campfire** in the camp at Karzak Cove (1375,1076) | About 100,000 pool |
 | The Attack | 15 to 17 | Wilson Johnson, in the cafe in north-west Hothbra (521,1057), after The Fort | Carry the plans to Hothbra, report to Guard Captain Lowes in Silvest's north guard house, then kill 10 Kobolds in 5 minutes | About 70,000 pool, 500 faction; opens the farming line |
 | For Those Who Are Brave | 15 to 18 | William the Young, in the south-west corner of Cliffside | Find his father's body in the Silvest Mine (954,1211, behind a false wall, lowest room) | About 16,500 pool |
@@ -859,7 +678,7 @@ aeguides Images/SilvestValley/Silvest_Quest_NPC_Map3.png | Silvest, continued | 
 | Women and Ale | 25 to 28 | Renzel, in Varg (787,1170) | 40 Pirates (25) in the pirate town south of Varg, then a chest at the bottom of the Krythan Crypt | Coronation Tunic (+5 Con +25 health, level 15, needs 20 Str) |
 | Save the Family Farm | 20 to 23 | Mose, in the inn at Vrethpool (660,1671), after Juicy | 10 beets from Orc Renegade Soldiers (22) | 10,000 gold |
 
-### The order
+### The order in Silvest
 
 **Level 8 to 10: around the walls**
 
@@ -868,8 +687,8 @@ aeguides Images/SilvestValley/Silvest_Quest_NPC_Map3.png | Silvest, continued | 
 2. Put Them Down, then Nest of Pests. The ants only count when they die at the mound.
 3. Quite Entranced, the first two parts: buy a foraging stick (175 gold) for the Bloodroot; Scorpions are
    level 5. Kill a Snake with Raglnak's Practice Sword on the way.
-4. Spice It Up whenever you want a rest: buy a fishing pole (150 gold). The counter shows nothing until the
-   fiftieth fish.
+4. Spice It Up whenever you want a rest. Silvest has no shipyard, so bring a fishing pole or make one (see
+   [Fishing](#fishing-or-fly-casting)). The counter shows nothing until the fiftieth fish.
 
 **Level 10 to 13**
 
@@ -887,8 +706,8 @@ aeguides Images/SilvestValley/Silvest_Quest_NPC_Map3.png | Silvest, continued | 
    Failing means starting the quest again.
 10. For Those Who Are Brave, in the Silvest Mine north of Cliffside. Be kind to William when you tell him: a
     cruel answer costs you the reward.
-11. Join Forces: the Orc Renegade, in the Orc Cave (entrance 1180,1300). It has 300 health and the Practice Sword
-    does 1 to 9.
+11. Join Forces: the Orc Renegade, in the Orc Cave (entrance 1180,1300). It has up to 300 health and the Practice
+    Sword does 1 to 9.
 
 **Level 18 to 25**
 
@@ -905,8 +724,10 @@ aeguides Images/SilvestValley/Silvest_Quest_NPC_Map3.png | Silvest, continued | 
 17. Women and Ale, from Varg.
 18. Juicy and Save the Family Farm, when you travel to Vrethpool.
 
-> **Warning.** Stay north of the Dalvon Mine. South of it lies the Valley of the Dead, with creatures of level 27
-> to 38.
+> **Warning.** The Dalvon Mine and the ghosts' village are on the east side of the Valley of the Dead. Its west
+> side, from x 1264 to 1375 and from y 1360 southward, belongs to Raging Spirits (38), Skeleton Wolves (32) and
+> Deep Shadows (27). Come down from Fort Eastwatch along the east coast, keep east of 1376, and go no further
+> south than the mine.
 
 ### Gem Thieves
 
@@ -935,7 +756,7 @@ arrives with the schools at 15.
 | Disciple of Nature | Culls McGilla, north edge of Cliffside | Nature 15 | Cast Flamestrike 100 times. No kills | Clockwork Gloves (+3 Int +1 Dex +1 Con) |
 | Disciple of the Mind | Nova, in the basement of the Silvest library (stairs 1149,1362) | Mind 15 | 40 of one of: Marsh Lights (8), Cultists (9), Orc Renegades (20) | Clockwork Cap (+3 Int +2 Con +1 Str) |
 | Disciple of Body | Treba of Avaril, by the mountains north of the guard outpost near Varg | Body 15 | 20 of one of: Small Grizzly Bears (8), Skeletons (10), Wargs (14) | Clockwork Pants (+5 Int +1 Con) |
-| Mend or Melt | Kerrigon the Dark, in the pub of Fort Eastwatch | Soul 15 | 100 undead; the Zombies (13) west of the fort will do | Clockwork Cloak (+5 Int +1 Dex) |
+| Mend or Melt | Kerrigon the Dark, in the pub of Fort Eastwatch | Soul 15 | 100 undead; the Zombies (13) west of the fort will do. Stay north of 1360: the Raging Spirits begin there | Clockwork Cloak (+5 Int +1 Dex) |
 | A Wicked Wand | Petrim the Peculiar, at the docks south of town | Mage Weapons 15 | 40 Thieves (16) in the forest towards Varg | Clockwork Boots (+5 Int +2 Str) |
 | Lift Their Spirits | Maylee Runesong, in the pub of Cliffside | Mage Weapons 15 | 40 Skeleton Warriors (17) in the Silvest Mine | Clockwork Belt (+4 Int +2 Dex) |
 | The Wisdom of Wizards | Val Clockworks | | The six above | Clockwork Robe (+6 Int +3 Con) |
@@ -970,9 +791,10 @@ These pay experience straight into a skill. None is urgent, and most lie beyond 
 
 ### Farming, if you want a second trade
 
-Stratton in the farm shop (1079,1380) starts "Fine Land", the first of 25 farming quests that end at level 100.
-The first three (Fine Land, Black Gold, Honest Work) are cheap, give a Storage Crate and ten growth potions, and
-can be done from about level 15, since Honest Work waits for The Attack. They reward farming skills, not levels.
+Stratton in the farm shop (1079,1380) starts "Fine Land", the first of 23 farming quests that end at level 100.
+Stratton takes you on once your Planting and Harvesting add up to 30. The first three (Fine Land, Black Gold,
+Honest Work) are cheap, give a Storage Crate and ten growth potions, and can be done from about level 15, since
+Honest Work waits for The Attack. They reward farming skills, not levels.
 After those the line turns expensive (about 100,000 gold and level 44 fights). Do the first three if you want to
 farm; otherwise leave it.
 
@@ -998,7 +820,10 @@ farm; otherwise leave it.
   go to Krog and Whisperdale (see [Travel](#travel)).
 - The Silvest Valley's own quests are done by about level 25 to 28. The rest of Krythan (Varg's pirates, Vrethpool,
   the wasps near Hothbra) carries on to about 35.
-- Keep away from New Korelth (341,1439) in the south-west: it is the stronghold of the other side.
+- Keep away from New Korelth (341,1439) in the south-west: it is Talazar's stronghold, far above your level.
+
+Next: [What to wear from level 8 to 25](#what-to-wear-from-level-8-to-25), then
+[the Highlands and level 25 to 50](#after-your-starting-region).
 
 ## Whisperdale and the Darkwoods
 
@@ -1016,7 +841,6 @@ aeguides Images/Darkwoods/Autumn_Hunting_Lodge_Map.png | Autumn and the Hunting 
 aeguides Images/Darkwoods/Lord_Vezryl_Estate_Map.png | Lord Vezryl's estate | https://bofur24.github.io/AEGuides/darkWoods.html
 :::
 
-
 ### Whisperdale at a glance
 
 | Quest | Level | Starts with | What | Reward |
@@ -1029,16 +853,16 @@ aeguides Images/Darkwoods/Lord_Vezryl_Estate_Map.png | Lord Vezryl's estate | ht
 | Correspondence | 8, finish at 15+ | Jarkam, by the spawn gate (386,3464) | Carry a note to the Dalvon Miner in Fort Eastwatch, east of Silvest | 250 gold at once, about 16,500 pool there |
 | Astari Supplies | 10 to 14 | The guard at the steel door in the Astari shelter north-east of Autumn (813,3221), then Lord Solfein in Autumn | Join the Astari Guard, close a trap door, then fetch papers from a corpse in the insect lair under the shelter | **Sash of the Astari Guard** (+3 Dex +3 Con, level 7), 500 gold |
 | Noisy Neighbors | 12 to 15 | Vesos, in Autumn (588,3401) | See Old Gerald on the dock at 401,3221, click totems in the lizard camp to the south. No kills | **Worn Guard Halfplate** (+2 Str +2 Dex +15 health, level 15) |
-| The Bane of Whisperdale | 10 to 18 | Legrant, at the south gate (405,3482) | The Marsh Dungeon south-east of town (482,3506) | Marsh Soaked Boots, **Baneblade** (dagger, 14-19, no requirement) |
+| The Bane of Whisperdale | 10 to 18 | Legrant, at the south gate (405,3482) | The Marsh Dungeon south-east of town (482,3506) | Marsh Soaked Boots (the boots of Valinor's Strange Request, if you missed them), **Baneblade** (dagger, 14-19, no requirement) |
 | Foul Beasts | 14 to 17 | Periza, by the farms in the west of town (367,3453) | 50 Wargs (14), north-east of Autumn | **Warg Eye Amulet** (+2 to all four, level 20), 500 gold |
 | A Shadow Roams the Lands | 15 to 18 | Varios, in the middle of town (389,3443) | 25 Shadows (17), west of the estate | 2,500 gold, about 27,500 pool |
 | Advanced Ranger Training | 10 to 24 | Tilis Oakwoven, by the spawn gate (385,3460) | See [the archer quests](#the-archer-quests) | The Night Elf Archer set (level 20) |
 | Sentimental Value | 20 to 24 | Galun, at the Hunting Lodge (676,3403) | Two chests deep in the temple north of Autumn, then Sathis in the Silvest blacksmith | Razor Bone Dagger (5-14, +3 Dex), about 13,750 pool |
 | Termigon Armor | 22 to 26 | Burslord, at the Hunting Lodge (682,3407), after both of Varios's quests | 20 stomach linings from Termigon Warriors (24) | **Termigon Battle Mittens** (+3 to all four, +15 health, no requirement) |
-| Time for Revenge | 24 to 28 | Varios, after his first quest | The Termigon Queen (level 30, 600 health), at about 656,3536 | 5,000 gold, about 38,500 pool |
+| Time for Revenge | 24 to 28 | Varios, after his first quest | The Termigon Queen (level 30, 525 to 600 health), at about 664,3544 | 5,000 gold, about 38,500 pool |
 | Fishing for Friends | Any | Paezer, on the west docks (345,3484) | Needs Fly-casting 5 and Silvest's "Spice It Up". A fishing contest, then 30 fish | **Tackle Box** (20 slots, halves the weight of what is in it) |
 
-### The order
+### The order in Whisperdale
 
 **Level 8 to 10: the first hour**
 
@@ -1074,9 +898,10 @@ aeguides Images/Darkwoods/Lord_Vezryl_Estate_Map.png | Lord Vezryl's estate | ht
 
 **Level 16 to 20**
 
-12. A Shadow Roams the Lands, with Stick Jab on the same Shadows if you are an archer.
+12. A Shadow Roams the Lands, with Stick Jab on the same Shadows if you are an archer. Deep Shadows (27) walk
+    the same ground: pull the Shadows away one at a time.
 13. The rest of the Marsh Dungeon: Gloom Lights and Great Lights (18) for the two boots, then, wearing the boots,
-    kill until the boss Baneshine (level 20, 560 health) appears. The crystal goes to Legrant and then to Lord
+    kill until the boss Baneshine (level 20, 450 to 560 health) appears. The crystal goes to Legrant and then to Lord
     Vezryl.
 14. At 15 put on the Halfplate, at 20 the Warg Eye Amulet and the archer pieces.
 
@@ -1123,16 +948,8 @@ quest here pays can be spent on raising the other two skills, once you have a fi
 ### Fishing
 
 Paezer's line of quests is long and peaceful, and its first part is worth doing for anyone who can fish a
-little: the Tackle Box is a 20-slot container that halves the weight of its contents. It needs Fly-casting 5 and
-"Spice It Up" from Silvest.
-
-1. Beat Paezer in a five-minute fishing contest.
-2. Bring 30 fish of one kind to Mizzander, the carpenter in Whisperdale, who makes the box. Which kind he wants
-   differs from character to character: Purker, Greely, Bluefin, Red Fleming, Casucs or Striped Thod. Drag one of
-   each onto him to find out, and save every fish you catch from the start.
-
-The next part, Adventure Bites, waits for Noisy Neighbors and sends you hunting for the parts of a lure. From its
-fourth part the line needs Fly-casting 30 and far-off towns.
+little: the Tackle Box is a 20-slot container that halves the weight of its contents. Save every fish you catch
+from the start. The steps, and what each asks, are under [Fishing](#fishing-or-fly-casting).
 
 ### Hunting around Whisperdale
 
@@ -1153,37 +970,300 @@ fourth part the line needs Fly-casting 30 and far-off towns.
 - The portal to Lotor's Summer Palace is just east of town at 472,3481 (see [Travel](#travel)).
 - On foot, the road runs north-east past Autumn to Darkfell, then Gulley and Josody. The safe zone ends at the
   river before Darkfell.
-- **Leave Redwake alone.** It is a town of the other side, and its guards attack characters of good standing.
+- **Leave Redwake alone.** It is an evil town: its guards attack characters of good standing.
 - Zaeas in Darkfell hands out "Boulder Toss" at any level. Leave it for later: it asks for 300 Ettins of level 54.
 
-## Worth a portal trip, whichever town you chose
+Next: [What to wear from level 8 to 25](#what-to-wear-from-level-8-to-25), then
+[the Highlands and level 25 to 50](#after-your-starting-region).
 
-The three towns are a minute apart: walk to the granite portal outside your town, and in Lotor's Summer Palace
-take the portal of the town you want (see [Travel](#travel)). These are the quests of the other towns worth that
-trip. They are open whichever town you are aligned with.
+## After your starting region
 
-| Level | Town | Quest | Why |
+All three starting regions run out of new quests between level 25 and 28. The patron still pays well up to 50,
+so keep a mission running wherever you go, and use the Stone or a Scroll of Return to hand it in. At any level,
+open [the ready build for your level](#ready-builds-by-level) in the Gear Optimizer to see what to wear next.
+
+### An order for level 10 to 55
+
+| Level | Where | Why |
+|---|---|---|
+| 10 to 20 | Your starting region, with a trip to Dawat for Friend of the Earth | The patron pays most; the Terra piece is worn at 10 |
+| 20 to 30 | Dawat and Parian; the best quests of the other two towns; Gulley's "Break In" (Thieves of level 16, 25,000 gold) | Creatures of 9 to 24; Parian's portal makes it a second home |
+| 30 to 40 | [Vrethpool's Clear the Room](#vrethpool-around-level-30), Ethera Palace, Arda's ogres, the rest of Krythan | Talazarian Warriors 33, Ogres 35, Umbergon 40; Vrethpool's amulet quest needs help against level 54 ettins |
+| 40 to 50 | The same lands, on [the Trading Mercenary's missions](#level-40-on-the-trading-mercenary) if you have Tides of Fate. The Abbey (Maid Nelly, the Ragged Traveller), Arda (Jenn Talbot, Russel Pikeman, Bucky Brown) and Dawat (Hapuna) | Creatures of 40 to 55, and his missions pay best of all |
+| 50 to 55 | [The Parian Warlords](#the-parian-warlords-from-start-to-finish); the golems of Arda ("[Struggling](https://ashenempires.fandom.com/wiki/Struggling)") and of Desprail ("[A Miscalculation](https://ashenempires.fandom.com/wiki/A_Miscalculation)": Morgan El, 50 Golems north of town; Desprail is an evil town, so keep your name neutral); Dunmarrow's ant hive ("[Henian's Hive](https://ashenempires.fandom.com/wiki/Henian)") | Golems are 52. Morgan El pays 40,000 gold and about 150,000 pool. The hive ends in the Brood Queen (60, 1,800 health): bring help |
+| 55 on | The rest of the Warlords' line; then [the expansions](#the-expansions-what-each-one-opens) | The line runs to creatures of level 75 |
+
+### The Highlands, level 15 to 50
+
+North of Krog, on the same land, lie Dawat, Arda, Ethera Palace, the Emporium Abbey and Parian. This is where
+most characters go next, and its first quests are worth doing long before you are done at home: they fight
+creatures of level 8 to 20 and give gear worn at 10 and 15.
+
+**Getting there.** From Krog walk the road north to Dawat (bank 3093,3377, spawn gate 3094,3363). From the other
+towns take the portal to Lotor's Summer Palace and then either the Krog portal and the same road, or the Parian
+portal (it comes out at 3415,2919; Parian's spawn gate is at 3469,3025). **The Highlands are not a safe zone**:
+a death here [wears your gear](#death).
+
+::: pictures
+aeguides Images/Maps/Dawat.png | Dawat | https://bofur24.github.io/AEGuides/highlands.html
+aeguides Images/Maps/Arda.png | Arda | https://bofur24.github.io/AEGuides/highlands.html
+aeguides Images/Maps/Parian.png | Parian | https://bofur24.github.io/AEGuides/highlands.html
+aeguides Images/Maps/Ethera_Palace.png | Ethera Palace | https://bofur24.github.io/AEGuides/highlands.html
+aeguides Images/Maps/Abbey.png | The Emporium Abbey | https://bofur24.github.io/AEGuides/highlands.html
+:::
+
+| Quest | Level | Starts with | What | Reward |
+|---|---|---|---|---|
+| Friend of the Earth | 12 to 18 | Kudah, by the spawn gate of Dawat | Four drops: a Poison Sac from Fire Ants (8), 3 Skeleton Toes from Skeletons (10) north of Krog, a pelt from Wargs (14), an Earthly Essence from Goblin Mystics (18) at Lake Dresta | Your choice of **Terra Hood, Terra Gloves** (+3 to all four, +4 Nature) or **Terra Cloak** (+4 to all four, +4 Nature), all wearable at 10 |
+| Hero of Dawat | 15 to 20 | Shargar, by the spawn gate of Dawat | West of Dawat, and only there: 50 Cultists (9) and 75 Cult Leaders (16) in the forest around 2900,3320; 100 Thieves (16) at the old ale warehouse south of the Abbey (2823,3287); then the boss Andreev the Quick (20, 800 health) at the warehouse | **Hero of Dawat** (amulet; +4 Str +4 Dex +6 Con +25 health, -2 Int, level 15), 4,250 gold in all, a great deal of experience |
+| Sweet Relief | 15 to 25 | Sweetness, a talking rooster a little east of Dawat | No fighting: Diega in Loeband's Pub in Parian, a rose in Parian's north garden, back | Gloves of Sleight (+3 Dex +2 Con, level 15) |
+| Lloyd the Loyal | 20 to 25 | Lloyd Dogen, east of Parian (3609,2997) | Explore the cave beside him, then 75 Astari Assassins (20) inside the Temple of Sabal | Experience only, and a lot of it for level 20 creatures |
+| Haunted House | 22 to 26 | The Dawat Worker, by the river north-west of Dawat (2737,3306) | 50 Ghosts (23) at the building site | A Rusty Worker's Shovel, about 41,000 pool |
+| Pegi's Picnic | 25 to 35 | Pegi, in the middle of Ethera Palace | 100 Termigon Warriors (24) in the cave north-east of her; then the boss Umbergon (40, 2,500 health), who appears in one of the Termigon Queens' rooms on the second level: walk full loops | Pegi's Pendant (+2 Int +2 Con +15 health, no requirement), then **Termigon Eye Ring** (+3 to all four, +25 health, level 11) |
+| Hooky | 33 to 38 | Bucky Brown, near the pub in north-east Arda | 100 Ogres (35) at the pond by Arda | **Helm of Strength** (+20 Str; needs level 35 and 56 Str) |
+| Maid Nelly's Locket | 38 to 42 | Maid Nelly, top-left room of the Emporium Abbey | Minotaurs (40) near the Abbey until the locket drops. "Look elsewhere" means you left the area | **Boots of the Traveller** (+6 Str, +6 Int, +6 Dex, +20 health, faster walking, no level requirement) |
+| Minotaur Ambush | 38 to 42 | The Ragged Traveller, at the front of the Abbey | 75 Minotaurs (40) north-east of the Abbey | 20 Potions of Greater Healing |
+| Shovel Trouble | 40 to 45 | Jenn Talbot, Arda. Needs level 30 | Hobgoblins (49) north-west of Arda until the shovel drops | 10,000 gold |
+| Valekar's Fortress | 42 to 48 | Russel Pikeman, Arda | The fortress south of Dawat: a grave, 50 Spectral Orc Warriors (45), a red book | Glowing Belt (+2 Str +3 Dex +5 health, level 30) |
+| Treasures | 45 to 50 | Hapuna, Dawat. Needs level 40 | Ghost Willows (55) north of Dawat until a pendant drops | Hapuna's Treasure (+5 to all four, level 40) |
+| Struggling | 50 to 55 | Zack Juiluin, in the west of Arda | 100 Golems (52) east of Arda, along the mountainside | **Plate of the Golem** (+3 Str +3 Dex +3 Con +250 health; needs level 60, 70 Str and 20 Con) |
+| The Parian Warlords | 50 on | One of three warlords in Parian's hall, by your build. Needs level 50 | A long line of hunts from level 50 to 75: [every step](#the-parian-warlords-from-start-to-finish) | First step: a **Glowing Storage Crate** (32 slots); then a full level 50 set |
+
+Four of these deserve a word.
+
+- **The Parian Warlords are a long line; plan the kills ahead.**
+  [The Parian Warlords, from start to finish](#the-parian-warlords-from-start-to-finish) has every step, what to
+  bring, and which Trading Mercenary missions to take so that the same kills count twice.
+- **Friend of the Earth is the best early quest in the game for a mage, and good for anyone.** Nothing else gives
+  +3 to every attribute at level 10. Take the hood or the gloves: a better cloak comes sooner than a better hat.
+- **In Hero of Dawat, do not kill Andreev the Quick while you are still on the thieves.** If he is not there
+  when his turn comes, clear the thieves and come back in an hour. The kills only count inside the marked area.
+- **The Boots of the Traveller have no level requirement.** A level 20 character cannot kill level 40 minotaurs,
+  but a friend can, and they are the first boots that make you walk faster.
+
+### Vrethpool around level 30
+
+Vrethpool, on Krythan, has three quests worth the trip. Two of them pay 35,000 gold between them;
+the third pays an amulet with +5 to every attribute. Do Clear the Room first, at about 30. The ettins of Berry
+Big Problem are level 54: bring a stronger friend, or come back for them.
+
+| Quest | Level | Starts with | What | Reward |
+|---|---|---|---|---|
+| Clear the Room | 30 to 35 | Cliff Brown, Vrethpool church (660,1697) | Kill 100 Talazarian Warriors (33) south of town | **25,000 gold** and about 30,000 pool |
+| Berry Big Problem | 30 with stronger help; the ettins are 54 | Tildias, in Vrethpool | Kill 100 Ettins or Weakened Ettins on the coast north of town | **Ettin Snout Ring**, an amulet with +5 to all four attributes, and about 85,000 experience |
+| Save the Family Farm | 20 to 23 | Mose, north-west room of King's Road South Inn (660,1671), after Juicy | Collect 10 beets from Orc Renegade Soldiers (22) at the farm north-east of town | **10,000 gold** and about 30,000 pool |
+
+#### Get there and collect the jobs
+
+1. **Take Juicy in Silvest first.** Schrute, in the weapons shop, sends you to Mose with news of his beet
+   harvest. Delivering it opens Save the Family Farm.
+2. **Use the blue portal west of Parian.** From Lotor's Summer Palace take the Parian portal, then walk west to
+   the blue portal at **3304,3015**. It comes out in Krythan at **584,1496**, north-west of Vrethpool. Walk south
+   to town.
+3. **Bind and collect the quests.** Click Vrethpool's southern spawn gate (**647,1721**). The bank is at
+   **672,1701**. Talk to Cliff in the church and Tildias in town, and give Schrute's message to Mose in the inn.
+
+#### Where to hunt
+
+- **Talazarian Warriors** (33) stand south of town, around **647,1766**. They come to each other's aid, so pull
+  a few at a time.
+- **The farm** is north-east of town, around **776,1582**. Its Orc Renegade Soldiers are only level 22: if the
+  warriors are still too much for you, start here.
+- **The ettins** are on the coast straight north of town, behind the mountains, around **744,1501**. Only kills
+  on this coast count. Weakened Ettins count too and have less health (737 to 851 against 983 to 1,134); both
+  are level 54. Kill everything in your path so that more ettins appear, and keep the hearts: alchemists want
+  them. A [Spawn Increase](#power-hours-and-spawn-increase) makes this hunt much shorter.
+
+#### The Ettin Snout Ring
+
+**Despite its name it goes in the amulet slot.** It gives **+5 Str +5 Dex +5 Int +5 Con**, armor 15, and
+resistances of 5% Blunt, 5% Arrow, 7% Soul, 5% Body and 10% Disease, with no level or orb requirement. It
+replaces a Warg Eye Amulet (+2 to all four), and any character can put it on.
+
+### The rest of the world, in one table
+
+Of the game's 339 quests, 149 lie in regions a new character does not see for a long time. These are the
+regions, and the little in each that is worth an early trip.
+
+| Region | Towns | Needs | Levels | Worth knowing below 50 |
+|---|---|---|---|---|
+| Battle Plains | Chlera, Desprail | | 50 to 100+ | Nothing |
+| Western Isles | Lotor's Summer Palace, Hell, the far islands | | Mostly 100+ | "Love Lost": a corpse in the palace sewers, a walk, 500 gold. The [faction quests](#lotor-talazar-or-neither) |
+| Heartwood Coast | Valmond, Teylan | Talazar's Revenge | 45 to 70 | "Proof of Loyalty" (creatures 52 to 55) opens Farstead Keep and with it all of Tundria |
+| Tundria | Farstead Keep, Hammerfist, Duremar | Talazar's Revenge | 60 to 100 | Nothing |
+| Sands of Creation | Khafra, Rahura | Sands of Creation | 15 to 40 around Khafra, then 70 to 110 | "Snakes" in Khafra: 50 vipers of level 15 for gloves with +4 to all four, worn at 15 |
+| Breakwater | Roycroft, Newtown, New Royale | Tides of Fate, and a boat | 25 to 45 in Roycroft, then 70 to 110 | In Roycroft: "Strange Behavior" (boots with +8 Str +8 Dex +5 Int +5 Con, no requirement, for level 25 goblins), "Fool's Errand" (an amulet with +8 Con +40 health for a delivery), "Half Empty or Half Full?" (a ship) |
+| Broken Finger | A dungeon | A pass from the store | 105+ | Nothing |
+
+## Level 40 on: the Trading Mercenary
+
+**From level 40, if you own the Tides of Fate expansion, stop leveling any other way.** The Dransik Trading
+Mercenary hands out kill missions that pay more experience, and more experience pool, than anything else in the
+game. Players call them DTMs, and from 40 to the level cap they are how people level.
+
+A mission is simple: you pick a **kind** of creature from his list (undead, giants, insects and so on), he names a
+number, you kill that many of any creature of that kind, wherever you like, and come back. Then you take another.
+
+### What you need
+
+| | |
+|---|---|
+| Level 40 | The lowest level he deals with, since 2024 |
+| Tides of Fate | 150 tokens in the store (`/store`), 7.50 US dollars. He stands on islands only this expansion lets you sail to |
+| A boat | A raft is free, see below |
+| Better with: Talazar's Revenge | 100 tokens. It gives you the short sea route from Valmond and the Soulstone that makes the round trip fast |
+
+### Getting there the first time
+
+1. **Get the free raft**, from the raft man in Lotor's Summer Palace (792,593).
+2. **Put to sea**: equip the raft, stand by a dock's ship bell and the water, click the bell, then the water.
+   [Boats](#tides-of-fate-boats) has both steps in full.
+3. **Sail to Roycroft from Valmond.** Take the Valmond portal in Lotor's Summer Palace (it needs Talazar's
+   Revenge) and walk to the west dock, at the far left of the town. Captain Rictor stands there: take his quest
+   [Nautical Knowhow](#tides-of-fate-boats) before you leave, since it sends you to Roycroft anyway and pays a
+   sail. Sail straight south until you are level with Roycroft, then straight west to its docks: the north dock
+   is at 2516,2416, the south docks at 2450 to 2468, 2517. A raft has no guns, so steer around whatever swims.
+4. **Click Roycroft's spawn gate**, and find the Dransik Trading Mercenary in his building near the middle of
+   town (2477,2439). The bank is next door (2460,2438), the innkeeper at 2497,2421. A second mercenary stands in
+   Newtown (1898,1950), on its own island to the north-west.
+
+**Without Talazar's Revenge**, sail from Josody: its portal in Lotor's Summer Palace needs no expansion.
+Roycroft's south docks lie due east of Josody's dock (1406,2518), about 1,050 tiles away, but two pieces of land
+lie on that line: the shore just east of the dock, and a jungle island from about 1730 to 2100. Sail north-east
+round the shore, keeping north of 2460 until you are past 1720. Then turn south through the strait between the
+shore and the island, down to 2570. Hold east along 2570, which clears the island and Roycroft's south-west
+shore, and turn north to the docks at 2450. Squid (45) and Shallow Sea Scallywags (50) swim here. Your Sextant
+shows your position.
+
+### The loop
+
+1. Take a mission. He tells you the number in chat, and the mission shows in your quest log (`L`) as **For Prosperity**.
+2. Leave the island: a Scroll of Return or the Stone of your town takes you back to the mainland in one click.
+3. Kill. Each kill that counts is printed in the chat, so you see at once whether a creature is of the right
+   kind.
+4. Come back and hand it in. With a **Soulstone** this is one click too: buy one in the mage shop of Valmond
+   (25,000 to 30,000 gold, Talazar's Revenge), bind it to the innkeeper of Roycroft, and using it brings you
+   there. Without one, it is the portal and the boat each time. More on the stone under
+   [Talazar's Revenge](#talazars-revenge-the-north).
+
+### Choosing the mission
+
+| Kind | From level | Kind | From level |
 |---|---|---|---|
-| 8 | Whisperdale | Loyal | The Totem of the Wolf Pup, if you left Valinor without it. Level 6 creatures, a short walk from the portal |
-| 8 to 11 | Krog | Reclaiming What's Mine | A level 10 helm, 1,500 gold and a large reward of experience for finding five crates |
-| 8 to 11 | Krog | Tree Trouble | For mages: +7 Int +5 Dex on the legs at level 10, for clicking three trees |
-| 8 to 11 | Krog | Formidable Formicidae | 40 level 8 ants for one of the larger experience rewards of the early game |
-| 8 to 12 | Silvest | Spice It Up | No fighting; it opens the Tackle Box in Whisperdale |
-| 8 to 12 | Silvest | Put Them Down, Nest of Pests | 3,500 gold for level 6 and 8 creatures |
-| 10 to 14 | Krog | Great Disrepair | A second 16-slot knapsack |
-| 10 to 12 | Silvest | Something's Bugging Sozal | A ring with +1 to everything and no requirement |
-| 10 to 14 | Whisperdale | Astari Supplies | A belt with +3 Dex +3 Con at level 7, for any race |
-| 9 to 12 | Krog | Sting Operation, to its second part | 30 Potions of Greater Healing |
-| 12 to 15 | Whisperdale | Noisy Neighbors | A level 15 chest piece without a fight |
-| 16 to 20 | Krog | Agon's Hand, Agon's Test | Four pieces with +1 or +2 to every attribute, wearable at 8 |
-| 14 to 17 | Whisperdale | Foul Beasts | An amulet with +2 to everything for level 20 |
-| 18 to 22 | Krog | Payment in Full | A cap with +2 to everything and +30 health, no requirement |
-| 20 to 27 | Silvest | Gem Thieves, to its second step | +3 Str, +3 Int, +3 Dex in one item, no requirement |
-| 20 to 23 | Silvest | Dalvon's Undead | For mages: +4 Int +5 Con, no requirement |
-| 22 to 26 | Whisperdale | Termigon Armor | Gloves with +3 to everything and +15 health, no requirement. Do both of Varios's quests in Whisperdale first |
+| Animals | 40 | Giants | 45 |
+| Kobolds | 40 | Sea Creatures | 50 |
+| Goblins | 40 | Fungoids | 50 |
+| Undead | 40 | Werewolves | 60 |
+| Vermin | 40 | Wyverns | 60 |
+| Humanoids | 40 | Elementals | 65 |
+| Insects | 40 | Demons | 75 |
+| Minotaurs | 40 | Dragons | 85 |
 
-The walkthrough of each is in its town's chapter: [Krog](#krog-and-the-black-swamp),
-[Silvest](#silvest-and-the-silvest-valley), [Whisperdale](#whisperdale-and-the-darkwoods).
+- **Not all kinds pay alike.** Dragons, demons and elementals pay best, kobolds and goblins worst; the others sit
+  between.
+- **The size is his to name.** An ordinary mission is a hundred or so kills. A
+  [subscriber](#vip-the-subscription) is asked "Would you like to take on a heavier burden?": say yes and the
+  mission runs to many hundreds of kills, 500 to 1,000, for a good deal more experience. Worth it when you mean
+  to stay out for a while.
+- **You can cancel** at the mercenary with no penalty on the next mission, but what you killed so far is lost
+  and pays nothing.
+- **From level 105 a mission pays half as much again.**
+- **Sea Creatures missions pay Sailing experience as well**, up to a cap. Take the small ones, of 100 to 130
+  kills, and hand them in often.
+
+### What to hunt at 40 to 55
+
+Pick the kind whose creatures you can kill fast at your level, and take along the one-off quests that want the
+same creatures.
+
+| Kind | Creatures of about your level | Goes with |
+|---|---|---|
+| Undead | Spectral Orcs (33 to 47) in Valekar's Fortress south of Dawat; Raging Spirits (38) in the Valley of the Dead east of Silvest; Mummies (44) under Jeel; Ghost Willows (55) north of Dawat | "Valekar's Fortress" in Arda; "Treasures" in Dawat |
+| Minotaurs | Minotaurs and Injured Minotaurs (40) around the Emporium Abbey | "Maid Nelly's Locket" and "Minotaur Ambush": the speed boots and 20 healing potions |
+| Giants (from 45) | Ogres (35) at the pond by Arda; Golems (52) east of Arda; Ettins (54) | "Hooky" and "Struggling" in Arda; "Berry Big Problem" in Vrethpool |
+| Humanoids | Gluttons (32) at Glutton Lake; Talazarian Warriors (33) south of Vrethpool; Hunters (50) east of Parian | "Clear the Room" in Vrethpool; the first steps of [the Parian Warlords](#the-parian-warlords-from-start-to-finish) |
+| Insects | Wasps (32) and Wasp Warriors (47) at the hive near Hothbra; Termigon Warriors (24) in the cave by Ethera Palace | "Pegi's Picnic"; "Honey for Money" |
+| Animals | Wolverines (40), Dire Wolves (50), in the snow north of Valmond | Needs Talazar's Revenge |
+
+The quests named here are in [the Highlands table](#the-highlands-level-15-to-50) and under
+[Vrethpool](#vrethpool-around-level-30).
+
+**Stack the missions.** The mercenary's mission, your town patron's and a Lotorian Knight's all run at the same
+time (the knights stand in the halls of the large towns and give the same sort of mission), and with Talazar's
+Revenge a Chaos Knight's runs beside them. When two of them want the same creature, every kill counts for both.
+
+### If you do not have the expansion
+
+Then nothing changes at 40. Your patron pays well up to level 50, the Lotorian Knights have missions at any
+level, the Highlands have quests into the 50s, and
+[the Parian Warlords](#the-parian-warlords-from-start-to-finish) open at 50. The game is free to play through
+level 100.
+
+## The Parian Warlords, from start to finish
+
+The longest quest line before the expansions. It opens at **level 50**, its hunts run from creatures of level 50
+to creatures of level 75, and it pays a full set of level 50 gear for your build, one piece at a time. Three
+warlords stand in the government hall of Parian, and a character serves only one of them: **Warlord Uerog**
+(warrior: the Defender's set), **Warlord Cheroth** (mage: the War Mage's set) or **Warlord Isbraen** (archer: the
+Archer's set). In the quest log the line is **Strength of Blade** (Uerog), **Into the Fray** (Cheroth) or **Fury
+Flight** (Isbraen). The ghost's errand is logged as **The Trouble of the Living**, Horibus's as **The King's
+Land**, Anton's as **Into Darushk**.
+
+### The steps
+
+| Step | What | Reward |
+|---|---|---|
+| 1 | 500 Hunters (50), in the woods east of Parian (around 3867,2702) | Glowing Storage Crate (32 slots), about 440,000 pool |
+| 2 | The Dead Warrior, a ghost east of Parian: hug the left wall of the U-shaped mountains south of the hunters and he appears. He wants to know of the occupation: read the book in the red room of the government hall's basement (a ladder in the back rooms; the book lies in the left corner), and go back to him | |
+| 3 | The ghost's enemy: **The Adversary**, a [boss](#bosses) (55, 1,050 to 1,330 health). Kill the Hauntings (48) north of the ghost, around 3718,2810, until he appears among them | About 200,000 pool, and a buried treasure: dig with a shovel all around the U until you strike it. The spot and the prize are different for every character: a Worn Quiver, a Stout Helm or gold, among others |
+| 4 | Back to your warlord | The helm |
+| 5 | Horibus, on the north shore of Glutton Lake north of Parian: **20 Parian Stout** for his workers, then **200 Gluttons** (32) around the lake | About 300,000 pool |
+| 6 | Horibus's stone: show it to Gabryll in Dunmarrow (follow the inside of the town wall on the right), go back to Horibus, then see the priest Warrog in Krog's temple. Bring Horibus **5 Heartwood Planks, 1 Bolt of Malacinth Fabric and 30 Rubies** | About 135,000 pool twice |
+| 7 | Back to your warlord | The boots, about 75,000 pool |
+| 8 | 300 Undead Priests (55), in the mountains north of Parian (around 3200,2425) | The gauntlets, 300,000 pool |
+| 9 | Anton Darushk, in the government building of Darushk (east of Parian): 150 Greater Skeletons (70), north of town by the coast | Pool from Anton; then the cape and more pool from your warlord |
+| 10 | 250 Liches (64), north of Parian (around 3366,2525) | The leggings, about 90,000 pool |
+| 11 | 500 Sickly Trolls (65), far to the north of Parian (around 3412,1911) | The belt, about 90,000 pool |
+| 12 | 500 Chiromorphs (68), north of Parian (around 3336,2288) | The ring and the necklace, about 90,000 pool |
+| 13 | 250 Death Tyrants (72), in the highlands north of Parian (around 3596,2429) | The chest |
+| 14 | 1,000 Elite Fighters (75), far to the north of Parian (around 3596,1798) | The shield, 300,000 pool |
+
+Every piece of the set is worn at level 50, so the helm, the boots and the gauntlets are upgrades on the day you
+get them. Sickly Trolls spread a disease that bandages cannot keep up with: drink the Potions of Cure Disease
+they drop.
+
+[Walkthrough on the wiki](https://ashenempires.fandom.com/wiki/Parian_Warlords).
+
+### What to bring
+
+- **Two or three shovels** for the treasure of step 3. Farm shops sell them for 175 gold.
+- **20 Parian Stout** for step 5.
+- **5 Heartwood Planks, 1 Bolt of Malacinth Fabric and 30 Rubies** for step 6. Gather them while you hunt:
+  nothing else in the line waits on a crafter.
+
+### Count every kill twice
+
+If you have Tides of Fate, take a [Trading Mercenary](#level-40-on-the-trading-mercenary) mission of the right
+kind before each block of kills, and the same kills pay both. The mercenary names the number himself: take the
+mission that comes closest to the block.
+
+| Steps | Kind | Kills | Mercenary mission to take |
+|---|---|---|---|
+| 1 and 5 | Humanoids (Hunters, Gluttons) | 700 | Humanoids, about 700 |
+| 8 to 10 | Undead (Undead Priests, Greater Skeletons, Liches) | 700 | Undead, about 700 |
+| 11 | Giants (Sickly Trolls) | 500 | Giants (from level 45), about 500 |
+| 12 and 13 | Demons (Chiromorphs, Death Tyrants) | 750 | Demons, about 750, if you are 75 by then (the mercenary's demons need it) |
+| 14 | Humanoids (Elite Fighters) | 1,000 | Humanoids, about 1,000 |
+
+### Darushk and your standing
+
+Darushk is an evil town under the ground; the way in is a mine entrance between two small mountains at
+3746,2712. Anton Darushk does not deal with a character whose name is too good: **he wants a neutral name or
+worse**, and so do the town's guards. An evil name is not needed. Speak to Anton before you change anything.
+
+- **To keep your standing from climbing** on the way to step 9, switch on Lock Alignment in the Game Options.
+- **To lower it**, join the Temple of Sabal in Lopal: see [Lotor, Talazar, or neither](#lotor-talazar-or-neither).
+- Once Anton has paid you, switch the lock off and let your standing rise again.
 
 ## What to wear from level 8 to 25
 
@@ -1227,8 +1307,8 @@ Eastwatch Holy Relic (+4 Int +5 Con), both from Silvest, are amulets, and Krog's
 
 **Before leaving.** Bring your friend, healing supplies and a boat. The free raft comes from the Tides of
 Fate Raft Offer man in Lotor's Summer Palace (792,593). Follow [the sailing route to Roycroft](#getting-there-the-first-time)
-and bind at its spawn gate. The Valmond route also needs Talazar's Revenge; the dock route is described there
-too. You can do this quest long before the [Trading Mercenary](#level-40-on-the-trading-mercenary) takes you on
+and bind at its spawn gate. That section gives both routes: from Valmond, which needs Talazar's
+Revenge, and from Josody, which needs nothing. You can do this quest long before the [Trading Mercenary](#level-40-on-the-trading-mercenary) takes you on
 at level 40.
 
 #### Solve Strange Behavior
@@ -1247,10 +1327,10 @@ at level 40.
 If a conversation stalls, speak again and follow the topics above.
 [Walkthrough on the wiki](https://ashenempires.fandom.com/wiki/Jenkins_Boots).
 
-**While you hunt.** Let your friend take the dangerous pulls. If the Warehouse Foreman has already sent you to
-kill 100 Goblin Pirates for [Half Empty or Half Full?](https://ashenempires.fandom.com/wiki/Half_Empty_or_Half_Full),
-work on that stage at the same [camp](https://www.aedatabase.com/mob_details.php?id=51) while you look for the
-shoe.
+**While you hunt.** Let your friend take the dangerous pulls. The Warehouse Foreman's 100 Goblin Pirates
+for [Half Empty or Half Full?](https://ashenempires.fandom.com/wiki/Half_Empty_or_Half_Full) are asked for in the
+sewers below Roycroft. Kill a few at the [camp](https://www.aedatabase.com/mob_details.php?id=51) first and
+watch the count in your quest log: if it moves, do both there.
 
 ## What to wear at any level: the Gear Optimizer
 
@@ -1344,300 +1424,223 @@ such as Mining or Fly-casting. Players publish their own builds there and vote o
   drop takes a boat with cannons, whatever your level.
 - **Not counted at all:** enchantments, runes, the wear on a piece, and bonuses for wearing a whole set.
 
-## After your starting region
+## Where the patron creatures live
 
-All three starting regions run out of new quests between level 25 and 28. The patron still pays well up to 50,
-so keep a mission running wherever you go, and use the Stone or a Scroll of Return to hand it in. At any level,
-open [the ready build for your level](#ready-builds-by-level) in the Gear Optimizer to see what to wear next.
+A [patron's mission](#the-patron-your-main-source-of-levels) names one creature, picked for your level. Look it
+up here under your town: each row gives the creature's level, the place to hunt it with its sextant coordinates
+(`x,y`), and how good that place is. The rows are sorted by level, so the creatures you are sent after now sit
+close together.
 
-### The Highlands, level 15 to 50
+Use this page for the first trip. Once you have killed a creature and explored the ground, the
+**Hunter's Handbook** (`H`) marks every place it lives on your map, and that is quicker than any list.
 
-North of Krog, on the same land, lie Dawat, Arda, Ethera Palace, the Emporium Abbey and Parian. This is where
-most characters go next, and its first quests are worth doing long before you are done at home: they fight
-creatures of level 8 to 20 and give gear worn at 10 and 15.
+Two words in the last column:
 
-**Getting there.** From Krog walk the road north to Dawat (bank 3093,3377, spawn gate 3094,3363). From the other
-towns take the portal to Lotor's Summer Palace and then either the Krog portal and the same road, or the Parian
-portal (it comes out at 3415,2919; Parian's spawn gate is at 3469,3025). **The Highlands are not a safe zone**:
-a death here [wears your gear](#death).
+- **Mixed**: the place spawns several kinds of creature at random, so you also kill the ones you do not need.
+  A mixed spawn of five kinds gives you your creature one time in five.
+- **Scattered**: no spawn to speak of; single creatures wander over the whole region.
 
-::: pictures
-aeguides Images/Maps/Dawat.png | Dawat | https://bofur24.github.io/AEGuides/highlands.html
-aeguides Images/Maps/Arda.png | Arda | https://bofur24.github.io/AEGuides/highlands.html
-aeguides Images/Maps/Parian.png | Parian | https://bofur24.github.io/AEGuides/highlands.html
-aeguides Images/Maps/Ethera_Palace.png | Ethera Palace | https://bofur24.github.io/AEGuides/highlands.html
-aeguides Images/Maps/Abbey.png | The Emporium Abbey | https://bofur24.github.io/AEGuides/highlands.html
-:::
+> **Veterans.** Since 2025 the Orc Renegade is level 20 and the Orc Renegade Soldier level 22, and the patron
+> sends you after them at those levels, not at 11 to 16. The spawns between Varg and Hothbra and around the
+> three towns were moved in 2022 and 2025; the places below are today's.
 
+### Krog
 
-| Quest | Level | Starts with | What | Reward |
-|---|---|---|---|---|
-| Friend of the Earth | 12 to 18 | Kudah, by the spawn gate of Dawat | Four drops: a Poison Sac from Fire Ants (8), 3 Skeleton Toes from Skeletons (10) north of Krog, a pelt from Wargs (14), an Earthly Essence from Goblin Mystics (18) at Lake Dresta | Your choice of **Terra Hood, Terra Gloves** (+3 to all four, +4 Nature) or **Terra Cloak** (+4 to all four, +4 Nature), all wearable at 10 |
-| Hero of Dawat | 15 to 20 | Shargar, by the spawn gate of Dawat | North-west of Dawat, in the marked area only: 50 Cultists (9), 75 Cult Leaders (16), 100 Thieves (16), then the boss Andreev the Quick (20, 800 health) | **Hero of Dawat** (amulet; +4 Str +4 Dex +6 Con +25 health, -2 Int, level 15), 4,250 gold in all, a great deal of experience |
-| Sweet Relief | 15 to 25 | Sweetness, a talking rooster a little east of Dawat | No fighting: Diega in Loeband's Pub in Parian, a rose in Parian's north garden, back | Gloves of Sleight (+3 Dex +2 Con, level 15) |
-| Lloyd the Loyal | 20 to 25 | Lloyd Dogen, east of Parian (3609,2997) | Explore the cave beside him, then 75 Astari Assassins (20) inside the Temple of Sabal | Experience only, and a lot of it for level 20 creatures |
-| Haunted House | 22 to 26 | The Dawat Worker, by the river north-west of Dawat (2737,3306) | 50 Ghosts (23) at the building site | Experience |
-| Pegi's Picnic | 25 to 35 | Pegi, in the middle of Ethera Palace | 100 Termigon Warriors (24) in the cave north-east of her; then the boss Umbergon (40, 2,500 health), who appears in one of the Termigon Queens' rooms on the second level: walk full loops | Pegi's Pendant (+2 Int +2 Con +15 health, no requirement), then **Termigon Eye Ring** (+3 to all four, +25 health, level 11) |
-| Hooky | 33 to 38 | Bucky Brown, near the pub in north-east Arda | 100 Ogres (35) at the pond by Arda | **Helm of Strength** (+20 Str; needs level 35 and 56 Str) |
-| Maid Nelly's Locket | 38 to 42 | Maid Nelly, top-left room of the Emporium Abbey | Minotaurs (40) near the Abbey until the locket drops. "Look elsewhere" means you left the area | **Boots of the Traveller** (+6 Str, +6 Int, +6 Dex, +20 health, faster walking, no level requirement) |
-| Minotaur Ambush | 38 to 42 | The Ragged Traveller, at the front of the Abbey | 75 Minotaurs (40) north-east of the Abbey | 20 Potions of Greater Healing |
-| Shovel Trouble | 40 to 45 | Jenn Talbot, Arda. Needs level 30 | Hobgoblins (49) north-west of Arda until the shovel drops | 10,000 gold |
-| Valekar's Fortress | 42 to 48 | Russel Pikeman, Arda | The fortress south of Dawat: a grave, 50 Spectral Orc Warriors (45), a red book | Glowing Belt (+2 Str +3 Dex +5 health, level 30) |
-| Treasures | 45 to 50 | Hapuna, Dawat. Needs level 40 | Ghost Willows (55) north of Dawat until a pendant drops | Hapuna's Treasure (+5 to all four, level 40) |
-| Struggling | 50 to 55 | Zack Juiluin, in the west of Arda | 100 Golems (52) east of Arda, along the mountainside | **Plate of the Golem** (+3 Str +3 Dex +3 Con +250 health; needs level 60, 70 Str and 20 Con) |
-| The Parian Warlords | 50 on | One of three warlords in Parian's hall, by your build. Needs level 50 | A long line of hunts from level 50 to 75: [every step](#the-parian-warlords-from-start-to-finish) | First step: a **Glowing Storage Crate** (32 slots); then a full level 50 set |
-
-Four of these deserve a word.
-
-- **The Parian Warlords are a long line; plan the kills ahead.**
-  [The Parian Warlords, from start to finish](#the-parian-warlords-from-start-to-finish) has every step, what to
-  bring, and which Trading Mercenary missions to take so that the same kills count twice.
-- **Friend of the Earth is the best early quest in the game for a mage, and good for anyone.** Nothing else gives
-  +3 to every attribute at level 10. Take the hood or the gloves: a better cloak comes sooner than a better hat.
-- **In Hero of Dawat, do not kill Andreev the Quick while you are still on the thieves.** If he is not there
-  when his turn comes, clear the thieves and come back in an hour. The kills only count inside the marked area.
-- **The Boots of the Traveller have no level requirement.** A level 20 character cannot kill level 40 minotaurs,
-  but a friend can, and they are the first boots that make you walk faster.
-
-### An order for level 20 to 50
-
-| Level | Where | Why |
-|---|---|---|
-| 10 to 20 | Your starting region, with a trip to Dawat for Friend of the Earth | The patron pays most; the Terra piece is worn at 10 |
-| 20 to 30 | Dawat and Parian; the best quests of the other two towns; Gulley's "Break In" (Thieves of level 16, 25,000 gold) | Creatures of 9 to 24; Parian's portal makes it a second home |
-| 30 to 40 | [Vrethpool's Clear the Room](#vrethpool-around-level-30), Ethera Palace, Arda's ogres, the rest of Krythan | Talazarian Warriors 33, Ogres 35, Umbergon 40; Vrethpool's amulet quest needs help against level 54 ettins |
-| 40 to 50 | The same lands, on [the Trading Mercenary's missions](#level-40-on-the-trading-mercenary) if you have Tides of Fate. The Abbey (Maid Nelly, the Ragged Traveller), Arda (Jenn Talbot, Russel Pikeman, Bucky Brown) and Dawat (Hapuna) | Creatures of 40 to 55, and his missions pay best of all |
-| 50 to 55 | [The Parian Warlords](#the-parian-warlords-from-start-to-finish); the golems of Arda ("[Struggling](https://ashenempires.fandom.com/wiki/Struggling)") and of Desprail ("[A Miscalculation](https://ashenempires.fandom.com/wiki/A_Miscalculation)": Morgan El, 50 Golems north of town); Dunmarrow's ant hive ("[Henian's Hive](https://ashenempires.fandom.com/wiki/Henian)") | Golems are 52. Morgan El pays 40,000 gold and about 150,000 pool. The hive ends in the Brood Queen (60, 1,800 health): bring help |
-| 55 on | The rest of the Warlords' line; then [the expansions](#the-expansions-what-each-one-opens) | The line runs to creatures of level 75 |
-
-### Vrethpool around level 30
-
-Vrethpool, on Krythan, has three quests worth the trip. Two of them pay 35,000 gold between them;
-the third pays an amulet with +5 to every attribute. Do Clear the Room first, at about 30. The ettins of Berry
-Big Problem are level 54: bring a stronger friend, or come back for them.
-
-| Quest | Level | Starts with | What | Reward |
-|---|---|---|---|---|
-| Clear the Room | 30 to 35 | Cliff Brown, Vrethpool church (660,1697) | Kill 100 Talazarian Warriors (33) south of town | **25,000 gold** and about 30,000 pool |
-| Berry Big Problem | 30 with stronger help; the ettins are 54 | Tildias, in Vrethpool | Kill 100 Ettins or Weakened Ettins on the coast north of town | **Ettin Snout Ring**, an amulet with +5 to all four attributes, and about 85,000 experience |
-| Save the Family Farm | 20 to 23 | Mose, north-west room of King's Road South Inn (660,1671), after Juicy | Collect 10 beets from Orc Renegade Soldiers (22) at the farm north-east of town | **10,000 gold** and about 30,000 pool |
-
-#### Get there and collect the jobs
-
-1. **Take Juicy in Silvest first.** Schrute, in the weapons shop, sends you to Mose with news of his beet
-   harvest. Delivering it opens Save the Family Farm.
-2. **Use the blue portal west of Parian.** From Lotor's Summer Palace take the Parian portal, then walk west to
-   the blue portal at **3304,3015**. It comes out in Krythan at **584,1496**, north-west of Vrethpool. Walk south
-   to town.
-3. **Bind and collect the quests.** Click Vrethpool's southern spawn gate (**647,1721**). The bank is at
-   **672,1701**. Talk to Cliff in the church and Tildias in town, and give Schrute's message to Mose in the inn.
-
-#### Where to hunt
-
-- **Talazarian Warriors** (33) stand south of town, around **647,1766**. They come to each other's aid, so pull
-  a few at a time.
-- **The farm** is north-east of town, around **776,1582**. Its Orc Renegade Soldiers are only level 22: if the
-  warriors are still too much for you, start here.
-- **The ettins** are on the coast straight north of town, behind the mountains, around **744,1501**. Only kills
-  on this coast count. Weakened Ettins count too and have less health (737 to 851 against 983 to 1,134); both
-  are level 54. Kill everything in your path so that more ettins appear, and keep the hearts: alchemists want
-  them. A [Spawn Increase](#power-hours-and-spawn-increase) makes this hunt much shorter.
-
-#### The Ettin Snout Ring
-
-**Despite its name it goes in the amulet slot.** It gives **+5 Str +5 Dex +5 Int +5 Con**, armor 15, and
-resistances of 5% Blunt, 5% Arrow, 7% Soul, 5% Body and 10% Disease, with no level or orb requirement. It
-replaces a Warg Eye Amulet (+2 to all four), and any character can put it on.
-
-### The rest of the world, in one table
-
-Of the game's 339 quests, 149 lie in regions a new character does not see for a long time. These are the
-regions, and the little in each that is worth an early trip.
-
-| Region | Towns | Needs | Levels | Worth knowing below 50 |
-|---|---|---|---|---|
-| Battle Plains | Chlera, Desprail | | 50 to 100+ | Nothing |
-| Western Isles | Lotor's Summer Palace, Hell, the far islands | | Mostly 100+ | "Love Lost": a corpse in the palace sewers, a walk, 500 gold. The [faction quests](#lotor-talazar-or-neither) |
-| Heartwood Coast | Valmond, Teylan | Talazar's Revenge | 45 to 70 | "Proof of Loyalty" (creatures 52 to 55) opens Farstead Keep and with it all of Tundria |
-| Tundria | Farstead Keep, Hammerfist, Duremar | Talazar's Revenge | 60 to 100 | Nothing |
-| Sands of Creation | Khafra, Rahura | Sands of Creation | 15 to 40 around Khafra, then 70 to 110 | "Snakes" in Khafra: 50 vipers of level 15 for gloves with +4 to all four, worn at 15 |
-| Breakwater | Roycroft, Newtown, New Royale | Tides of Fate, and a boat | 25 to 45 in Roycroft, then 70 to 110 | In Roycroft: "Strange Behavior" (boots with +8 Str +8 Dex +5 Int +5 Con, no requirement, for level 25 goblins), "Fool's Errand" (an amulet with +8 Con +40 health for a delivery), "Half Empty or Half Full?" (a ship) |
-| Broken Finger | A dungeon | A pass from the store | 105+ | Nothing |
-
-The quest log's tier is no guide to a quest's difficulty, and the game lets you take quests far too early.
-"Apprentice" on a quest whose boss is level 60 means nothing; look at what you fight.
-
-## Level 40 on: the Trading Mercenary
-
-**From level 40, if you own the Tides of Fate expansion, stop leveling any other way.** The Dransik Trading
-Mercenary hands out kill missions that pay more experience, and more experience pool, than anything else in the
-game. Players call them DTMs, and from 40 to the level cap they are how people level.
-
-A mission is simple: you pick a **kind** of creature from his list (undead, giants, insects and so on), he names a
-number, you kill that many of any creature of that kind, wherever you like, and come back. Then you take another.
-
-### What you need
-
-| | |
-|---|---|
-| Level 40 | The lowest level he deals with, since 2024 |
-| Tides of Fate | 150 tokens in the store (`/store`), 7.50 US dollars. He stands on islands only this expansion lets you sail to |
-| A boat | A raft is free, see below |
-| Better with: Talazar's Revenge | 100 tokens. It gives you the short sea route from Valmond and the Soulstone that makes the round trip fast |
-
-### Getting there the first time
-
-1. **Get the free raft.** In Lotor's Summer Palace, go into the throne room building; the "Tides of Fate Raft
-   Offer" man stands in its top right corner (792,593). Characters of evil standing find a second one in Redwake.
-2. **Put to sea.** Click the raft in your backpack to equip it. Stand next to a dock's ship bell and the water,
-   click the bell, then click the water. Your character screen (`E`) now shows the boat.
-3. **Sail to Roycroft from Valmond.** Take the Valmond portal in Lotor's Summer Palace (it needs Talazar's
-   Revenge) and walk to the west dock, at the far left of the town. Captain Rictor stands there: take his quest
-   [Nautical Knowhow](#tides-of-fate-boats) before you leave, since it sends you to Roycroft anyway and pays a
-   sail. Sail straight south until you are level with Roycroft, then straight west to its docks: the north dock
-   is at 2516,2416, the south docks at 2450 to 2468, 2517. A raft has no guns, so steer around whatever swims.
-4. **Click Roycroft's spawn gate**, and find the Dransik Trading Mercenary in his building near the middle of
-   town (2477,2439). The bank is next door (2460,2438), the innkeeper at 2497,2421. A second mercenary stands in
-   Newtown (1898,1950), on its own island to the north-west.
-
-**Without Talazar's Revenge**, sail from Josody: its portal in Lotor's Summer Palace needs no expansion.
-Roycroft's south docks lie due east of Josody's dock (1406,2518), about 1,050 tiles away. Land blocks the
-straight line just east of the dock, so sail north-east around its tip (keep north of 2460 until you are past
-1720), come back down to 2550, and hold east. From there it is open water all the way to Roycroft. A sextant,
-sold at shipyards, shows your position.
-
-### The loop
-
-1. Take a mission. He tells you the number in chat, and the mission shows in your quest log (`L`).
-2. Leave the island: a Scroll of Return or the Stone of your town takes you back to the mainland in one click.
-3. Kill. Each kill that counts is printed in the chat, so you see at once whether a creature is of the right
-   kind.
-4. Come back and hand it in. With a **Soulstone** this is one click too: buy one in the mage shop of Valmond
-   (25,000 to 30,000 gold, Talazar's Revenge), bind it to the innkeeper of Roycroft, and using it brings you
-   there. Without one, it is the portal and the boat each time. More on the stone under
-   [Talazar's Revenge](#talazars-revenge-the-north).
-
-### Choosing the mission
-
-| Kind | From level | Kind | From level |
+| Creature | Level | Where | How good |
 |---|---|---|---|
-| Animals | 40 | Giants | 45 |
-| Kobolds | 40 | Sea Creatures | 50 |
-| Goblins | 40 | Fungoids | 50 |
-| Undead | 40 | Werewolves | 60 |
-| Vermin | 40 | Wyverns | 60 |
-| Humanoids | 40 | Elementals | 65 |
-| Insects | 40 | Demons | 75 |
-| Minotaurs | 40 | Dragons | 85 |
+| Bat | 1 | All around town (3016,3711) | Scattered |
+| Snake | 2 | Inside the snake pit east of Maraket (entrance 3273,3991) | Good |
+| Spider | 3 | Around town, most by the sewer entrance to the south-west (3015,3783) | Few |
+| Black Adder | 4 | North-east of town, by the scorpion pit (3134,3668) | Mixed with Scorpions |
+| Slimy Ooze | 4 | Inside the Krog sewer (entrance 3019,3816) | Mixed |
+| Scorpion | 5 | Inside the scorpion pit, north-east of town (entrance 3131,3660) | Good |
+| Skeletal Pup | 6 | North of town, along the mountains (3015,3574) | Small |
+| Brown Triddle | 7 | West of town (2983,3766) | Small groups |
+| Rancid Zombie | 7 | Drakkan, west of town (2818,3824) | Mixed with Zombies (13) |
+| Filthy Sludge | 7 | At the sewer entrance south-west of town, and inside (3016,3814) | Mixed |
+| Marsh Light | 8 | Vorda Swamp, west of Lake Dresta (2830,3648) | Mixed with Lizard Men |
+| Cave Spider | 8 | Inside the Sogrun Mine, in the east of town (entrance 3154,3737) | Mixed with Cave Slugs |
+| Skeletal Apprentice | 8 | Around Drakkan, west of town (2845,3742) | Mixed with Skeletal Mages |
+| Lizard Man | 8 | Vorda Swamp, along the water south of Samad (2681,3756) | Many |
+| Fire Ant | 8 | The ant hill south of town (3095,3865) | Good |
+| Cultist | 9 | Inside the Temple of Agon, on the north edge of town (entrance 3114,3638) | Many |
+| Green Triddle | 9 | West of town (2950,3718) | Small, mixed with Krog Rats |
+| Skeleton | 10 | North of town, along the mountains (3070,3616) | Some |
+| Krog Rat | 11 | South-west of town, around the sewer entrance (2998,3863) | Many |
+| Cave Slug | 11 | Inside the Sogrun Mine, in the east of town (entrance 3154,3737) | Mixed with Cave Spiders |
+| Plague Toad | 11 | South-west of town, by the sewer entrance (2959,3807) | Few |
+| Kobold | 12 | The kobold camp south-east of town (3247,3829) | Many |
+| Skeletal Mage | 12 | Around Drakkan, west of town (2878,3759) | Many, mixed with Skeletal Apprentices |
+| Dragoon | 12 | East of Maraket (3164,3991) | Mixed with Lizard Men |
+| Zombie | 13 | Drakkan, west of town (2798,3823) | Mixed with Rancid Zombies |
+| Warg | 14 | North of town, west of Valekar's Fortress (3037,3516) | Small |
+| Undead Warrior | 15 | Inside the crypt at Drakkan (entrance 2793,3834) | Many |
+| Cult Leader | 16 | West of Dawat, where "Hero of Dawat" is fought (2945,3331) | Mixed with Cultists and Thieves |
+| Thief | 16 | The Old Ale Warehouse, west of Dawat (2823,3287) | Decent |
+| Goblin | 16 | Lake Dresta, west of town (2951,3654) | Mixed with the other goblins |
+| Kobold Brigand | 16 | The kobold camp south-east of town (3223,3862) | Mixed |
+| Kobold Mage | 17 | The kobold camp south-east of town (3271,3862) | Mixed |
+| Skeleton Warrior | 17 | Inside the crypt at Drakkan (entrance 2793,3834) | Many |
+| Flesh Blob | 18 | Deep inside the Krog sewer (entrance 3019,3816) | Mixed |
+| Goblin Mystic | 18 | Lake Dresta, west of town (2909,3631) | Mixed with the other goblins |
+| Fighter | 19 | East of Samad, north of Canis Lake (2840,3458) | Small |
+| Goblin Warrior | 19 | Lake Dresta, west of town (2951,3607) | Mixed with the other goblins |
+| Orc Renegade | 20 | East of the kobold camp, south-east of town (3335,3803) | Mixed with Orc Renegade Mages (25) |
+| Orc Renegade Soldier | 22 | East of Samad, north of Canis Lake (2820,3408) | Mixed |
+| Shambler | 22 | Key Marsh, south-east of town (3401,3946) | Many, mixed with Marsh Lights |
+| Ghost | 23 | Canis Lake, east of Samad (2846,3504) | Mixed |
+| Orc Renegade Mage | 25 | North-east of town, by Orc Pond west of Grell (3195,3593) | Mixed with Orc Renegade Warriors (24) |
+| Deep Shadow | 27 | East of Chlera, by the lake (2488,3536) | Few |
+| Swamp Slug | 27 | Key Marsh, south-east of town (3413,3913) | Mixed with Shamblers and Marsh Lights |
+| Fright | 27 | Just west of Samad (2559,3488) | Many |
+| Skeleton Wolf | 32 | North of Samad (2670,3472), among Mummies and Raging Spirits | Few. The Handbook marks none here; the nearest pack is in the Darkwoods, west of Darkfell (734,3021) |
+| Spectral Orc Forager | 33 | Outside Valekar's Fortress, south of Dawat (3094,3494) | Mixed |
+| Ogre | 35 | East of the kobold camp, south of Ethera Palace (3504,3797) | Many |
+| Spectral Orc Footman | 37 | Outside Valekar's Fortress, south of Dawat (3095,3463) | Mixed |
+| Deadwillow | 38 | Around Grell (3303,3622) | Some |
+| Raging Spirit | 38 | East of Chlera, by the lake (2534,3526) | Many |
+| Minotaur | 40 | East of the Emporium Abbey (2951,3098) | Good |
+| Injured Minotaur | 40 | North-west of Grell (3197,3520) | Many |
+| Darkbone Skeleton | 41 | The Battle Plains west of the Emporium Abbey (2560,3104) | Mixed with Mummies and Wraiths (57) |
+| Mummy | 44 | The Battle Plains west of the Emporium Abbey (2560,3104) | Mixed with Darkbone Skeletons and Wraiths (57) |
+| Spectral Orc Warrior | 45 | Valekar's Fortress, south of Dawat (3096,3496), mostly inside | Many inside, mixed |
+| Haunting | 48 | The lake east of Desprail (2351,3237) | |
+| Hobgoblin | 49 | The hobgoblin camp north-west of Arda, by the cave to Vel Dran (3250,3309) | Many |
+| Golem | 52 | East of Arda, along the mountains (3703,3382) | Some |
 
-- **Not all kinds pay alike.** Dragons, demons and elementals pay best, kobolds and goblins worst; the others sit
-  between.
-- **The size is his to name.** An ordinary mission is a hundred or so kills. A
-  [subscriber](#vip-the-subscription) is asked "Would you like to take on a heavier burden?": say yes and the
-  mission runs to many hundreds of kills, 500 to 1,000, for a good deal more experience. Worth it when you mean
-  to stay out for a while.
-- **You can cancel** at the mercenary with no penalty on the next mission, but what you killed so far is lost
-  and pays nothing.
-- **From level 105 a mission pays half as much again.**
-- **Sea Creatures missions pay Sailing experience as well**, up to a cap. Take the small ones, of 100 to 130
-  kills, and hand them in often.
+### Silvest
 
-### What to hunt at 40 to 55
-
-Pick the kind whose creatures you can kill fast at your level, and take along the one-off quests that want the
-same creatures.
-
-| Kind | Creatures of about your level | Goes with |
-|---|---|---|
-| Undead | Spectral Orcs (33 to 47) in Valekar's Fortress south of Dawat; Raging Spirits (38) in the Valley of the Dead east of Silvest; Mummies (44) under Jeel; Ghost Willows (55) north of Dawat | "Valekar's Fortress" in Arda; "Treasures" in Dawat |
-| Minotaurs | Minotaurs and Injured Minotaurs (40) around the Emporium Abbey | "Maid Nelly's Locket" and "Minotaur Ambush": the speed boots and 20 healing potions |
-| Giants (from 45) | Ogres (35) at the pond by Arda; Golems (52) east of Arda; Ettins (54) | "Hooky" and "Struggling" in Arda; "Berry Big Problem" in Vrethpool |
-| Humanoids | Gluttons (32) at Glutton Lake; Talazarian Warriors (33) south of Vrethpool; Hunters (50) east of Parian | "Clear the Room" in Vrethpool; the first steps of [the Parian Warlords](#the-parian-warlords-from-start-to-finish) |
-| Insects | Wasps (32) and Wasp Warriors (47) at the hive near Hothbra; Termigon Warriors (24) in the cave by Ethera Palace | "Pegi's Picnic"; "Honey for Money" |
-| Animals | Wolverines (40), Dire Wolves (50), in the snow north of Valmond | Needs Talazar's Revenge |
-
-The quests named here are in [the Highlands table](#the-highlands-level-15-to-50) and under
-[Vrethpool](#vrethpool-around-level-30).
-
-**Stack the missions.** The mercenary's mission, your town patron's and a Lotorian Knight's all run at the same
-time (the knights stand in the halls of the large towns and give the same sort of mission), and with Talazar's
-Revenge a Chaos Knight's runs beside them. When two of them want the same creature, every kill counts for both.
-
-### If you do not have the expansion
-
-Then nothing changes at 40. Your patron pays well up to level 50, the Lotorian Knights have missions at any
-level, the Highlands have quests into the 50s, and
-[the Parian Warlords](#the-parian-warlords-from-start-to-finish) open at 50. The game is free to play through
-level 100.
-
-## The Parian Warlords, from start to finish
-
-The longest quest line before the expansions. It opens at **level 50**, its hunts run from creatures of level 50
-to creatures of level 75, and it pays a full set of level 50 gear for your build, one piece at a time. Three
-warlords stand in the government hall of Parian, and a character serves only one of them: **Warlord Uerog**
-(warrior: the Defender's set), **Warlord Cheroth** (mage: the War Mage's set) or **Warlord Isbraen** (archer: the
-Archer's set).
-
-### The steps
-
-| Step | What | Reward |
-|---|---|---|
-| 1 | 500 Hunters (50), in the woods east of Parian (around 3867,2702) | Glowing Storage Crate (32 slots), about 440,000 pool |
-| 2 | The Dead Warrior, a ghost east of Parian: hug the left wall of the U-shaped mountains south of the hunters and he appears. He wants to know of the occupation: read the book in the red room of the government hall's basement (a ladder in the back rooms; the book lies in the left corner), and go back to him | |
-| 3 | The ghost's enemy: **The Adversary**, a Haunting [boss](#bosses) (55, 1,050 to 1,330 health) north of him, around 3750,2796 | About 200,000 pool, and a buried treasure: dig with a shovel all around the U until you strike it. The spot and the prize are different for every character: a Worn Quiver, a Stout Helm or gold, among others |
-| 4 | Back to your warlord | The helm |
-| 5 | Horibus, on the north shore of Glutton Lake north of Parian: **20 Parian Stout** for his workers, then **200 Gluttons** (32) around the lake | About 300,000 pool |
-| 6 | Horibus's stone: show it to Gabryll in Dunmarrow (follow the inside of the town wall on the right), go back to Horibus, then see the priest Warrog in Krog's temple. Bring Horibus **5 Heartwood Planks, 1 Bolt of Malacinth Fabric and 30 Rubies** | About 135,000 pool twice |
-| 7 | Back to your warlord | The boots, about 75,000 pool |
-| 8 | 300 Undead Priests (55), in the mountains north of Parian (around 3200,2425) | The gauntlets, 300,000 pool |
-| 9 | Anton Darushk, in the government building of Darushk (east of Parian): 150 Greater Skeletons (70), north of town by the coast | Pool from Anton; then the cape and more pool from your warlord |
-| 10 | 250 Liches (64), north of Parian (around 3366,2525) | The leggings, about 90,000 pool |
-| 11 | 500 Sickly Trolls (65), far to the north of Parian (around 3412,1911) | The belt, about 90,000 pool |
-| 12 | 500 Chiromorphs (68), north of Parian (around 3336,2288) | The ring and the necklace, about 90,000 pool |
-| 13 | 250 Death Tyrants (72), in the highlands north of Parian (around 3596,2429) | The chest |
-| 14 | 1,000 Elite Fighters (75), far to the north of Parian (around 3596,1798) | The shield, 300,000 pool |
-
-Every piece of the set is worn at level 50, so the helm, the boots and the gauntlets are upgrades on the day you
-get them. Sickly Trolls spread a disease that bandages cannot keep up with: drink the Potions of Cure Disease
-they drop.
-
-[Walkthrough on the wiki](https://ashenempires.fandom.com/wiki/Parian_Warlords).
-
-### What to bring
-
-- **Two or three shovels** for the treasure of step 3. Farm shops sell them for 175 gold.
-- **20 Parian Stout** for step 5.
-- **5 Heartwood Planks, 1 Bolt of Malacinth Fabric and 30 Rubies** for step 6. Gather them while you hunt:
-  nothing else in the line waits on a crafter.
-
-### Count every kill twice
-
-If you have Tides of Fate, take a [Trading Mercenary](#level-40-on-the-trading-mercenary) mission of the right
-kind before each block of kills, and the same kills pay both. The mercenary names the number himself: take the
-mission that comes closest to the block.
-
-| Steps | Kind | Kills | Mercenary mission to take |
+| Creature | Level | Where | How good |
 |---|---|---|---|
-| 1 and 5 | Humanoids (Hunters, Gluttons) | 700 | Humanoids, about 700 |
-| 8 to 10 | Undead (Undead Priests, Greater Skeletons, Liches) | 700 | Undead, about 700 |
-| 11 | Giants (Sickly Trolls) | 500 | Giants (from level 45), about 500 |
-| 12 and 13 | Demons (Chiromorphs, Death Tyrants) | 750 | Demons, about 750, if you are 75 by then (the mercenary's demons need it) |
-| 14 | Humanoids (Elite Fighters) | 1,000 | Humanoids, about 1,000 |
+| Bat | 1 | All around town, thickest just west of it (1014,1302) | Scattered |
+| Snake | 2 | The fields west of town, around the snake pit's entrance (989,1365) | Good |
+| Spider | 3 | Inside the Cliffside Mines (entrance 1097,1184) | Good |
+| Black Adder | 4 | Inside the snake pit west of town (entrance 967,1383) | Good; none above ground |
+| Sonic Flyer | 6 | East of town, along the mountains towards Fort Eastwatch (1168,1328) | Small |
+| Green Slime | 6 | The west shore of Lake Silvest, north-east of town (1232,1239) | Mixed |
+| Rancid Zombie | 7 | Outside Sozal's Cave, north of town (1136,1202) | Mixed with Rotten Zombies |
+| Marsh Light | 8 | Lake Silvest, north-east of town (1262,1232) | Mixed with slimes and Plague Toads |
+| Small Grizzly Bear | 8 | All over the valley, most just north of town (1047,1287) | Scattered |
+| Firefly Swarm | 8 | All over the valley, most north-east of town (1141,1275) | Scattered |
+| Lizard Man | 8 | Scalo's Den, the pirate town south of Varg (821,1286) | Good, but deadly at low level: the Pirates beside them are level 25 |
+| Fire Ant | 8 | The ant mound north-west of town (around 1016,1256) | Fair |
+| Cultist | 9 | The Cultist Lair, west of town (873,1376) | Good |
+| Rotten Zombie | 10 | Outside Sozal's Cave, north of town (1119,1217) | Mixed with Rancid Zombies |
+| Skeleton | 10 | East of Sozal's Cave, north of town (1169,1184) | Good |
+| Plague Toad | 11 | Around the Cultist Lair, west of town (842,1409) | Small |
+| Kobold | 12 | Between Lake Silvest and the kobold fort, north-east of town (1269,1163) | Good |
+| Skeletal Mage | 12 | Inside the Silvest Mine, north-west of Cliffside (entrance 1015,1110) | Mixed with Skeleton Warriors and Shadows (17) |
+| Dragoon | 12 | Scalo's Den, the pirate town south of Varg (841,1286) | Careful: the Pirates there are level 25 |
+| Zombie | 13 | West of Fort Eastwatch (1268,1320) | Good |
+| Warg | 14 | South-west of town, south-east of the Cultist Lair (927,1439) | Small |
+| Cult Leader | 16 | The Cultist Lair, west of town (864,1398) | Few, mixed with Cultists |
+| Thief | 16 | North-east of Varg, east of Crow Lake (895,1134) | Mixed |
+| Goblin | 16 | The path from Fort Eastwatch north to Karzak Cove (1385,1230) | Mixed with the other goblins |
+| Kobold Brigand | 16 | Karzak Cove, north of Fort Eastwatch (1345,1118) | Good |
+| Shadow | 17 | Inside the Silvest Mine, north-west of Cliffside (entrance 1015,1110) | Good |
+| Kobold Mage | 17 | Karzak Cove, north of Fort Eastwatch (1389,1093) | Mixed with the other kobolds |
+| Skeleton Warrior | 17 | Inside the Silvest Mine, north-west of Cliffside (entrance 1015,1110) | Good |
+| Astari Spy | 18 | West of Varg, on the way to Hothbra (647,1159) | Mixed with Astari Inquisitors (30) |
+| Goblin Mystic | 18 | The path from Fort Eastwatch north to Karzak Cove (1388,1208) | Mixed with the other goblins |
+| Fighter | 19 | North of Cliffside (1077,1115) | Mixed with Dark Mages (25) |
+| Goblin Warrior | 19 | The path from Fort Eastwatch north to Karzak Cove (1390,1183) | Mixed with the other goblins |
+| Orc Renegade | 20 | Inside the Orc Cave, east of town (entrance 1180,1300) | Decent |
+| Astari Assassin | 20 | West of Varg, on the way to Hothbra (694,1144) | Decent |
+| Shade | 20 | North-west of Cliffside, past the Silvest Mine's entrance (966,1098) | Small |
+| Termigon Worker | 20 | North of the kobold fort (1321,1059) | Decent, mixed |
+| Kobold Miner | 21 | Inside the Dalvon Mine, south of Fort Eastwatch (entrance 1441,1398) | Mixed |
+| Orc Renegade Soldier | 22 | Inside the Orc Cave, east of town (entrance 1180,1300) | Mixed |
+| Orc Renegade Shaman | 23 | North-east of Varg, south of the Krythan cemetery (881,1068) | Mixed with Ogres (35) and Orc Renegade Mages (25) |
+| Ghost | 23 | The abandoned village south of Fort Eastwatch (1402,1390) | Very good |
+| Squalid Ghost | 23 | East of Hothbra, towards Varg (647,1078) | Mixed |
+| Orc Renegade Warrior | 24 | North of Varg, north of Crow Lake (833,1096) | Mixed with Orc Warmongers and Orc Renegade Mages |
+| Termigon Warrior | 24 | North of the kobold fort (1281,1067) | Decent, mixed |
+| Dark Mage | 25 | North of Cliffside (1054,1076) | Mixed with Fighters (19) |
+| Pirate | 25 | Scalo's Den, the pirate town south of Varg (831,1296) | Mixed, and the most dangerous of the pirates |
+| Pirate Scallywag | 25 | The north side of Scalo's Den, south of Varg (812,1269) | Not bad |
+| Orc Warmonger | 26 | North of Varg, north of Crow Lake (831,1117) | Mixed with Orc Renegade Warriors and Mages |
+| Deep Shadow | 27 | Inside the Flataga Mines, south-west of Hothbra (entrance 390,1317) | Very good |
+| Fright | 27 | Inside the Flataga Mines, south-west of Hothbra (entrance 390,1317) | Good |
+| Familiar | 28 | Inside the Flataga Mines, south-west of Hothbra (entrance 390,1317) | Very good |
+| Skeleton Wolf | 32 | The Valley of the Dead, south of Fort Eastwatch (1344,1478) | Many, mixed with Deep Shadows and Raging Spirits (38) |
+| Glutton | 32 | North of Varg, west of Holendar's Mansion (734,1039) | Mixed with Female Gluttons |
+| Wasp | 32 | The wasp hive south of Hothbra (499,1300) | Good |
+| Female Glutton | 34 | North of Varg, past Holendar's Mansion (807,952) | Mixed with Gluttons |
+| Ogre | 35 | North of the portal to the Darkwoods, west of New Korelth (185,1298) | Good, but Ettins (level 54) share the ground |
+| Imp | 35 | Outside the Orc Cave, east of town (1222,1383) | Few |
+| Black Death | 37 | The plains south of New Korelth, west of Vrethpool (327,1698) | Many |
+| Raging Spirit | 38 | The Valley of the Dead, south-west of Fort Eastwatch (1303,1406) | Many |
+| Minotaur | 40 | North-east of Jeel (312,743) | Many |
+| Injured Minotaur | 40 | East of Vrethpool (755,1689) | Some |
+| Darkbone Skeleton | 41 | Inside the Crypt of Kargoth, east of Jeel (entrance 436,853) | Mixed, and dangerous |
+| Mummy | 44 | Inside the Crypt of Kargoth, east of Jeel (entrance 436,853) | Mixed |
+| Wasp Warrior | 47 | The wasp hive south of Hothbra (523,1322) | Good |
+| Minion | 51 | New Korelth (326,1440) | Scattered |
+| Golem | 52 | By the portal to the Darkwoods, west of New Korelth (176,1522) | Many |
 
-### Darushk and your standing
+### Whisperdale
 
-Darushk is an evil town under the ground; the way in is a mine entrance between two small mountains at
-3746,2712. Anton Darushk does not deal with a character whose name is too good. **Neutral or slightly good
-standing is enough**; an evil name is no longer needed. Speak to Anton before you change anything.
-
-> **Warning.** Darushk's guards attack characters of good standing. Neutral is the standing at which both the
-> guards and Anton leave you in peace.
-
-- **To keep your standing from climbing** on the way to step 9, switch on Lock Alignment in the Game Options.
-- **To lower it**, join the Temple of Sabal in the west of Lopal: 25,000 gold a time, and the fastest way down.
-  Lopal is an evil town too, so its guards are no friendlier.
-- Once Anton has paid you, switch the lock off and let your standing rise again. More under
-  [Faction and standing](#faction-and-standing).
+| Creature | Level | Where | How good |
+|---|---|---|---|
+| Bat | 1 | Around town, most to the east (471,3399) | Few |
+| Snake | 2 | Inside the snake pit east of town (entrance 472,3432) | Good |
+| Black Adder | 4 | Inside the snake pit east of town (entrance 472,3432) | Mixed with Snakes |
+| Slimy Ooze | 4 | South-east of town, towards the Marsh Dungeon (521,3466) | Small |
+| Green Slime | 6 | North-east of town, near the water (474,3321) | Small, mixed |
+| Skeletal Pup | 6 | Just north of town (406,3355) | Some |
+| Brown Triddle | 7 | In the tunnels under the Astari shelter, north-east of Autumn (entrance 813,3221) | Few |
+| Large Slime | 7 | North of the Hunting Lodge (681,3339) | Mixed |
+| Rancid Zombie | 7 | North-east of Autumn (638,3343) | Mixed with Rotten Zombies |
+| Skeletal Apprentice | 8 | Just north of Autumn, below the spawn gate (590,3359) | Mixed with Skeletal Mages |
+| Lizard Man | 8 | North-east of town, along the water (487,3320) | Good |
+| Black Widow Hatchling | 9 | The woods east of town (503,3399) | Decent |
+| Cultist | 9 | Inside the Bone Temple, north of Autumn (entrance 634,3188) | Many, mixed with Skeletons |
+| Rotten Zombie | 10 | North-east of Autumn (675,3314) | Mixed with Rancid Zombies |
+| Skeleton | 10 | Inside the Bone Temple, north of Autumn (entrance 634,3188) | Many, mixed with Cultists |
+| Plague Toad | 11 | South of Autumn, along the water (611,3511) | Many |
+| Kobold | 12 | Around the Astari shelter, north-east of Autumn (814,3199) | Small |
+| Skeletal Mage | 12 | Just north of Autumn, below the spawn gate (583,3352) | Small, mixed with Skeletal Apprentices |
+| Dragoon | 12 | Dragoon Island, off the coast north of town (399,3279) | Decent |
+| Termigon Larva | 13 | The Termigon Hive, the mound south-east of Autumn (663,3562) | Mixed |
+| Zombie | 13 | At Mnemmon, south of Darkfell (891,3250) | Mixed |
+| Warg | 14 | The hills east of Lord Vezryl's estate (661,3113) | Scattered over a wide area |
+| Undead Warrior | 15 | At Mnemmon, south of Darkfell (902,3290) | Mixed |
+| Cult Leader | 16 | The marsh east of Darkfell (975,3096); a few at Mnemmon (856,3301) | Few, mixed |
+| Thief | 16 | West of Darkfell (836,3068) | Small |
+| Goblin | 16 | East of the Hunting Lodge (750,3358) | Mixed with the other goblins |
+| Kobold Brigand | 16 | Around the Astari shelter, north-east of Autumn (836,3221) | Small |
+| Shadow | 17 | West of Lord Vezryl's estate (468,3206) | Mixed with Deep Shadows (27) |
+| Kobold Mage | 17 | Around the Astari shelter, north-east of Autumn (785,3213) | Small |
+| Astari Spy | 18 | East of Redwake (519,2902) | Mixed with Astari Inquisitors (30) |
+| Flesh Blob | 18 | East of Lord Vezryl's estate, by the Bone Temple's entrance (632,3199) | Mixed |
+| Goblin Mystic | 18 | East of the Hunting Lodge (728,3364) | Mixed with the other goblins |
+| Fighter | 19 | Inside the Bone Temple, north of Autumn (entrance 634,3188) | Some |
+| Goblin Warrior | 19 | East of the Hunting Lodge (728,3343) | Mixed with the other goblins |
+| Astari Assassin | 20 | The hills east of Lord Vezryl's estate (673,3147) | Mixed with Thieves and Wargs |
+| Shade | 20 | Around Mnemmon Gaol (886,3407) | Mixed with Ghosts (23) |
+| Termigon Worker | 20 | The Termigon Hive, the mound south-east of Autumn (643,3562) | Many |
+| Orc Renegade Soldier | 22 | Tuvok, by Cairn Lake north-east of Darkfell (973,2892) | Mixed |
+| Shambler | 22 | West of Lord Vezryl's estate (488,3180) | Small |
+| Orc Renegade Shaman | 23 | By the portal to the Highlands, north of Lake Mraya (853,2847) | Mixed with goblins and other orcs |
+| Ghost | 23 | Mnemmon Gaol (867,3414) | Mixed with Shades |
+| Orc Renegade Warrior | 24 | Tuvok, by Cairn Lake north-east of Darkfell (1040,2903) | Many |
+| Termigon Warrior | 24 | The Termigon Hive, the mound south-east of Autumn (683,3562) | Many |
+| Orc Renegade Mage | 25 | Between Lake Mraya and the portal to the Highlands (832,2915) | Mixed |
+| Orc Warmonger | 26 | North-west of the portal to the Highlands (727,2726) | Mixed with Orc Renegade Mages and Shamans |
+| Deep Shadow | 27 | North of Lord Vezryl's estate (588,3024) | Many |
+| Swamp Slug | 27 | North-east of Autumn, along the river (755,3266) | Small |
+| Familiar | 28 | South of Redwake, along the water (464,3029) | Decent |
+| Astari Inquisitor | 30 | East of Redwake (550,2870) | Mixed with Astari Spies |
+| Skeleton Wolf | 32 | West of Darkfell, south of Lake Mraya (734,3021) | Many |
+| Glutton | 32 | North-east of Redwake (518,2775) | Mixed with Female Gluttons |
+| Wasp | 32 | The wasp hive north-east of Dunmarrow (1656,2958) | |
+| Female Glutton | 34 | North-east of Redwake (567,2717) | Mixed with Gluttons |
+| Black Death | 37 | North-east of Darkfell, around the Crypt of Ryonkah (entrance 1028,2981) | Mixed |
+| Hell Hound | 38 | None in the Darkwoods: the nearest are at New Korelth in Krythan (334,1453) | |
+| Deadwillow | 38 | North of Lord Vezryl's estate (527,3063) | Some |
+| Darkbone Skeleton | 41 | The Necropolis, north of Dunmarrow (1365,2918) | Mixed |
+| Mummy | 44 | The Necropolis, north of Dunmarrow (1303,2966) | Mixed |
+| Haunting | 48 | The Necropolis, north of Dunmarrow (1331,2920) | Mixed |
 
 ## Bosses
 
@@ -1648,55 +1651,11 @@ what you need to get to it, and what it is hunted for.
 
 > **Tip.** Type a boss's name in the search box at the top of the page to jump to its row.
 
-Warlord Vinteruul, a boss in Hell, has nothing to do with the three warlords of Parian, who hand out
-[a quest line](#the-parian-warlords-from-start-to-finish).
+::: jump Boss
 
-### How bosses work
-
-**A boss is not always there.** It comes in one of five ways, and the tables say which:
-
-- **On a timer.** The boss returns a set time after it was killed. Where the table says the timer varies, it
-  can be minutes or hours: keep checking.
-- **In the place of a common creature.** A lesser creature stands where the boss would. Kill it, and whatever
-  else stands around the spot, and come back: each kill is another chance for the boss.
-- **When others die.** Killing a certain creature nearby is what calls the boss, each kill being a chance.
-- **By an offering.** You load items on an altar or hand them to somebody, and the boss appears. What to bring
-  is under [Summoned bosses](#summoned-bosses-what-to-bring).
-- **Only during a quest.** A few appear for the player whose quest has reached them, and for nobody else.
-
-**Finding one.** The Hunter's Handbook (`H`) can mark on your map every place a creature appears, with Reveal
-Spawns, once you have killed one and walked its ground. It has nothing to show for a boss you have never killed,
-and many bosses are not in it at all, which is what the tables below are for. The game announces some bosses to
-the whole server when they appear: Ilanpa, Arllandah and Lord Pallus Indoel among them.
-
-**Loot.**
-
-- Most bosses follow the ordinary rules of a party.
-- **The Great Pumpkin, the Demon Spires and the Knights of Talazar** share their loot at random among everyone
-  who fought them, whatever each one's share of the damage. The Knights and the spires that rise beside towns
-  give it only to [subscribers](#vip-the-subscription).
-- **You and your party must be on the same side of the shore.** A kill gives no loot and no credit while one of
-  you is at sea and the other on land.
-- **Trophies cannot be traded**, and an item a quest wants can be less likely in a party: a Proudblood
-  brother's head drops three times in four to a player alone, one time in two to a party.
-- **No level is too high.** No boss stops paying a character who has outgrown it. What keeps you out of a
-  boss's room is a quest, a key, a kill rank, a pass from the store, or the size of your party.
-
-**Followers.** At the early bosses a follower is the best help there is: see
-[a follower for the early bosses](#a-follower-for-the-guides-bosses). At the great ones it is useless. A
-follower sent at any of these is removed or cut down at once: Ghost of Lotor I, Projection of Kuthos, Mukarramma,
-Graal Roachard, Faldon the Dwarf King, Darkwing the Mindless, Athropiniax, Frieda the Frozen, Dunkelklinge,
-Mannabrotur, Lord Pallus Indoel, Warlord Vinteruul, Nithhogr, Icebane Coldstone, Alton Carbon Zule and the
-Knights of Talazar. In the Spooky Dungeon of Halloween followers cannot be summoned, and its creatures kill them.
-
-**Kill ranks.** Every boss has a kind, and killing it counts towards that kind's rank. Some doors open only to a
-rank (Master is 2,500 kills of the kind), and a few boss weapons need Master of their kind to wield: the Wyvern's
-Tooth, the Ghoul Blade, the Battleblood Axe and Thrakk's Headcleaver.
-
-**Reading the tables.** Level and health are the game's own. "Resists" means the boss shrugs off half or more of
-that kind of damage, "immune" all of it, and "weak to" means it takes more. "Berserks" means that at half its
-health it goes into a rage and deals far more damage to everyone near it. A place is given as the sextant coordinates of the boss itself when it stands in the
-open, and of the way in when it lives underground.
+The five ways a boss appears, who gets the loot and how to read the columns are under
+[How bosses work](#how-bosses-work), after the tables. The places that take some finding are under
+[Dungeons, and how to get in](#dungeons-and-how-to-get-in).
 
 ### The first bosses: level 7 to 40
 
@@ -1704,23 +1663,24 @@ Most of these end a quest of the beginner's route, and the chapter of its region
 
 | Boss | Level | Kind and health | Where | Appears | You need | Hunted for |
 |---|---|---|---|---|---|---|
-| Frump the Cook | 7 | Goblin; 182 to 210 health | Valinor. The goblins' lair under the ruins of Lanore, in its south-east part; entrance 608,358 | About every hour | Nothing | [Frump the Cook](#valinor-level-1-to-10): **Frump's Amulet** (+1 to all four, +5 health). The Cooking trainer's last task. Deed - Frump Trophy |
-| BoneSnarl | 10 | Undead; 300 health. Immune to Poison and Disease; weak to Blunt | Valinor. Bonesnarl's Lair, south-east of the castle beyond the Eastern Gate; entrance 874,310; second level, a maze | Every 15 to 30 minutes | The Eastern Gate open: the quest War as far as its 25 undead | The end of [War](#valinor-level-1-to-10). **BoneSnarl's Essence** (ring: +5 Con, +25% health regeneration) and a trophy deed |
+| Frump the Cook | 7 | Goblin; 182 to 210 health | Valinor. The sewers under the ruins of Lanore, in their south-east part; entrance 598,363 | About every hour | Nothing | [Frump the Cook](#valinor-level-1-to-10): **Frump's Amulet** (+1 to all four, +5 health). The Cooking trainer's last task. Deed - Frump Trophy |
+| BoneSnarl | 10 | Undead; 300 health. Immune to Poison and Disease; weak to Blunt | Valinor. BoneSnarl's lair, south-east of the castle beyond the Eastern Gate; entrance 874,310; second level, a maze | Every 15 to 30 minutes | The Eastern Gate open: the quest War as far as its 25 undead | The end of [War](#valinor-level-1-to-10). **BoneSnarl's Essence** (ring: +5 Con, +25% health regeneration) and a trophy deed |
 | Andreev the Quick | 20 | Humanoid; 800 health. Weak to Body | Highlands. The Old Ale Warehouse, the thieves' fort north-west of Dawat, 2823,3271 | On a timer that varies. If he is away, kill the thieves and come back in an hour | Nothing | The end of [Hero of Dawat](#the-highlands-level-15-to-50). **Andreev's Blade** (small blade, level 14: +9 Dex) and **Andreev's Ring** (level 15: +6 Dex) |
 | Baneshine | 20 | Insect; 450 to 560 health. Weak to Arrow and Magic Missile | Darkwoods. The Marsh Dungeon south-east of Whisperdale, in its middle; entrance 482,3506 | Only during the quest: wear the Marsh Soaked Boots and kill in the dungeon until "A horrible wailing sound fills the dungeon!" | The fourth part of The Bane of Whisperdale | [The Bane of Whisperdale](#whisperdale-and-the-darkwoods): the **Baneblade** |
 | Schlag the Scorpioness | 20 | Insect; 500 to 650 health. Immune to Poison. Berserks | Black Swamp. The scorpion pit north of Krog; the hole is at 3131,3660 | Every hour. A Scorpion stands in for her: kill the scorpions and come back | Nothing | The end of [Sting Operation](#krog-and-the-black-swamp): 20 Potions of Greater Repair |
-| Kobold Chief | 24 | Kobold; 374 to 432 health | Black Swamp. The kobold fort west of Maraket (2832,3924): the bottom-right building, entrance 2840,3945, up the ladder | About every hour. If he is away, kill the kobolds in the room and come back | Nothing | [Payment in Full](#krog-and-the-black-swamp): **Dunaga's Cap** (+2 to all four, +30 health) |
+| Kobold Chief | 24 | Kobold; 374 to 432 health | Black Swamp. The kobold fort west of Maraket (2832,3924): the bottom-right building, entrance 2840,3945, up the ladder | When the Kobolds of his room die. If he is away, kill them all and come back in an hour | Nothing | [Payment in Full](#krog-and-the-black-swamp): **Dunaga's Cap** (+2 to all four, +30 health) |
 | Goba Longblade | 30 | Goblin; 1,800 health. Weak to Soul | Breakwater. The goblin pirates' camp on the coast north of Roycroft, 2344,2253 | On a timer that varies | Tides of Fate and a boat to reach Roycroft | The end of [Half Empty or Half Full?](#tides-of-fate-boats): a **Junk**, a real ship |
-| King Kobold | 30 | Kobold; 488 to 563 health | Silvest Valley. The kobold castle north of Fort Eastwatch, in its dining hall, 1279,1131. Way in: the ladder in the small building at Karzak Cove (1378,1106) | On a timer that varies | Nothing | [Of Kobolds](#silvest-and-the-silvest-valley): Outpost Guard Leggings. **King Kobold Spear** (polearm 34-74, level 40) |
+| Termigon Queen | 30 | Insect; 525 to 600 health. Weak to Blunt | Darkwoods. The termigon mound south-east of Autumn, 664,3544. More of them hold the second level of the Termigon Mine by Ethera Palace | On a timer that varies | Nothing | [Time for Revenge](#whisperdale-and-the-darkwoods): 5,000 gold and about 38,500 experience pool |
+| King Kobold | 30 | Kobold; 488 to 563 health | Silvest Valley. The kobold fort north of Fort Eastwatch, in its dining hall, 1279,1131. Way in: the ladder in the small building at Karzak Cove (1378,1106) | On a timer that varies | Nothing | [Of Kobolds](#silvest-and-the-silvest-valley): Outpost Guard Leggings. **King Kobold Spear** (polearm 34-74, level 40) |
 | Ratnack | 33 | Vermin; 644 to 743 health. Immune to Disease; weak to Magic Missile. Berserks | Heartwood Coast. The cellars under Valmond; way in at 2757,2150 by the north-east wall | On a timer that varies | Talazar's Revenge, to reach Valmond | Level 30 to 50 gear: the Archmage pieces, Helm of Strength, Ring of Force |
 | Loyshki | 35 | Demon; 1,300 to 1,550 health. Weak to Cut | Darkwoods. The Fire Ant Pit north-west of Dunmarrow; entrance 1272,3032. He drags you into a lair of his own | Only during the quest | The fishing quest Trials: Fly-casting 30 | The fourth quest of [Fishing for Friends](https://ashenempires.fandom.com/wiki/Fishing_for_Friends): 125,000 Fly-casting experience and the Aspect of the Imp |
 | Master Blaster | 40 | Kobold; 1,200 health | Silvest Valley. The Dalvon Mine south of Fort Eastwatch; entrance 1441,1398; second level, the southernmost part | On a timer that varies: keep checking | Nothing | The end of [Gem Thieves](#gem-thieves): the Dalvon Miner's Ring and a piece of Dalvon Steel. He drops no armor himself |
 | Umbergon | 40 | Insect; 2,500 health. Berserks | Highlands. The Termigon Mine north-east of Ethera Palace; entrance 3624,3596; second level, in the rooms of the Termigon Queens | On a timer that varies, in any of the queens' rooms: walk full loops | Nothing | The end of [Pegi's Picnic](#the-highlands-level-15-to-50): **Termigon Eye Ring** (+3 to all four, +25 health). Tome of Jandros |
 
-Valinor's trade trainers each end with a goblin thief of level 7, with 114 to 131 health: the **Goblin Farmer**
-in the south-east corner of the fields outside the walls (791,198), and the **Goblin Carpenter**, the **Goblin
-Leatherworker** and the **Hobgoblin Blacksmith** in the lair under Lanore, beside Frump. They are the targets of
-a quest step and nothing more.
+Four of Valinor's trade trainers end with a goblin thief of level 7, with 114 to 131 health: the **Goblin
+Farmer** in the south-east corner of the fields outside the walls (791,198), and the **Goblin Carpenter**, the
+**Goblin Leatherworker** and the **Hobgoblin Blacksmith** in the sewers under Lanore, beside Frump. They are the
+targets of a quest step and nothing more.
 
 ### Level 44 to 100
 
@@ -1729,50 +1689,53 @@ a quest step and nothing more.
 | The Elder | 44 | Undead; 530 to 630 health. Immune to Poison and Disease; resists Cut | Krythan. The crypt under Jeel; the ladder is at 294,834, in a room behind a secret wall on the west side of the pub | When the Mummies (44) of the crypt die | Nothing | Old Debts, a step of the farming line: the **Farmer's Ring** (+2 Str +2 Dex +2 Int, +5 Harvesting, +5 Planting) |
 | Kumandra | 50 | Animal; 8,500 to 9,500 health. Weak to Pierce and Arrow. Berserks | Darkwoods. Where the river south of Josody runs into the lake, 1790,3013, among Brown Bears | Only during the quest: fish there until the bear comes | The fishing quest A Trap: Fly-casting 40 | The fifth quest of [Fishing for Friends](https://ashenempires.fandom.com/wiki/Fishing_for_Friends): 85,000 Fly-casting experience and **Waders** (+10 Fly-casting, +5 Dex) |
 | The Adversary | 55 | Undead; 1,050 to 1,330 health. Resists Mind and Body; weak to Pierce and Soul. Berserks | Highlands. North-east of Parian, north of the Dead Warrior, around 3718,2810. He has no fixed place | When the Hauntings (48) of that ground die | Nothing to fight him. His quest step belongs to the Parian Warlords: level 50 | [The Parian Warlords](#the-parian-warlords-from-start-to-finish), step 3: about 200,000 experience pool and a buried treasure |
-| Hugla The CryptKeeper | 58 | Undead; 3,900 to 4,200 health | Krythan. The Krythan Crypt in the cemetery north-east of Varg; entrance 906,1028; second level | On a timer that varies | Nothing | **Reaper of Souls** (weapon 50-78, level 75). His guts, for [Corruption](https://ashenempires.fandom.com/wiki/Trevor_Jopkins) |
-| Boss Scalo | 60 | Humanoid; 4,000 health | Krythan. Scalo's Den, the pirate fort south of Varg, 823,1306 | On a timer that varies | Nothing | Kill Scalo (Hemrich, in the pirate town): 75,000 experience pool and a choice of Pirate Shackles, Golden Helm of Power or Shiny Leather Pants. **Scalo's Dirk**; the Swashbuckler's set. [X Marks the Spot](https://ashenempires.fandom.com/wiki/X_Marks_the_Spot) and Corruption ask for him too |
+| Hugla The CryptKeeper | 58 | Undead; 3,900 to 4,200 health | Krythan. The Krythan Crypt in the cemetery north-east of Varg; entrance 906,1028; second level | On a timer that varies | Nothing | **Reaper of Souls** (weapon 50-78, level 75). His guts, for [Corruption](https://ashenempires.fandom.com/wiki/The_Spore_Summoner) |
+| Boss Scalo | 60 | Humanoid; 4,000 health | Krythan. Scalo's Den, the pirate fort south of Varg, 823,1306 | On a timer that varies | Nothing | Kill Scalo (Hemrich, in the pirate town): 75,000 experience pool and a choice of three pieces of gear. **Scalo's Dirk** (small blade, level 51); the Swashbuckler's set. X Marks the Spot and Corruption ask for him too |
 | Brood Queen | 60 | Insect; 1,800 health. Resists Mind; weak to Poison. Berserks | Darkwoods. The Fire Ant Pit north-west of Dunmarrow; entrance 1272,3032; at the very end of the one tunnel | Every 2 hours | Nothing | Henian's Hive (Henian, in Dunmarrow): 83,000 experience. A long list of level 20 to 55 gear, the Tome of Jandros among it |
 | Sand Sting | 65 | Insect; 4,000 health. Immune to Poison; resists Arrow; weak to Blunt. Berserks | Sands of Creation. Wherever Blood Scorpions live: south of Khafra (161,2944 and 215,3062), north of Rahura (440,3888), east of Rahura (679,3957) | When Blood Scorpions (30) die | Sands of Creation | The second part of [Toxic Blood](https://ashenempires.fandom.com/wiki/Toxic_Blood): 220,000 experience |
 | Spymaster Rizzick | 65 | Humanoid; 2,550 to 2,900 health | Heartwood Coast. The Talazarian Fort east of Valmond, 2920,2262 |  | Talazar's Revenge | The end of [Talazarian Infiltrators](https://ashenempires.fandom.com/wiki/Talazarian_Infiltrators_Quest): **Spymaster's Footwraps** (+3 to all four, faster walking, level 60) |
-| Wasp Queen | 65 | Insect; 3,000 health. Immune to Poison | Two hives, a queen in each: south of Hothbra, 511,1310, and north-east of Dunmarrow, 1663,2980 | On a timer that varies | Nothing | The **Beekeeper's set** (level 38: up to +6 to an attribute a piece, with Harvesting or Foraging on top). Honey Combs |
+| Wasp Queen | 65 | Insect; 3,000 health. Immune to Poison | Krythan and the Darkwoods. Two hives, a queen in each: south of Hothbra, 511,1310, and north-east of Dunmarrow, 1663,2980 | On a timer that varies | Nothing | The **Beekeeper's set** (level 38: up to +6 to an attribute a piece, with Harvesting or Foraging on top). Honey Combs |
 | Chugga Bam Bam | 69 | Humanoid; 1,346 to 1,553 health | Darkwoods. Chugga Bam Bam's Field, south-east of Gulley, 1153,2952 |  | Nothing | Chugga's Cracked Shield, one of the five trophies of [All in the Family](#q-all-in-the-family) |
-| Raqlun the Strategist | 75 | Undead; 10,000 health | Black Swamp. Valekar's Fortress, fourth level | Every 90 minutes | Nothing | **Raqlun's Coif** (+13 Int, level 70), Spectral Shield and Robe; the Azure Silk set |
-| Unkea the Wicked | 75 | Undead; 12,500 health. Berserks | Black Swamp. Valekar's Fortress, between Krog and Dawat; entrance 3079,3516; fourth level | Every 90 minutes | Nothing | **Helm of the Orc Lord** (+12 Str +5 Dex +5 Con, level 70); Valekar's pieces; the Azure Silk set |
-| Construct of Ilmyrr | 80 | Demon; 2,200 health | Heartwood Coast. The ruins south-east of Valmond, 2791,2439; it walks towards the town | Only during the quest, when you have spoken to Father Savos. Destroy it before it reaches Valmond | Talazar's Revenge. The last step of Ancient Inscriptions | [Ancient Inscriptions](https://ashenempires.fandom.com/wiki/Inscription_Rubbings). **Chest of Ironarm** (24 places) |
+| Raqlun the Strategist | 75 | Undead; 10,000 health | Black Swamp. [Valekar's Fortress](#valekars-fortress), fourth level | Every 90 minutes | Nothing | **Raqlun's Coif** (+13 Int, level 70), Spectral Shield and Robe; the Azure Silk set |
+| Unkea the Wicked | 75 | Undead; 12,500 health. Berserks | Black Swamp. [Valekar's Fortress](#valekars-fortress), between Krog and Dawat; entrance 3079,3516; fourth level | Every 90 minutes | Nothing | **Helm of the Orc Lord** (+12 Str +5 Dex +5 Con, level 70); Valekar's pieces; the Azure Silk set |
+| Construct of Ilmyrr | 80 | Demon; 2,200 health | Heartwood Coast. The ruins south-east of Valmond, 2791,2439; it walks towards the town | Only during the quest, when you have spoken to Father Savos. Destroy it before it reaches Valmond | Talazar's Revenge. The last step of Ancient Inscriptions | [Ancient Inscriptions](https://ashenempires.fandom.com/wiki/Inscription_Rubbings). **Chest of Ironarm** (24 slots) |
 | Ewwww | 82 | Giant; 1,599 to 1,845 health | Darkwoods. Among the Rock Trolls north-west of Josody, around 1200,2450 | On a timer that varies | Nothing | Ewwww's Teeth, for [All in the Family](#q-all-in-the-family) |
 | Chomper | 85 | Animal; 4,500 health. Resists Pierce, Cut, Arrow, Mind and Body; weak to Soul | Sands of Creation. Chomper's Oasis, a swamp with two ponds far south of Khafra, 73,3270 | When the River Caimans and Large River Caimans of the oasis die. Skin the corpses and they come back sooner | Sands of Creation | The end of [Lost](https://ashenempires.fandom.com/wiki/Lost): 350,000 experience; it opens A Memorial. **Chomper's Tooth** (weapon 35-58, level 82) |
 | SlobberKnocker | 87 | Giant; 1,697 to 1,958 health. Berserks | Breakwater. Ettin Island, west of Newtown's island, 1718,1735; the island's dock is at 1707,1837 | On a timer that varies | A boat | SlobberKnocker's Heart, for [All in the Family](#q-all-in-the-family). Ettin Hide pieces |
 | Oak Rot | 94 | Demon; 1,833 to 2,115 health. Resists Nature. Berserks | Krythan. The plains west of Vrethpool, 408,1639, among the Deadwillows | On a timer that varies | Nothing | Oak Rot Root, for [All in the Family](#q-all-in-the-family) |
-| General Thrakk | 100 | Humanoid; 25,000 health. Resists Blunt; weak to Soul | Tundria. The Hammerfist Mine north of Hammerfist; entrance 2777,599; second level, among Orc Reavers | Every 2 to 6 hours | Talazar's Revenge. The rusted mine door key, which the Orc Miners outside drop during the quest Artraxis the Elder | **Thrakk's Belt** (+15 Str, +5 Critical Hit, level 85), Thrakk's gauntlets, **Thrakk's Headcleaver** (weapon 67-140, level 98; needs Master of its kind) |
+| General Thrakk | 100 | Humanoid; 25,000 health. Resists Blunt; weak to Soul | Tundria. The Hammerfist Mine north of Hammerfist; entrance 2777,599; second level, among Orc Reavers. The mine is described under [the Artraxis Dungeon](#the-artraxis-dungeon) | Every 2 to 6 hours | Talazar's Revenge. The rusted mine door key, which the Orc Miners outside drop during the quest Artraxis the Elder | **Thrakk's Belt** (+15 Str, +5 Critical Hit, level 85), Thrakk's gauntlets, **Thrakk's Headcleaver** (weapon 67-140, level 98) |
 | Kritan the Accursed | 100 | Giant; 52,000 health. Resists Arrow and Nature. Berserks | Tundria. Artraxis Dungeon in the Castle of Artraxis north of Hammerfist; entrance 2888,423; second level | Every 4 to 8 hours | See [the Artraxis Dungeon](#the-artraxis-dungeon) | The Outer Fortress Key. Cape of Night, Corrupted Helm, the Tormented set |
-| Meklor the Immovable | 100 | Undead; 25,000 health. Berserks | Black Swamp. Valekar's Fortress: a room of his own, through the five-pointed star at the bottom of the third level | Every 90 minutes | The quest [Invasion](https://ashenempires.fandom.com/wiki/Invasion) for the ritual that opens the portal, and a party of six | The end of Invasion. His head, for Corruption. Valekar's pieces, Rune Warrior Blade |
-| SnaggleFang | 100 | Werewolf; 1,950 to 2,250 health. Berserks | Western Isles. Werewolf Island, south of Lopal, 374,2580, among the werewolves | On a timer that varies | Nothing | SnaggleFang's Claw, for [All in the Family](#q-all-in-the-family) |
+| Meklor the Immovable | 100 | Undead; 25,000 health. Berserks | Black Swamp. [Valekar's Fortress](#valekars-fortress): a room of his own, through the five-pointed star at the bottom of the third level | Every 90 minutes | The quest [Invasion](https://ashenempires.fandom.com/wiki/Invasion) for the ritual that opens the portal, and a party of six | The end of Invasion. His head, for Corruption. Valekar's pieces, Rune Warrior Blade |
+| SnaggleFang | 100 | Werewolf; 1,950 to 2,250 health. Berserks | Western Isles. Werewolf Island, south of Lopal, 374,2580, among the werewolves. The Werewolf Island Pass, two ladders at 450,2552 and 462,2552, leads onto the island | On a timer that varies | Nothing | SnaggleFang's Claw, for [All in the Family](#q-all-in-the-family) |
+
+**Malnassy** (Humanoid, level 60; 1,700 health) is the boss of [Riches](https://ashenempires.fandom.com/wiki/Riches),
+a quest of Khafra in the desert.
 
 ### Level 105 to 150
 
 | Boss | Level | Kind and health | Where | Appears | You need | Hunted for |
 |---|---|---|---|---|---|---|
 | Memory of a Grandson | 105 | Undead; 38,000 to 45,000 health. Weak to Magic Missile, Soul and Mind. Berserks | Darkwoods. The woods north-east of Redwake, around 519,2902, by a blood spot that reads "Gib" | Only during the quest: kill Astari Spies (18) around the blood spot until the grandsons appear | The last fishing quest, A Secret Society: Fly-casting 90 and all three expansions on the way | The end of [Fishing for Friends](https://ashenempires.fandom.com/wiki/Fishing_for_Friends): it opens Treasure Maps |
-| Ghoul Lord Yesoth | 115 | Undead; 13,000 to 13,350 health. Immune to Cut, Poison and Disease; resists Arrow. Berserks | Heartwood Coast. Gnobol Mauseleum Crypt, in the cemetery south of Gnobol Manor, east of Teylan; entrance 3080,1608 | About every 4 hours | Talazar's Revenge. The Gnobol Jewel: take [The Gnobol Family](https://ashenempires.fandom.com/wiki/Forged_Skull_Shield) from Adelia Gnobol in the manor and kill Ghouls in the cemetery until it drops | The Silversteel set (level 96, Int 100) and the Dervish Cape, which only he drops; Yesoth's Rune Carved Sword |
+| Ghoul Lord Yesoth | 115 | Undead; 13,000 to 13,350 health. Immune to Cut, Poison and Disease; resists Arrow. Berserks | Heartwood Coast. [The Gnobol crypt](#the-gnobol-crypt), in the cemetery south of Gnobol Manor, east of Teylan; entrance 3080,1608 | About every 4 hours | Talazar's Revenge. The Gnobol Jewel: take [The Gnobol Family](https://ashenempires.fandom.com/wiki/Forged_Skull_Shield) from Adelia Gnobol in the manor and kill Ghouls in the cemetery until it drops | The Silversteel set (level 96, Int 100) and the Dervish Cape, which only he drops; Yesoth's Rune Carved Sword |
 | Prime Creation | 115 | Giant; 70,000 health. Immune to Arrow, Nature, Mind, Poison and Disease. Berserks | Sands of Creation. The sand wurm field north-west of Rahura, 295,3671 | Every 3 to 5 hours. A Fire Elemental stands in for it | Sands of Creation | The Prime Fist (blunt weapon, level 100: +12 Str +12 Con +100 health, +10 Block, +10 Critical Hit) |
 | Spectre of Ryonkah | 115 | Undead; 6,250 health. Immune to Poison; resists Soul | Darkwoods. Crypt of Ryonkah, north-east of Darkfell; the ladder down is at 1028,2981 | Every 1 hour 40 to 3 hours 20 | Nothing | Its death calls **Ryonkah**. Essence of Ryonkah (shield, level 70) |
-| Cumulus Proudblood | 125 | Giant; 11,900 health | Battle Plains. Proudblood Valley, the south-east end, 1927,3598 | Kill the Storm Giant Elites (100) of his corner until he comes | Master of Giants and the Proudblood Traitor's quest, to use the portal at 2264,3706 | His head, for Proudblood's Revenge. Cloud Strike (polearm, level 100); Legendary Plate (level 70) |
+| Cumulus Proudblood | 125 | Giant; 11,900 health | Battle Plains. [Proudblood Valley](#proudblood-valley), the south-east end, 1927,3598 | Kill the Storm Giant Elites (100) of his corner until he comes | Master of Giants and the Proudblood Traitor's quest, to use the portal at 2264,3706 | His head, for Proudblood's Revenge. Cloud Strike (polearm, level 100); the Legendary Plate set (level 70) |
 | Lava Mold | 125 | Elemental; 16,000 health. Resists Arrow and Nature. Berserks | Sands of Creation. Far south of Khafra by the River of Fire, 73,3343, among the Fire Elementals (95) | Every 20 to 40 minutes. Hunt Fire Elementals while you wait | Sands of Creation | Part 5 of [Ancient Tongue](https://ashenempires.fandom.com/wiki/Ancient_Tongue): 400,000 experience. It drops gems and gold only |
 | Northern Frost Giant Jester | 125 | Giant; 6,900 health. Resists Blunt and Mind | Tundria. The castle on Northern Frost Giant Island, 3314,375 | Every 10 hours; sometimes a common giant comes in his place | See [Northern Frost Giant Island](#northern-frost-giant-island) | The castle's common gear: the Nordic Warrior set (level 95), Myrmidon pieces (level 100) |
-| Cirrus Proudblood | 130 | Giant; 13,500 health. Resists Nature, Poison and Disease | Battle Plains. Proudblood Valley, the north-west end, 1759,3398 | Kill the Storm Giant Elites of his corner until he comes | As Cumulus | His head. Cloud Strike; Legendary Plate Mail (+10 Str +10 Dex +100 health) |
-| Ilanpa the Temptrest | 130 | Humanoid; 6,200 health | Battle Plains. Amnon Vre, the maze town under the Badlands Cave north of Desprail; entrance 2291,2780 |  | The quest [Secret City](https://ashenempires.fandom.com/wiki/Secret_City) | Battle Helm of Ilanpa (level 90: +12 Dex +7 Str) |
-| King Mack Mack | 130 | Vermin; 12,240 health. Immune to Poison and Disease | Battle Plains. Mushroom Land, south-west of Chlera; cave entrance 1961,3762. He is in the far south, behind Mack Mack's Guardian (120) | On a timer that varies | Nothing | Part 2 of [Mushroom Land](https://ashenempires.fandom.com/wiki/Mushroom_Land_Quest): 850,000 experience. Deed - Mack Mack's Head |
-| Northern Frost Giant Noble | 130 | Giant; 42,000 health | Tundria. The castle, 3320,380 |  | See [Northern Frost Giant Island](#northern-frost-giant-island) | Lance of the North (polearm, level 100: +15 Str +100 health, +5 Critical Hit) |
-| Black Tail | 135 | Insect; 25,000 health. Immune to Poison; resists Nature, Mind and Body | Sands of Creation. Black Tail's Crypt on the coast south-west of Khafra, entrance 55,3032; second level | Every 1 hour 36 to 2 hours 50 | Sands of Creation | The end of [Toxic Blood](https://ashenempires.fandom.com/wiki/Toxic_Blood): the Poison Desert Necklace (level 80: +8 to all four, +100 health) |
-| Deathcap | 135 | Fungoid; 120,000 health. Immune to Poison and Disease; resists Arrow, Nature, Soul, Mind and Body. Berserks | Battle Plains. Mushroom Land: the centre island of the last area, behind two portals in the far south-west corner | Every 20 hours | The quest Mushroom Land as far as its Deathcap stage | The end of Mushroom Land. Spore Lined Tunic (level 90, doubles health regeneration), Staff of Elemental Mastery (level 100) |
-| Greenteeth | 135 | Humanoid; 35,000 health. Immune to Poison and Disease; resists Nature. Berserks | East of Josody. Swamp Beast Cave under Greenteeth Swamp; holes at 1655,2679 and 1572,2657 | At many points of the cave, several times over: check both ends | Nothing to enter. The quest is given only after 500 Swamp Beasts | [Green Teeth](https://ashenempires.fandom.com/wiki/Green_Teeth): 100,000 experience pool and the use of the Wandering Spirit's dock. Tangled Hide |
-| Sandy Claws | 135 | Vermin; 125,000 health. Resists Cut | Breakwater. The north of Roycroft's island, 2429,1839, through the pass at 2311,2199 | Every 5 hours | Tides of Fate and a boat to reach Roycroft | Sandy Claws Bag (32 places, 70% off the weight) |
-| Stratus Proudblood | 135 | Giant; 14,200 health. Berserks | Battle Plains. Proudblood Valley, the centre, 1840,3510 | Kill the Storm Giant Elites around him until he comes | As Cumulus | His head. Cloud Strike; Legendary Plate |
+| Cirrus Proudblood | 130 | Giant; 13,500 health. Resists Nature, Poison and Disease | Battle Plains. [Proudblood Valley](#proudblood-valley), the north-west end, 1759,3398 | Kill the Storm Giant Elites of his corner until he comes | As Cumulus | His head. Cloud Strike; the Legendary Plate set (the Mail: +10 Str +10 Dex +100 health) |
+| Ilanpa the Temptrest | 130 | Humanoid; 6,200 health | Battle Plains. [Amnon Vre](#amnon-vre), the maze town under the Badlands Cave north of Desprail; entrance 2291,2780 |  | The quest [Secret City](https://ashenempires.fandom.com/wiki/Secret_City) | Battle Helm of Ilanpa (level 90: +12 Dex +7 Str) |
+| King Mack Mack | 130 | Vermin; 12,240 health. Immune to Poison and Disease | Battle Plains. [Mushroom Land](#mushroom-land-and-the-chlera-sewers), south-west of Chlera; cave entrance 1961,3762. He is in the far south, behind Mack Mack's Guardian (120) | On a timer that varies | Nothing | Part 2 of [Mushroom Land](https://ashenempires.fandom.com/wiki/Mushroom_Land_Quest): 850,000 experience. Deed - Mack Mack's Head |
+| Northern Frost Giant Noble | 130 | Giant; 42,000 health | Tundria. The castle, 3320,380 |  | See [Northern Frost Giant Island](#northern-frost-giant-island) | Lance of the North (polearm, level 100: +15 Str +100 health, +5 Critical Hit), which only he and the Elder Wyvern (115) of the Wyvern Territory north of Hammerfist drop |
+| Black Tail | 135 | Insect; 25,000 health. Immune to Poison; resists Nature, Mind and Body | Sands of Creation. Black Tail's Crypt on the coast south-west of Khafra, entrance 55,3032; second level | Every 1 hour 36 to 2 hours 50 | Sands of Creation | The end of Toxic Blood: the Poison Desert Necklace |
+| Deathcap | 135 | Fungoid; 120,000 health. Immune to Poison and Disease; resists Arrow, Nature, Soul, Mind and Body. Berserks | Battle Plains. [Mushroom Land](#mushroom-land-and-the-chlera-sewers): the centre island of the last area, behind two portals in the far south-west corner | Every 20 hours | The quest Mushroom Land as far as its Deathcap stage | The end of Mushroom Land. Spore Lined Tunic (level 90, doubles health regeneration), Staff of Elemental Mastery (level 100) |
+| Greenteeth | 135 | Humanoid; 35,000 health. Immune to Poison and Disease; resists Nature. Berserks | Darkwoods. Swamp Beast Cave under Greenteeth Swamp, east of Josody; holes at 1655,2679 and 1572,2657 | At many points of the cave, several times over: check both ends | Nothing to enter. The quest is given only after 500 Swamp Beasts | [Green Teeth](https://ashenempires.fandom.com/wiki/Green_Teeth): 100,000 experience pool and the use of the Wandering Spirit's dock. Tangled Hide |
+| Sandy Claws | 135 | Vermin; 125,000 health. Resists Cut | Breakwater. The north of Roycroft's island, 2429,1839, through the pass at 2311,2199 | Every 5 hours | Tides of Fate and a boat to reach Roycroft | Sandy Claws Bag (32 slots, 70% off the weight) |
+| Stratus Proudblood | 135 | Giant; 14,200 health. Berserks | Battle Plains. [Proudblood Valley](#proudblood-valley), the centre, 1840,3510 | Kill the Storm Giant Elites around him until he comes | As Cumulus | His head. Cloud Strike; the Legendary Plate set |
 | Arllandah | 140 | Giant; 36,000 health. Resists Arrow and Nature | Highlands. Lair of the Storm Giant Arllandah, west of Parian and north of the Valley of Giants; entrance 3206,2629 | On a timer that varies | Nothing | Gloves of Wonderous Agility (level 95: +18 Dex +7 Str +125 health) |
 | Northern Frost Giant Cook | 140 | Giant; 12,500 health. Immune to Poison; resists Arrow | Tundria. The castle, 3335,326 | Every 4 hours | See [Northern Frost Giant Island](#northern-frost-giant-island) | The castle's common gear |
 | Krank Brut | 145 | Vermin; 188,000 health. Immune to Poison; resists Body; weak to Blunt. Berserks | Hell. Lotorian Dungeon, first level | Every 1 hour 30 to 4 hours 30 | See [the Lotorian Dungeon](#hell-and-the-lotorian-dungeon) | The Bloodletter set (level 106, Dex 50) and the Scavenger Bone set (level 100, Int 70) |
 | Northern Frost Giant Librarian | 145 | Giant; 50,000 health. Resists Soul and Mind | Tundria. The castle, 3307,359 | Every 4 hours | See [Northern Frost Giant Island](#northern-frost-giant-island) | Library Book (a mage's shield, level 101: +25 Int +10 Dex +100 health, +5 Critical Blast) |
-| Queen Mack Mack | 145 | Vermin; 15,000 health. Immune to Poison and Disease; resists Arrow, Magic Missile, Nature and Soul; weak to Pierce | Battle Plains. Chlera Sewers, second level, in the middle of the swampy part; entrance 2038,3746, south-west of Chlera | On a timer | Nothing to enter. The kill counts once [It STANKS](https://ashenempires.fandom.com/wiki/It_Stanks) is at its fourth part | It STANKS: 50,000 gold, the Sight of Mack Mack (amulet, level 50: +5 Str +5 Dex +5 Int +10 Con) and the key to the Ancient Wizard's gate |
+| Queen Mack Mack | 145 | Vermin; 15,000 health. Immune to Poison and Disease; resists Arrow, Magic Missile, Nature and Soul; weak to Pierce | Battle Plains. [The Chlera Sewers](#mushroom-land-and-the-chlera-sewers), second level, in the middle of the swampy part; entrance 2038,3746, south-west of Chlera |  | Nothing to enter. The kill counts once [It STANKS](https://ashenempires.fandom.com/wiki/It_Stanks) is at its fourth part | It STANKS: 50,000 gold, the Sight of Mack Mack (amulet, level 50: +5 Str +5 Dex +5 Int +10 Con) and the key to the Ancient Wizard's gate |
 | Son of Scalo | 145 | Humanoid; 165,000 health. Immune to Poison. Berserks | Breakwater. Son of Scalo's Cave, north-west of Roycroft along the mountains; entrance 2215,2260. He is in the deepest corner, by a small jail | Every 2 hours 13. A Pirate Wench (76) stands in for him: kill her and come back | Tides of Fate and a boat to reach Roycroft | [Sailor's Bet](https://ashenempires.fandom.com/wiki/Sailor's_Bet) and [X Marks the Spot](https://ashenempires.fandom.com/wiki/X_Marks_the_Spot) |
 | The Lich Prince | 145 | Undead; 190,000 health. Resists Disease | Hell. Lotorian Dungeon, first level, in a room ringed by Talazarian Blood Clerics (112) | Every 1 hour 30 to 4 hours 30. A Blood Lich (105) stands in for him | See [the Lotorian Dungeon](#hell-and-the-lotorian-dungeon) | The Lich Prince set, a mage's (level 107, Int 100) |
 | Artraxis the Elder | 150 | Giant; 90,000 health. Resists Arrow, Magic Missile and Nature. Berserks | Tundria. Artraxis Dungeon in the Castle of Artraxis, north of Hammerfist; entrance 2888,423; fourth level | Every 2 to 12 hours | See [the Artraxis Dungeon](#the-artraxis-dungeon) | The Sword, Spear, Shield, Helm and Cloak of Artraxis (level 90 to 100), which only he drops |
@@ -1780,56 +1743,62 @@ a quest step and nothing more.
 | Der Schlaechter | 150 | Giant; 220,000 health. Immune to Soul and Mind. Berserks | Hell. Lotorian Dungeon, first level | Every 1 hour 30 to 4 hours 30 | See [the Lotorian Dungeon](#hell-and-the-lotorian-dungeon) | The Knightcaster set, for a warrior who casts (level 108, Str 100, Int 70), and the Axe of the Knightcaster |
 | Hook Hands | 150 | Vermin; 172,000 health. Immune to Poison; weak to Blunt. Berserks | Breakwater. North of Newtown, 1912,1575, among the Blue Crabs | Every 10 hours. A Krythan King Crab (62) stands in for it | Tides of Fate and a boat to reach Newtown's island | Hook Hands Eye (ring, level 105: +13 to all four, +5 Critical Hit) and Hook Hands Claw (small blade, level 100) |
 
-The **Northern Frost Giant Sergeant** (130) of the same castle is a common creature, and can be tamed.
+The **Northern Frost Giant Sergeant** (130) of the same castle is a common creature, and can be tamed. The
+**Tortured Soul** (Undead, level 110; 30,000 to 35,000 health) is the fight of
+[Midnight Warrior](https://ashenempires.fandom.com/wiki/Midnight_Warrior): attack Hariab at night in the
+dragons' land and you are carried to it.
 
 ### Level 155 to 200
 
 | Boss | Level | Kind and health | Where | Appears | You need | Hunted for |
 |---|---|---|---|---|---|---|
-| White Fang | 155 | Animal; 180,000 health. Weak to Blunt. Berserks | Breakwater. The plains in the far south of New Royale's island, among the Tigers, around 1799,2472 | Among the Tigers | Tides of Fate and a boat to reach New Royale | **White Fang's Pelt** (level 100: +8 Str +15 Dex +12 Con, +65 health) and **White Fang's Fang** (level 100: +18 Dex) |
+| White Fang | 155 | Animal; 180,000 health. Weak to Blunt. Berserks | Breakwater. The plains in the far south of New Royale's island, among the Tigers, around 1799,2472 |  | Tides of Fate and a boat to reach New Royale | **White Fang's Pelt** (level 100: +8 Str +15 Dex +12 Con, +65 health) and **White Fang's Fang** (level 100: +18 Dex) |
 | Brewmaster Berg | 160 | Giant; 125,000 health. Berserks | Tundria. Frieda's Dungeon, the arena in the north-west | When Armsmasters die | See [Frieda's Dungeon](#friedas-dungeon) | Fresh Mead for Frieda. Berg's Stein (weapon, level 100), Hoppy Stompers (108: faster walking, +10 Brewing) |
-| Gragnak | 160 | Giant; 70,000 to 85,000 health. Berserks | Tundria. Frieda's Dungeon, the room in the north-east | While you kill the creatures of his room; now and then by himself | See [Frieda's Dungeon](#friedas-dungeon) | Meaty Roast, which summons The Jailer. Gragnak's Magic Spoon (level 100: +15 to all four), The Indestructible Wok |
-| The Jailer | 160 | Giant; 125,000 health. Berserks | Tundria. Frieda's Dungeon, the jail at the far east end | When you hand a Meaty Roast and 5 Mead to the prisoner in the jail; also while you kill the creatures of his room | See [Frieda's Dungeon](#friedas-dungeon) | The Jailer's Chains (weapon, level 100: +30 Str +15 Dex +10 Con, +15 Critical Hit), The Jailer's Cape (109) |
+| Gragnak | 160 | Giant; 70,000 to 85,000 health. Berserks | Tundria. Frieda's Dungeon, the room in the north-east | While you kill the creatures of his room; by himself every 6 hours 46 to 8 hours 46 | See [Frieda's Dungeon](#friedas-dungeon) | Meaty Roast, which summons The Jailer. Gragnak's Magic Spoon (level 100: +15 to all four), The Indestructible Wok |
+| The Jailer | 160 | Giant; 125,000 health. Berserks | Tundria. Frieda's Dungeon, the jail at the far east end | When you hand a Meaty Roast and 5 Fresh Mead to the prisoner in the jail; also while you kill the creatures of his room ([what to bring](#summoned-bosses-what-to-bring)) | See [Frieda's Dungeon](#friedas-dungeon). Level 105 for the prisoner's quest | The Jailer's Chains (weapon, level 100: +30 Str +15 Dex +10 Con, +15 Critical Hit), The Jailer's Cape (109) |
 | Dwarf Mine Master | 175 | Humanoid; 200,000 health. Resists Blunt, Arrow, Nature and Body. Berserks | Breakwater. Zule Cave, among the Dwarven Miners | Every 10 hours | See [Zule Cave and the Dwarf Castle](#zule-cave-and-the-dwarf-castle) | Loafers (level 50: +10 Con, +10 Baking) |
-| Ignis Fatuus | 175 | Werewolf; 56,666 health. Immune to Poison and Disease; resists Soul; weak to Body. Berserks | Western Isles. The Werewolf Cave east of Lycanth, on Werewolf Island; entrance 316,2602; second level | Every 1 hour 10 to 2 hours 50 | Nothing | Werewolf Cloak (level 90: +8 to all four, +40 health), Full Metal Ore |
-| Ryonkah | 175 | Undead; 250,000 health. Immune to Disease. Berserks | Darkwoods. Crypt of Ryonkah, north-east of Darkfell; the ladder down is at 1028,2981 | When the **Spectre of Ryonkah** dies | Nothing | Sword of Ryonkah (level 100, 6 rune slots), Helm of Ryonkah (+25 Int), Ryonkah's Heart |
+| Ignis Fatuus | 175 | Werewolf; 56,666 health. Immune to Poison and Disease; resists Soul; weak to Body. Berserks | Western Isles. The Werewolf Cave east of Lycanth, on Werewolf Island (see SnaggleFang for the way onto it); entrance 316,2602; second level | Every 1 hour 10 to 2 hours 50 | Nothing | Werewolf Cloak (level 90: +8 to all four, +40 health), Full Metal Ore |
+| Ryonkah | 175 | Undead; 250,000 health. Immune to Disease. Berserks | Darkwoods. Crypt of Ryonkah, north-east of Darkfell; the ladder down is at 1028,2981 | When the **Spectre of Ryonkah** dies. He steals life with his blows | Nothing | Sword of Ryonkah (level 100, 6 rune slots), Helm of Ryonkah (+25 Int), Ryonkah's Heart |
 | Lord Pallus Indoel | 185 | Giant; 35,000 health. Resists Mind. Berserks | Tundria. The throne room of the castle on Northern Frost Giant Island, 3320,380 | Every 3 to 12 hours | See [Northern Frost Giant Island](#northern-frost-giant-island) | Indoel's Tooth Pendant (level 101: +12 to all four), Totem of Thunderstrike |
 | Medukala Stonegazer | 185 | Vermin; 135,000 health. Resists Blunt; weak to Body. Berserks | Krythan. The Talazarian Dungeon in New Korelth, first level (the cave), at the far end among the basilisks | Every 8 hours | See [the Talazarian Dungeon](#the-talazarian-dungeon) | The end of [The Dig Went Bad](https://ashenempires.fandom.com/wiki/The_Dig_Went_Bad): **Gem of the True Believer** (necklace, no level: +9 to all four, +50 health) |
-| Lord Cerebus | 195 | Animal; 80,000 health | Battle Plains. The Broken Finger Dungeon west of Chlera, second level, among War Giants and his hounds | While you kill in the dungeon, and every 2 to 4 hours | See [the Broken Finger Dungeon](#the-broken-finger-dungeon) | The end of Kidd's Revenge: Kidd's Black Armor and 500,000 experience. Ring of Darkness (107: +13 to all four), Book of the Seers |
+| Lord Cerebus | 195 | Animal; 80,000 health | Broken Finger. [The Broken Finger Dungeon](#the-broken-finger-dungeon), second level, among War Giants and his hounds | While you kill in the dungeon, and every 2 to 4 hours | See [the Broken Finger Dungeon](#the-broken-finger-dungeon) | The end of Kidd's Revenge: Kidd's Black Armor and 500,000 experience. Ring of Darkness (107: +13 to all four), Book of the Seers |
 | Asterion Minos | 200 | Minotaur; 225,000 health. Weak to Soul. Berserks | Minotaur Island. The Lair of Minos, third level | When Minotaur Elites (135) die | See [the Lair of Minos](#the-lair-of-minos) | The end of [Celis's Secret](https://ashenempires.fandom.com/wiki/Celis's_Secret): **Mark of Minos** (amulet, no level: +11 to all four, +65 health). The Minos Royal set (107) |
 | Crypt Protector Hobensnorl | 200 | Undead; 240,000 health. Weak to Blunt. Berserks | Krythan. The Talazarian Dungeon, third level | Every 1 hour 30 to 4 hours 30 | See [the Talazarian Dungeon](#the-talazarian-dungeon) | Holy Order Essence (106: +25 Int +9 Str); the Holy Order and Paladin of the Flame sets |
-| Gorgar the Pit Fiend | 200 | Demon; 200,000 health | Battle Plains. The Broken Finger Dungeon, second level | While you kill in the dungeon | See [the Broken Finger Dungeon](#the-broken-finger-dungeon) | Gorgar's Precious (106: +19 Dex), Cloak of Flames (108: +14 to all four), the Pit Fiend set |
+| Gorgar the Pit Fiend | 200 | Demon; 200,000 health | Broken Finger. The Broken Finger Dungeon, second level | While you kill in the dungeon | See [the Broken Finger Dungeon](#the-broken-finger-dungeon) | Gorgar's Precious (106: +19 Dex), Cloak of Flames (108: +14 to all four), the Pit Fiend set |
 | Guardian Knight Lancel | 200 | Undead; 150,000 health. Weak to Blunt. Berserks | Krythan. The Talazarian Dungeon, second level | Every 1 hour 30 to 4 hours 30 | See [the Talazarian Dungeon](#the-talazarian-dungeon) | The Holy Order and Paladin of the Flame sets; Staff of the Cold Hand (+25 Int, +100 health) |
 | High Priest of Kuthos | 200 | Humanoid; 180,000 health | Under the sea north of Josody. The Kuthos Dungeon, second level, in any of ten places | Every 4 hours, in the place of a Guardian of Kuthos | See [the Kuthos Dungeon](#the-kuthos-dungeon) | High Priest Robes (110: +26 Int), Staff of Kuthos's Might (+31 Int), the Tyrian's Silk set |
-| Lord Tserith | 200 | Demon; 80,000 health. Resists Magic Missile, Nature, Soul, Mind and Disease. Berserks | Highlands. Lord Tserith's Cave under the Minotaur Maze, third level | When 6 Evil Galls are offered | See [the Minotaur Maze](#the-minotaur-maze-and-lord-tseriths-cave) | Tserith's Ring of Destruction (105: +10 Critical Hit, +10 Double Attack, +100 health); Rune armor |
+| Lord Tserith | 200 | Demon; 80,000 health. Resists Magic Missile, Nature, Soul, Mind and Disease. Berserks | Highlands. Lord Tserith's Cave under the Minotaur Maze, third level | When 6 Evil Galls are offered ([what to bring](#summoned-bosses-what-to-bring)) | See [the Minotaur Maze](#the-minotaur-maze-and-lord-tseriths-cave) | Tserith's Ring of Destruction (105: +10 Critical Hit, +10 Double Attack, +100 health); Rune armor |
 | Mukarramma | 200 | Humanoid; 250,000 health. Resists Disease | Sands of Creation. Mukarramma's Dungeon east of Rahura, second level | Every 6 to 10 hours. When he dies he rises again as a gold dragon (level 250, 300,000 health) | See [Mukarramma's Dungeon](#mukarrammas-dungeon) | [Artonian Uprising](https://ashenempires.fandom.com/wiki/Artonian_Uprising): the way into the land of the dragons. The Blue set of Revenge (107), Ulthien's Grim Smile, The Mind Flayer |
 | So Kang Kang | 200 | Animal; 190,000 health. Resists Blunt, Mind and Body; weak to Cut. Berserks | Breakwater. The far south of New Royale's island, east of the gorillas across the river, 1974,2473 | Every 2 hours 20 to 4 hours 20 | Tides of Fate and a boat to reach New Royale | The end of [Gorillas Gone Wild](https://ashenempires.fandom.com/wiki/Gorillas_Gone_Wild): **Wharfmaster's Seal** (level 105: +10 to all four). Amulet of Kang's Might (108: +45 Str) |
-| The Spore Summoner | 200 | Fungoid; 128,000 health. Resists Blunt, Pierce, Cut, Arrow, Magic Missile, Nature, Soul, Mind, Body, Poison and Disease. Berserks | Western Isles. The Werewolf Cave east of Lycanth; entrance 316,2602; fourth level | Every 4 to 8 hours | Nothing | [Corruption](https://ashenempires.fandom.com/wiki/The_Spore_Summoner): 500,000 experience and the way on to Trevor Jopkins. Spore Lined Tunic, Staff of Elemental Mastery |
+| The Spore Summoner | 200 | Fungoid; 128,000 health. Resists every kind of damage. Berserks | Western Isles. The Werewolf Cave east of Lycanth, on Werewolf Island; entrance 316,2602; fourth level, deep in the caves. It does not move, and spits out creatures every time it is hit | Every 4 to 8 hours | Nothing | [Corruption](https://ashenempires.fandom.com/wiki/The_Spore_Summoner): 500,000 experience and the way on to Trevor Jopkins. Spore Lined Tunic, Staff of Elemental Mastery |
 
 ### Level 220 and up
 
 | Boss | Level | Kind and health | Where | Appears | You need | Hunted for |
 |---|---|---|---|---|---|---|
 | High Priest Volsey | 220 | Undead; 180,000 health. Immune to Body | Krythan. The Talazarian Dungeon, third level | Every 1 hour 30 to 4 hours 30 | See [the Talazarian Dungeon](#the-talazarian-dungeon) | Holy Order Signum (106: +12 to all four); the Holy Order and Paladin of the Flame sets |
-| Ragaxm the Inconceivable | 220 | Demon; 225,000 health. Immune to Disease | Battle Plains. The Broken Finger Dungeon, second level | While you kill in the dungeon | See [the Broken Finger Dungeon](#the-broken-finger-dungeon) | The Pit Fiend set and the Holy set of Arda, Book of the Seers, Lifestealer |
+| Ragaxm the Inconceivable | 220 | Demon; 225,000 health. Immune to Disease | Broken Finger. The Broken Finger Dungeon, second level | While you kill in the dungeon | See [the Broken Finger Dungeon](#the-broken-finger-dungeon) | The Pit Fiend set and the Holy set of Arda, Book of the Seers, Lifestealer |
 | Anbrasxas | 225 | Dragon; 150,000 health. All but immune to Mind; resists Pierce | Sands of Creation. The Blue Dragon Level, the first of the dragon levels north-west of Rahura | Every 5 to 9 hours | See [the dragon levels](#the-dragon-levels) | The last stage of Artonian Uprising. The Pristine Blue Dragon Scale; the Dragon Guard and Eternium sets |
-| Athropiniax | 225 | Demon; 235,000 health. All but immune to Mind; resists Pierce, Arrow, Body, Poison and Disease. Berserks | Breakwater. Athropiniax's Temple, the jungle temple in the south of New Royale's island; entrance 1783,2443; second level | When 30 Dark Essence are loaded on his altar; by himself every 36 to 60 hours | See [Athropiniax's Temple](#athropiniaxs-temple) | His blood, for [Enterprising Gentlemen](https://ashenempires.fandom.com/wiki/Enterprising_Gentlemen). Robe of Dark Rites (110: buffs last twice as long), Wyvern's Tooth; the Sorcerer's and Ritual sets |
+| Athropiniax | 225 | Demon; 235,000 health. All but immune to Mind; resists Pierce, Arrow, Body, Poison and Disease. Berserks | Breakwater. Athropiniax's Temple, the jungle temple in the south of New Royale's island; entrance 1783,2443; second level | When 30 Dark Essence are loaded on his altar; by himself every 36 to 60 hours ([what to bring](#summoned-bosses-what-to-bring)) | See [Athropiniax's Temple](#athropiniaxs-temple) | His blood, for [Enterprising Gentlemen](https://ashenempires.fandom.com/wiki/Enterprising_Gentlemen). Robe of Dark Rites (110: buffs last twice as long), Wyvern's Tooth; the Sorcerer's and Ritual sets |
 | Darkwing the Mindless | 225 | Demon; 280,000 health. Immune to Mind and Poison; weak to Soul. Berserks | Breakwater. Darkwing's Lair, the ruins of Grintwold north of Newtown; entrance 1944,1695; second level | Every 4 to 8 hours | See [Darkwing's Lair](#darkwings-lair) | Darkwing's Gem (108: +11 to all four); the weapons of the level 110 bosses |
-| Frieda the Frozen | 225 | Giant; 350,000 health. Resists Soul and Mind; weak to Poison and Disease. Berserks | Tundria. Frieda's Dungeon, her hall in the south | When 30 Fresh Mead are offered | See [Frieda's Dungeon](#friedas-dungeon) | Gloves of the Giantess (weapon, level 105: +30 Str), Druid's Amulet (106: +20 to all four, +25 Leadership), the level 108 staves |
+| Frieda the Frozen | 225 | Giant; 350,000 health. Resists Soul and Mind; weak to Poison and Disease. Berserks | Tundria. Frieda's Dungeon, her hall in the south | When 30 Fresh Mead are offered ([what to bring](#summoned-bosses-what-to-bring)) | See [Frieda's Dungeon](#friedas-dungeon) | Gloves of the Giantess (weapon, level 105: +30 Str), Druid's Amulet (106: +20 to all four, +25 Leadership), the level 108 staves |
 | Alton Carbon Zule | 240 | Giant; 350,000 health. Resists Nature and Mind. Berserks | Breakwater. Zule Cave, his throne room | Every 6 to 12 hours | See [Zule Cave and the Dwarf Castle](#zule-cave-and-the-dwarf-castle) | Zule's Blood Sword, Zule's Cleaver, the Zule set (110), Scroll of the Ancients, Battleblood Axe |
-| Mingor the Merciless | 240 | Demon; 250,000 health. Weak to Body | Battle Plains. The Broken Finger Dungeon, second level | While you kill in the dungeon | See [the Broken Finger Dungeon](#the-broken-finger-dungeon) | Forged Gloves of Might (108: +40 Str), Gauntlets of Faboo (108: +26 Int), Thurman's Helm, Cloak of Flames |
+| Mingor the Merciless | 240 | Demon; 250,000 health. Weak to Body | Broken Finger. The Broken Finger Dungeon, second level | While you kill in the dungeon | See [the Broken Finger Dungeon](#the-broken-finger-dungeon) | Forged Gloves of Might (108: +40 Str), Gauntlets of Faboo (108: +26 Int), Thurman's Helm, Cloak of Flames |
 | Icebane Coldstone | 245 | Giant; 350,000 health. Berserks | Breakwater. Zule Cave, his lair among the Cold Giants | Every 4 hours 20 to 4 hours 40 | See [Zule Cave and the Dwarf Castle](#zule-cave-and-the-dwarf-castle) | Platemail of Permafrost (109: +35 Str +10 Dex +20 Con), Strand of Icicles, Ring of the Ancients |
-| Dunkelklinge | 250 | Demon; 200,000 to 225,000 health. Immune to Arrow and Magic Missile; resists Nature, Soul, Mind, Body, Poison and Disease. Berserks | Hell. The Horned One Dungeon, second level: the temple at the far side of the Horned Ones' island | When 30 Lost Souls are loaded on his altar | See [the Horned One Dungeon](#the-horned-one-dungeon) | The end of [Scorched Earth](https://ashenempires.fandom.com/wiki/Scorched_Earth): 440,000 experience. The four tomes of magic, Dunkelklinge's Bane, Totem of Demonic Control |
+| Dunkelklinge | 250 | Demon; 200,000 to 225,000 health. Immune to Arrow and Magic Missile; resists Nature, Soul, Mind, Body, Poison and Disease. Berserks | Hell. The Horned One Dungeon, second level: the temple at the far side of the Horned Ones' island | When 30 Lost Souls are loaded on his altar ([what to bring](#summoned-bosses-what-to-bring)) | See [the Horned One Dungeon](#the-horned-one-dungeon) | The end of [Scorched Earth](https://ashenempires.fandom.com/wiki/Scorched_Earth): 440,000 experience. The four tomes of magic, Dunkelklinge's Bane, Totem of Demonic Control |
 | Faldon the Dwarf King | 250 | Humanoid; 250,000 health. Resists Pierce, Soul and Mind; weak to Body. Berserks | Breakwater. The Dwarf Castle at the north end of Newtown's island, 2152,1545 | Every 3 to 6 hours | See [Zule Cave and the Dwarf Castle](#zule-cave-and-the-dwarf-castle) | Dwarven Crown (109: +25 Dex, +25 Double Attack), Dwarven Dancing Boots (109), Dwarven Gloves of the Guardian |
 | Projection of Kuthos | 250 | Humanoid; 500,000 health. Resists Mind; weak to Poison. Berserks | Under the sea north of Josody. The Kuthos Dungeon, second level | Every 6 to 10 hours | See [the Kuthos Dungeon](#the-kuthos-dungeon) | The Neptune's set (109), Staff of Poseidon, Ghoul Blade, Scroll of the Ancients, Archer's Quickshot Bow |
-| Quetzalcoatl | 250 | Dragon; 180,000 health. Immune to Soul; resists Blunt and Pierce. Berserks | Sands of Creation. The Gold Dragon Level, the second dragon level | When 20 Blue Dragon Scales and a Pristine Blue Dragon Scale are loaded | See [the dragon levels](#the-dragon-levels) | The Pristine Gold Dragon Scale. Ancient Sword of Agon, Archer's Quickshot Bow, Necromancer's Channel |
-| Kezemde Maat | 260 | Dragon; 200,000 health. Immune to Nature; resists Blunt, Cut, Arrow, Soul and Body. Berserks | Sands of Creation. The Green Dragon Level, the third dragon level | When 20 Gold Dragon Scales and a Pristine Gold Dragon Scale are loaded | See [the dragon levels](#the-dragon-levels) | The Pristine Green Dragon Scale. Blood Drain Dagger, Boots of the Stag, Northern Wizard's Staff |
-| Graal Roachard | 270 | Humanoid; 200,000 health. Immune to Magic Missile, Nature, Soul, Mind and Body; resists Arrow | Sands of Creation. The cave on Greater Dragon Island north-west of Rahura, second level | When 36 of each of the four dragon scales are loaded into the cave's portal, at most once every 4 to 7 days. He is followed by the Dark Dragon of Roachard (300; 300,000 health) and the Spectral Dragon of Roachard (350; 375,000) | See [Greater Dragon Island](#greater-dragon-island) | The end of [Poor Mataarzal](https://ashenempires.fandom.com/wiki/Poor_Mataarzal): the Greater Dragon Signet Ring. From the last dragon: the Greater Dragon set (107), Norco's Celestial Will, Sekhet's Wrath |
-| Jormungandr | 275 | Dragon; 225,000 health. Immune to Body; resists Arrow. Berserks | Sands of Creation. The Red Dragon Level, the fourth dragon level | When 20 Green Dragon Scales and a Pristine Green Dragon Scale are loaded | See [the dragon levels](#the-dragon-levels) | The Pristine Red Dragon Scale. Cape of Mist, Rough Cedar Bow, Blood Reaver, Northern Cleric's Staff |
+| Quetzalcoatl | 250 | Dragon; 180,000 health. Immune to Soul; resists Blunt and Pierce. Berserks | Sands of Creation. The Gold Dragon Level, the second dragon level | When 20 Blue Dragon Scales and a Pristine Blue Dragon Scale are loaded ([what to bring](#summoned-bosses-what-to-bring)) | See [the dragon levels](#the-dragon-levels) | The Pristine Gold Dragon Scale. Ancient Sword of Agon, Archer's Quickshot Bow, Necromancer's Channel |
+| Kezemde Maat | 260 | Dragon; 200,000 health. Immune to Nature; resists Blunt, Cut, Arrow, Soul and Body. Berserks | Sands of Creation. The Green Dragon Level, the third dragon level | When 20 Gold Dragon Scales and a Pristine Gold Dragon Scale are loaded ([what to bring](#summoned-bosses-what-to-bring)) | See [the dragon levels](#the-dragon-levels) | The Pristine Green Dragon Scale. Blood Drain Dagger, Boots of the Stag, Northern Wizard's Staff |
+| Graal Roachard | 270 | Humanoid; 200,000 health. Immune to Magic Missile, Nature, Soul, Mind and Body; resists Arrow | Sands of Creation. The cave on Greater Dragon Island north-west of Rahura, second level | When 36 of each of the four dragon scales are loaded into the cave's portal, at most once every 4 to 7 days ([what to bring](#summoned-bosses-what-to-bring)) | See [Greater Dragon Island](#greater-dragon-island) | The end of [Poor Mataarzal](https://ashenempires.fandom.com/wiki/Poor_Mataarzal): the Greater Dragon Signet Ring. From the last dragon: the Greater Dragon set (107), Norco's Celestial Will, Sekhet's Wrath |
+| Jormungandr | 275 | Dragon; 225,000 health. Immune to Body; resists Arrow. Berserks | Sands of Creation. The Red Dragon Level, the fourth dragon level | When 20 Green Dragon Scales and a Pristine Green Dragon Scale are loaded ([what to bring](#summoned-bosses-what-to-bring)) | See [the dragon levels](#the-dragon-levels) | The Pristine Red Dragon Scale. Cape of Mist, Rough Cedar Bow, Blood Reaver, Northern Cleric's Staff |
 | Ghost of Lotor I | 300 | Undead; 350,000 health. All but immune to Blunt, Pierce and Cut; resists Arrow and Nature; weak to Soul. Berserks | Krythan. The Talazarian Dungeon, seventh and deepest level | Every 8 to 13 hours | See [the Talazarian Dungeon](#the-talazarian-dungeon) | Lotor's Battle Crown, Ancestral Robe of Lotor and Lotor's Wedding Ring (108), Lotor's Summoning Crystal |
-| Warlord Vinteruul | 300 | Demon; 300,000 health. Immune to Soul, Poison and Disease; resists Blunt. Berserks | Hell. The Lotorian Dungeon, second level: his fortress in the middle of Hell Island | By the ritual, with one Talazarian Emblem each time | See [Hell and the Lotorian Dungeon](#hell-and-the-lotorian-dungeon) | The end of [Royal Relic](https://ashenempires.fandom.com/wiki/Royal_Relic). The Warlord's Severance, Goring Helm, Wall and Essence; the Knightcaster and Bloodletter sets |
-| Nithhogr | 350 | Dragon; 350,000 health. Resists Pierce, Cut, Nature, Soul, Mind and Body. Berserks | Sands of Creation. The Nithhogr Level, the fifth and last dragon level | When 20 Red Dragon Scales and a Pristine Red Dragon Scale are loaded | See [the dragon levels](#the-dragon-levels) | Sword of a Thousand Truths, Dragon Talon, Hammer of the Ancient Gods, the Dragon Scale set, Forgotten Robe (108: +35 Int) |
-| Mannabrotur | 425 | Wyvern; 750,000 health. Immune to Nature; resists Body and Poison; weak to Pierce and Disease. Berserks | Tundria. Two of the Ancient Crystal Wyvern islands in the northern sea: north-west of Hammerfist at 2151,375 and north-east of it at 3060,200 | Every 36 to 60 hours | Talazar's Revenge, and Tides of Fate: without it he drops nothing | **Druid's Staff** (level 105: +50 to all four, +100 Leadership, summons a wyvern), Thrakk's Tribute, Immaculate Wyvern Hide |
+| Warlord Vinteruul | 300 | Demon; 300,000 health. Immune to Soul, Poison and Disease; resists Blunt. Berserks | Hell. The Lotorian Dungeon, second level: his fortress in the middle of Hell Island | By the ritual, with one Talazarian Emblem each time ([what to bring](#summoned-bosses-what-to-bring)) | See [Hell and the Lotorian Dungeon](#hell-and-the-lotorian-dungeon) | The end of [Royal Relic](https://ashenempires.fandom.com/wiki/Royal_Relic). The Warlord's Severance, Goring Helm, Wall and Essence; the Knightcaster and Bloodletter sets |
+| Nithhogr | 350 | Dragon; 350,000 health. Resists Pierce, Cut, Nature, Soul, Mind and Body. Berserks | Sands of Creation. The Nithhogr Level, the fifth and last dragon level | When 20 Red Dragon Scales and a Pristine Red Dragon Scale are loaded ([what to bring](#summoned-bosses-what-to-bring)) | See [the dragon levels](#the-dragon-levels) | Sword of a Thousand Truths, Dragon Talon, Hammer of the Ancient Gods, the Dragon Scale set, Forgotten Robe (108: +35 Int) |
+| Mannabrotur | 425 | Wyvern; 750,000 health. Immune to Nature; resists Body and Poison; weak to Pierce and Disease. Berserks | Tundria. Two of the Ancient Crystal Wyvern islands in the northern sea: north-west of Hammerfist at 2151,375 and north-east of it at 3060,200 | Every 36 to 60 hours | Talazar's Revenge, and Tides of Fate: without it he drops nothing | **Druid's Staff** (level 105: +50 to all four, +100 Leadership, summons a wyvern), Thrakk's Tribute (level 106; needs Master of its kind), Immaculate Wyvern Hide |
+
+**Mannabrotur** and his Ancient Crystal Wyverns (155) freeze you. A Tonic of Frost Resistance or the Wyvern's
+Tooth cuts the chance to one in five, and the Wyvern Scale armor stops it altogether.
 
 ### At sea
 
@@ -1839,11 +1808,12 @@ These three swim. They are fought from the deck with a ship's guns, and a raft w
 | Boss | Level | Kind and health | Where | Appears | You need | Hunted for |
 |---|---|---|---|---|---|---|
 | Goba Powderblast | 150 | Sea Creature; 35,000 health | The sea around Hell Island, 1629,3656: a goblin ship among Goblin Warships, Galleons and Speeders |  | Tides of Fate and a ship with guns | Goba's set (level 106), Goba's Great Axe of Sinners, Deed - Goblin Frigate (Sailing 70) and Deed - Ghost Ship (Sailing 60), ship's guns |
-| The Great White Shark | 180 | Sea Creature; 50,000 health | The open sea, in three places: north of Maroven at 1920,496, west of Rahura at 102,4007, south-east of Duremar at 4010,1239 | Hunt Giant Killer Whales (135) at the first two places or Ghostly Squids (175) at the third until the chat says "The Great White Shark is attracted to blood in the water". Killed, it comes back at once at another of the three | Tides of Fate and a ship with guns; several boats | [Avenge Plank!](https://ashenempires.fandom.com/wiki/Avenge_Plank) (Plank, outside New Royale): Plank's Peg Leg. Sea Skin Sail (the fastest sail), Deed - Ghostly War Junk (Sailing 80), the Great White Shark set (107) |
+| The Great White Shark | 180 | Sea Creature; 50,000 health | The open sea, in three places: north of Maroven at 1920,496, west of Rahura at 102,4007, south-east of Duremar at 4010,1239 | When Giant Killer Whales (135) die at the first two places, or Ghostly Squids (175) at the third | Tides of Fate and a ship with guns; several boats | [Avenge Plank!](https://ashenempires.fandom.com/wiki/Avenge_Plank) (Plank, outside New Royale): Plank's Peg Leg. Sea Skin Sail (the fastest sail), Deed - Ghostly War Junk (Sailing 80), the Great White Shark set (107) |
 | Scalo's Revenge | 200 | Sea Creature; 75,000 health | The open sea in the far north-east, north of Duremar, 3965,227, in the middle of Scalo's fleet |  | Tides of Fate and a ship with guns; friends | Deed - Karve (a boat, Sailing 100), Scalo's Shackles of Revenge (108: +12 to all four), Scalo's Fishfinder (a ship's gun) |
 
-For the shark, bring several boats: one lets it give chase in a circle around the others while everyone fires,
-and whoever takes its attention next takes over the circling.
+The shark announces itself in the chat: "The Great White Shark is attracted to blood in the water". Killed,
+it comes back at once at another of its three places. Bring several boats: one lets it give chase in a circle
+around the others while everyone fires, and whoever takes its attention next takes over the circling.
 
 ### Event bosses
 
@@ -1854,25 +1824,71 @@ the rest of each event.
 |---|---|---|---|---|---|---|
 | Gobble Wobble | 80 | Animal; 25,000 to 45,000 health. Immune to Nature; weak to Blunt, Arrow and Mind | One of five places: near Hothbra (503,998), west of Vrethpool (535,1639), between Redwake and Gulley (839,2932), south of Chlera (2438,3718), near Ethera Palace (3543,3591) | During [the Thanksgiving events](#thanksgiving-gobbler-canuck-and-gobbler-amuck). The chat says roughly where he is | Nothing | One of the four Thanksgiving totems each time |
 | Demon Spire | 100 | Demon; 350,000 health. It does not fight back: it spits out demons as it is hit | Beside the towns a [Hell Siege](#hell-siege-four-times-a-year) strikes, or wherever players raise one with 5 Evil Totems. A weaker spire (200,000 health) is set down by game masters after other events | During a Hell Siege | VIP, to get loot from a town's spire | 10 Evil Trinkets and 5 Wicked Dice; pieces of the Calamity, Soul Forged and Evil Council sets; the Spire Stone |
-| Wicked Witch | 125 | Humanoid; 12,500 health. Weak to Soul | The Spooky Dungeon under Parian's cemetery; portal 3467,3058 | During [Halloween](#halloween-the-spooky-dungeon), every 2 hours | Nothing. No followers inside | Candy Corn |
-| The Great Pumpkin | 180 | Vermin; 128,000 health. Immune to Poison and Disease. Berserks | The Spooky Dungeon under Parian's cemetery | During [Halloween](#halloween-the-spooky-dungeon), every 30 to 60 minutes | Nothing. No followers inside | Its masks, the Jack O' Lantern Blade (level 65), the Enchanted Pumpkin Rind (+10 Con, +75 health, no level), Candy Corn |
-| Christmas Grinch | 200 | Kobold; 450,000 health. Berserks | The snow lands of the north, beside the Snow Elves | During [the Christmas event](#christmas-double-experience-snow-elves-and-the-grinch), when enough Snow Elves (130) have died | Talazar's Revenge | Santa's Big Sack (128 places, 75% off the weight), Grinch's Black Heart (shield, level 105), Ring of Sleighing |
+| Wicked Witch | 125 | Humanoid; 12,500 health. Weak to Soul | The Spooky Dungeon under Parian's cemetery; portal 3467,3058 | During [Halloween](#halloween-the-spooky-dungeon), every 2 hours | Nothing | Candy Corn |
+| Shadow of Chaos | 175 | Demon; 350,000 health. Immune to Poison and Disease; resists Nature, Soul and Mind. Berserks | Wherever the game masters set it down | At the game masters' events |  |  |
+| The Great Pumpkin | 180 | Vermin; 128,000 health. Immune to Poison and Disease. Berserks | The Spooky Dungeon under Parian's cemetery | During [Halloween](#halloween-the-spooky-dungeon), every 30 to 60 minutes | Nothing | Its masks, the Jack O' Lantern Blade (level 65), the Enchanted Pumpkin Rind (+10 Con, +75 health, no level), Candy Corn |
+| Christmas Grinch | 200 | Kobold; 450,000 health. Berserks | The snow lands of the north, beside the Snow Elves. He has been met at 1999,753, 2442,664, 2329,526, 3061,1303, 2584,1340 and 3300,840 | During [the Christmas event](#christmas-double-experience-snow-elves-and-the-grinch), when enough Snow Elves (130) have died | Talazar's Revenge | Santa's Big Sack (128 slots, 75% off the weight), Grinch's Black Heart (shield, level 105), Ring of Sleighing |
 | Knight of Talazar | 200 | Demon; 1,500,000 health. Berserks | Lotor's Castle, then Josody, then Parian | [Once a month](#knight-of-talazar-every-month), several at a time | VIP, to get loot: hit the Knight at least once and do not die | Tradesman's Cloak, Gatherer's Cloak, Refiner's Helm, Soul Pact (ring, level 100: +16 or +17 to all four), the Knight's weapons and armor; Rune Fragments |
 
 The **Hungry Pumpkins** (130; 14,000 health) of the Spooky Dungeon roam all of it and are its strongest common
 creature.
 
-- **A Demon Spire** throws out a horde at three quarters, half and a quarter of its health, and the harder and
-  faster it is hit, the more demons it makes. Leave bows, crossbows, slings and Magic Missile staffs out of it,
-  and cast from within ten tiles or the spire pulls you in.
-- **The Great Pumpkin** shares its loot among all who hurt it.
-- **The Christmas Grinch** comes with Grinch's Helpers of level 150.
+A **Demon Spire** throws out a horde at three quarters, half and a quarter of its health, and the harder and
+faster it is hit, the more demons it makes. Leave bows, crossbows, slings and Magic Missile staffs out of it,
+and cast from within ten tiles or the spire pulls you in.
+
+### How bosses work
+
+**A boss is not always there.** It comes in one of five ways, and the tables say which:
+
+- **On a timer.** The boss returns a set time after it was killed. Where the table says the timer varies, there
+  is no fixed hour: keep checking.
+- **In the place of a common creature.** A lesser creature stands where the boss would. Kill it, and whatever
+  else stands around the spot, and come back: each kill is another chance for the boss.
+- **When others die.** Killing a certain creature nearby is what calls the boss, each kill being a chance.
+- **By an offering.** You load items on an altar or hand them to somebody, and the boss appears. What to bring
+  is under [Summoned bosses](#summoned-bosses-what-to-bring).
+- **Only during a quest.** A few appear for the player whose quest has reached them, and for nobody else.
+
+**Finding one.** The Hunter's Handbook (`H`) can mark on your map every place a creature appears, with Reveal
+Spawns, once you have killed one and walked its ground. It has nothing to show for a boss you have never killed,
+and many bosses are not in it at all: the tables below give their places. The game announces some bosses to
+the whole server when they appear: Ilanpa, Arllandah and Lord Pallus Indoel among them.
+
+**Loot.**
+
+- Most bosses follow the ordinary rules of a party.
+- **The Great Pumpkin, the Demon Spires and the Knights of Talazar** share their loot at random among everyone
+  who fought them, whatever each one's share of the damage. The Knights and the spires that rise beside towns
+  give it only to [subscribers](#vip-the-subscription).
+- **You and your party must be on the same side of the shore.** A kill gives no loot and no credit while one of
+  you is at sea and the other on land.
+- **Trophies are no-drop as a rule**, and an item a quest wants can be less likely in a party: a Proudblood
+  brother's head drops three times in four to a player alone, one time in two to a party.
+- **What keeps you out** of a boss's room is a quest, a key, a kill rank, a pass from the store, or the size
+  of your party.
+
+**Followers.** At the early bosses a follower is the best help there is: see
+[a follower for the early bosses](#a-follower-for-the-early-bosses). At the great ones it is useless. A
+follower sent at any of these is removed or cut down at once: Ghost of Lotor I, Projection of Kuthos, Mukarramma,
+Graal Roachard, Faldon the Dwarf King, Darkwing the Mindless, Athropiniax, Frieda the Frozen, Dunkelklinge,
+Mannabrotur, Lord Pallus Indoel, Warlord Vinteruul, Nithhogr, Icebane Coldstone, Alton Carbon Zule and the
+Knights of Talazar. In the Spooky Dungeon of Halloween followers cannot be summoned, and its creatures kill them.
+
+**Kill ranks.** Every boss has a kind, and killing it counts towards that kind's rank. Some doors open only to a
+rank (Master is 2,500 kills of the kind), and a few boss weapons need Master of their kind to wield: the Wyvern's
+Tooth, the Ghoul Blade, the Battleblood Axe and Thrakk's Tribute.
+
+**Reading the tables.** "Resists" means the boss shrugs off half or more of
+that kind of damage, "immune" all of it, "all but immune" nine tenths or more, and "weak to" means it takes more. "Berserks" means that at half its
+health it goes into a rage and deals far more damage to everyone near it. A place is given as the sextant
+coordinates of the boss itself when it stands in the open, and of the way in when it lives underground.
 
 ### Summoned bosses: what to bring
 
 | Boss | The offering | Where it comes from |
 |---|---|---|
-| The Jailer | A Meaty Roast and 5 Mead, handed to the prisoner in his jail. A Pure Water in your backpack starts the prisoner's quest, Death Draws Closer, which can be repeated as often as you have the items | The roast: Gragnak, and nobody else. Mead: every creature of Frieda's Dungeon, the Armsmasters most. Pure Water: the Water Elementals of the desert, south of Khafra and in the elemental cave north of Rahura |
+| The Jailer | A Meaty Roast and 5 Fresh Mead, handed to the prisoner in his jail. A Pure Water in your backpack starts the prisoner's quest, Death Draws Closer, which can be repeated as often as you have the items | The roast: Gragnak, and nobody else. Mead: every creature of Frieda's Dungeon, the Armsmasters most. Pure Water: the Water Elementals of the desert, south of Khafra and in the elemental cave north of Rahura |
 | Frieda the Frozen | 30 Fresh Mead | Every creature of her dungeon, and Brewmaster Berg |
 | Lord Tserith | 6 Evil Galls | The Wretched Ones and Nightmares of the second level of his cave |
 | Athropiniax | 30 Dark Essence, loaded on his altar. The altar calls no more than two of him at once | The Zombie Gorilla Guardians and the Noxious and Putrid Jellies of his temple |
@@ -1900,17 +1916,22 @@ creature.
 | [Artonian Uprising](https://ashenempires.fandom.com/wiki/Artonian_Uprising) | Sheikh Khalifa in Khafra, after Waylaid | Mukarramma, then Anbrasxas | The Gatekeeper lets you into the land of the dragons |
 | Kidd's Revenge | Bobby Kidd in Broken Finger Town, after Lodaru's Broken Beasts (60 Hounds of Cerebus, 100 War Giants) | 200 Dark Guardians, then Lord Cerebus | Kidd's Leather Boots, then Kidd's Black Armor and 500,000 experience |
 
-### Places that ask for something
+The **Werewolf Matriarch** (level 100) whose skull Corruption wants lives on Werewolf Island, around 295,2551,
+and comes while you kill the Werewolf Pups there.
 
-Most bosses of the tables above stand in the open or in a dungeon anyone can walk into. These places want a
-quest, a key, a rank or a pass first.
+### Dungeons, and how to get in
+
+Most bosses of the tables above stand in the open or in a dungeon anyone can walk into. These are the places
+that take some finding, or that want a quest, a key, a rank or a pass first.
+
+::: jump
 
 #### Valekar's Fortress
 
 Between Krog and Dawat; the ladder down is inside the fortress at 3079,3516. Four levels, and the first three are
 open: Spectral Orc Warriors, Foremen and Wizards on the first two, Spectral Generals, Destroyers, Demon Overlords
 and the Eye of Valekar on the third. **Unkea the Wicked** and **Raqlun the Strategist** are at the bottom; a
-party of two or three characters of about level 50 can take them.
+party of two or three characters of about level 50 can take them, and Meklor too once it is through his portal.
 
 **Meklor the Immovable** has a room of his own, behind a portal shaped like a five-pointed star at the very
 bottom of the third level. The portal opens with a ritual that Lord Kargoth teaches, in the crypt under Jeel
@@ -1964,7 +1985,7 @@ find the Jewel. Allow a couple of hours. You leave the crypt by a switch on the 
 
 An island in the far north-east of Tundria with the castle of the Northern Frost Giants. It belongs to Talazar's
 Revenge and lies beyond Farstead Keep, so [Proof of Loyalty](#talazars-revenge-the-north) comes first. The way
-there is a portal beside a Rune Spire north of Maroven, at 1688,152, among Crystal Wyverns.
+there is a portal beside a Rune Spire in the far north-west of Tundria, at 1688,152, among Crystal Wyverns.
 
 The giants of the castle (Northern Frost Giants of level 95, Commoners 110, Soldiers 128, Sergeants 130, Crystal
 Guardians 135) drop the Nordic Warrior set (level 95, Con 100) and the Myrmidon pieces (level 100, Str 80).
@@ -2004,10 +2025,12 @@ it, and four bosses share it:
 #### Hell and the Lotorian Dungeon
 
 Hell is an island of the old world, with Talazar's Castle and the fortress of Warlord Vinteruul in its middle.
+(He has nothing to do with the three warlords of Parian, who hand out
+[a quest line](#the-parian-warlords-from-start-to-finish).)
 Its creatures run from Imps (35) and Horned Devils (71) to Demons (110), Hell Spawns (115), Balrons (125) and
 Hell Guardians (150).
 
-- **The way in** is a portal on Krythan south-west of Vrethpool, at 472,1895. It asks for nothing.
+- **The way in** is a portal on Krythan south-west of Vrethpool, at 472,1895.
 - **A second portal** stands on Scorched Island at 719,1963, reached from the Battle Plains by the portal at
   1600,3077. It needs Master of Demons.
 
@@ -2054,15 +2077,17 @@ of salamanders, Greater Kudos and basilisks, the other six are the Lotorian Cryp
   **Medukala Stonegazer** is at its far end. Basilisks turn you to stone for a while: bring a friend with
   Potions of Stone Gaze.
 - **The crypt** opens with the rest of the quest: the cave map from the salamanders, 25 Kudo Steaks from Greater
-  Kudos, and the secret door past the basilisks. **Guardian Knight Lancel** is on its first level, **Crypt
-  Protector Hobensnorl** and **High Priest Volsey** on the next, **Ghost of Lotor I** at the very bottom.
+  Kudos, and the secret door past the basilisks. **Guardian Knight Lancel** is on the crypt's first level (the dungeon's
+  second), **Crypt Protector Hobensnorl** and **High Priest Volsey** on the next, **Ghost of Lotor I** at the
+  very bottom.
 - Once the quest is done, the dungeon stays open to you whatever your faction is afterwards.
 
 Weapons do almost nothing to the Ghost of Lotor: bring magic.
 
 #### The Broken Finger Dungeon
 
-Just north of Broken Finger Town, west of Chlera, at 1143,3658. The way in is bought: **Broken Finger Dungeon
+Just north of Broken Finger Town (1152,3711), far to the west of Chlera and of Proudblood Valley, at
+1143,3658. The town has a dock at 1147,3770. The way in is bought: **Broken Finger Dungeon
 Access** from the store, 15 tokens for 8 hours inside. The clock stops while you are outside, and you need no
 party to enter. Its four bosses, **Lord Cerebus**, **Gorgar the Pit Fiend**, **Ragaxm the Inconceivable** and
 **Mingor the Merciless**, are all on the second level, and each has a chance to appear while you kill there.
@@ -2072,8 +2097,9 @@ health to refill his own: bring a mage.
 #### The Minotaur Maze and Lord Tserith's Cave
 
 The maze is entered at 2996,3044, north-east of the Emporium Abbey, among level 40 Minotaurs. A door inside it
-leads to the portal room, where Roman Losev stands. The door opens to a party of six pulling the maze's switches
-together, or to someone inside pulling the switch there. After Roman Losev's quest
+leads to the portal room, where Roman Losev stands. The door opens when a party of six pulls the maze's six
+switches at the same moment; whoever stands at the door walks through and lets the rest in with the switch
+inside. After Roman Losev's quest
 [Evil Designs](https://ashenempires.fandom.com/wiki/Evil_Designs) (Krishsimbha's Journal from the maze's
 Minotaurs, then 750 Wretched Ones and Nightmares) it opens for you alone. The portal in the top right corner of
 the cave's first level leads down; **Lord Tserith** is on the third.
@@ -2082,7 +2108,8 @@ the cave's first level leads down; **Lord Tserith** is on the third.
 
 The portal to Minotaur Island stands among the Minotaurs near the Emporium Abbey, at 2936,3191. Hunt your way to
 the cave in the middle of the skull-shaped island. Celis Stella is inside, and the keeper of the portal there
-takes a **Lair of Minos Access Ticket**: 15 tokens in the store, for 8 hours. The dungeon is full of traps that
+takes a **Lair of Minos Access Ticket**: 15 tokens in the store, for 8 hours of play. Its clock runs whenever
+you are logged in, inside the lair or not. The dungeon is full of traps that
 send you back to its start, until you have done the second part of Celis's Secret (100 Minotaur Warriors, then
 200 Minotaur Destroyers). **Asterion Minos** is on the third level and comes when Minotaur Elites die; the
 quest's last part asks for the rank Slayer of Minotaurs.
@@ -2112,8 +2139,8 @@ Five levels one under the other, in the dragons' land north-west of Rahura (Sand
    on a timer. A tank and a mage or two can kill him.
 4. **Every level below** is opened, and its boss called, by 20 scales of the level above and one Pristine
    scale: Blue scales for the Gold Level and **Quetzalcoatl**, Gold for the Green Level and **Kezemde Maat**,
-   Green for the Red Level and **Jormungandr**, Red for the last level and **Nithhogr**. Each boss drops the
-   Pristine scale of his own colour.
+   Green for the Red Level and **Jormungandr**, Red for the last level and **Nithhogr**. Each of the first
+   four drops the Pristine scale of his own colour.
 
 The bosses cannot be led out of their lairs, and each level has a one-way portal back to the one above.
 
@@ -2129,8 +2156,8 @@ Rahura's dock, or walk the tunnel from north of Rahura. It asks for a great deal
   is full, every player has to click the portal to go in. If the portal says it was "recently activated", Graal
   is not due yet.
 
-It is three fights in one: **Graal Roachard**, whom no spell can hurt, then the Dark Dragon of Roachard, then
-the Spectral Dragon of Roachard, whom no weapon can hurt. The party needs fighters and mages both, at the top
+It is three fights in one: **Graal Roachard**, whom no spell can hurt, then the Dark Dragon of Roachard
+(level 300; 300,000 health), then the Spectral Dragon of Roachard (350; 375,000), whom no weapon can hurt. The party needs fighters and mages both, at the top
 level. Do not load the portal without the scales in your backpack: the lightning takes you close to death.
 
 #### Zule Cave and the Dwarf Castle
@@ -2171,7 +2198,7 @@ level.
 ## Events through the year
 
 The game's staff run events all year round: boss fights every month, hunts at the holidays, and weekends of
-extra experience. Almost all of them are free and open to every server. For a new character, three things are
+extra experience. Almost all of them are free and open to every server. Below level 50, three things are
 worth planning around:
 
 1. **Every weekend is a Power Hour weekend.** From Friday 6 AM to Monday 6 AM, the whole server earns half as
@@ -2181,7 +2208,7 @@ worth planning around:
 3. **The turkey and egg hunts suit you from about level 25.** Their creatures are level 30, they roam near every
    town, and they drop food, gear and totems you keep.
 
-The great fights (the Knights of Talazar, Hell Siege, the Snow Elves) are for level 100 and up. Go and watch one
+The great fights (the Knights of Talazar, Hell Siege, the Snow Elves) are for level 100 and far above. Go and watch one
 if you like; you will get little out of it yet. [Bosses](#bosses) lists the event bosses with every other boss
 in the game.
 
@@ -2189,14 +2216,14 @@ Times on this page are US Eastern time (GMT-5): add 5 hours for UTC, 6 for centr
 
 ### Which events are worth your time
 
-| Event | When | Suits | You need | Go as a new player? |
+| Event | When | Suits | You need | Worth it below level 50? |
 |---|---|---|---|---|
 | [Power Hour weekend](#power-hours-and-spawn-increase) | Every weekend | Everyone | Nothing | **Yes.** Do your levelling then |
 | [Spawn Increase](#power-hours-and-spawn-increase) | Third weekend of the month | Everyone | Nothing | **Yes**, for "kill 50 of ..." quests |
 | [Double experience](#christmas-double-experience-snow-elves-and-the-grinch) | About two weeks over Christmas | Everyone | Nothing | **Yes.** The best fortnight of the year |
 | [Gobbler Canuck, Gobbler Amuck](#thanksgiving-gobbler-canuck-and-gobbler-amuck) | October, and late November | From level 25: turkeys are 30, their boss 80 | Nothing | **Yes** |
 | [Spring Fling](#spring-fling-festive-eggs) | Two weeks in spring | From level 25: the egg-carriers are 30 | Nothing | **Yes** |
-| [Spooky Dungeon](#halloween-the-spooky-dungeon) | Mid-October to 1 November | From level 25: its creatures run from 30 to 85, its bosses are 130 and 180 | The way to Parian | **Yes** |
+| [Spooky Dungeon](#halloween-the-spooky-dungeon) | Mid-October to 1 November | From level 25: its creatures run from 30 to 130, its bosses are 125 and 180 | The way to Parian | **Yes** |
 | [Knight of Talazar](#knight-of-talazar-every-month) | Once or twice a month | 100 and up: the Knights are 200 | VIP, to loot | To watch |
 | [The Gauntlet](#the-gauntlet) | Whenever you like | Level 50 | 5 event tickets | Later |
 | [Fishing Tournament](#the-fishing-tournament) | Whenever a player starts one | Anglers | 10 event tickets | If you fish |
@@ -2205,6 +2232,7 @@ Times on this page are US Eastern time (GMT-5): add 5 hours for UTC, 6 for centr
 
 ### Coming up this winter
 
+<!-- until 2027-02-14 -->
 The calendar for the winter of 2026 to 2027. The staff set the dates and can move them: the current ones are in
 the Events calendar and the Game Announcements channel of the [Discord](https://discord.gg/hfewEHmfYg), and the
 front page of the [wiki](https://ashenempires.fandom.com/wiki/Ashen_Empires_Wiki) repeats them.
@@ -2219,8 +2247,6 @@ front page of the [wiki](https://ashenempires.fandom.com/wiki/Ashen_Empires_Wiki
 | Saturday 9 January, 2 PM, to Monday 25 January, 2 PM | **Hell Siege** |
 | Wednesday 27 January, 8 PM | **Knight of Talazar**, one of the rare midweek ones |
 | Saturday 13 February, 4 PM | **Knight of Talazar** |
-
-"Papa Grinch, Zehag style" comes near Christmas as well; its time and rules are posted nearer the day.
 
 ### The rules during an event
 
@@ -2264,8 +2290,6 @@ again when you log in while one is on, and ends it with "The Gods have resumed t
 - **Loot Increase.** A third altar, in Roycroft (Tides of Fate), raises the chance of loot for an hour: 5
   million gold or items worth 1 million.
 - **Double experience weekends** are held now and then as well, and are announced like the other events.
-- **Quest rewards on the wiki** were mostly measured during a Power Hour. Outside one you get less than the
-  figure quoted there.
 
 What to do with this as a new player: gather, prepare and travel in the week, and keep the hunting, the quest
 turn-ins and the crafting itself for the weekend, the third one best of all.
@@ -2284,10 +2308,10 @@ talk to and nowhere to sign up.
    and now and then the Totem of Thanksgiving.
 3. **Watch the chat for Gobble Wobble.** The boss turkey is level 80 with 25,000 to 45,000 health. A system
    message says roughly where he is ("Gobble Wobble has been spotted near Chlera!"), and another tells everyone
-   when he falls. He has five places: near Hothbra (503,998), west of Vrethpool (535,1639), between Redwake and
-   Gulley (839,2932), south of Chlera (2438,3718) and near Ethera Palace (3543,3591). Players race to find him; join them and land a blow if you can. He drops one of the four totems
-   and a few pieces of gear: the Battle Armor of Waking, the Lotorian Battle Helm, Royal Steel Gauntlets, the
-   Robe of the Starlight and Sandals of the Fleet among others.
+   when he falls. His five places are in [his row](#event-bosses) of the Bosses chapter. Players race to find
+   him; join them and land a blow if you can. He drops one of the four totems and a few pieces of gear: the
+   Battle Armor of Waking, the Lotorian Battle Helm, Royal Steel Gauntlets, the Robe of the Starlight and
+   Sandals of the Fleet among others.
 
 Each of the four totems makes a food when clicked, on a timer. All are no-drop and weigh 2.
 
@@ -2340,7 +2364,7 @@ event store. Two recipes use them:
 
 From mid-October to All Saints' Day, 1 November, a dungeon opens under Parian's graveyard; in 2026 it opened on
 16 October. It is free, and worth a visit from about level 25: its easiest creatures are level 30, and it has
-something to fight all the way up to level 110.
+something to fight all the way up to the Great Pumpkin.
 
 1. **Go to Parian** by the portal from Lotor's Summer Palace. The dungeon's portal is in the cemetery, south of
    the spawn gate (3469,3025).
@@ -2365,7 +2389,7 @@ is a no-drop zone, so if you die your backpack stays with you.
 | Haunted Hollows Totem | 1,000 | Summons a Spooky Tree to fight for you. Level 30 and Leadership 10 |
 | Army of Pumpkins Totem | 5,000 | Summons three Pumpkin Slaves (level 73). Level 70 and Leadership 30 |
 | Frightful Cloak | 10,000 | Level 100: +10 Str, Dex, Int and Con, protection 20, 3% to seven resistances |
-| Cavendish's Cauldron | 20,000 | A bag of 128 places that takes 65% off the weight |
+| Cavendish's Cauldron | 20,000 | A bag of 128 slots that takes 65% off the weight |
 
 The Great Pumpkin also drops masks of its own (Frump, the Eye, the Ghost, the Spooky Tree, the Witch) and the
 Jack O' Lantern Blade.
@@ -2384,13 +2408,13 @@ has turned the hard-working Snow Elves and Reindeer of the frozen north into "ev
 - Snow Elves (level 130) and Reindeer (117) drop **Gifts**, which open into a random prize, and **Lumps of
   Coal**.
 - Kill enough Snow Elves and the **Christmas Grinch** himself appears: level 200, 450,000 health, with Helpers
-  of level 150 at his side. Among his drops are Santa's Big Sack (a bag of 128 places, 75% off the weight),
+  of level 150 at his side. Among his drops are Santa's Big Sack (a bag of 128 slots, 75% off the weight),
   Grinch's Black Heart (a shield for level 105: +30 Str, +30 Dex, +50 Int, +250 health), the Ring of Sleighing
-  and a Santa Hat.
+  and a Santa Hat. Where he has been met is in [his row](#event-bosses) of the Bosses chapter.
 - Trade the coal with **Blizzard Stonebiter** in Maroven. Maroven's guards attack characters of good standing;
   see [Faction and standing](#faction-and-standing).
 
-The one part for lower levels: the Angry Snowmen (level 42) are about as always and drop no holiday prizes, but
+The one part for lower levels: the Angry Snowmen (level 42) are there all year and drop no holiday prizes, but
 while the event runs, Jo Cashig in Hammerfist counts the event's snowmen as well as the ordinary ones for his
 quest "50 Angry Snowmen" (reward: the Ring of the Northwind). Hammerfist is in Tundria, so this too needs
 Talazar's Revenge.
@@ -2412,18 +2436,18 @@ The monthly fight of the whole server against one enemy.
   have VIP.
 - **Rune Fragments** drop from the Knights and from the creatures around them. Trade them in Lotor's Summer Palace
   with Wizard Blunderstone and Wizard Swishwitch for Knight's armor (level 100, 10 fragments a piece), item
-  restoration tools, travel scrolls and stones, gold and Runeshards. The restoration tools give back the most
+  restoration tools, travel scrolls and stones, gold and Runeshards. The restoration tools give back the Max
   health that deaths took from your gear; otherwise only the store sells them.
 
 The Knights' drops include the **Tradesman's Cloak** (level 50: +10 to ten trades, +15 Str, Dex and Int), the
 **Gatherer's Cloak** (more from mining, lumberjacking, foraging and fishing), the **Refiner's Helm** (faster
 smelting, sawing, spinning, weaving and tanning), the Soul Pact ring, and the Knight's weapons and armor. The
-cloak alone is worth a crafter's attention, and a reason to come back to this fight with VIP later.
+Tradesman's Cloak alone is worth a crafter's attention, and a reason to come back to this fight with VIP later.
 
 ### Hell Siege, four times a year
 
 The end-game event, about two weeks long each time; the next one is in the
-[calendar](#coming-up-this-winter). Not for you yet, but it can reach you: during a Hell Siege, demons attack
+[calendar](#coming-up-this-winter). It is for level 110 and up, but it reaches everyone: during a Hell Siege, demons attack
 towns you may be using.
 
 - **What.** Ancient Demons (level 115) and Ancient Balrons (130) take over Hell Island and the Badlands. Demon
@@ -2433,16 +2457,16 @@ towns you may be using.
   Hell, with 5 Evil Totems: near Parian, Josody or Jeel, one at a time. Those come without an announcement and
   without a siege.
 
-**What it means for you:**
+**Below level 110:**
 
 - If a spire is announced in a town you are in or travelling to (Arda lies on the way through the Highlands), go
   somewhere else until it falls. Spires can stand for hours, overnight especially; look before you go in.
 - In a town under siege, do not swing at anything near the guards. Hit a guard by mistake and you are Wanted, and
   the guards come for you.
 
-**For later.** Ancients and spires drop Evil Trinkets (the event's money), Wicked Dice (a random gift) and Evil
+**What it drops.** Ancients and spires drop Evil Trinkets (the event's money), Wicked Dice (a random gift) and Evil
 Totems; three armor sets of level 108 to 110 (Calamity, Soul Forged, Evil Council) and the Rune set of level 100;
-and the game's most expensive weapon, Evil's Accomplice, which only Wicked Dice give. "Return to Hell" (Gareth
+and Evil's Accomplice, a much sought-after weapon that only Wicked Dice give. "Return to Hell" (Gareth
 Demonhunter in Vrethpool: 250 Ancient Demons for 5 Trinkets, then 150 Ancient Balrons for 10) is offered only
 during a siege. The [Hell Siege page](https://ashenempires.fandom.com/wiki/Hell_Siege) on the wiki covers the
 gear, the hunting spots and the maps.
@@ -2484,7 +2508,7 @@ wiki Fishing Trophy.PNG | A fishing tournament trophy | Fishing_for_Friends
 
 - The **Mining Tournament** is the miners' contest. Its first prize, like the Fishing Tournament's, is a trophy
   to place in your house.
-- **Shadow of Chaos** is a mini-boss the game masters bring to their events: level 175, 350,000 health.
+- The **Shadow of Chaos** is a boss the game masters bring to their events: see [Event bosses](#event-bosses).
 - For smaller holidays the game masters run smaller things: Power Hour weekends, days of more spawns and more
   loot, and whatever suits the occasion. They are announced on Discord.
 - The store sells holiday packs for tokens: masks, clothes and house decorations for Halloween, Thanksgiving,
@@ -2499,21 +2523,23 @@ wiki Fishing Trophy.PNG | A fishing tournament trophy | Fishing_for_Friends
 | Rune Fragments | Knight of Talazar | Wizard Blunderstone and Wizard Swishwitch, Lotor's Summer Palace | Item restoration tools and travel stones; Knight's armor at 10 a piece |
 | Lumps of Coal | Christmas | Blizzard Stonebiter, Maroven | Holiday prizes |
 | Evil Trinkets | Hell Siege | Gallos, in Vrethpool beside the spawn gate | Stones to Duremar or Newtown (10, 20 uses each), Wicked Dice (25), Hell's Gate Hammer (50, +30 Iron Forging), Totem of Siege (100) |
-| Event tickets | The Gauntlet, the Fishing Tournament | The store, 5 tokens each | Nothing else to buy with them |
+| Event tickets | Bought in the store, 5 tokens each | The Armsmaster in Parian; the Fishing Event Judge | A Gauntlet run (5), a fishing contest (10) |
 
 Gallos takes the trinkets from your bank, so you need not carry them.
 
 ## The expansions: what each one opens
 
 The base game costs nothing and is free to play through level 100. Four expansions are sold in the in-game
-store (`/store`, or `F11`) for **tokens**, which are bought through Steam at 5 US cents each, in packs of 100 to
+store (type `/store`) for **tokens**, which are bought through Steam at 5 US cents each, in packs of 100 to
 2,000. A new account has to wait a week before it can buy tokens. Nothing bought in the store is refunded.
+Talazar's Revenge, Sands of Creation and Tides of Fate each raise the level cap as well: with all three it is
+110.
 
 | Expansion | Tokens | What it opens | Worth it for a beginner |
 |---|---|---|---|
-| {{gui:newui_productname_TOF}} Tides of Fate | 150 | The sea, boats, the islands of Roycroft, Newtown and New Royale, the Trading Mercenary. Level cap 110. Feats from level 100 | **Yes, at 40**, for the mercenary |
-| {{gui:Talazar_Expansion_Small}} Talazar's Revenge | 100 | The snow lands north of Valmond. Soulstones. Jewelry Making and the salvage skills. Level cap 105. The Chaos Knights. Six advanced combat skills | At 40 with Tides of Fate, for the Soulstone and the short way to Roycroft. Its own land is for level 60 and up |
-| {{gui:Sands_Expansion_Small}} Sands of Creation | 100 | The deserts of Khafra and Rahura. Runecrafting, which makes totems. Level cap 108 | Not before 70, except a handful of early quests around Khafra |
+| {{gui:newui_productname_TOF}} Tides of Fate | 150 | The sea, boats, the islands of Roycroft, Newtown and New Royale, the Trading Mercenary. Feats from level 100 | **Yes, at 40**, for the mercenary |
+| {{gui:Talazar_Expansion_Small}} Talazar's Revenge | 100 | The snow lands north of Valmond. Soulstones. Jewelry Making and the salvage skills. The Chaos Knights. Six advanced combat skills | At 40 with Tides of Fate, for the Soulstone and the short way to Roycroft. Its own land is for level 60 and up |
+| {{gui:Sands_Expansion_Small}} Sands of Creation | 100 | The deserts of Khafra and Rahura. Runecrafting, which makes totems | Not before 70, except a handful of early quests around Khafra |
 | {{gui:Construction_Small}} Construction | 100 | Building a house or a guild hall. Needs Sands of Creation, and a subscription to keep the house | No |
 | All four together | 400 | | Cheaper than the four bought singly (450) |
 
@@ -2534,16 +2560,17 @@ wiki Swivel Gun.PNG | A Swivel Gun | Steel_and_Salt
 
 | What | How |
 |---|---|
-| A raft | Free, from the "Tides of Fate Raft Offer" man in the throne room building of Lotor's Summer Palace (792,593) |
+| A raft | Free, from the "Tides of Fate Raft Offer" man in the top right corner of the throne room building of Lotor's Summer Palace (792,593). Characters of evil standing find a second one in Redwake |
 | A sail | "Nautical Knowhow": Captain Rictor at the west dock of Valmond sends you to Quartermaster Loyric at the southern dock of Roycroft and back. Gives a **Patchwork Sail**, about 80,000 pool and 16,500 Sailing experience. Needs Talazar's Revenge as well. Without a sail a boat is painfully slow |
-| A real ship, free | "Half Empty or Half Full?": the Warehouse Foreman in the north of Roycroft. Under the town: 20 barrels with Drunken Dwarves (level 16) and 50 Sewer Rats (23); north of town 100 Goblin Pirates (25) and the boss Goba Longblade (30, 1,800 health). Gives a **Junk** |
+| A real ship, free | "Half Empty or Half Full?": the Warehouse Foreman in the north of Roycroft. Under the town: 20 barrels with Drunken Dwarves (level 16) and 50 Sewer Rats (23); then 100 Goblin Pirates (25), in the sewers or at their camp north of town, and the boss Goba Longblade (30, 1,800 health). Gives a **Junk** |
 | A real ship, bought | A Junk costs 250,000 gold from Larson Davide, who stands beside the raft man, or at any shipyard |
 | Guns | "Steel and Salt": Ovathan Hudsal, the smith in the north-west of Roycroft. Skeleton Pirates (48) on New Royale. Gives a **Swivel Gun** and shot. Choose the answer about making the seas safer |
 | Repair kits | "Business is Booming": Idasha Motopolis in Roycroft's carpentry shop, after Steel and Salt |
 
 How the sea works, in short:
 
-- **Launching**: equip the boat, stand by a dock's bell and the water, click the bell, then the water.
+- **Launching**: click the boat in your backpack to equip it, stand by a dock's ship bell and the water, click
+  the bell, then the water. Your character screen (`E`) now shows the boat.
 - **Three skills** belong to it: Sailing (speed and the boat's health), Cannoneering (hitting) and Boat Repair.
   None of them can be fed from the experience pool. At sea they matter more than your character's level.
 - **Fighting** works like archery: enter attack mode (`Q`), click the creature, and every gun fires.
@@ -2576,15 +2603,15 @@ Autumn and Whisperdale) and the Junk above. With a friend you can take those gob
   Pole ("Oyster Chowder").
 - **Advanced combat skills**: six skills that are bought, not learned by use, from teachers in the northern
   towns. See [Advanced combat skills](#advanced-combat-skills).
-- **Chaos Knights** in Valmond, Hammerfist, Duremar and Maroven (the game writes Meroven as well) give repeatable kill missions, like the
+- **Chaos Knights** in Valmond, Hammerfist, Duremar and Maroven (also spelled Meroven) give repeatable kill missions, like the
   Lotorian Knights of the south.
 - **The altars**: the Power Hour altar stands in Teylan, the Spawn Increase altar in Maroven. See
   [Power Hours and Spawn Increase](#power-hours-and-spawn-increase).
 
 ### Sands of Creation: the desert
 
-- **Getting there**: the Khafra or Rahura portal in Lotor's Summer Palace. **Rahura is a town of the other
-  side**: its guards attack characters of good standing.
+- **Getting there**: the Khafra or Rahura portal in Lotor's Summer Palace. **Rahura is an evil town**: its
+  guards attack characters of good standing.
 - **A few early quests around Khafra**: "Snakes" (Hafsah, near the bank: 50 Battle Horned Vipers of level 15 for
   the Palm Woven Gloves, +4 to all four, level 15), "A Man of Little Time" (a delivery), "Ravenous Swarm" (100
   Desert Scarabs of level 35 for 5,000 gold), and the first half of "Lost" (River Caimans of level 25 and a
@@ -2609,8 +2636,8 @@ it is about to run out.
 | Perk | What you get |
 |---|---|
 | 10% more experience | On all experience you earn; the bonus is shown in brackets in chat. It adds to a server Power Hour and to a Personal Power Hour: see [Power Hours](#power-hours-and-spawn-increase) |
-| 4 more backpack places | 20 in place of 16 |
-| Shared bank, 4 places | One more bank window, shared by all your characters on a server except those still on Valinor. Crates go in it, so four places hold a great deal. No-drop items cannot pass through it |
+| 4 more backpack slots | 20 in place of 16 |
+| Shared bank, 4 slots | One more bank window, shared by all your characters on a server except those still on Valinor. Crates go in it, so four slots hold a great deal. No-drop items cannot pass through it |
 | Automatic looting alone | Drops and gold go into your backpack without a party. It skips no-drop items. Switch it on or off in the Game Options (`Esc`) |
 | VIP Soulstone | Takes you to the portals of Lotor's Summer Palace. It never wears out and works once every 30 minutes. Get it at the VIP Store in the palace. A character of evil standing lands in Lopal's tavern instead |
 | Heavier mercenary missions | [The Trading Mercenary](#level-40-on-the-trading-mercenary) offers you missions of many hundreds of kills, which pay far more. Needs Tides of Fate |
@@ -2622,7 +2649,7 @@ it is about to run out.
 | VIP pets | Followers that do nothing but follow, bought with gold at the VIP Store in Lotor's Summer Palace (763,604) |
 | Small things | A blue diamond beside your name, and priority for your support tickets |
 
-**If it lapses**, the four extra backpack places and the shared bank close. Nothing is lost: what was in the
+**If it lapses**, the four extra backpack slots and the shared bank close. Nothing is lost: what was in the
 shared bank is kept, out of reach, until you subscribe again. The count toward the grab bag starts over.
 
 **Who needs it.** A new character does not. It earns its price once you level on the Trading Mercenary, take a
@@ -2630,7 +2657,7 @@ trade far with the Taskmasters, or go after the great bosses' loot.
 
 ## What all the quests ask of you
 
-This page is for planning a character a long way ahead. It lists what every quest asks before it lets you start
+For planning a character a long way ahead: what every quest asks before it lets you start
 or finish it: your level, your skills, kill ranks, expansions, faction, party and gold.
 
 The linked quest names lead to walkthroughs on the [wiki](https://ashenempires.fandom.com/wiki/Quests). Several
@@ -2642,18 +2669,18 @@ To finish every quest, one character needs at least:
 
 | Requirement | Highest asked | By |
 |---|---|---|
-| Character level | **80** | 200 Ice Demons, To Remember Him By, Wyvern Hunting, the third part of Proudblood Traitor |
+| Character level | **105** | Death Draws Closer, the prisoner's quest in Frieda's Dungeon. 80 for 200 Ice Demons, To Remember Him By, Wyvern Hunting and All in the Family |
 | Planting | **100** | Fine Land |
 | Fly-casting | **90** | The last part of Fishing for Friends |
 | Skinning | **65** | Zebra Hide Gear |
 | Sailing | **50** | Dark Water Pirates, Save Our Ships |
 | Boat Repair | **50** | Goblish Ingenuity |
-| Foraging | **35** | Ring of Health |
+| Foraging | **35** | Strange Plants (the Ring of Health) |
 | Lumberjacking | **45** | Heartwood Bow |
 | Weaving, Leatherworking, Iron Forging, Jewelry Making | **30** each | Ancient Tongue |
 | Body, Mind, Soul and Nature magic, and mage weapons | **15** each | The Wisdom of Wizards |
-| Bows, crossbows, thrown weapons | **10** each | Advanced Ranger Training |
-| Kill ranks | **Master of all fifteen kinds of creature** | Trevor Jopkins |
+| Bows, crossbows, thrown weapons | **20, 20 and 15** | Advanced Ranger Training |
+| Kill ranks | **Master of fifteen kinds of creature**, every one but sea creatures | Corruption, Trevor Jopkins's part |
 | Expansions | **All three** | Many; Fine Land and Fishing for Friends need all three by their end |
 
 Harvesting, Milling, Mining and Identification are needed as well, at no set level. Faction has to be changed
@@ -2663,22 +2690,23 @@ several times, and a few quests need a party of six to nine.
 
 Only these quests name a level. Every other quest can be taken at any level, though not always survived.
 
-| Quest | Level | Note |
+| For | Level | Note |
 |---|---|---|
+| [Death Draws Closer](https://ashenempires.fandom.com/wiki/Death_Draws_Closer) | 105 | Talazar's Revenge, Frieda's Dungeon. It summons [The Jailer](#friedas-dungeon) |
 | [200 Ice Demons](https://ashenempires.fandom.com/wiki/200_Ice_Demons) | 80 | Talazar's Revenge, Maroven. The demons are level 105 |
 | [To Remember Him By](https://ashenempires.fandom.com/wiki/To_Remember_Him_By) | 80 | Talazar's Revenge, Hammerfist |
 | [Wyvern Hunting Quest](https://ashenempires.fandom.com/wiki/Wyvern_Hunting_Quest) | 80 | Talazar's Revenge, Hammerfist |
-| [Proudblood Traitor](https://ashenempires.fandom.com/wiki/Proudblood_Traitor) | 80 | For its third part; Master of Giants to start |
+| [All in the Family](https://ashenempires.fandom.com/wiki/Proudblood_Traitor), which follows Proudblood's Revenge | 80 | Master of Giants to start Proudblood's Revenge |
 | [Dire Wolf Quest](https://ashenempires.fandom.com/wiki/Dire_Wolf_Quest) | 60 | And 45 Skinning |
 | [Heartwood Bow Quest](https://ashenempires.fandom.com/wiki/Heartwood_Bow_Quest) | 50 | And 45 Lumberjacking for its second part |
 | [Ivy Plated Boots](https://ashenempires.fandom.com/wiki/Ivy_Plated_Boots) | 50 | |
 | [Twisted Amulet](https://ashenempires.fandom.com/wiki/Twisted_Amulet) | 50 | |
-| [Parian Warlords](https://ashenempires.fandom.com/wiki/Parian_Warlords) | 50 | |
+| [The Parian Warlords](#the-parian-warlords-from-start-to-finish) | 50 | |
 | [Blue Crystalline Ring](https://ashenempires.fandom.com/wiki/Blue_Crystalline_Ring) | 40 | |
-| [Hapuna](https://ashenempires.fandom.com/wiki/Hapuna) | 40 | |
+| [Treasures](https://ashenempires.fandom.com/wiki/Hapuna) | 40 | Hapuna, in Dawat |
 | [Dransik Trading Mercenary](https://ashenempires.fandom.com/wiki/Dransik_Trading_Mercenary) | 40 | Since March 2024 |
 | [Cadence's Bauble](https://ashenempires.fandom.com/wiki/Cadence's_Bauble) | 30 | |
-| [Jenn Talbot's Shovel](https://ashenempires.fandom.com/wiki/Jenn_Talbot's_Shovel) | 30 | |
+| [Shovel Trouble](https://ashenempires.fandom.com/wiki/Jenn_Talbot's_Shovel) | 30 | Jenn Talbot, in Arda |
 | [Dirty Work](https://ashenempires.fandom.com/wiki/Dirty_Work) | 30 | |
 | [A Leader is Born (the guild quest)](https://ashenempires.fandom.com/wiki/Guild_Quest) | 20 | |
 
@@ -2691,14 +2719,14 @@ Some fights want more than their quest asks: about level 105 for the Lotorian Du
 |---|---|---|---|
 | Planting | 30 to 100 | Fine Land | 30 between Planting and Harvesting to start; then 30, 75, 80, 85, 90, 95 and finally 100 Planting for its later parts |
 | Harvesting | | Fine Land | Needed, at no set level: several crops must be grown and harvested by you; the quest counts them |
-| Foraging | 35 | Ring of Health | 200 Dolas Ferns. Fine Land also has you forage, at its highest stages |
+| Foraging | 35 | Strange Plants (the Ring of Health) | 200 Dolas Ferns. Fine Land also has you forage, at its highest stages |
 | Milling | | Fine Land | Needed, at no set level: Bone Meal or Ground Shells for fertilizer |
 | Fly-casting | 5 to 90 | Fishing for Friends | 5 to start, after Ceric's Spice It Up; 30, 40, 50 and 60 for parts four to seven; then one part every 10 levels, up to 90 for the last |
-| Fly-casting | 35 | Small Favors | Raised from 25 in 2024 |
+| Fly-casting | 35 | Small Favors | |
 | Fly-casting | 20 | Message in a Bottle | The repeatable bottle quests |
 | Skinning | 45, 55, 65 | Zebra Hide Gear Skinning Quest | One level for each of its last three parts |
 | Skinning | 45 | Dire Wolf Quest | |
-| Skinning | 50 | Latest Fascination | To skin Titans, the Titan Scorpions of Toxic Blood among them. It was 85 until 2021 |
+| Skinning | 50 | Latest Fascination | To skin Titans, the Titan Scorpions of Toxic Blood among them. |
 | Lumberjacking | 45 | Heartwood Bow Quest | Chop 20 Heartwood |
 | Weaving, Leatherworking, Iron Forging, Jewelry Making | 30 each | Ancient Tongue | You turn a dragon's hair into a Pure Crystal with all four in turn. A failure sends you back to the start of the quest, so more than 30 is safer |
 | Mining | | The Ways of Mining | Needed, at no set level: mine ore in Ettin Valley |
@@ -2726,26 +2754,26 @@ require the skill:
 | Carpentry, Smelting, Sewing, Leatherworking | 300 to 500 planks, 75 to 100 ingots, 50 to 500 fabric, 50 to 200 leather | Craftsmanship (the Dhow) and Craftmanship (the Caravel) |
 
 Two rewards need a skill to use, not to earn: the Dragonian Skinning Knife from An Expert needs 100 Skinning,
-and its other choice, the Artonian Hammer, 100 Forging.
+and its other choice, the Artonian Hammer, 100 Iron Forging.
 
 ### Combat and magic skills
 
-| Quest | Skill | Note |
+| For | Skill | Note |
 |---|---|---|
 | The Wisdom of Wizards | 15 in the school of each part (Body, Mind, Soul, Nature), and 15 in mage weapons | Starts with Val Clockworks in Silvest |
-| Advanced Ranger Training | 10 in bows, crossbows or thrown weapons, for each trainer | Since 2025; it was 12 to 20 before |
+| Advanced Ranger Training | Bows 12 and 20, Crossbows 13 and 20, Thrown Weapons 12 and 15, one trainer each | A trainer takes you on at 10, but the weapon he lends needs these levels: see [the archer quests](#the-archer-quests) |
 | Ancient Magic | 6 in Body, Mind, Soul and Nature together | Valinor; also needs the Eastern Gate open, from War |
 
 ### Kill ranks
 
 A rank comes from a number of kills of one kind of creature: Master is 2,500.
 
-| Quest | Rank |
+| For | Rank |
 |---|---|
-| [Trevor Jopkins](https://ashenempires.fandom.com/wiki/Trevor_Jopkins) | Master of all fifteen kinds: animals, demons, dragons, elementals, fungoids, giants, goblins, humanoids, insects, kobolds, minotaurs, undead, vermin, werewolves, wyverns. This covers every rank below |
+| [Corruption](https://ashenempires.fandom.com/wiki/Trevor_Jopkins), Trevor Jopkins's part | Master of fifteen kinds, every one but sea creatures: animals, demons, dragons, elementals, fungoids, giants, goblins, humanoids, insects, kobolds, minotaurs, undead, vermin, werewolves, wyverns. This covers every rank below |
 | [Ancient Tongue](https://ashenempires.fandom.com/wiki/Ancient_Tongue) | Master of Elementals, for its sixth part |
 | Greater Dragon Island, Poor Mataarzal | Master of Dragons |
-| [Proudblood Traitor](https://ashenempires.fandom.com/wiki/Proudblood_Traitor) | Master of Giants |
+| [Proudblood's Revenge](https://ashenempires.fandom.com/wiki/Proudblood_Traitor) | Master of Giants |
 | Scorched Earth, Punish Them | Master of Demons, to enter the second level of the Horned One's dungeon |
 | [Savanna Gear](https://ashenempires.fandom.com/wiki/Savanna_Gear) | Master of Vermin |
 | [Fine Land](https://ashenempires.fandom.com/wiki/Fine_Land_%28complete_guide%29) | Master Hunter of Vermin and of Goblins |
@@ -2765,7 +2793,8 @@ A rank comes from a number of kills of one kind of creature: Master is 2,500.
 - **Broken Finger Dungeon Access** from the store (15 tokens for 8 hours inside), for its two quests: Broken
   Beasts (60 Hounds of Cerebus, then 100 War Giants) and Kidd's Revenge (200 Dark Guardians, then Lord
   Cerebus).
-- **A Lair of Minos Access Ticket** from the store (15 tokens for 8 hours), for Celis's Secret.
+- **A Lair of Minos Access Ticket** from the store (15 tokens for 8 hours of play, counted whenever you are
+  logged in), for Celis's Secret.
 - **A fishing tournament trophy**, for Fishing for Friends: win one (event tickets from the store), or buy one
   from the Fishing Event Judge for 10 million gold.
 - **A Hell Siege**, the only time Return to Hell is offered. See [Hell Siege](#hell-siege-four-times-a-year).
@@ -2775,7 +2804,7 @@ A rank comes from a number of kills of one kind of creature: Master is 2,500.
 Faction (Lotorian, Talazarian, Neutral) and standing (how good or evil your name is) are different things, and
 the quests ask for both.
 
-| Quest | Faction |
+| For | Faction |
 |---|---|
 | Lotorian faction quest, In Service to the Great One (Talazarian) | Neutral |
 | [To Take No Side (back to Neutral)](https://ashenempires.fandom.com/wiki/To_Take_No_Side) | Lotorian or Talazarian |
@@ -2786,20 +2815,20 @@ the quests ask for both.
 To do all of them, change faction like this: Neutral, then Talazarian (do Of a Venomous Spirit), then Neutral
 again with To Take No Side, then Lotorian. Each change needs an hour in the faction you are leaving.
 
-**Standing.** Neutral or worse to walk into Redwake, Rahura, Maroven and the evil town of Darushk (Stop the
-Ocean Motion) without the guards attacking you; Midnight Warrior and Dirty Work start in Rahura, and Of a
-Venomous Spirit in Maroven. Riches puts you in jail several times. For My Pleasure needs you **evil**. The way
-down is to join the temple in Lopal for 25,000 gold, as often as it takes.
+**Standing.** Four quests start in an evil town, where you need a neutral name or worse to get past the guards:
+Midnight Warrior and Dirty Work in Rahura, Of a Venomous Spirit in Maroven, Stop the Ocean Motion in Darushk.
+For My Pleasure needs an **evil** name, and Riches puts you in jail several times. How standing works, which
+towns are evil and how to lower your name is under [Lotor, Talazar, or neither](#lotor-talazar-or-neither).
 
 **Town.** Each town's patron set needs you aligned with that town, so all three sets mean changing town twice.
 How to change is under [Which town](#which-town).
 
 ### Party, boat and gold
 
-| Quest | What |
+| For | What |
 |---|---|
 | [A Leader is Born (the guild quest)](https://ashenempires.fandom.com/wiki/Guild_Quest) | Eight helpers for the third book, and 250,000 gold at the end |
-| [Evil Designs](https://ashenempires.fandom.com/wiki/Evil_Designs) | A party of seven |
+| [Evil Designs](https://ashenempires.fandom.com/wiki/Evil_Designs) | A party of six for the six switches of the Minotaur Maze's door, until the quest is done |
 | [Invasion](https://ashenempires.fandom.com/wiki/Invasion) | Six players to enter the portal |
 | Artonian Uprising, Gorillas Gone Wild, Poor Mataarzal | A large party of high level players for the last boss |
 | [Empty Nester](https://ashenempires.fandom.com/wiki/Empty_Nester) | At least a Junk with swivel guns |
@@ -2824,17 +2853,17 @@ How to change is under [Which town](#which-town).
 | Agon's Test | Agon's Hand |
 | Midnight Warrior | Ancient Tongue and Abominations, to reach the dragon lands; Agon's Hand and Agon's Test for its later parts |
 | Invasion | Moklad is Missing |
-| Trevor Jopkins | The Spore Summoner |
+| Corruption, Trevor Jopkins's part | Corruption, the Spore Summoner's part |
 | Business is Booming | Steel and Salt |
-| Save the Family Farm | Schrute |
-| Termigon Armor | Varios |
-| Artraxis The Elder | Forged Skull Shield |
+| Save the Family Farm | Juicy |
+| Termigon Armor | A Shadow Roams the Lands and Time for Revenge |
+| Artraxis the Elder | The Gnobol Family |
 | The Dig Went Bad | The first part of Crypt of Lotor |
 | Every Talazar's Revenge quest beyond Valmond and Teylan | Proof of Loyalty, which opens the door of Farstead Keep |
-| Hell Hath No Fury | Sarah's Promise Ring |
+| Hell Hath No Fury | The Ring, ended with Sarah Bent |
 | Ancient Magic, Cloaks to Die For, Veratti, Strange Request | War, as far as the Eastern Gate |
 | Fishing for Friends | Spice It Up first; on the way Chaffed, Noisy Neighbors, Umbergon (Pegi's Picnic), Oyster Chowder, Proof of Loyalty and Small Favors |
-| Fine Land | On the way The Attack, Scrotore's Knapsack, part of The Spore Summoner, Forged Skull Shield, part of Mushroom Land, Secret City and Riches |
+| Fine Land | On the way The Attack, Break In, part of Corruption, The Gnobol Family, part of Mushroom Land, Secret City and Riches |
 
 ## How the game works
 
@@ -2845,7 +2874,7 @@ experience pool, totems, bags and standing. Each answer is short; the chapters i
 
 | Server | Other players | When you die |
 |---|---|---|
-| **Legends** | Cannot attack you | Your backpack stays with you. Gear loses 10 of its most health outside a safe zone |
+| **Legends** | Cannot attack you | Your backpack stays with you. Gear loses 10 Max Health outside a safe zone |
 | **Heroes** | Can attack you outside the towns | Your backpack stays in a grave where you fell. Gear loses 5 |
 | **Ascension** | Can attack you outside the towns, with rules of its own | As on Heroes, and a good name makes the backpack less likely to drop |
 
@@ -2866,7 +2895,8 @@ was made on.
 | `F` | Followers | `Esc` | Menu; leave attack or casting mode |
 | `P` | Party | Right click, or `Ctrl` | Tooltip of what is under the cursor |
 | `G` | Guild | `1` to `9` | The hot bars |
-| `H` | Hunter's Handbook | `F11` | The store |
+| `H` | Hunter's Handbook | `/store` | The store (also `F11` while hot bar `0` is showing) |
+| `I` | Feats | | |
 
 ::: pictures
 wiki Common_Control_Scheme.jpg | A common way to lay out the keys | Getting_Started_Part_2
@@ -2912,7 +2942,7 @@ ground, the Handbook's Reveal Spawns marks on your map every place it appears. S
 
 Named creatures with far more health than their neighbours are bosses: [Bosses](#bosses) lists every one, with
 where it is and what you need to reach it. Outside the game, [AE Database](https://www.aedatabase.com/bestiary.php)
-has every creature with its level and drops, and a [map of where each one is](https://aedatabase.com/world_map_mobs.php).
+has every creature with its level and drops, and a [map of where each one is](https://www.aedatabase.com/world_map_mobs.php).
 
 ### Casting a spell
 
@@ -2928,8 +2958,8 @@ wiki Spellbook.PNG | The spellbook | Game_Interface
 wiki Rune Slots.PNG | The rune case | Game_Interface
 :::
 
-Stronger spells want further runes in the next boxes (Runes of Isos, Veldan, Kuthos, Malenox, Ulthien, Sabal
-or Agon, dropped by creatures or sold in magic shops), and some want an ingredient in your backpack. Spells use
+Stronger spells want further runes in the next boxes (Runes of Isos, Veldan, Kuthos, Malenox, Ulthien, Sabal,
+Agon or Malith, dropped by creatures or sold in magic shops), and some want an ingredient in your backpack. Spells use
 stamina, which Intelligence gives you.
 
 **Runes wear out.** A school rune lasts about 200 casts, a secondary rune about 100. The counters are in the
@@ -2971,17 +3001,19 @@ window with its orders. What to tame at which level, and which follower to bring
 
 ### Quests
 
-The quest log (`L`) lists what you have taken and what each stage asks. A quest pays twice: experience for
-your level, and the same or more again into [the experience pool](#the-experience-pool).
+The quest log (`L`) lists what you have taken and what each stage asks. A quest pays experience and
+[experience pool](#the-experience-pool).
 
 - **Take everything in a town before you go out.** Most quests run side by side, and many share a road.
 - **Look at what you fight, not at the tier.** The log's tier (Apprentice and up) is often far off, and the
   game lets you take quests long before you can survive them.
 - **Kill quests stack.** A town patron's mission, a Lotorian Knight's and the Trading Mercenary's can run at the
   same time; when they want the same creature, every kill counts for all of them.
+- **Lotorian Knights** give the same sort of mission as a patron, "slay so many of one creature", to anyone, at
+  any level, as often as you like. One stands in Lotor's Castle (239,1140), one in Whisperdale's hall
+  (402,3429), others in the halls of the large towns. Handing a mission in also adds to that creature's page
+  in the Hunter's Handbook. The Chaos Knights of the north do the same.
 - **A golden chalice** marks a small errand that fails if you log out or talk to somebody else. They pay little.
-- Experience grows with your level and during a [Power Hour](#power-hours-and-spawn-increase), so the figures
-  in this guide are for comparing quests, not for planning to the point.
 
 ### Shops, the bank and trading
 
@@ -3005,16 +3037,18 @@ wiki Trading Tokens.PNG | Trading with another player at a table | Tokens
 
 ### Mending your gear
 
-Every piece has health and a most health.
+Every piece has Health and Max Health.
 
 - **Health** goes down in fights and on failed skill checks. Potions of Repair, a tradesman's repair tools or a
   spell bring it back. A worn piece gives less of its bonuses: armor protects less, weapons hit softer and
   slower.
-- **Most health** goes down with every death outside a safe zone. Only a restoration tool brings it back: from
+- **Max Health** goes down with every death outside a safe zone. Only a restoration tool brings it back: from
   the store, or for Rune Fragments after a [Knight of Talazar](#knight-of-talazar-every-month) fight. At nothing,
   the piece is destroyed.
 
-So repair after you die, and before something risky far from home take your best gear off.
+A death cannot be repaired away, so before something risky far from home take your best gear off. On the
+Legends server ordinary wear comes off Max Health too, and a Potion of Repair answers "That item does not need
+to be repaired": shop armor lasts about ten deaths there, and repair potions are for selling.
 
 ### Travel
 
@@ -3041,16 +3075,13 @@ wiki The Map.PNG | The map window | Game_Interface
 - **Ships** belong to the Tides of Fate expansion. A raft is free; see [boats](#tides-of-fate-boats).
 - **On foot** otherwise. Ask a mage for a speed spell; nobody minds.
 
-Places in this guide are sextant coordinates, `x,y`, as the Sextant in your backpack shows them. `y` grows to
-the south.
-
 ### Death
 
 - You wake at your spawn gate. The place you died is marked on the map with a white gravestone.
 - **Around the three starting towns you are in a safe zone**, caves included: as far as the river crossing
   towards Dawat from Krog, the guard gate towards Varg from Silvest, and the river before Darkfell from
   Whisperdale. Dying there costs nothing. So does dying on Valinor.
-- **Outside a safe zone, each death lowers the most health your weapons and armor can have**, by 5 (by 10 on
+- **Outside a safe zone, each death lowers the Max Health of your weapons and armor**, by 5 (by 10 on
   the Legends server). See [Mending your gear](#mending-your-gear).
 - **Your backpack.** On the Legends server it stays with you. On the others, outside a no-drop zone, it stays
   in a grave where you fell. After a while the headstone cracks and anyone can loot it, so go back for it at
@@ -3072,7 +3103,8 @@ how a warrior brings a second weapon to 15 for a trainer, or a mage a school of 
 - It goes into weapon and magic skills, Leadership, First Aid and the repair skills. It cannot go into trades
   or sailing.
 - **A skill needs a first level, earned by use, before the pool can go into it.** Never spend pool on a skill
-  you have no level in.
+  you have no level in: the game disconnects you.
+- The pool holds 25 million at most.
 - On Valinor, do not pour the pool into a skill a trainer is still training: it passes 15 before he is done, and
   the training cannot be finished.
 
@@ -3080,18 +3112,19 @@ how a warrior brings a second weapon to 15 for a trainer, or a mage a school of 
 
 A totem is an item you click for an effect that lasts a while.
 
-- **Totem of the Wolf Pup**: attacks 0.2 faster for 30 minutes a click. From "Proof" on Valinor, or "Loyal" in
-  Whisperdale. Get it before you do anything else.
-- **Totem of the Wolf**: 0.3 faster for an hour. Dropped by Dire Wolves, Wolverines, and by Hobgoblins, Ettins
-  and Hunters of level 35 to 50.
+- **Totem of the Wolf Pup**: 0.2 off your attack time for 30 minutes a click. From "Proof" on Valinor, or "Loyal" in
+  Whisperdale. Get it before you leave Valinor.
+- **Totem of the Wolf**: 0.3 off your attack time for an hour. Dropped by some thirty kinds of creature, the
+  lowest of them Astari Spies (18), Black Deaths (37), Wolverines (40), Hobgoblins (49), Dire Wolves (50) and
+  Ettins (54).
 - The others are made with [Runecrafting](#runecrafting), won at [events](#events-through-the-year), or belong
   to much higher levels.
 
 ### Bags
 
-Your backpack has 16 places (20 with VIP), and bags go inside it. Free ones, in the order you can get them:
+Your backpack has 16 slots (20 with VIP), and bags go inside it. Free ones, in the order you can get them:
 
-| Bag | Places | From |
+| Bag | Slots | From |
 |---|---|---|
 | Large Knapsack | 16 | Valinor's welcome quest |
 | Old Worn Pack | 8 | Valinor, "Curtis's Secret" |
@@ -3112,8 +3145,12 @@ group with or fight, and what it opens are two dungeons for level 100 and more. 
 play with gives you a reason. What the faction quests ask is under [Faction and standing](#faction-and-standing).
 
 What does matter early is your **standing**. Attacking guards or townsfolk makes you a criminal, and criminals
-come back to life at other gates and are attacked on sight in the ordinary towns. A few towns (Redwake, Grell,
-Darushk, Rahura, Maroven) are the other way round: their guards attack characters of good standing.
+come back to life at other gates and are attacked on sight in the ordinary towns. Eight towns are the other way
+round: Redwake, Grell, Darushk, Desprail, Lopal, Rahura, Maroven and Syldural. Their guards attack characters of
+good standing, so go there with a neutral name or worse.
+
+- **The way down** is the Temple of Sabal in the west of Lopal: join it for 25,000 gold, as often as it takes.
+- **Lock Alignment**, in the Game Options (`Esc`), holds your standing where it is.
 
 ### Outside the game
 
@@ -3146,7 +3183,7 @@ How much a follower gives you depends on your build:
   with a ranged target. Your Dexterity makes it harder to hit.
 - **A warrior gains the least**, because you stand in front anyway. Your Strength makes the follower hit more
   often, so it is a second set of blows, and it earns its keep on the early bosses (see
-  [A follower for the guide's bosses](#a-follower-for-the-guides-bosses)).
+  [A follower for the early bosses](#a-follower-for-the-early-bosses)).
 
 The cost is a few seconds with the whip every time the follower dies, and a little of your own training. Your
 weapon and magic skills learn from the health your own blows and spells take off a creature, so whatever the
@@ -3159,7 +3196,7 @@ The Totem of the Wolf Pup from Valinor is not a follower. It makes you attack fa
 wiki Pets Window.PNG | The follower window | Game_Interface
 :::
 
-### How taming works today
+### How taming works
 
 1. Get a **Trainer's Whip**. The Leadership trainer on Valinor gives one, and most general stores sell them.
 2. Stand next to the creature. Click the whip in your backpack, then click the creature.
@@ -3200,7 +3237,8 @@ The game answers a refused attempt in words:
 | Trainer's Whip | Tames, standing next to the creature | Nothing | Free from the Leadership trainer on Valinor. Most general stores sell it; it is worth 200 gold. Leatherworking 9 from 2 Leather. Dropped by Slimy Oozes (4), Filthy Sludges (7), Viscous Molds (12) and Orc Warmongers (26) |
 | Command Whip | Tames, and adds 10 to Leadership | Leadership 20 | Leatherworking 50 from 5 Flawless Leather, at a Rune Spire. Not sold |
 | Words of Binding | Used in place of a whip, and adds 15 to Leadership | Nothing | Dropped by the Soul of Beldan (level 10, 200 to 225 health), who appears when you open the hilt chest at 676,3240 in the quest "Sentimental Value" in the Darkwoods. A chance, not a certainty |
-| Hemp Lasso | Tames from a distance | Nothing | Tailoring 97 from 5 Hemp Cloth; hemp arrived in August 2025. Out of a beginner's reach unless somebody makes you one |
+| Charisma of Ulthian | A Body spell that tames in place of a whip | Body 10, a wand with two slots, a Rune of Body | The magic trainers and the spellbook |
+| Hemp Lasso | Tames from a distance | Nothing | Sewing 97 from 5 Hemp Cloth. Out of a beginner's reach unless somebody makes you one |
 | Shepherd's Staff | A polearm (19 to 38 damage) that adds 25 to Leadership and lets you tame sheep, cows and dairy cows | Polearms 25 | Dropped by Cult Leaders (16), Spectral Orc Foragers (33), Ettins (54) and, most often, Cyclopes (107) |
 
 A beginner needs the Trainer's Whip and nothing else. The whip has 200 health and wears out with use, so keep
@@ -3286,11 +3324,11 @@ trainer's. Weapon shops sell the guidebook, should you lose it.
 **How the skill rises.**
 
 - **By taming.** Every use of the whip pays Leadership experience. A creature that joins pays about its level
-  times your Leadership, and never less than ten times your Leadership; a failed try pays half of that. A Pirate
-  (level 25) pays 473 when it joins and 236 when it does not. The pay does not shrink as your skill grows, so the
+  times your Leadership, and never less than ten times your Leadership; a failed try pays half of that. At
+  Leadership 19 a Pirate (level 25) pays 473 when it joins and 236 when it does not. The pay does not shrink as your skill grows, so the
   skill feeds itself: tame the highest creature you can, dismiss it, tame the next. With Leadership around 20 and
   creatures of level 16, a try every five or six seconds pays about 3,400 a minute.
-- **By your follower's kills.** A trickle beside the whip: about 78 a minute among creatures of level 10 to 16.
+- **By your follower's kills.** A trickle beside the whip: under 100 a minute among creatures of level 10 to 16.
 - **From the experience pool.** Leadership takes pool once it has its first level.
 
 Leadership costs what every skill costs:
@@ -3326,7 +3364,9 @@ level. Coordinates mark the middle of the nearest spawn; the creature roams some
 calls helpers in the wild (Deadwillow, Golem, Ice Golem, the slimes, Skeletal Mage) does not call them as your
 follower.
 
-**Valinor, level 1 to 10**
+::: jump
+
+#### On Valinor, level 1 to 10
 
 Every skill stops at 15 on Valinor, so you have one follower here.
 
@@ -3358,7 +3398,7 @@ A bear or an apprentice tamed on Valinor does not have to be replaced at once: t
 | Whisperdale | Skeletal Apprentice | 8 | 104 to 120 | Blunt and Soul, 6 to 33 | Around Autumn (584,3368) | On the way of "Search for Jhulara" |
 | Whisperdale | Rotten Zombie | 10 | 100 to 120 | Blunt, 17 to 25 | North of Autumn (around 616,3336) | Less health than a Skeleton, but the hardest steady hitter of the band |
 
-**Level 11 to 20**
+#### Level 11 to 20
 
 | Your level | Tame | Level | Health | Damage | Where | Why |
 |---|---|---|---|---|---|---|
@@ -3375,7 +3415,7 @@ A bear or an apprentice tamed on Valinor does not have to be replaced at once: t
 The Astari Spy (18, 260 to 295) and Astari Assassin (20, 260 to 300) are as good as the Goblin Warrior and the
 Stag, and stand north-east of Autumn and in the Temple of Sabal east of Parian.
 
-**Level 21 to 30**
+#### Level 21 to 30
 
 | Your level | Tame | Level | Health | Damage | Where | Why |
 |---|---|---|---|---|---|---|
@@ -3389,7 +3429,7 @@ Stag, and stand north-east of Autumn and in the Temple of Sabal east of Parian.
 Also in this band, for those who are there: the Large Fire Ant (25, 325 to 375) at the ant hill south of Krog,
 Pirates (25, 325 to 375) south of Varg, and the Familiar (28, 364 to 420) north of Whisperdale.
 
-**Level 31 to 40**
+#### Level 31 to 40
 
 | Your level | Tame | Level | Health | Damage | Where | Why |
 |---|---|---|---|---|---|---|
@@ -3403,7 +3443,7 @@ Pirates (25, 325 to 375) south of Varg, and the Familiar (28, 364 to 420) north 
 The Spectral Orc Forager (33, 377 to 435) and Spectral Orc Footman (37, 455 to 525) in Valekar's Fortress, south
 of Dawat, can be tamed too. Both are weaker than the picks.
 
-**Level 41 to 50**
+#### Level 41 to 50
 
 | Your level | Tame | Level | Health | Damage | Where | Why |
 |---|---|---|---|---|---|---|
@@ -3434,12 +3474,12 @@ left, and they need Frieda's Flayer.
 Leadership; both need the Shepherd's Staff. A tamed Wild Camel (28, in the Sands of Creation) carries your
 things and cannot be killed.
 
-### A follower for the guide's bosses
+### A follower for the early bosses
 
 Every boss, where it is and what it needs is in [Bosses](#bosses). These are the followers to bring to the
 bosses of the first forty levels.
 
-| Boss | Its numbers | Tame | Why |
+| Boss fight | Its numbers | Tame | Why |
 |---|---|---|---|
 | BoneSnarl, Valinor ("War", the end) | Level 10, 300 health, cut damage. Resists a quarter of pierce, cut and magic; immune to poison | A **Skeletal Apprentice** (8), from inside his lair or the ground above it (around 808,312) | Its blunt blows are the one physical kind he does not resist, and it takes a quarter less from his cuts. A Small Grizzly Bear deals cut, which he resists |
 | Schlag the Scorpioness, Krog ("Sting Operation") | Level 20, 500 to 650 health, pierce with poison, immune to poison, calls scorpions | A **Skeleton** (10) from north of town, around 3080,3640, a short walk from the pit at 3131,3660; or a Skeletal Mage (12) from the west | Skeletons are immune to poison and take a quarter less pierce. Put it on Attack on Schlag, or it spends itself on the scorpions |
@@ -3527,8 +3567,6 @@ all. Leadership from gear adds to your followers' health.
 | Cruel Master (blunt, 47 to 72) | +40 | Blunt 75 |  | No |
 | Frieda's Flayer, Druid's Amulet, Druid's Staff | +40, +25, +100 | Level 100 and more | End-game | No |
 
-The game also has a Bull Whip (+5), Chains of War (+15) and a Stone Stew (+10 Leadership, +10 Intelligence).
-
 ## Magic: every spell, school by school
 
 Every spell of the four schools, what it does and whether it is worth casting, then how to cast fast, which
@@ -3563,10 +3601,10 @@ The healer's school, and the strength and armor buffs.
 | Replenish | 1 | 0 | Heals yourself only, up to 75 | Cheaper than Minor Heal when you only heal yourself |
 | Minor Heal | 1 | 0 | Heals you, another player or your follower, up to 75 | Costs a lot of stamina for what it heals |
 | Protect | 1 | 0 | +10 armor on yourself for 10 minutes | Very minor |
-| Charisma of Ulthian | 2 | 10 | Body's taming spell: cast it on a creature to win it as a follower | See [Followers](#followers-taming-and-leadership) |
+| Charisma of Ulthian | 2 | 10 | Body's taming spell: cast it on a creature to win it as a follower | For tamers, in place of a whip: see [Followers](#the-tools) |
 | Remedy | 2 | 10 | Heal over time on you or another player: up to 4 a second for 2 minutes, 480 in all | Not much use |
 | Holy Word | 2 | 10 | Direct damage, 20% more against undead | Not worth it over Strike |
-| Repair Iron | 2 | 10 | Mends damaged iron items, magical ones too, but not while worn | Saves carrying repair potions |
+| Repair Iron | 2 | 10 | Mends damaged iron items, magical ones too, but not while worn | Saves carrying repair potions. No use on Legends, where wear cannot be repaired |
 | Healing | 3 | 20 | Heals you or another player, up to 125 | Costs a lot of stamina |
 | Fortify | 3 | 20 | +30 armor for 2 hours. Works on your follower too | Minor, but it goes on over Holy Aura (see [buffs](#buffs-which-strips-which)) |
 | Might | 3 | 20 | +10 Strength for 1 hour | Minor |
@@ -3584,11 +3622,11 @@ The healer's school, and the strength and armor buffs.
 | Blessing of Arna | 6 | 50 | Heals the target to full. Needs an Idol of Arna. Slow, costly, and it can fizzle | Do not rely on it |
 | Mass Healing | 7 | 60 | Heals every player in an area, up to 400 each |  |
 | Resurrect | 7 | 60 | Brings a dead player back to their corpse with a good deal of health. Stand next to the corpse |  |
-| Holy Strike | 7 | 60 | Direct damage: 20% more against undead, and one cast in four leaves a Body damage over time on them. No cooldown since 2021 | Decent |
+| Holy Strike | 7 | 60 | Direct damage: 20% more against undead, and one cast in four leaves a Body damage over time on them. No cooldown | Decent |
 | Call of the Gods | 7 | 60 | A very fast heal of up to 600 that also cures poison and disease (not the werewolf curse). On the shared cooldown | Excellent in an emergency |
 | Bulwark Might | 8 | 70 | +35 Strength for 2 hours | Very strong |
 | Holy Aura | 8 | 70 | +70 armor for 1 hour | Very strong |
-| Sustaining Heal | 8 | 70 | The biggest single heal, up to 600, and quick to cast. Eats rune charges and stamina. On the shared cooldown | For when it has to land now |
+| Sustaining Heal | 8 | 70 | A heal of up to 600 that is quick to cast. Eats rune charges and stamina. On the shared cooldown | For when it has to land now |
 | Repentenance | 8 | 70 | Direct damage, more against undead, demons and jellies | Terrible: low damage for many runes and much stamina |
 
 ### Soul
@@ -3607,7 +3645,7 @@ distance.
 | Soul Drain | 2 | 10 | Damage over time: up to 30 a second for 6 seconds, 180 in all. Slow to cast. Adds a small damage over time on demons | Stacks with other damage over time |
 | Cannibalize | 2 | 10 | Cast on a creature's corpse to heal yourself, up to 250. Very fast | Some corpses do not take it |
 | Enchant Leather | 3 | 20 | Enchants leather, five pieces at a time, for Leatherworking recipes | For leatherworkers |
-| Repair Leather | 3 | 20 | Mends damaged leather and cloth items, magical ones too, but not while worn | Saves carrying repair potions |
+| Repair Leather | 3 | 20 | Mends damaged leather and cloth items, magical ones too, but not while worn | Saves carrying repair potions. No use on Legends, where wear cannot be repaired |
 | Leech | 3 | 20 | 500 damage over 20 seconds, and half of it back to you as health | Excellent at low level and good experience, but heavy on stamina |
 | Gloom | 3 | 20 | A pool of darkness on the ground for 35 seconds, which ordinary lights do not break | Cast on a wall, it makes the wall see-through |
 | Enchant Talenite | 4 | 30 | Enchants Talenite ingots, five at a time, for Iron Forging recipes | For forgers |
@@ -3618,7 +3656,7 @@ distance.
 | Blood of the Viper | 5 | 40 | Heal over time for 60 seconds, 16 a second and 960 in all, and 3% poison resistance for 30 minutes | Long, strong heal |
 | Exposure | 5 | 40 | -100 armor to a creature or player for 1 minute (2 with the Armor of the Cynosure). A purple line in the chat tells you when it wears off | Extremely useful: hard-to-hit bosses become easy to hit |
 | Kiss of the Vampire | 5 | 40 | Drains the target and heals you, up to 600 over 20 seconds | Strong |
-| Misery | 5 | 40 | Direct damage that heals you a little and pays good experience. It no longer drains stamina in PvP |  |
+| Misery | 5 | 40 | Direct damage that heals you a little and pays good experience. |  |
 | Degrade | 5 | 40 | -5% Soul resistance on the target for 2 minutes. Stands on a target together with Exposure | Helps every Soul spell cast on that target |
 | Raise the Dead | 6 | 50 | Brings a dead player back from a distance, with little health | Very useful |
 | Blessing of Malax | 6 | 50 | -5 Intelligence, +10 Constitution, +5 Dexterity and +45 armor for 1 hour | Strong. Counts as four buffs |
@@ -3649,24 +3687,24 @@ and the farmer's spells.
 | Alacrity | 3 | 20 | +10 Dexterity for 2 hours | Cast it before Grandeur (see [buffs](#buffs-which-strips-which)) |
 | Grow | 3 | 20 | Crops just planted grow faster | For farmers |
 | Lightfoot | 3 | 20 | The walking speed of the Sandals of the Fleet, on you or another |  |
-| Repair Wood | 3 | 20 | Mends damaged wooden items, magical ones too, but not while worn. Makes broken lobster traps whole | Saves carrying repair potions |
+| Repair Wood | 3 | 20 | Mends damaged wooden items, magical ones too, but not while worn. Makes broken lobster traps whole | Saves carrying repair potions. No use on Legends, where wear cannot be repaired |
 | Ice Bolt | 3 | 20 | Direct damage, cheap, capped at 450 | A good step up from Flamestrike |
 | Cure | 4 | 30 | Removes poison and disease, but not strong ones |  |
 | Chloroblast | 4 | 30 | Heal over time: 20 a second for 20 seconds, 400 in all | Very good at low level. Needs high Intelligence to heal fully |
 | Flurry | 4 | 30 | Damages everything in an area | The Nature area spell to use: decent damage, few runes, little stamina |
-| Flourish | 4 | 30 | Crops just planted grow very fast. Four runes since 2024, not five | For farmers |
+| Flourish | 4 | 30 | Crops just planted grow very fast. | For farmers |
 | Cleanse | 5 | 40 | Removes strong poison and disease, but not the strongest |  |
 | Ensnare | 5 | 40 | Slows a creature or player to a crawl for 30 seconds | Good, in PvP too |
 | Venom | 5 | 40 | Poison: 400 damage over 50 seconds | Far stronger with the [Tome of Wild Magic](#the-tomes-of-magic) |
 | Speed of the Deer | 5 | 40 | The walking speed of the Boots of the Deer, for 30 minutes |  |
-| Thunder Strike | 6 | 50 | Solid direct damage, easy on stamina and runes | Very good. The Totem of Thunderstrike adds 10% |
+| Thunder Strike | 6 | 50 | Solid direct damage, easy on stamina and runes | Very good. The Totem of Thunderstrike raises its damage further |
 | Hungry Vines | 6 | 50 | Restrains a creature for up to 50 seconds | A longer Ensnare |
 | Twisting Roots | 6 | 50 | Roots a creature or player for 3 to 10 seconds. Needs Oozing Sap | Often resisted; not worth it |
-| Haste | 6 | 50 | Faster weapon attacks for up to 25 minutes: 0.25 off your attack time, like a wolf totem. Ends when you log out | Good |
+| Haste | 6 | 50 | Faster weapon attacks for up to 25 minutes: 0.25 off your attack time, between the two wolf totems. Ends when you log out | Good |
 | Chloroplast | 6 | 50 | Heal over time: up to 30 a second for 25 seconds, 750 in all | Very good. Needs high Intelligence |
 | Celerity | 6 | 50 | +30 Dexterity for 1 hour |  |
 | Speed of the Herd | 7 | 60 | Speed of the Deer for everyone in an area |  |
-| Ice Storm | 7 | 60 | Area damage over 5 by 5 tiles, more than Flurry | Costs far more runes and stamina; stay with Flurry |
+| Ice Storm | 7 | 60 | Area damage over 5 by 5 tiles, more than Flurry | Three more runes for a wider area; stay with Flurry unless the crowd is spread out |
 | Thunder Bolt | 7 | 60 | Solid direct damage that also takes 5 off the target's Nature resistance. On the shared cooldown |  |
 | Grandeur | 8 | 70 | +35 Dexterity for 2 hours | Strong |
 | Lightning Strike | 8 | 70 | Direct damage | Useless: too costly for too little |
@@ -3688,13 +3726,13 @@ that slow a creature's attacks.
 | Nullify | 1 | 0 | Removes every helpful spell from yourself or a member of your party |  |
 | Brain Freeze | 2 | 10 | Direct damage, 20% more against humanoids, giants, kobolds and goblins | Not worth it: more stamina than Lacerate for little more damage |
 | Claw of the Wolf | 2 | 10 | Slows a creature's attacks a little. Needs a Wolf Claw |  |
-| Mind Blast | 3 | 20 | Direct damage, a good deal more than Lacerate | Decent, but costs stamina |
+| Mind Blast | 3 | 20 | Direct damage, a good deal more than Lacerate | Decent until Ice Shock at Mind 30 |
 | Claw of the Bear | 3 | 20 | Slows a creature's attacks. Needs a Bear Claw |  |
 | Pacify | 3 | 20 | Lowers the creature's hate for you | Takes several casts |
 | Ice Shock | 4 | 30 | Direct damage, cheap in stamina and runes, with a chance to freeze the target for a moment | Very solid, and it stays useful for a long time |
 | Enchant Brimidian | 4 | 30 | Enchants Brimidian, five at a time, for Iron Forging recipes | For forgers |
 | Brilliance | 4 | 30 | +10 Intelligence for 1 hour |  |
-| Recharge | 5 | 40 | Mends damaged jewelry, magical too, but not while worn | Saves carrying repair potions |
+| Recharge | 5 | 40 | Mends damaged jewelry, magical too, but not while worn | Saves carrying repair potions. No use on Legends, where wear cannot be repaired |
 | Claw of the Warg | 5 | 40 | Slows a creature's attacks. Needs a Warg Claw |  |
 | Hammer of Malax | 5 | 40 | Direct damage, strongest against humanoids, with a chance of a damage over time on creatures | Bad; stay with Ice Shock |
 | Insanity | 5 | 40 | PvP: -1 Intelligence, strips Intelligence buffs and blocks new ones. Needs a Sylvian Fissure | Buggy |
@@ -3762,7 +3800,7 @@ points.
 |---|---|---|
 | Deep Flay | Mind Flay: +10% damage against creatures per point, +50% at five | First. Mind Flay is your main attack |
 | Psycokinetics | All Mind damage against creatures: +5% per point, +25% at five | Next. Adds to Deep Flay, and makes Mind Field kill crowds fast |
-| Dark Amplify | Soul damage and damage over time against creatures: +10% per point | Second in importance: Soul Melt is the attack for what resists Mind, and much does |
+| Dark Amplify | Soul damage and damage over time against creatures: +10% per point | Third: Soul Melt is the attack for what resists Mind, and much does |
 | Continuum | Nature heals over time and buffs last 10% longer per point, +50% at five | Easy to overlook, and very strong for Chlorojet and the others |
 | Lay Hands | Body heals: +5% per point, +25% at five | After the Mind, Soul and Nature ones |
 | Amplified Matter | Dark Matter: +10% per point against creatures | Not before 110: Dark Matter's 15-second cooldown limits it |
@@ -3772,6 +3810,27 @@ points.
 
 Only 7-rune spells have a feat of their own (Deep Flay, Amplified Matter, Divine Calling). The 8-rune attack
 spells have none and cost more runes and stamina for less damage, so nobody casts them.
+
+The weapon skills have feats as well. Each is an extra attack to put on a hot bar, with a wait of 20 seconds
+between uses, and each takes five points unless the table says otherwise. `I` opens the Feats window.
+
+| Feat | Skill | What it does |
+|---|---|---|
+| Bash | Large Blades | A blow of 10 to 20 Blunt damage per point |
+| Defensive Parry | Large Blades | 2% more Cut resistance per point, for 2 seconds per point |
+| Cleave | Axes | A wild swing of 10 to 20 damage per point |
+| Stomp | Axes | A kick of 10 to 20 Blunt damage per point |
+| Skull Fracture | Blunt Weapons | A strike of 10 to 20 Pierce damage per point |
+| Bludgeon | Blunt Weapons | Skull Fracture does 25% more. One point; needs Skull Fracture at five |
+| Side Swipe | Polearms | A sweep of 10 to 20 Blunt damage per point |
+| Side Swipe Range | Polearms | Side Swipe reaches one tile further. One point; needs Side Swipe at five |
+| Backfist | Small Blades | A blow of 10 to 20 damage per point |
+| Razor Kick | Unarmed Combat | A kick of 10 to 20 Cut damage per point |
+| Bow Bash | Bows | A blow with the bow: 10 to 20 Blunt damage per point |
+| Quick Shot | Crossbows | A shot of 2 to 12 Pierce damage per point |
+| Blanket Party | Thrown Weapons | A blow at close range: 2 to 10 damage per point |
+| Field Medic | First Aid | Bandages heal 5% more per point |
+| PvP Exp Boost | PvP Combat | 10% more experience from fighting players per point, up to ten points |
 
 ### The tomes of magic
 
@@ -3813,8 +3872,9 @@ The short advice, before the detail:
   also levels your character, slowly.
 - **Failure pays half and costs you.** A failed try gives half the experience of a success and loses material:
   a failed mix destroys what was in the bowl, a failed planting loses the hole and the seed, a failed forging
-  loses ingots. A failed try can also take health off your tool. The ordinary trade tools of a new player do not
-  wear.
+  loses ingots. Tools wear out as well, mostly on successes: a shovel takes damage on about every
+  second hole it digs and breaks after some 200, and a skinning knife can wear on a clean cut. A new character's
+  tools are spared at first; once they start to wear, carry a spare.
 - **Each trade leans on one attribute**, which raises your chance of success (the tables further down).
 - **The first levels are cheap.** Level 10 takes 16,500 experience in all, level 50 over two million
   ([How a skill grows](#how-a-skill-grows)). A quest that pays 20,000 into a trade lifts a beginner by five
@@ -3823,20 +3883,18 @@ The short advice, before the detail:
   (see [Valinor](#valinor-level-1-to-10)). That is enough for each trainer's quest there. On the mainland a
   skill runs to 100.
 
-### What the experience pool can and cannot do
+### Four ways to raise a trade
 
-The [experience pool](#the-experience-pool) cannot be spent on a trade. It goes into the weapon and magic
-skills, Leadership, **First Aid** and the repair skills. None of the making or gathering skills takes it: not
-Alchemy, not the three cooking skills, Brewing, the three farming skills, Fly-casting or Runecrafting.
-
-So a trade is raised in four ways only:
+The [experience pool](#the-experience-pool) cannot be spent on a trade: none of the making or gathering skills
+takes it. So a trade is raised in four ways only:
 
 1. By making things.
 2. By quests that pay experience into it. Each trade section in the next chapters names them.
 3. By [Taskmasters](#taskmasters).
 4. Since 2025, by Scrolls of Experience. A scroll is no-drop, works once and pays 100,000 experience into one
    skill, enough to take a new trade to level 18. There is one each for Alchemy, Baking, Brewing, Carpentry,
-   Fly-casting, Foraging, Forging, Harvesting, Jewelry, Leatherworking, Roasting, Runecrafting and Sewing.
+   Fly-casting, Foraging, Forging, Harvesting, Jewelry, Leatherworking, Roasting, Runecrafting and Sewing, and
+   one each for Sailing and Repair.
 
 ### What raises a skill beyond its base
 
@@ -3848,8 +3906,6 @@ Bonus levels show in green beside the skill. What they do:
 - They do not count towards what a piece of gear requires, and the better materials (see
   [How a skill grows](#how-a-skill-grows)) ask for the skill without bonuses.
 
-Since March 2026 skill bonuses are capped.
-
 What a character below level 50 can get:
 
 | Item | Bonus | Needs | Where from |
@@ -3857,7 +3913,7 @@ What a character below level 50 can get:
 | Heavy Foraging Stick | +10 Foraging | Foraging 20 | Made by a carpenter at Carpentry 25, from 2 Fine Wood Planks |
 | Foraging Smock | +10 Foraging | Level 10 | Dropped by Dragoons (level 12) and others; a reward in the farming quests |
 | Farming Almanac | +10 Planting while in your backpack | Nothing | A reward of "Growing Allies"; dropped by Dragoons (level 12) |
-| Farmer's Ring | +5 Harvesting, +5 Planting | Level 20 | A reward of "Old Debts" in the farming quests |
+| Farmer's Ring | +5 Harvesting, +5 Planting, and +2 Str, Dex and Int | Level 20 | A reward of "Old Debts" in the farming quests |
 | Scythe of Ulthien | +20 Harvesting | Harvesting 20 | Dropped by Orc Renegade Soldiers and Shamblers |
 | Silver Spoon | +20 Mixing | Mixing 20 | The same two creatures |
 | Chefs Cap | +20 Baking, +20 Roasting | Nothing | The same two creatures |
@@ -3879,9 +3935,10 @@ Lemon Ice from Whitney in New Josody City, so they are not for a beginner.
   figure x (12 + your skill level) / 1,000. A Saw, figure 8,633, pays 138 at Iron Forging 4. So the same recipe
   pays more as your skill rises, and bonus levels from gear count as skill here.
 - **A failed try pays half** and loses material: 69 for that Saw.
-- **A recipe a little below you still pays in full.** Up to three levels below your skill it gives its whole
-  figure.
-- **A Power Hour counts for trades too**: every try pays one and a half times as much while it runs.
+- **A recipe below you still pays in full**, however far below: a Farm Scythe, a Carpentry 14 recipe, pays its
+  whole figure at Carpentry 90.
+- **A [Power Hour](#power-hours-and-spawn-increase) counts for trades too**: its bonus is added to every try,
+  failed ones included. Gather and prepare in the week, and do the making itself at the weekend.
 
 | Skill level | Total experience | Skill level | Total experience |
 |---|---|---|---|
@@ -3905,7 +3962,7 @@ and attribute bonuses from gear count.
 | Tailoring | none of its own | Spinning, Weaving: Dexterity | Sewing: Dexterity |
 | Jewelry | Mining: Strength | Iron Smelting: Intelligence | Jewelry Making: Dexterity |
 
-Better materials open at fixed levels of the gathering skill, counted without bonuses. The better two grades can
+Better materials open at fixed levels of the gathering skill, counted without bonuses. The two best grades can
 only be worked next to an Obelisk or a Rune Spire, far from any town. A beginner works the first grade only.
 
 | Gathering skill | 0 | 30 | 45 | 70 |
@@ -3943,7 +4000,6 @@ Lotor's Summer Palace. They are the fastest way to raise a trade, and their task
 
 - A subscription ([VIP](#vip-the-subscription)).
 - Level 10 in their trade.
-- A server that runs them. The Chaos server has none.
 
 **How a task goes:**
 
@@ -3993,31 +4049,11 @@ and by quests.
   the bank and take tasks you can finish at once.
 - Throw away what you cannot or will not make. Since larger orders pay more, a big order of something cheap is
   the one to keep.
-- Work during a [Power Hour](#power-hours) if you can, with a skill-raising tool in hand: both raise the
-  experience of every item you make for the box.
+- Work during a [Power Hour](#power-hours-and-spawn-increase) if you can, with a skill-raising tool in hand:
+  both raise the experience of every item you make for the box.
 
-### What else a subscription changes for a crafter
-
-The Taskmasters are the one perk that is about trades. Four more help a crafter. The price and every other perk
-are under [VIP](#vip-the-subscription).
-
-- **10% more experience** on everything you earn, trades included. It stacks with both kinds of Power Hour.
-- **A shared bank of 4 places**, open to all your characters on a server except those still on Valinor. Crates
-  go in it, so one character can gather for another. No-drop items cannot pass through it.
-- **20 backpack places** in place of 16. Materials fill bags fast.
-- **The stone to Lotor's Summer Palace**, which never wears out and works every 30 minutes. The palace has every
-  kind of shop, a bank and the Taskmasters.
-
-If the subscription lapses, the extra backpack places and the shared bank close. What was in them is kept, but
-you cannot reach it until you subscribe again.
-
-### Power Hours
-
-A Power Hour raises all experience for an hour, trade experience included. The whole server has one every
-weekend, from Friday 6 AM to Monday 6 AM Eastern; a Personal Power Hour from the store adds 25% for you alone,
-on top of the server's and of the subscription's 10%. Gather and prepare in ordinary time, and do the making
-itself during the hour. How they are started, and what else runs with them:
-[Power Hours and Spawn Increase](#power-hours-and-spawn-increase).
+Besides the Taskmasters, a subscription gives a crafter 10% more experience, a shared bank through which one
+character can gather for another, and four more backpack slots: see [VIP](#vip-the-subscription).
 
 ### All trades in one view
 
@@ -4046,7 +4082,7 @@ and Alchemy, Baking, Roasting, Brewing, Foraging and Planting all lean on it, so
 
 | Build | Start with | Why |
 |---|---|---|
-| Warrior (Str, Con) | Roasting, Fishing, and one gear trade | Bear meat roasts into +5 Str and bears start at level 8. A Striped Thod is +4 Str. Fishing leans on Dexterity, not Intelligence, and gives the Tackle Box at Fly-casting 5. Brewing is worth a try later for Lotor's Pale Ale (+5 Str for an hour), since every brew is open from the first level |
+| Warrior (Str, Con) | Roasting, Fishing, and one gear trade | Bear meat roasts into +5 Str and bears start at level 8. A Striped Thod is +4 Str. Fishing leans on Dexterity, not Intelligence, and gives the Tackle Box at Fly-casting 5. Brewing is worth a try later for Lotors Pale Ale (+5 Str for an hour), since every brew is open from the first level |
 | Archer (Dex, Str) | Fishing, Mixing and Baking, Carpentry | Fly-casting, Mixing and Carpentry all lean on Dexterity. Red Fleming is +4 Dex, a Cooked Crescent +6 Dex from flour, an egg and milk. Carpentry makes your arrows (see [Trades: making gear](#trades-making-gear)) |
 | Mage (Int, Con or Dex) | Alchemy with Foraging, then Baking or Brewing | Every one of them leans on Intelligence. You already cast Nature spells, and Alchemy needs one (Enchant Flora) for its main ingredient. Bluefin is +4 Int, Banana Bread +5 Int, Teylan Ale +7 Int at the price of 3 Con |
 
@@ -4094,7 +4130,7 @@ experience.
 **Worth it?** Forging makes the iron armor with the highest armor class a level 10 character can wear, the tools
 of every other trade, and plain weapons. It suits a Strength character: Mining and Forging both use Strength and
 most pieces ask for 5 to 10 of it. It pays from character level 10, and it is the slowest trade to raise: about
-700 ingots to skill 16.
+680 ingots to skill 16.
 
 **How to start.** On Valinor the Blacksmith Trainer (753,112) gives a Pick Axe, a Blacksmith Hammer and the
 Blacksmith Guidebook. From then on:
@@ -4108,14 +4144,14 @@ Blacksmith Guidebook. From then on:
 Merchants sell forging tools, and a smith forges a new Blacksmith Hammer at skill 5.
 
 **The fastest ladder.** The figure per ingot is nearly the same for every weapon and tool of one or two ingots
-(about 4,250, plus 42 a recipe level), and far lower for most armor; the chainmail pieces were cut in 2022. So
+(about 4,250, plus 42 a recipe level), and far lower for most armor; the chainmail pieces among them. So
 make the highest small weapon or tool you can until skill 16, then Scissors, and make armor only to wear it.
 
 | Forging skill | Make | Needs | Figure per ingot | Why |
 |---|---|---|---|---|
 | 0 | Small Dagger | 1 Iron Ingot | 4,253 | The only recipe |
 | 1 to 2 | Hatchet, then Dagger (2) | 1 | 4,295, 4,337 | One ingot a try. The Skinning Knife (1) takes 3 ingots; make one for yourself |
-| 2 to 5 | Pick Axe (2), Leatherworking Tools or Light Axe (3), Saw or Great Dagger (4) | 2 | 4,274 to 4,316 | Three of these are tools you will use |
+| 2 to 5 | Pick Axe (2), Leatherworking Tools or Light Axe (3), Saw or Great Dagger (4) | 2 | 4,274 to 4,316 | Per ingot the Dagger still leads; these take two ingots a try, so they are twice as fast, and three of them are tools you will use |
 | 5 to 9 | Blacksmith Hammer or Small Mace (5), Axe or Sword (6) | 2 | 4,337 to 4,358 | Helm (7) and Battle Helm (8) give the same per ingot with 3 and 4 a try |
 | 9 to 13 | Mace (9), Rapier or Carpenters Tools (10), Battle Axe (11), Short Stiletto (12) | 2 | 4,421 to 4,484 | |
 | 13 to 16 | Dirk or Flail | 2 | 4,506 | The last of the full-figure weapons |
@@ -4123,8 +4159,8 @@ make the highest small weapon or tool you can until skill 16, then Scissors, and
 | 25 to 36, with thrallenite | Keen Hatchet (25), Keen Axe or Light Axe (26), Keen Small Dagger or Small Mace (27) | 2 Thrallenite Ingot | 4,737 | Needs Mining 30. The best use of thrallenite; per ingot, Scissors teach more |
 | 36 on, with brimidian | Fine Hatchet or Light Axe (36), Fine Axe (38), Fine Battle Axe (43), Fine Small Mace (45) | 2 Brimidian Ingot | 5,417 | Needs Mining 45 and an Obelisk |
 
-Do not level on these: Chain Coif (919 per ingot), Chainmail Gloves (1,826), any armor from skill 14 up (1,100
-to 2,200), Long Sword (3,248).
+Do not level on these: Chain Coif (919 per ingot), Chainmail Gloves (1,826), most armor from skill 14 up (1,100
+to 2,200; the Steel Belt, at 3,120, is the exception), Long Sword (3,248).
 
 This ladder takes about 410 ingots to skill 13, 680 to 16 and 1,460 to 25. You mine and smelt the ore for them
 yourself, so Mining and Smelting rise alongside.
@@ -4161,8 +4197,8 @@ level 20 (Plate +4 Str +3 Con with armor 30) it gives the same armor ten levels 
 Forge the cheap pieces (helm, belt) on the way up, and do not chase skill 30 for the plate.
 
 Further up the skill: the Thrallen set (Forging 38 to 50, enchanted thrallenite, worn from level 15, up
-to +3 Str +2 Con a piece; Talazar's Revenge), the Superior chain and plate pieces (40 to 70, level 20 and
-Strength 25, armor only), the Nightfall set (72 to 87) and ship's cannon. Forging makes no container.
+to +3 Str +2 Con a piece; Talazar's Revenge), the Superior chain and plate pieces (36 to 70, level 20 to 30,
+Strength 25 to 36, armor only), the Nightfall set (72 to 87) and ship's cannon. Forging makes no container.
 
 **Tools a smith makes for the other trades**: Skinning Knife (1), Pick Axe (2), Leatherworking Tools (3), Saw
 (4), Blacksmith Hammer (5), Carpenters Tools (10), Scissors (16), Heavy Mining Pick (35).
@@ -4171,7 +4207,7 @@ Strength 25, armor only), the Nightfall set (72 to 87) and ship's cannon. Forgin
 
 | Quest | Where | What | Gives |
 |---|---|---|---|
-| Blacksmith Training | The Blacksmith Trainer, Valinor (753,112) | Bring 10 Iron Ore, 10 Iron Ingots, a Small Dagger, a Light Axe (Forging 3), a Small Mace (5), then kill the Hobgoblin Blacksmith in the goblins' lair at Lanore | Pick Axe, Blacksmith Hammer and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps |
+| Blacksmith Training | The Blacksmith Trainer, Valinor (753,112) | Bring 10 Iron Ore, 10 Iron Ingots, a Small Dagger, a Light Axe (Forging 3), a Small Mace (5), then kill the Hobgoblin Blacksmith in the sewers under Lanore | Pick Axe, Blacksmith Hammer and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps |
 | Gem Thieves | The Dalvon Miner, Fort Eastwatch | See [Gem Thieves](#gem-thieves); the last step is Master Blaster (level 40) | **Dalvon Miner's Ring**: +5 Forging, +5 Smelting, +5 Mining, worn from level 14 |
 | The Ways of Mining | Russell, in the Flataga Mines (390,1317) | Mine the rock at 211,1256 in Ettin Valley, among level 54 Ettins | 4,125 and then 61,000 Mining experience and a Fortified Mining Pick: Mining 15 from nothing |
 
@@ -4185,12 +4221,12 @@ Mining, level 15), which Dragoons (level 12) and many other creatures drop.
 staves and polearms follow. For everybody else it is the trade of boxes: an 8-slot crate at skill 5 and the
 24-slot Storage Crate at 35. It costs nothing but time, since any tree gives logs.
 
-**How to start.** The Carpentry Trainer on Valinor (753,116) gives a Lumberjack Axe, a Saw, Carpenter's Tools and
+**How to start.** The Carpentry Trainer on Valinor (753,116) gives a Lumberjack Axe, a Saw, Carpenters Tools and
 the guidebook.
 
 1. Click the Lumberjack Axe, then a tree, until "There is nothing to chop here". Dead trees sometimes give
    kindling.
-2. Click the Carpenter's Tools, then the logs: the first recipes are made of logs.
+2. Click the Carpenters Tools, then the logs: the first recipes are made of logs.
 3. For everything from skill 5 on, mill planks first: click the Saw, then the logs.
 
 Neither milling nor carpentry needs a bench: you work wherever you stand.
@@ -4214,7 +4250,7 @@ The ladder takes about 1,330 logs and planks to skill 25.
 
 | Item | Carpentry | Needs to make | Needs to use | Stats | Good for |
 |---|---|---|---|---|---|
-| Arrows, Bolts | 0 | 3 Logs | none | Damage +1 | Every archer. One try makes three times as many as it did before 2021 |
+| Arrows, Bolts | 0 | 3 Logs | none | Damage +1 | Every archer |
 | Short Bow | 11 | 2 Planks | no skill | 4-14, delay 1.75 | Weaker than the Island Archers Bow (5-15, delay 1.5) |
 | Battle Staff | 12 | 3 Planks | no skill | 2-14, delay 1.5 | A first polearm |
 | Elfin Arrows | 14 | 3 Enchanted Wood Planks | none | Damage 5, +20 Archery | The planks must be enchanted with the Enchant Wood spell |
@@ -4275,8 +4311,8 @@ Crate that Valinor's Farming trainer gives away is a skill 35 recipe of Fine Woo
 | Quest | Where | What | Gives |
 |---|---|---|---|
 | Carpenter Training | The Carpentry Trainer, Valinor (753,116) | Bring 10 Logs, 10 Planks, 20 Arrows, a Mixing Bowl (Carpentry 2), a Mixing Spoon (4), then kill the Goblin Carpenter at Lanore | Axe, saw, tools and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps |
-| Mukk The Lumberjack | Mukk, east of the spawn gate west of Vrethpool | Carry firewood to his wife Renn inside the south wall of Hothbra, and lunch back. No fight; the road passes New Korelith | About 36,000 and 33,000 experience and 33,000 Lumberjacking experience: Lumberjacking 12 from nothing |
-| Fellow Archer | Klaresh, Lotor's Castle (258,1151) | Asks for 12 Planks, which you can now mill yourself | Archery experience; see [Other skill quests on Krythan](#other-skill-quests-on-krythan) |
+| Mukk The Lumberjack | Mukk, east of the spawn gate west of Vrethpool | Carry firewood to his wife Renn inside the south wall of Hothbra, and lunch back. No fight; the road passes New Korelth | About 36,000 and 33,000 experience and 33,000 Lumberjacking experience: Lumberjacking 12 from nothing |
+| Fellow Archer | Klaresh, Lotor's Castle (258,1151) | Asks for 12 Planks, which you can mill yourself | Archery experience; see [Other skill quests on Krythan](#other-skill-quests-on-krythan) |
 
 ### Skinning, Tanning and Leatherworking
 
@@ -4342,7 +4378,7 @@ together, for 12 leather and skill 12. You can wear all of it the day you reach 
 one piece at a time: the Hard Leather Cap of Krog (+2 Str +1 Dex +2 Con, armor 15) is better than its cap, the
 Shadow pieces (+1 or +2 to all) better than its gloves and leggings. Wear the leather set until those come in.
 
-**The Undying set** came in January 2026. It is made of Zombie Skin, which needs no tanning, and has seven
+**The Undying set** is made of Zombie Skin, which needs no tanning, and has seven
 pieces, one each for head, chest (the Hardened Ribcage), legs, hands, feet, belt and cloak. All are skill 15
 recipes and give +21 Dexterity, +14 Intelligence and +9 Constitution together, for 165 skins, worn from level
 25 with 30 Dexterity. That is more Dexterity than the Night Elf Archer set of level 20 gives (+16). Zombie Skin
@@ -4393,7 +4429,7 @@ trade Tailoring.
 | Cotton | Grown from Cotton Seed, which farm shops sell; or buy String from the provisioner Whiliam Rosen on Valinor | String | Cloth |
 | Wool | Sheared from Sheep and Rams with Shears. The animal lives and can be sheared again, and a higher Leadership gives more wool. Valinor's Tailoring Trainer explains it if you speak to her again | Woolen Yarn | Woolen Fabric |
 | Raw Silk | Dropped by spiders: Dredge Spider (level 1), Spider (3), Cave Spider (8), Black Widow Hatchling (9). Spiders roam Valinor and the country around Krog and Silvest, Black Widow Hatchlings the woods around Whisperdale | Silk Thread | Silk Cloth |
-| Malacinth Flax | A plant grown from seed found with Foraging 25 and planted with Planting 30 | Malacinth Twine | Malacinth Fabric |
+| Malacinth Flax | A plant grown from seed found with Foraging 25 and planted with Planting 25 | Malacinth Twine | Malacinth Fabric |
 | Hemp | Grown from Hemp Seed, a rare find in sea chests | Hemp Yarn | Hemp Cloth |
 
 String and Cloth also drop ready-made from slimes: Slimy Ooze (4), Filthy Sludge (7) and Viscous Mold (12) drop
@@ -4414,7 +4450,7 @@ cloth. Provisioners sell Scissors, a smith forges them at skill 16, and the Tail
 | 4 to 9 | Silk Bandage | 1 Silk Cloth | 4,550 | |
 | 9 to 12 | Woolen Gloves | 1 Woolen Fabric | 4,539 | A set piece |
 | 12 on | Woolen Slippers | 1 Woolen Fabric | 4,935 | A set piece. Nothing of two or more cloths comes near: Silk Pants (17) 3,376, Silk Tunic (23) 2,331 |
-| 25 on, with Malacinth | Superior Cloth Cap (25), Superior Cloth Gloves (34) | 2 Malacinth Fabric | 3,616, 3,839 | The best use of Malacinth Fabric |
+| 25 on, with Malacinth | Superior Cloth Cap (25), Superior Cloth Gloves (34) | 2 Malacinth Fabric | 3,616, 3,839 | The best use of Malacinth Fabric until the Gem Bag (64), at 5,000 a piece |
 
 **Useful gear**
 
@@ -4473,7 +4509,7 @@ Talazar's Revenge), Shimmering Silk and Verdant Soluri (58 to 92), Moonsilk (81 
 | Tailor Training | The Tailoring Trainer, Valinor (736,108) | Bring 10 Raw Silk, 20 String spun from cotton, 10 Woolen Fabric, 20 Bandages, a Short Cloak (Sewing 4), a Cloth Dress (7) for Lord Trembley's daughter. No fight | Scissors on the way |
 | Oozing on the Job | Azulum the Tanner, Whisperdale (394,3479) | 15 Slimy Oozes, 20 Green Slimes, 25 Large Slimes, 30 Viscous Molds | The slimes drop String and Cloth on the way |
 
-Tailor Training was redone in 2022. It used to ask for silk at every step; now it takes cotton, wool and silk.
+Tailor Training takes cotton, wool and silk.
 
 ### Jewelry Making
 
@@ -4487,7 +4523,7 @@ Silver Ingots; until then, ask a player who makes jewelry.
 Smelting. Silver Ore needs no Mining level, Gold Ore needs Mining 45 and Dark Ore Mining 70.
 
 **The fastest ladder.** There is none to choose: every recipe carries 2,000 per Silver Ingot, 2,500 per Gold
-Ingot and 3,000 per Dark Ingot, whatever it makes (one recipe, the Band of the Imp, has 1,900). Make what you or
+Ingot and 3,000 per Dark Ingot, whatever it makes (the Band of the Imp has 1,900, and the Silver Cannon Bomb, a ship's shot, 300). Make what you or
 a buyer will wear. A silver ingot teaches less than half of what an iron ingot teaches a smith.
 
 **Useful gear**
@@ -4524,15 +4560,14 @@ Making makes no container; the Jewelry Case is a carpenter's.
 
 | Quest | Where | What | Gives |
 |---|---|---|---|
-| Silver Linings | Lyra Silverhand, in the jewelry shop on the east side of Valmond (Talazar's Revenge) | Bring 10 Silver Ore, then 10 Silver Ingots, then a Silver Ring (Jewelry Making 0, 1 Silver Ingot). No fight | 10,000 Jewelry Making experience, which is skill 8 from nothing, and Jeweler's Mitts: +10 Jewelry Making, armor 10, worn from level 50. [Walkthrough on the wiki](https://ashenempires.fandom.com/wiki/Jeweler%27s_Mitts_Quest) |
+| Silver Linings | Lyra Silverhand, in the jewelry shop on the east side of Valmond (Talazar's Revenge) | Bring 10 Silver Ore, then 10 Silver Ingots, then a Silver Ring (Jewelry Making 0, 1 Silver Ingot). No fight | 10,000 Jewelry Making experience, which is skill 8 from nothing, and Jeweler's Mitts: +10 Jewelry Making, armor 10, worn from level 50. [Walkthrough on the wiki](https://ashenempires.fandom.com/wiki/Jeweler's_Mitts_Quest) |
 
 ### Salvage
 
 Salvage takes a made or found item apart and gives back up to half of its material, and never more than four
 pieces. There are five skills, one per trade: Metal, Leather, Wood, Cloth and Jewelry Salvage, each with its
-own Salvage Tools (worth 250 gold; 1,250 for jewelry). All of it belongs to Talazar's Revenge. Since 2025 the
-result counts your tools, gear and attributes, and since January 2026 Valinor's provisioner sells Cloth Salvage
-Tools. For a beginner with the expansion it is a way to turn the weapons you forged for skill back into ingots;
+own Salvage Tools (worth 250 gold; 1,250 for jewelry). All of it belongs to Talazar's Revenge. The
+result counts your tools, gear and attributes, and Valinor's provisioner sells Cloth Salvage Tools. For a beginner with the expansion it is a way to turn the weapons you forged for skill back into ingots;
 without the expansion, sell them.
 
 ### Construction
@@ -4599,7 +4634,7 @@ Valinor, Warg Teeth from Goblin Shaman Runts (level 5).
 | 0 to 6 | Potion of Minor Healing | 1 Ear of Bat (Bats, level 1), 1 Enchanted Bloodroot | The only recipe at 0, and you will drink them |
 | 6 to 10 | Potion of Cure Minor Poison | The same, and 1 Scorpion Sting (Scorpions, level 5) | One more ingredient, from a level 5 creature |
 | 10 to 14 | Potion of Minor Poison | 2 Ant Legs (Fire Ants, level 8), 1 Scorpion Sting | No Bloodroot, so no foraging and no spell. From 10 the [Alchemy Taskmaster](#taskmasters) is open |
-| 14 to 22 | Potion of Minor Repair | 1 Rat Tail (Rats, level 1; Krog Rats, 11), 2 Warg Teeth (Wargs, level 14) | No Bloodroot either, and you use every one |
+| 14 to 22 | Potion of Minor Repair | 1 Rat Tail (Rats, level 1; Krog Rats, 11), 2 Warg Teeth (Wargs, level 14) | No Bloodroot either, and a shop pays 220 gold for each |
 | 22 to 44 | Potion of Healing | 1 Ear of Bat, 2 Enchanted Bloodroot | 250 health for two Bloodroot: the potion worth making in bulk |
 | 44 to 52 | Blood Bandage | 1 Enchanted Bloodroot, 1 Torn Silk Bandage (dropped by some 90 kinds of creature, from level 5) | One Bloodroot each |
 | 52 on | Potion of Greater Healing | 3 Enchanted Bloodroot, 1 Shambleweed (Shamblers, level 22; Swamp Slugs, 27) | 550 health, from ingredients of level 22 creatures |
@@ -4669,7 +4704,7 @@ A Divining Rod finds more seeds.
 Cooking is three skills. **Roasting** turns raw meat and fish into food over any fire. **Mixing** makes dough in
 a bowl, and **Baking** turns the dough into bread, cake or pie in an oven. Roasting is for everyone from the
 first hour: it needs no tool and the meat falls out of what you kill anyway. Mixing and Baking are worth it once
-you grow your own wheat, or if you want the pies, which are the only cheap food that also speeds up your stamina.
+you grow your own wheat, or if you want the pies, which add +6 to your attribute and speed up your stamina as well.
 
 **How to start**
 
@@ -4737,7 +4772,7 @@ Beyond 50, and with expansions: Large Crab Stew (+12 Con, +20 health regeneratio
 level 28 and up), Crab Bisque (+5 Dex +6 Con +5 Sailing), the roasted fish of Sands of Creation, and Era's
 Creamed Oysters (+6 Str +4 Dex +6 Con, +2 stamina regeneration), which needs a Chefs Cap to mix.
 
-If you would rather not cook: since August 2025 taverns sell basic and mid-level food for low characters.
+If you would rather not cook: taverns sell basic and mid-level food for low characters.
 
 **Quests that feed it**: the Cooking trainer on Valinor; "Hole of Tears" in Krog asks for 5 Cooked Spider Legs;
 "Honest Work" in Silvest, as above.
@@ -4764,7 +4799,7 @@ Intelligence. Worth a look for a warrior or an archer with gold to spare. For a 
 | Sugar Bag | 83 | Pubs, or mill sugar cane: 6 bags a cane |
 | Wheat Malt Syrup, Barley Malt Syrup | 112 and 99 | Combine a Wheat Grain or a Cut Barley with Malt Syrup. One Cut Barley gives 5 Barley Malt Syrup |
 | Honey Malt | 80 | Combine a Honey Comb with Malt Syrup. Honey Comb drops from Wasps (level 32), Wasp Warriors (47) and the Wasp Queen (65): on the coast south-east of the road from Hothbra to Lotor's Castle, and east of Dunmarrow |
-| An oven | Free to use | Pubs and taverns. Since January 2026 a Camp Stove works too |
+| An oven | Free to use | Pubs and taverns. A Camp Stove works too |
 
 Put water into the kettle, add the syrup and the hops, then the sugar and the yeast, and heat the kettle in a
 lit oven. One kettle gives 12 to 24 pints.
@@ -4775,7 +4810,7 @@ lit oven. One kettle gives 12 to 24 pints.
 |---|---|---|---|
 | 1 to 10 | Krog Pride | Water, 1 Malt Syrup, 1 Aroma Hops, 1 Sugar Bag, 1 Yeast Packet: 163 gold | The cheapest kettle; everything comes from the pub |
 | 10 on | Whatever the [Brewing Taskmaster](#taskmasters) asks | | His tasks pay Brewing experience |
-| When you farm | Lotor's Pale Ale, Maraket Bitter | Wheat Malt Syrup from your own wheat, sugar from your own cane | The brews without a drawback |
+| When you farm | Lotors Pale Ale, Maraket Bitter | Wheat Malt Syrup from your own wheat, sugar from your own cane | The brews without a drawback |
 
 **What it makes for level 1 to 50.** Each lasts 60 minutes.
 
@@ -4872,7 +4907,7 @@ Three things speed it up:
 | Cotton | String and cloth for tailors |
 | Barrel of Apples, Prize Tomato, White or Black Rose | Rare crops that sell well; a small chance when the seed got Rich Fertilizer |
 
-**Quests that feed it.** "Fine Land" opens a line of 25 farming quests. It begins with Stratton in the Silvest
+**Quests that feed it.** "Fine Land" opens a line of 23 farming quests. It begins with Stratton in the Silvest
 farm shop (1079,1380); [the Silvest chapter](#farming-if-you-want-a-second-trade) says how far to take it. What
 matters here:
 
@@ -5071,7 +5106,6 @@ The cover counts your entries and your kills by kind of creature, and its check 
   (Rough Scroll at Leatherworking 27, Vellum at 50, Flawless Vellum at 80).
 - "The Power of Sight" in Teylan (Talazar's Revenge) pays 250,000 into Identification and gives the Amulet of
   Insight (+10 Identification, level 35).
-- Since August 2025 studying pays a third less experience than it did.
 
 ## Credits
 

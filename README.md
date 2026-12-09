@@ -6,7 +6,7 @@ A players' guide to Ashen Empires, for new players and veterans alike. The route
 level 50, quest by quest, for each of the three towns a new character can go to (Krog, Silvest, Whisperdale);
 then the reference: every boss with where it is and what it needs, what to wear, every spell, the trades,
 followers, events, expansions, and how the game works. Every quest links to its walkthrough on AE Guides and on
-the wiki and shows the pictures those walkthroughs have, and the search box finds any quest, boss, creature or
+the wiki and shows the pictures those walkthroughs have, and the search box finds any quest, boss, creature, item or
 spell by name.
 
 ## What is in here

@@ -19,16 +19,30 @@ Include the generated changes under `docs/` in the commit.
 - `guide.md` is the whole guide as one text, and the only file to write in. Never edit `docs/*.html` or
   `docs/quests.js` by hand: `tools/build.py` regenerates them.
 - `tools/build.py` cuts `guide.md` into pages at its `## ` headings. `MENU` near the top of the script says which
-  heading goes on which page, in which group of the menu and in what order. A `## ` heading that no page claims
-  stops the build. `MOVED` names pages that were merged away and where their old address now leads.
-- `docs/app.js` and `docs/style.css` are written by hand. When you add a page, add it in three places: an entry
-  in `MENU`, its short name in the `names` map at the top of `docs/app.js`, and a card on the home page (the
-  `<div class="cards">` blocks at the top of `guide.md`).
+  heading goes on which page, in which group of the menu and in what order; keep the chapters of `guide.md` in
+  that order. A `## ` heading that no page claims stops the build. `MOVED` names pages that were merged away and
+  where their old address now leads; `STEPS` says where "previous" and "next" at the foot of a page lead when
+  that is not the menu's neighbour (the three towns are a choice of one).
+- `docs/app.js` and `docs/style.css` are written by hand. When you add a page, add it in two places: an entry in
+  `MENU`, and a card on the home page (the `<div class="cards">` blocks at the top of `guide.md`). Use the
+  menu's name for the page on its card too.
 - A Markdown table whose first column is headed `Quest` is special. Each row gets an anchor, a search entry,
   the quest's walkthrough links and its pictures, looked up by name in `images/manifest.json`. A column headed
   `Level` goes into the search too. Head other tables differently, or every row ends up in the search as a quest.
-- A table whose first column is headed `Boss`, `Creature`, `Spell` or `Feat` gets an anchor and a search entry
-  per row as well (`FOUND` in the script), so the search box finds any of them by name.
+- A table whose first column is headed `Boss`, `Creature`, `Spell`, `Feat`, `Item`, `Totem`, `Tool`,
+  `Container`, `Potion`, `Food`, `Drink`, `Dish`, `Fish`, `Tome`, `Bag`, `Build` or `Event` gets an anchor and a
+  search entry per row as well (`FOUND` in the script), so the search box finds any of them by name. `For` heads
+  the tables of what quests ask and is found as a quest. Head a table that only mentions such things differently
+  ("Boss fight"), or its rows are found as bosses.
+- The search also finds every heading, and the words in `ALSO` in the script: what players type that no heading
+  says ("DTM", "raft", "Soulstone"), each with the anchor of the section that answers it. Add to it when a
+  common word finds nothing.
+- On a phone, a table of four columns or more is shown one block a row, each cell under its column's heading.
+  So a column heading must make sense as a label, and a first cell as a title.
+- `::: jump` on a line of its own, under a `### ` heading, becomes a line of links to the `#### ` sections under
+  that heading. `::: jump Boss` becomes a list of every boss in the page's tables, band by band.
+- A section whose first line is `<!-- until 2027-02-14 -->` (a calendar of what is coming) is hidden from that
+  day on and left out by the next build.
 - A `::: pictures` block becomes a row of pictures; the README shows the format. A line is matched to its
   picture by the file it names, so blocks can be moved freely.
 - A quotation that starts with a bold `Warning.`, `Tip.` or `Veterans.` becomes a coloured box:
@@ -42,7 +56,7 @@ python3 tools/build.py            # needs the Python package "markdown"
 ```
 
 The script prints the number of pages, quest rows and pictures. It stops, and lists them, when an internal link
-points at a page or an anchor that does not exist.
+points at a page, an anchor or a picture file that does not exist.
 
 Anchors are the heading text in lower case, with runs of other characters turned into `-`; an apostrophe simply
 vanishes ("Talazar's Revenge: the north" is `#talazars-revenge-the-north`). Other pages link to headings by
@@ -66,8 +80,9 @@ link such a quest anyway, write its name as a Markdown link to its wiki page.
 
 ## The game's own pictures
 
-Spells, feats, items and creatures named in the guide get the game's own picture beside them: in a table cell that
-begins with the name, and wherever the name is in bold. `tools/fetch_icons.py` takes them from the installed game
+Spells, feats, items and creatures named in the guide get the game's own picture beside them: wherever the name
+is in bold, in the first cell of a row that begins with the name, and in another column when at least half of its
+cells begin with a name (a column takes pictures as a whole or not at all). `tools/fetch_icons.py` takes them from the installed game
 (through `~/Development/RE/tools/ae_assets.py`, needs Pillow) into `docs/icons/` and `images/icons.json`, keeping
 only names that occur in `guide.md`. Run it after naming new things, then `tools/build.py`:
 
@@ -82,7 +97,8 @@ Beyond names found in the text, two ways to ask for a picture:
   the game's interface archive, Gui, by its name, such as `Follower Stay` or `Talazar_Expansion_Small`), and
   `{{portrait:Name|caption}}` / `{{banner:Name|caption}}` for a large one with a caption; put several in
   `<p class="gamerow">` for a row. Never put a tag in a heading: it would change the heading's anchor.
-- **Beside a heading**: `images/pictures.json` maps a heading's anchor to `kind:Name`.
+- **Beside a heading**: `images/pictures.json` maps a heading's anchor to `kind:Name`. A logo wider than 64
+  pixels is put under the heading instead of in it.
 
 A creature the game draws only with particles (Marsh Light, Firefly Swarm, Baneshine) is simulated the way the
 client runs its emitter (`tools/particles.py`, after the RE notes on the particle system) and shown on a dark tile.
