@@ -11,7 +11,7 @@
 <meta property="og:type" content="article">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%238a4b12' transform='rotate(45 16 16)'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-<noscript><style>#menu, .find, #top { display: none } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 }</style></noscript>
+<noscript><style>#menu, .find, #top { display: none } header .site { display: block } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 } @media (max-width: 1200px) { .frame { flex-direction: column } nav { order: 2; flex: none; align-self: stretch; padding: 1rem; border-top: 1px solid var(--line) } }</style></noscript>
 </head>
 <body class="page-followers">
 <a class="skip" href="#main">Skip to the text</a>
@@ -141,37 +141,37 @@ for undead and demons), is gone, and the number of followers depends on nothing 
 <tr id="i-trainer-s-whip">
 <td>Trainer's Whip</td>
 <td data-label="What it does">Tames, standing next to the creature</td>
-<td data-label="What it needs">Nothing</td>
+<td data-label="What it needs" class="s">Nothing</td>
 <td data-label="Where it comes from">Free from the Leadership trainer on Valinor. Most general stores sell it; it is worth 200 gold. Leatherworking 9 from 2 Leather. Dropped by Slimy Oozes (4), Filthy Sludges (7), Viscous Molds (12) and Orc Warmongers (26)</td>
 </tr>
 <tr id="i-command-whip">
 <td><span class="nm"><img class="gi gi-items" src="icons/2ff331d8a2ebcf82.png" alt="" width="35" height="18" title="Command Whip"><span>Command Whip</span></span></td>
 <td data-label="What it does">Tames, and adds 10 to Leadership</td>
-<td data-label="What it needs">Leadership 20</td>
+<td data-label="What it needs" class="s">Leadership 20</td>
 <td data-label="Where it comes from">Leatherworking 50 from 5 Flawless Leather, at a Rune Spire. Not sold</td>
 </tr>
 <tr id="i-words-of-binding">
 <td><span class="nm"><img class="gi gi-items" src="icons/9957c33dd9c3d755.png" alt="" width="32" height="21" title="Words of Binding"><span>Words of Binding</span></span></td>
 <td data-label="What it does">Used in place of a whip, and adds 15 to Leadership</td>
-<td data-label="What it needs">Nothing</td>
+<td data-label="What it needs" class="s">Nothing</td>
 <td data-label="Where it comes from">Dropped by the Soul of Beldan (level 10, 200 to 225 health), who appears when you open the hilt chest at 676,3240 in the quest "Sentimental Value" in the Darkwoods. A chance, not a certainty</td>
 </tr>
 <tr id="i-charisma-of-ulthian">
 <td><span class="nm"><img class="gi gi-spells" src="icons/0e8f8473341a64d6.png" alt="" width="32" height="33" title="Charisma of Ulthian"><span>Charisma of Ulthian</span></span></td>
 <td data-label="What it does">A Body spell that tames in place of a whip</td>
-<td data-label="What it needs">Body 10, a wand with two slots, a Rune of Body</td>
-<td data-label="Where it comes from">The magic trainers and the spellbook</td>
+<td data-label="What it needs">Body 10, a wand with two slots, a Rune of Body and one more rune</td>
+<td data-label="Where it comes from">Your spellbook (<code>V</code>), under Body</td>
 </tr>
 <tr id="i-hemp-lasso">
 <td><span class="nm"><img class="gi gi-items" src="icons/2253bb271feaa1b7.png" alt="" width="35" height="18" title="Hemp Lasso"><span>Hemp Lasso</span></span></td>
 <td data-label="What it does">Tames from a distance</td>
-<td data-label="What it needs">Nothing</td>
+<td data-label="What it needs" class="s">Nothing</td>
 <td data-label="Where it comes from">Sewing 97 from 5 Hemp Cloth. Out of a beginner's reach unless somebody makes you one</td>
 </tr>
 <tr id="i-shepherd-s-staff">
 <td><span class="nm"><img class="gi gi-items" src="icons/4477a2ddd5e898c5.png" alt="" width="44" height="24" title="Shepherd&#x27;s Staff"><span>Shepherd's Staff</span></span></td>
 <td data-label="What it does">A polearm (19 to 38 damage) that adds 25 to Leadership and lets you tame sheep, cows and dairy cows</td>
-<td data-label="What it needs">Polearms 25</td>
+<td data-label="What it needs" class="s">Polearms 25</td>
 <td data-label="Where it comes from">Dropped by Cult Leaders (16), Spectral Orc Foragers (33), Ettins (54) and, most often, Cyclopes (107)</td>
 </tr>
 </tbody>
@@ -399,55 +399,55 @@ follower.</p>
 </thead>
 <tbody>
 <tr>
-<td>4</td>
+<td data-label="Your level">4</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/6084fdcd5a56f29c.png" alt="" width="41" height="34" title="Goblin Worker">Goblin Worker</td>
-<td data-label="Level">4</td>
-<td data-label="Health">57 to 66</td>
-<td data-label="Damage">Pierce</td>
+<td data-label="Level" class="s">4</td>
+<td data-label="Health" class="s">57 to 66</td>
+<td data-label="Damage" class="s">Pierce</td>
 <td data-label="Where">The goblin camp of "War" and "Proof", south-west (around 712,328)</td>
 <td data-label="Why">You are there anyway for the totem</td>
 </tr>
 <tr>
-<td>5</td>
+<td data-label="Your level">5</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/69b312b49961fd71.png" alt="" width="27" height="48" title="Small Skeleton">Small Skeleton</td>
-<td data-label="Level">5</td>
-<td data-label="Health">65 to 75</td>
-<td data-label="Damage">Blunt, 8 to 14</td>
+<td data-label="Level" class="s">5</td>
+<td data-label="Health" class="s">65 to 75</td>
+<td data-label="Damage" class="s">Blunt, 8 to 14</td>
 <td data-label="Where">Outside the east gate (around 808,296)</td>
 <td data-label="Why">Nearest of its level. The Grass Viper (5, 67 to 95) west of town has more health</td>
 </tr>
 <tr>
-<td>6</td>
+<td data-label="Your level">6</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/4b97aead542c9818.png" alt="" width="16" height="34" title="Skeletal Pup">Skeletal Pup</td>
-<td data-label="Level">6</td>
-<td data-label="Health">78 to 90</td>
+<td data-label="Level" class="s">6</td>
+<td data-label="Health" class="s">78 to 90</td>
 <td data-label="Damage">Pierce, 5 to 13</td>
 <td data-label="Where">Same ground (around 856,280)</td>
 <td data-label="Why">Cannot be poisoned</td>
 </tr>
 <tr>
-<td>7</td>
+<td data-label="Your level">7</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/d1b64e770c8a07b3.png" alt="" width="15" height="48" title="Rancid Zombie">Rancid Zombie</td>
-<td data-label="Level">7</td>
-<td data-label="Health">91 to 105</td>
-<td data-label="Damage">Blunt, 8 to 17</td>
+<td data-label="Level" class="s">7</td>
+<td data-label="Health" class="s">91 to 105</td>
+<td data-label="Damage" class="s">Blunt, 8 to 17</td>
 <td data-label="Where">Same ground (around 840,280)</td>
 <td data-label="Why">Hits a little harder than the pup</td>
 </tr>
 <tr>
-<td>8 to 10</td>
+<td data-label="Your level">8 to 10</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/5716262b5c20a8c4.png" alt="" width="19" height="28" title="Small Grizzly Bear"><strong>Small Grizzly Bear</strong></td>
-<td data-label="Level">8</td>
-<td data-label="Health">104 to 120</td>
-<td data-label="Damage">Cut, 5 to 16</td>
+<td data-label="Level" class="s">8</td>
+<td data-label="Health" class="s">104 to 120</td>
+<td data-label="Damage" class="s">Cut, 5 to 16</td>
 <td data-label="Where">East, by the Crazy Hermit's hut (around 968,136 and 1000,184) and south of it (984,280)</td>
 <td data-label="Why">Top of the island's list, and nothing resists it in particular</td>
 </tr>
 <tr>
-<td>8 to 10</td>
+<td data-label="Your level">8 to 10</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/012376296a0a3539.png" alt="" width="24" height="48" title="Skeletal Apprentice"><strong>Skeletal Apprentice</strong></td>
-<td data-label="Level">8</td>
-<td data-label="Health">104 to 120</td>
+<td data-label="Level" class="s">8</td>
+<td data-label="Health" class="s">104 to 120</td>
 <td data-label="Damage">Blunt, and it casts Soul; 6 to 33</td>
 <td data-label="Where">By BoneSnarl's lair (808,312, 936,312) and inside it</td>
 <td data-label="Why">The same health, the hardest single hit of anything on the island, and it shrugs off a quarter of pierce, cut and arrow damage</td>
@@ -474,26 +474,26 @@ follower.</p>
 <tr>
 <td>Krog</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/636eaa3174980e1f.png" alt="" width="16" height="38" title="Ram">Ram</td>
-<td data-label="Level">8</td>
-<td data-label="Health">104 to 120</td>
-<td data-label="Damage">Blunt, 5 to 19</td>
+<td data-label="Level" class="s">8</td>
+<td data-label="Health" class="s">104 to 120</td>
+<td data-label="Damage" class="s">Blunt, 5 to 19</td>
 <td data-label="Where">In the fields north-west of town, a few steps out (around 3064,3720)</td>
 <td data-label="Why">At the gate, and it halves blunt damage</td>
 </tr>
 <tr>
 <td>Krog</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/69b312b49961fd71.png" alt="" width="27" height="48" title="Skeleton"><strong>Skeleton</strong></td>
-<td data-label="Level">10</td>
-<td data-label="Health">130 to 150</td>
-<td data-label="Damage">Blunt, 7 to 17</td>
+<td data-label="Level" class="s">10</td>
+<td data-label="Health" class="s">130 to 150</td>
+<td data-label="Damage" class="s">Blunt, 7 to 17</td>
 <td data-label="Where">North of town (around 3080,3640)</td>
 <td data-label="Why">Most health of the band; immune to poison, which matters for Schlag</td>
 </tr>
 <tr>
 <td>Krog</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/012376296a0a3539.png" alt="" width="24" height="48" title="Skeletal Apprentice">Skeletal Apprentice</td>
-<td data-label="Level">8</td>
-<td data-label="Health">104 to 120</td>
+<td data-label="Level" class="s">8</td>
+<td data-label="Health" class="s">104 to 120</td>
 <td data-label="Damage">Blunt and Soul, 6 to 33</td>
 <td data-label="Where">West of town (around 2920,3736)</td>
 <td data-label="Why">If you liked the one from Valinor</td>
@@ -501,17 +501,17 @@ follower.</p>
 <tr>
 <td>Silvest</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/5716262b5c20a8c4.png" alt="" width="19" height="28" title="Small Grizzly Bear"><strong>Small Grizzly Bear</strong></td>
-<td data-label="Level">8</td>
-<td data-label="Health">104 to 120</td>
-<td data-label="Damage">Cut, 5 to 16</td>
+<td data-label="Level" class="s">8</td>
+<td data-label="Health" class="s">104 to 120</td>
+<td data-label="Damage" class="s">Cut, 5 to 16</td>
 <td data-label="Where">All around town (1048,1320, 1096,1288)</td>
 <td data-label="Why">Next to the bank</td>
 </tr>
 <tr>
 <td>Silvest</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/cfab01beedeace30.png" alt="" width="22" height="47" title="Cultist">Cultist</td>
-<td data-label="Level">9</td>
-<td data-label="Health">117 to 135</td>
+<td data-label="Level" class="s">9</td>
+<td data-label="Health" class="s">117 to 135</td>
 <td data-label="Damage">Pierce, 7 to 18</td>
 <td data-label="Where">The Cultist Lair, west (around 904,1384)</td>
 <td data-label="Why">More health; you go there for "Quite Entranced"</td>
@@ -519,26 +519,26 @@ follower.</p>
 <tr>
 <td>Silvest</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/69b312b49961fd71.png" alt="" width="27" height="48" title="Skeleton">Skeleton</td>
-<td data-label="Level">10</td>
-<td data-label="Health">130 to 150</td>
-<td data-label="Damage">Blunt, 7 to 17</td>
+<td data-label="Level" class="s">10</td>
+<td data-label="Health" class="s">130 to 150</td>
+<td data-label="Damage" class="s">Blunt, 7 to 17</td>
 <td data-label="Where">North of town (around 1144,1192)</td>
 <td data-label="Why">Most health of the band</td>
 </tr>
 <tr>
 <td>Whisperdale</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/5716262b5c20a8c4.png" alt="" width="19" height="28" title="Small Grizzly Bear"><strong>Small Grizzly Bear</strong></td>
-<td data-label="Level">8</td>
-<td data-label="Health">104 to 120</td>
-<td data-label="Damage">Cut, 5 to 16</td>
+<td data-label="Level" class="s">8</td>
+<td data-label="Health" class="s">104 to 120</td>
+<td data-label="Damage" class="s">Cut, 5 to 16</td>
 <td data-label="Where">North-east of town (440,3352, 488,3400)</td>
 <td data-label="Why">A few steps from the gate</td>
 </tr>
 <tr>
 <td>Whisperdale</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/012376296a0a3539.png" alt="" width="24" height="48" title="Skeletal Apprentice">Skeletal Apprentice</td>
-<td data-label="Level">8</td>
-<td data-label="Health">104 to 120</td>
+<td data-label="Level" class="s">8</td>
+<td data-label="Health" class="s">104 to 120</td>
 <td data-label="Damage">Blunt and Soul, 6 to 33</td>
 <td data-label="Where">Around Autumn (584,3368)</td>
 <td data-label="Why">On the way of "Search for Jhulara"</td>
@@ -546,8 +546,8 @@ follower.</p>
 <tr>
 <td>Whisperdale</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/b5e552a7058af74d.png" alt="" width="16" height="45" title="Rotten Zombie">Rotten Zombie</td>
-<td data-label="Level">10</td>
-<td data-label="Health">100 to 120</td>
+<td data-label="Level" class="s">10</td>
+<td data-label="Health" class="s">100 to 120</td>
 <td data-label="Damage">Blunt, 17 to 25</td>
 <td data-label="Where">North of Autumn (around 616,3336)</td>
 <td data-label="Why">Less health than a Skeleton, but the hardest steady hitter of the band</td>
@@ -569,82 +569,82 @@ follower.</p>
 </thead>
 <tbody>
 <tr>
-<td>12</td>
+<td data-label="Your level">12</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/012376296a0a3539.png" alt="" width="24" height="48" title="Skeletal Mage"><strong>Skeletal Mage</strong></td>
-<td data-label="Level">12</td>
-<td data-label="Health">156 to 180</td>
+<td data-label="Level" class="s">12</td>
+<td data-label="Health" class="s">156 to 180</td>
 <td data-label="Damage">Blunt, and it casts Soul; 10 to 34</td>
 <td data-label="Where">Krog: west (2904,3752). Whisperdale: around Autumn (584,3368). Silvest: far east (1384,1400)</td>
 <td data-label="Why">Three of its four hits are Soul bolts, and it hits hardest of its level. Immune to poison and disease</td>
 </tr>
 <tr>
-<td>12</td>
+<td data-label="Your level">12</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/68586186123a2a2c.png" alt="" width="17" height="37" title="Wolf">Wolf</td>
-<td data-label="Level">12</td>
-<td data-label="Health">156 to 180</td>
-<td data-label="Damage">Pierce</td>
+<td data-label="Level" class="s">12</td>
+<td data-label="Health" class="s">156 to 180</td>
+<td data-label="Damage" class="s">Pierce</td>
 <td data-label="Where">Krog: west of town (3016,3720). Silvest: north (1048,1288). Around Parian in numbers</td>
 <td data-label="Why">Fast, and it goes berserk</td>
 </tr>
 <tr>
-<td>13</td>
+<td data-label="Your level">13</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/b5e552a7058af74d.png" alt="" width="16" height="45" title="Zombie">Zombie</td>
-<td data-label="Level">13</td>
-<td data-label="Health">169 to 195</td>
+<td data-label="Level" class="s">13</td>
+<td data-label="Health" class="s">169 to 195</td>
 <td data-label="Damage">Blunt, 12 to 36</td>
 <td data-label="Where">Krog: far west (2856,3816). Silvest: east (1240,1320)</td>
 <td data-label="Why">Accurate: it lands more than half its blows where a Warg (14) lands under a quarter</td>
 </tr>
 <tr>
-<td>15</td>
+<td data-label="Your level">15</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/5716262b5c20a8c4.png" alt="" width="19" height="28" title="Brown Bear Cub"><strong>Brown Bear Cub</strong></td>
-<td data-label="Level">15</td>
-<td data-label="Health">195 to 225</td>
-<td data-label="Damage">Cut, 15 to 26</td>
+<td data-label="Level" class="s">15</td>
+<td data-label="Health" class="s">195 to 225</td>
+<td data-label="Damage" class="s">Cut, 15 to 26</td>
 <td data-label="Where">Krog: west of town (2984,3784). Whisperdale: north of Autumn (616,3240). Silvest: north-west (936,1224)</td>
 <td data-label="Why">Most health at 15, near all three towns. It goes berserk</td>
 </tr>
 <tr>
-<td>16</td>
+<td data-label="Your level">16</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/f0f68ce3c81e600a.png" alt="" width="18" height="46" title="Thief">Thief</td>
-<td data-label="Level">16</td>
-<td data-label="Health">235 to 285</td>
+<td data-label="Level" class="s">16</td>
+<td data-label="Health" class="s">235 to 285</td>
 <td data-label="Damage">Pierce, 13 to 21</td>
-<td data-label="Where">Dawat (3032,3384), where "Hero of Dawat" wants 100 of them. Silvest: the forest north-west</td>
+<td data-label="Where">Dawat: the Old Ale Warehouse (2823,3287), where "Hero of Dawat" wants 100 of them; a few just west of town (3032,3384). Silvest: the forest north-west</td>
 <td data-label="Why">More health than the Goblin (16, 208 to 240), which hits harder (16 to 43)</td>
 </tr>
 <tr>
-<td>17</td>
+<td data-label="Your level">17</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/ac9967c107cf8f29.png" alt="" width="18" height="45" title="Shadow"><strong>Shadow</strong></td>
-<td data-label="Level">17</td>
-<td data-label="Health">221 to 255</td>
-<td data-label="Damage">Cut, 10 to 25</td>
+<td data-label="Level" class="s">17</td>
+<td data-label="Health" class="s">221 to 255</td>
+<td data-label="Damage" class="s">Cut, 10 to 25</td>
 <td data-label="Where">Whisperdale: by the estate north of town (440,3224 to 488,3224). Krog: in the Temple of Agon</td>
 <td data-label="Why">Takes a quarter less of every kind of damage and half of blunt. The toughest follower below level 20</td>
 </tr>
 <tr>
-<td>19</td>
+<td data-label="Your level">19</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/9a59e1a36e69b5a4.png" alt="" width="30" height="48" title="Goblin Warrior"><strong>Goblin Warrior</strong></td>
-<td data-label="Level">19</td>
-<td data-label="Health">272 to 314</td>
+<td data-label="Level" class="s">19</td>
+<td data-label="Health" class="s">272 to 314</td>
 <td data-label="Damage">Blunt, 13 to 38</td>
 <td data-label="Where">Krog: Lake Dresta (2968,3688). Silvest: south-east (1272,1480). Whisperdale: south-east of Autumn (712,3352)</td>
 <td data-label="Why">Most health below level 20 that all three towns have</td>
 </tr>
 <tr>
-<td>19</td>
+<td data-label="Your level">19</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/ae3cfeb600c827b6.png" alt="" width="28" height="46" title="Fighter">Fighter</td>
-<td data-label="Level">19</td>
-<td data-label="Health">247 to 285</td>
-<td data-label="Damage">Cut</td>
+<td data-label="Level" class="s">19</td>
+<td data-label="Health" class="s">247 to 285</td>
+<td data-label="Damage" class="s">Cut</td>
 <td data-label="Where">Dawat (3128,3416). Silvest: north (1096,1128)</td>
 <td data-label="Why">The pick at Dawat</td>
 </tr>
 <tr>
-<td>20</td>
+<td data-label="Your level">20</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/0067c4392e98466d.png" alt="" width="19" height="48" title="Stag">Stag</td>
-<td data-label="Level">20</td>
-<td data-label="Health">260 to 300</td>
+<td data-label="Level" class="s">20</td>
+<td data-label="Health" class="s">260 to 300</td>
 <td data-label="Damage">Pierce, 18 to 39</td>
 <td data-label="Where">Everywhere in the open: by Dawat (3224,3368), by Silvest (984,1336), north-east of Krog (3304,3592)</td>
 <td data-label="Why">The easiest level 20 creature to find. The Shade (20, 260 to 300, 20 to 45) north of Silvest hits a little harder</td>
@@ -668,55 +668,55 @@ Stag, and stand north-east of Autumn and in the Temple of Sabal east of Parian.<
 </thead>
 <tbody>
 <tr>
-<td>22</td>
+<td data-label="Your level">22</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/e14a3c7954768795.png" alt="" width="37" height="48" title="Shambler">Shambler</td>
-<td data-label="Level">22</td>
-<td data-label="Health">286 to 330</td>
-<td data-label="Damage">Cut, 22 to 50</td>
+<td data-label="Level" class="s">22</td>
+<td data-label="Health" class="s">286 to 330</td>
+<td data-label="Damage" class="s">Cut, 22 to 50</td>
 <td data-label="Where">Krog: Vorda Swamp (2824,3720). North-west of Dawat (2856,3384). Whisperdale: by the estate (472,3192)</td>
 <td data-label="Why">The first step up from the Stag</td>
 </tr>
 <tr>
-<td>23</td>
+<td data-label="Your level">23</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/07416a26a1b93787.png" alt="" width="25" height="36" title="Brown Bear"><strong>Brown Bear</strong></td>
-<td data-label="Level">23</td>
-<td data-label="Health">299 to 345</td>
+<td data-label="Level" class="s">23</td>
+<td data-label="Health" class="s">299 to 345</td>
 <td data-label="Damage">Pierce, 28 to 41</td>
 <td data-label="Where">Around Parian in numbers (3384,3032). Silvest: north (1032,1192). Whisperdale: north of Autumn (616,3240). Krog: far west (2792,3736)</td>
 <td data-label="Why">Steady, and near every town. It goes berserk</td>
 </tr>
 <tr>
-<td>23</td>
+<td data-label="Your level">23</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/8c846483cdf4a941.png" alt="" width="34" height="48" title="Ghost">Ghost</td>
-<td data-label="Level">23</td>
-<td data-label="Health">299 to 345</td>
+<td data-label="Level" class="s">23</td>
+<td data-label="Health" class="s">299 to 345</td>
 <td data-label="Damage">Pierce, 18 to 39</td>
-<td data-label="Where">Silvest: the village by Dalvon Mine (1336,1256). The building site of "Haunted House" north-west of Dawat. Mnemmon Gaol</td>
+<td data-label="Where">Silvest: the village by Dalvon Mine (1402,1390). The building site of "Haunted House" north-west of Dawat. Mnemmon Gaol</td>
 <td data-label="Why">Almost never misses. Takes a quarter less of nature, soul and mind damage</td>
 </tr>
 <tr>
-<td>26</td>
+<td data-label="Your level">26</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/5494d2c794160204.png" alt="" width="38" height="48" title="Orc Warmonger"><strong>Orc Warmonger</strong></td>
-<td data-label="Level">26</td>
-<td data-label="Health">475 to 512</td>
+<td data-label="Level" class="s">26</td>
+<td data-label="Health" class="s">475 to 512</td>
 <td data-label="Damage">Blunt, 18 to 71</td>
 <td data-label="Where">Between Krog and Dawat (2952,3480). South-west of Silvest (808,1544)</td>
 <td data-label="Why">By far the most health of the band, and the heaviest single blows</td>
 </tr>
 <tr>
-<td>27</td>
+<td data-label="Your level">27</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/8c846483cdf4a941.png" alt="" width="34" height="48" title="Deep Shadow">Deep Shadow</td>
-<td data-label="Level">27</td>
-<td data-label="Health">421 to 486</td>
-<td data-label="Damage">Soul, 30 to 56</td>
+<td data-label="Level" class="s">27</td>
+<td data-label="Health" class="s">421 to 486</td>
+<td data-label="Damage" class="s">Soul, 30 to 56</td>
 <td data-label="Where">Whisperdale: by the estate (440,3224). Silvest: south-east (1320,1448)</td>
 <td data-label="Why">Soul damage, where every other pick of the band is physical</td>
 </tr>
 <tr>
-<td>30</td>
+<td data-label="Your level">30</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/6d8957e984bf4423.png" alt="" width="48" height="45" title="Wild Turkey">Wild Turkey</td>
-<td data-label="Level">30</td>
-<td data-label="Health">488 to 563</td>
+<td data-label="Level" class="s">30</td>
+<td data-label="Health" class="s">488 to 563</td>
 <td data-label="Damage">Pierce, 17 to 59</td>
 <td data-label="Where">In the open by every town while the event runs (by Dawat 3096,3416)</td>
 <td data-label="Why">An event creature: it is about during <a href="events.html#thanksgiving-gobbler-canuck-and-gobbler-amuck">Thanksgiving</a>, twice each autumn. Lands three blows in four</td>
@@ -740,56 +740,56 @@ Pirates (25, 325 to 375) south of Varg, and the Familiar (28, 364 to 420) north 
 </thead>
 <tbody>
 <tr>
-<td>32</td>
+<td data-label="Your level">32</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/53b164afdae29071.png" alt="" width="24" height="48" title="Glutton">Glutton</td>
-<td data-label="Level">32</td>
-<td data-label="Health">499 to 576</td>
+<td data-label="Level" class="s">32</td>
+<td data-label="Health" class="s">499 to 576</td>
 <td data-label="Damage">Blunt, 32 to 45</td>
 <td data-label="Where">Glutton Lake, north of Parian (3480,2776)</td>
 <td data-label="Why">Most health at 32, and it drops A Juicy Bone</td>
 </tr>
 <tr>
-<td>32</td>
+<td data-label="Your level">32</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/4b97aead542c9818.png" alt="" width="16" height="34" title="Skeleton Wolf">Skeleton Wolf</td>
-<td data-label="Level">32</td>
-<td data-label="Health">416 to 480</td>
+<td data-label="Level" class="s">32</td>
+<td data-label="Health" class="s">416 to 480</td>
 <td data-label="Damage">Pierce, 33 to 55</td>
 <td data-label="Where">East of Silvest (1272,1432)</td>
 <td data-label="Why">Hits harder than the Glutton; immune to poison and disease</td>
 </tr>
 <tr>
-<td>35</td>
+<td data-label="Your level">35</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/6d50a792fb55fc07.png" alt="" width="37" height="48" title="Ogre"><strong>Ogre</strong></td>
-<td data-label="Level">35</td>
-<td data-label="Health">501 to 578</td>
-<td data-label="Damage">Blunt</td>
+<td data-label="Level" class="s">35</td>
+<td data-label="Health" class="s">501 to 578</td>
+<td data-label="Damage" class="s">Blunt</td>
 <td data-label="Where">Beside Ethera Palace (3528,3768). The pond by Arda (3480,3384)</td>
 <td data-label="Why">Where "Hooky" sends you for 100 of them, and next to Pegi's boss Umbergon</td>
 </tr>
 <tr>
-<td>37</td>
+<td data-label="Your level">37</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/5e7ebb85c6360b6e.png" alt="" width="23" height="48" title="Black Death">Black Death</td>
-<td data-label="Level">37</td>
-<td data-label="Health">601 to 694</td>
+<td data-label="Level" class="s">37</td>
+<td data-label="Health" class="s">601 to 694</td>
 <td data-label="Damage">Cut, with disease; 46 to 62</td>
 <td data-label="Where">East of Parian (3560,2936)</td>
 <td data-label="Why">More health than the Ogre and a disease on top</td>
 </tr>
 <tr>
-<td>38</td>
+<td data-label="Your level">38</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/e627d1916e05eaae.png" alt="" width="48" height="41" title="Deadwillow">Deadwillow</td>
-<td data-label="Level">38</td>
-<td data-label="Health">603 to 695</td>
+<td data-label="Level" class="s">38</td>
+<td data-label="Health" class="s">603 to 695</td>
 <td data-label="Damage">Blunt, 39 to 81</td>
 <td data-label="Where">North of Ethera Palace (3544,3608). East of Krog (3208,3704)</td>
 <td data-label="Why">The heaviest blows of the band. As a follower it does not call its roots</td>
 </tr>
 <tr>
-<td>40</td>
+<td data-label="Your level">40</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/7f1cdaefdf05af91.png" alt="" width="32" height="48" title="Minotaur"><strong>Minotaur</strong></td>
-<td data-label="Level">40</td>
-<td data-label="Health">750 to 800</td>
-<td data-label="Damage">Cut</td>
+<td data-label="Level" class="s">40</td>
+<td data-label="Health" class="s">750 to 800</td>
+<td data-label="Damage" class="s">Cut</td>
 <td data-label="Where">North of Dawat (2952,3208, 3096,3128), around the Emporium Abbey</td>
 <td data-label="Why">More health than anything else in the band outside the expansions. "Maid Nelly's Locket" and "Minotaur Ambush" are fought here. Do not take the Injured Minotaur (40, 468 to 540) by mistake</td>
 </tr>
@@ -812,47 +812,47 @@ of Dawat, can be tamed too. Both are weaker than the picks.</p>
 </thead>
 <tbody>
 <tr>
-<td>40 to 44</td>
+<td data-label="Your level">40 to 44</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/7f1cdaefdf05af91.png" alt="" width="32" height="48" title="Minotaur">Minotaur</td>
-<td data-label="Level">40</td>
-<td data-label="Health">750 to 800</td>
-<td data-label="Damage">Cut</td>
-<td data-label="Where">As above</td>
+<td data-label="Level" class="s">40</td>
+<td data-label="Health" class="s">750 to 800</td>
+<td data-label="Damage" class="s">Cut</td>
+<td data-label="Where" class="s">As above</td>
 <td data-label="Why">Nothing in the Highlands beats it before level 45</td>
 </tr>
 <tr>
-<td>45</td>
+<td data-label="Your level">45</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/bba010a831b3cc03.png" alt="" width="27" height="48" title="Spectral Orc Warrior"><strong>Spectral Orc Warrior</strong></td>
-<td data-label="Level">45</td>
-<td data-label="Health">764 to 882</td>
-<td data-label="Damage">Blunt</td>
+<td data-label="Level" class="s">45</td>
+<td data-label="Health" class="s">764 to 882</td>
+<td data-label="Damage" class="s">Blunt</td>
 <td data-label="Where">Valekar's Fortress, south of Dawat (3096,3496), mostly inside</td>
 <td data-label="Why">Most health below 50 without an expansion. "Valekar's Fortress" wants 50 of them</td>
 </tr>
 <tr>
-<td>48</td>
+<td data-label="Your level">48</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/4c1f6d6a22eb4a2d.png" alt="" width="26" height="48" title="Haunting">Haunting</td>
-<td data-label="Level">48</td>
-<td data-label="Health">562 to 648</td>
-<td data-label="Damage">Soul</td>
+<td data-label="Level" class="s">48</td>
+<td data-label="Health" class="s">562 to 648</td>
+<td data-label="Damage" class="s">Soul</td>
 <td data-label="Where">East of Parian (3688,2856)</td>
 <td data-label="Why">Soul damage, if the creatures you hunt resist blunt</td>
 </tr>
 <tr>
-<td>49</td>
+<td data-label="Your level">49</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/0f0c4dfae9269594.png" alt="" width="32" height="48" title="Hobgoblin">Hobgoblin</td>
-<td data-label="Level">49</td>
-<td data-label="Health">637 to 735</td>
-<td data-label="Damage">Cut</td>
+<td data-label="Level" class="s">49</td>
+<td data-label="Health" class="s">637 to 735</td>
+<td data-label="Damage" class="s">Cut</td>
 <td data-label="Where">North-west of Arda (3192,3336)</td>
 <td data-label="Why">Where "Shovel Trouble" is fought. Less health than the Spectral Orc Warrior</td>
 </tr>
 <tr>
-<td>50</td>
+<td data-label="Your level">50</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/ae3cfeb600c827b6.png" alt="" width="28" height="46" title="Hunter">Hunter</td>
-<td data-label="Level">50</td>
-<td data-label="Health">650 to 750</td>
-<td data-label="Damage">Cut, with Body</td>
+<td data-label="Level" class="s">50</td>
+<td data-label="Health" class="s">650 to 750</td>
+<td data-label="Damage" class="s">Cut, with Body</td>
 <td data-label="Where">North-east of Parian (3784,2760)</td>
 <td data-label="Why">The level 50 creature of the Highlands</td>
 </tr>
@@ -873,38 +873,38 @@ Scavenger (45, 761 to 878) and the Dire Wolf (50, 845 to 975).</p>
 </thead>
 <tbody>
 <tr>
-<td>52</td>
+<td data-label="Your level">52</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/f0ecaa1bfe0be41c.png" alt="" width="31" height="48" title="Golem">Golem</td>
-<td data-label="Level">52</td>
-<td data-label="Health">1,014 to 1,170</td>
+<td data-label="Level" class="s">52</td>
+<td data-label="Health" class="s">1,014 to 1,170</td>
 <td data-label="Where">Battle Plains; between Arda and Parian</td>
 </tr>
 <tr>
-<td>54</td>
+<td data-label="Your level">54</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/17b3346e1345aa43.png" alt="" width="33" height="48" title="Ettin">Ettin</td>
-<td data-label="Level">54</td>
-<td data-label="Health">983 to 1,134</td>
+<td data-label="Level" class="s">54</td>
+<td data-label="Health" class="s">983 to 1,134</td>
 <td data-label="Where">North-east of Parian</td>
 </tr>
 <tr>
-<td>55</td>
+<td data-label="Your level">55</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/b86b3fa5166085c8.png" alt="" width="37" height="48" title="Ghost Willow">Ghost Willow</td>
-<td data-label="Level">55</td>
-<td data-label="Health">858 to 990</td>
+<td data-label="Level" class="s">55</td>
+<td data-label="Health" class="s">858 to 990</td>
 <td data-label="Where">North of Dawat, where "Treasures" is fought</td>
 </tr>
 <tr>
-<td>60</td>
+<td data-label="Your level">60</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/ee2e0d77d124825c.png" alt="" width="25" height="48" title="Ghoul">Ghoul</td>
-<td data-label="Level">60</td>
-<td data-label="Health">1,092 to 1,260</td>
+<td data-label="Level" class="s">60</td>
+<td data-label="Health" class="s">1,092 to 1,260</td>
 <td data-label="Where">The north (Talazar's Revenge)</td>
 </tr>
 <tr>
-<td>64</td>
+<td data-label="Your level">64</td>
 <td data-label="Tame"><img class="gi gi-creatures" src="icons/881b163d79f02d83.png" alt="" width="24" height="48" title="Lich">Lich</td>
-<td data-label="Level">64</td>
-<td data-label="Health">1,082 to 1,248</td>
+<td data-label="Level" class="s">64</td>
+<td data-label="Health" class="s">1,082 to 1,248</td>
 <td data-label="Where">Not near the starting towns; many live underground</td>
 </tr>
 </tbody>
@@ -983,37 +983,37 @@ beginner buys one from a player or goes without. Level and health are the creatu
 <tr id="i-totem-of-the-bat">
 <td><span class="nm"><img class="gi gi-items" src="icons/16b256da3e706b4f.png" alt="" width="18" height="38" title="Totem of the Bat"><span>Totem of the Bat</span></span></td>
 <td data-label="Calls">A Bat (level 1, 13 to 20 health)</td>
-<td data-label="Leadership needed">10</td>
-<td data-label="Runecrafting to make">70</td>
-<td data-label="Value">2,100 gold</td>
+<td data-label="Leadership needed" class="s">10</td>
+<td data-label="Runecrafting to make" class="s">70</td>
+<td data-label="Value" class="s">2,100 gold</td>
 </tr>
 <tr id="i-totem-of-the-rat">
 <td><span class="nm"><img class="gi gi-items" src="icons/16b256da3e706b4f.png" alt="" width="18" height="38" title="Totem of the Rat"><span>Totem of the Rat</span></span></td>
 <td data-label="Calls">A Krog Rat (11, 143 to 165)</td>
-<td data-label="Leadership needed">18</td>
-<td data-label="Runecrafting to make">75</td>
-<td data-label="Value">1,540</td>
+<td data-label="Leadership needed" class="s">18</td>
+<td data-label="Runecrafting to make" class="s">75</td>
+<td data-label="Value" class="s">1,540</td>
 </tr>
 <tr id="i-totem-of-the-termigon">
 <td><span class="nm"><img class="gi gi-items" src="icons/16b256da3e706b4f.png" alt="" width="18" height="38" title="Totem of the Termigon"><span>Totem of the Termigon</span></span></td>
 <td data-label="Calls">A Termigon Warrior (24, 312 to 360)</td>
-<td data-label="Leadership needed">30</td>
-<td data-label="Runecrafting to make">80</td>
-<td data-label="Value">2,501</td>
+<td data-label="Leadership needed" class="s">30</td>
+<td data-label="Runecrafting to make" class="s">80</td>
+<td data-label="Value" class="s">2,501</td>
 </tr>
 <tr id="i-totem-of-the-undead-wolf">
 <td><span class="nm"><img class="gi gi-items" src="icons/16b256da3e706b4f.png" alt="" width="18" height="38" title="Totem of the Undead Wolf"><span>Totem of the Undead Wolf</span></span></td>
 <td data-label="Calls">A Skeleton Wolf (32, 416 to 480)</td>
-<td data-label="Leadership needed">40</td>
-<td data-label="Runecrafting to make">85</td>
-<td data-label="Value">3,100</td>
+<td data-label="Leadership needed" class="s">40</td>
+<td data-label="Runecrafting to make" class="s">85</td>
+<td data-label="Value" class="s">3,100</td>
 </tr>
 <tr id="i-totem-of-the-hound">
 <td><span class="nm"><img class="gi gi-items" src="icons/16b256da3e706b4f.png" alt="" width="18" height="38" title="Totem of the Hound"><span>Totem of the Hound</span></span></td>
 <td data-label="Calls">A Hell Hound (38, 445 to 513)</td>
-<td data-label="Leadership needed">60</td>
-<td data-label="Runecrafting to make">90</td>
-<td data-label="Value">3,900</td>
+<td data-label="Leadership needed" class="s">60</td>
+<td data-label="Runecrafting to make" class="s">90</td>
+<td data-label="Value" class="s">3,900</td>
 </tr>
 </tbody>
 </table></div>
@@ -1032,19 +1032,19 @@ beginner buys one from a player or goes without. Level and health are the creatu
 <tr id="i-caiman-scale-totem">
 <td><span class="nm"><img class="gi gi-items" src="icons/52ab010e4e58a284.png" alt="" width="43" height="24" title="Caiman Scale Totem"><span>Caiman Scale Totem</span></span></td>
 <td data-label="What it does">A caiman that shortens your fishing</td>
-<td data-label="Leadership needed">50</td>
+<td data-label="Leadership needed" class="s">50</td>
 <td data-label="From">"Fishing for Friends", part 9, "Enduring Kindness", in Khafra. Needs Sands of Creation; the questline asks Fly-casting 60 by part 7</td>
 </tr>
 <tr id="i-totem-of-the-goblin">
 <td><span class="nm"><img class="gi gi-items" src="icons/0db11e60697c84d2.png" alt="" width="24" height="40" title="Totem of the Goblin"><span>Totem of the Goblin</span></span></td>
 <td data-label="What it does">A goblin that shortens your planting</td>
-<td data-label="Leadership needed">30</td>
+<td data-label="Leadership needed" class="s">30</td>
 <td data-label="From">The "Fine Land" farming quests, from Gideon: "You are what you Eat", part 2</td>
 </tr>
 <tr id="i-pirate-whistle">
 <td><span class="nm"><img class="gi gi-items" src="icons/2278ef9f5e100d5d.png" alt="" width="41" height="31" title="Pirate Whistle"><span>Pirate Whistle</span></span></td>
 <td data-label="What it does">A Pirate Raider (level 74) that does fight</td>
-<td data-label="Leadership needed"></td>
+<td data-label="Leadership needed" class="s"></td>
 <td data-label="From">"Fishing for Friends", part 12, "A Secret Society"</td>
 </tr>
 </tbody>
@@ -1147,66 +1147,66 @@ all. Leadership from gear adds to your followers' health.</p>
 <tbody>
 <tr id="i-a-juicy-bone-club-3-to-11">
 <td><span class="nm"><img class="gi gi-items" src="icons/d50896ce94f27c1b.png" alt="" width="39" height="38" title="A Juicy Bone"><span>A Juicy Bone (club, 3 to 11)</span></span></td>
-<td data-label="Leadership">+5</td>
-<td data-label="Needs">Blunt 5</td>
+<td data-label="Leadership" class="s">+5</td>
+<td data-label="Needs" class="s">Blunt 5</td>
 <td data-label="Where from">Gluttons (32) and Female Gluttons (34) north of Parian</td>
 <td data-label="Early?">From a friend, or at 30</td>
 </tr>
 <tr id="i-command-whip-tool">
 <td><span class="nm"><img class="gi gi-items" src="icons/2ff331d8a2ebcf82.png" alt="" width="35" height="18" title="Command Whip"><span>Command Whip (tool)</span></span></td>
-<td data-label="Leadership">+10</td>
-<td data-label="Needs">Leadership 20</td>
+<td data-label="Leadership" class="s">+10</td>
+<td data-label="Needs" class="s">Leadership 20</td>
 <td data-label="Where from">Leatherworking 50</td>
-<td data-label="Early?">From a crafter</td>
+<td data-label="Early?" class="s">From a crafter</td>
 </tr>
 <tr id="i-legacy-cloak">
 <td><span class="nm"><img class="gi gi-items" src="icons/17282a754d7cb453.png" alt="" width="23" height="41" title="Legacy Cloak"><span>Legacy Cloak</span></span></td>
 <td data-label="Leadership">+10, and +5 to all four attributes</td>
-<td data-label="Needs">Nothing</td>
+<td data-label="Needs" class="s">Nothing</td>
 <td data-label="Where from">A gift to accounts older than the Steam launch</td>
 <td data-label="Early?">No. It cannot be earned</td>
 </tr>
 <tr id="i-words-of-binding-tool">
 <td><span class="nm"><img class="gi gi-items" src="icons/9957c33dd9c3d755.png" alt="" width="32" height="21" title="Words of Binding"><span>Words of Binding (tool)</span></span></td>
-<td data-label="Leadership">+15</td>
-<td data-label="Needs">Nothing</td>
+<td data-label="Leadership" class="s">+15</td>
+<td data-label="Needs" class="s">Nothing</td>
 <td data-label="Where from">The Soul of Beldan, in "Sentimental Value"</td>
 <td data-label="Early?">Yes, at about 20, with luck</td>
 </tr>
 <tr id="i-shield-of-arna-armor-32">
 <td><span class="nm"><img class="gi gi-items" src="icons/603232884f90965d.png" alt="" width="30" height="28" title="Shield of Arna"><span>Shield of Arna (armor 32)</span></span></td>
-<td data-label="Leadership">+20</td>
+<td data-label="Leadership" class="s">+20</td>
 <td data-label="Needs">Level 30, Strength 38</td>
 <td data-label="Where from">A common drop of creatures of level 16 to 32: Orc Renegades, Shamblers, Swamp Slugs, Familiars, Gluttons and more</td>
 <td data-label="Early?">At 30, and only with Strength</td>
 </tr>
 <tr id="i-shepherd-s-staff-polearm-19-to-38">
 <td><span class="nm"><img class="gi gi-items" src="icons/4477a2ddd5e898c5.png" alt="" width="44" height="24" title="Shepherd&#x27;s Staff"><span>Shepherd's Staff (polearm, 19 to 38)</span></span></td>
-<td data-label="Leadership">+25</td>
-<td data-label="Needs">Polearms 25</td>
-<td data-label="Where from">See <a href="#the-tools">The tools</a></td>
+<td data-label="Leadership" class="s">+25</td>
+<td data-label="Needs" class="s">Polearms 25</td>
+<td data-label="Where from" class="s">See <a href="#the-tools">The tools</a></td>
 <td data-label="Early?">At about 16 to 20 with luck, from Cult Leaders</td>
 </tr>
 <tr id="i-hypnotic-chain-neck">
 <td><span class="nm"><img class="gi gi-items" src="icons/5bab371ef7db924d.png" alt="" width="13" height="12" title="Hypnotic Chain"><span>Hypnotic Chain (neck)</span></span></td>
 <td data-label="Leadership">+25, +3 Int, +3 Dex</td>
-<td data-label="Needs">Level 55</td>
+<td data-label="Needs" class="s">Level 55</td>
 <td data-label="Where from">Mostly creatures of level 54 to 65</td>
-<td data-label="Early?">No</td>
+<td data-label="Early?" class="s">No</td>
 </tr>
 <tr id="i-cruel-master-blunt-47-to-72">
 <td><span class="nm"><img class="gi gi-items" src="icons/7f7e3ef0c83c2b37.png" alt="" width="42" height="38" title="Cruel Master"><span>Cruel Master (blunt, 47 to 72)</span></span></td>
-<td data-label="Leadership">+40</td>
-<td data-label="Needs">Blunt 75</td>
-<td data-label="Where from"></td>
-<td data-label="Early?">No</td>
+<td data-label="Leadership" class="s">+40</td>
+<td data-label="Needs" class="s">Blunt 75</td>
+<td data-label="Where from" class="s"></td>
+<td data-label="Early?" class="s">No</td>
 </tr>
 <tr id="i-frieda-s-flayer-druid-s-amulet-druid-s-staff">
 <td><span class="nm"><img class="gi gi-items" src="icons/fe161bc75cfe9ad0.png" alt="" width="48" height="34" title="Frieda&#x27;s Flayer"><span>Frieda's Flayer, Druid's Amulet, Druid's Staff</span></span></td>
-<td data-label="Leadership">+40, +25, +100</td>
+<td data-label="Leadership" class="s">+40, +25, +100</td>
 <td data-label="Needs">Level 100 and more</td>
-<td data-label="Where from">End-game</td>
-<td data-label="Early?">No</td>
+<td data-label="Where from" class="s">End-game</td>
+<td data-label="Early?" class="s">No</td>
 </tr>
 </tbody>
 </table></div>

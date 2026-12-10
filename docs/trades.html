@@ -11,7 +11,7 @@
 <meta property="og:type" content="article">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%238a4b12' transform='rotate(45 16 16)'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-<noscript><style>#menu, .find, #top { display: none } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 }</style></noscript>
+<noscript><style>#menu, .find, #top { display: none } header .site { display: block } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 } @media (max-width: 1200px) { .frame { flex-direction: column } nav { order: 2; flex: none; align-self: stretch; padding: 1rem; border-top: 1px solid var(--line) } }</style></noscript>
 </head>
 <body class="page-trades">
 <a class="skip" href="#main">Skip to the text</a>
@@ -48,9 +48,9 @@ of a trade is made by hand, or handed to you by a quest or a Taskmaster.</p>
   also levels your character, slowly.</li>
 <li><strong>Failure pays half and costs you.</strong> A failed try gives half the experience of a success and loses material:
   a failed mix destroys what was in the bowl, a failed planting loses the hole and the seed, a failed forging
-  loses ingots. Tools wear out as well, mostly on successes: a shovel takes damage on about every
-  second hole it digs and breaks after some 200, and a skinning knife can wear on a clean cut. A new character's
-  tools are spared at first; once they start to wear, carry a spare.</li>
+  loses ingots. A failed try can also take health off your tool. Two tools wear on a success instead: a shovel
+  takes damage on about every second hole it digs, and unmended it breaks after some 200; a skinning knife can
+  wear on a clean cut. A new character's tools are spared at first; once they start to wear, carry a spare.</li>
 <li><strong>Each trade leans on one attribute</strong>, which raises your chance of success (the tables further down).</li>
 <li><strong>The first levels are cheap.</strong> Level 10 takes 16,500 experience in all, level 50 over two million
   (<a href="#how-a-skill-grows">How a skill grows</a>). A quest that pays 20,000 into a trade lifts a beginner by five
@@ -93,68 +93,68 @@ takes it. So a trade is raised in four ways only:</p>
 <tbody>
 <tr id="i-heavy-foraging-stick">
 <td><span class="nm"><img class="gi gi-items" src="icons/df99c25d9d5a6f9e.png" alt="" width="29" height="41" title="Heavy Foraging Stick"><span>Heavy Foraging Stick</span></span></td>
-<td data-label="Bonus">+10 Foraging</td>
-<td data-label="Needs">Foraging 20</td>
+<td data-label="Bonus" class="s">+10 Foraging</td>
+<td data-label="Needs" class="s">Foraging 20</td>
 <td data-label="Where from">Made by a carpenter at Carpentry 25, from 2 Fine Wood Planks</td>
 </tr>
 <tr id="i-foraging-smock">
 <td><span class="nm"><img class="gi gi-items" src="icons/cdaaf674051a4f13.png" alt="" width="19" height="26" title="Foraging Smock"><span>Foraging Smock</span></span></td>
-<td data-label="Bonus">+10 Foraging</td>
-<td data-label="Needs">Level 10</td>
+<td data-label="Bonus" class="s">+10 Foraging</td>
+<td data-label="Needs" class="s">Level 10</td>
 <td data-label="Where from">Dropped by Dragoons (level 12) and others; a reward in the farming quests</td>
 </tr>
 <tr id="i-farming-almanac">
 <td><span class="nm"><img class="gi gi-items" src="icons/69186a8aef995835.png" alt="" width="26" height="23" title="Farming Almanac"><span>Farming Almanac</span></span></td>
 <td data-label="Bonus">+10 Planting while in your backpack</td>
-<td data-label="Needs">Nothing</td>
+<td data-label="Needs" class="s">Nothing</td>
 <td data-label="Where from">A reward of "Growing Allies"; dropped by Dragoons (level 12)</td>
 </tr>
 <tr id="i-farmer-s-ring">
 <td><span class="nm"><img class="gi gi-items" src="icons/5062f2508eecfaed.png" alt="" width="10" height="13" title="Farmer&#x27;s Ring"><span>Farmer's Ring</span></span></td>
 <td data-label="Bonus">+5 Harvesting, +5 Planting, and +2 Str, Dex and Int</td>
-<td data-label="Needs">Level 20</td>
+<td data-label="Needs" class="s">Level 20</td>
 <td data-label="Where from">A reward of "Old Debts" in the farming quests</td>
 </tr>
 <tr id="i-scythe-of-ulthien">
 <td><span class="nm"><img class="gi gi-items" src="icons/ba4807d342e1fff4.png" alt="" width="33" height="36" title="Scythe of Ulthien"><span>Scythe of Ulthien</span></span></td>
-<td data-label="Bonus">+20 Harvesting</td>
-<td data-label="Needs">Harvesting 20</td>
+<td data-label="Bonus" class="s">+20 Harvesting</td>
+<td data-label="Needs" class="s">Harvesting 20</td>
 <td data-label="Where from">Dropped by Orc Renegade Soldiers and Shamblers</td>
 </tr>
 <tr id="i-silver-spoon">
 <td><span class="nm"><img class="gi gi-items" src="icons/c3609be0e10b5dfd.png" alt="" width="16" height="12" title="Silver Spoon"><span>Silver Spoon</span></span></td>
-<td data-label="Bonus">+20 Mixing</td>
-<td data-label="Needs">Mixing 20</td>
+<td data-label="Bonus" class="s">+20 Mixing</td>
+<td data-label="Needs" class="s">Mixing 20</td>
 <td data-label="Where from">The same two creatures</td>
 </tr>
 <tr id="i-chefs-cap">
 <td><span class="nm"><img class="gi gi-items" src="icons/712ceba371e25557.png" alt="" width="18" height="21" title="Chefs Cap"><span>Chefs Cap</span></span></td>
 <td data-label="Bonus">+20 Baking, +20 Roasting</td>
-<td data-label="Needs">Nothing</td>
+<td data-label="Needs" class="s">Nothing</td>
 <td data-label="Where from">The same two creatures</td>
 </tr>
 <tr id="i-fishing-vest">
 <td><span class="nm"><img class="gi gi-items" src="icons/46998c5cbd64371f.png" alt="" width="14" height="30" title="Fishing Vest"><span>Fishing Vest</span></span></td>
 <td data-label="Bonus">+10 Fly-casting</td>
-<td data-label="Needs">Nothing</td>
+<td data-label="Needs" class="s">Nothing</td>
 <td data-label="Where from">Dragoons (level 12); the third fishing quest</td>
 </tr>
 <tr id="i-waders">
 <td><span class="nm"><img class="gi gi-items" src="icons/b23b41435d3153e7.png" alt="" width="30" height="48" title="Waders"><span>Waders</span></span></td>
 <td data-label="Bonus">+10 Fly-casting</td>
-<td data-label="Needs">Level 30</td>
+<td data-label="Needs" class="s">Level 30</td>
 <td data-label="Where from">The fishing quests</td>
 </tr>
 <tr id="i-drinking-horn">
 <td><span class="nm"><img class="gi gi-items" src="icons/259c12a617455d27.png" alt="" width="18" height="33" title="Drinking Horn"><span>Drinking Horn</span></span></td>
-<td data-label="Bonus">+10 Brewing</td>
-<td data-label="Needs">Level 20</td>
+<td data-label="Bonus" class="s">+10 Brewing</td>
+<td data-label="Needs" class="s">Level 20</td>
 <td data-label="Where from">Dropped by creatures of level 65 and up, so bought from players</td>
 </tr>
 <tr id="i-mystic-orb-of-alchemy">
 <td><span class="nm"><img class="gi gi-items" src="icons/05e205689c792281.png" alt="" width="24" height="23" title="Mystic Orb of Alchemy"><span>Mystic Orb of Alchemy</span></span></td>
 <td data-label="Bonus">+10 Alchemy for 10 minutes, one use</td>
-<td data-label="Needs">Nothing</td>
+<td data-label="Needs" class="s">Nothing</td>
 <td data-label="Where from">Silvest, "Quite Entranced"</td>
 </tr>
 <tr id="i-tome-of-jandros">
@@ -178,8 +178,8 @@ Lemon Ice from Whitney in New Josody City, so they are not for a beginner.</p>
 <li><strong>A failed try pays half</strong> and loses material: 69 for that Saw.</li>
 <li><strong>A recipe below you still pays in full</strong>, however far below: a Farm Scythe, a Carpentry 14 recipe, pays its
   whole figure at Carpentry 90.</li>
-<li><strong>A <a href="events.html#power-hours-and-spawn-increase">Power Hour</a> counts for trades too</strong>: its bonus is added to every try,
-  failed ones included. Gather and prepare in the week, and do the making itself at the weekend.</li>
+<li><strong>A <a href="events.html#power-hours-and-spawn-increase">Power Hour</a> counts for trades too</strong>: every try pays one and a half
+  times as much while it runs, failed ones included. Gather and prepare in the week, and do the making itself at the weekend.</li>
 </ul>
 <div class="tw c4 slim"><table>
 <thead>
@@ -291,7 +291,7 @@ only be worked next to an Obelisk or a Rune Spire, far from any town. A beginner
 </tr>
 <tr>
 <td>Lumberjacking</td>
-<td data-label="0">Logs</td>
+<td data-label="0" class="s">Logs</td>
 <td data-label="30"><img class="gi gi-items" src="icons/9f2a524da896fe30.png" alt="" width="25" height="27" title="Fine Wood">Fine Wood</td>
 <td data-label="45"><img class="gi gi-items" src="icons/8ff4a0e35550b6c0.png" alt="" width="29" height="24" title="Heartwood">Heartwood</td>
 <td data-label="70"><img class="gi gi-items" src="icons/46cb2e1ea77aa361.png" alt="" width="25" height="26" title="Greater Heartwood">Greater Heartwood</td>
@@ -299,16 +299,16 @@ only be worked next to an Obelisk or a Rune Spire, far from any town. A beginner
 <tr>
 <td>Skinning</td>
 <td data-label="0"><img class="gi gi-items" src="icons/8c36d2a6b26b9c2e.png" alt="" width="25" height="22" title="Skinned Hide">Skinned Hide</td>
-<td data-label="30">Quality hide</td>
-<td data-label="45">Superior hide</td>
-<td data-label="70">Flawless hide</td>
+<td data-label="30" class="s">Quality hide</td>
+<td data-label="45" class="s">Superior hide</td>
+<td data-label="70" class="s">Flawless hide</td>
 </tr>
 <tr>
 <td>Worked at</td>
 <td data-label="0">anywhere, or the shop's station</td>
-<td data-label="30">the same</td>
-<td data-label="45">an Obelisk</td>
-<td data-label="70">a Rune Spire</td>
+<td data-label="30" class="s">the same</td>
+<td data-label="45" class="s">an Obelisk</td>
+<td data-label="70" class="s">a Rune Spire</td>
 </tr>
 </tbody>
 </table></div>
@@ -390,58 +390,58 @@ indoors in the middle of the palace.</p>
 </thead>
 <tbody>
 <tr>
-<td>1</td>
-<td data-label="Taskmaster">Carpentry</td>
+<td data-label="No.">1</td>
+<td data-label="Taskmaster" class="s">Carpentry</td>
 <td data-label="In Lotor&#x27;s Summer Palace">856,716, by Tom Uslak's Carpenter Shop (852,710)</td>
-<td data-label="In Lopal">405,2197</td>
+<td data-label="In Lopal" class="s">405,2197</td>
 </tr>
 <tr>
-<td>2</td>
-<td data-label="Taskmaster">Farming</td>
+<td data-label="No.">2</td>
+<td data-label="Taskmaster" class="s">Farming</td>
 <td data-label="In Lotor&#x27;s Summer Palace">862,705, by Garius' Farming Shop (860,713)</td>
-<td data-label="In Lopal">393,2197</td>
+<td data-label="In Lopal" class="s">393,2197</td>
 </tr>
 <tr>
-<td>3</td>
-<td data-label="Taskmaster">Brewing</td>
+<td data-label="No.">3</td>
+<td data-label="Taskmaster" class="s">Brewing</td>
 <td data-label="In Lotor&#x27;s Summer Palace">846,732, by Docale's Pub (846,728)</td>
-<td data-label="In Lopal">401,2226</td>
+<td data-label="In Lopal" class="s">401,2226</td>
 </tr>
 <tr>
-<td>4</td>
-<td data-label="Taskmaster">Tailoring</td>
+<td data-label="No.">4</td>
+<td data-label="Taskmaster" class="s">Tailoring</td>
 <td data-label="In Lotor&#x27;s Summer Palace">Indoors with 5, 6 and 7, at Kaleic's Blacksmith Shop (799,700) and Mongor's Leatherworking Shop (802,704)</td>
-<td data-label="In Lopal">408,2211</td>
+<td data-label="In Lopal" class="s">408,2211</td>
 </tr>
 <tr>
-<td>5</td>
-<td data-label="Taskmaster">Blacksmithing</td>
-<td data-label="In Lotor&#x27;s Summer Palace">The same rooms</td>
-<td data-label="In Lopal">378,2214</td>
+<td data-label="No.">5</td>
+<td data-label="Taskmaster" class="s">Blacksmithing</td>
+<td data-label="In Lotor&#x27;s Summer Palace" class="s">The same rooms</td>
+<td data-label="In Lopal" class="s">378,2214</td>
 </tr>
 <tr>
-<td>6</td>
-<td data-label="Taskmaster">Leatherworking</td>
-<td data-label="In Lotor&#x27;s Summer Palace">The same rooms</td>
-<td data-label="In Lopal">360,2208</td>
+<td data-label="No.">6</td>
+<td data-label="Taskmaster" class="s">Leatherworking</td>
+<td data-label="In Lotor&#x27;s Summer Palace" class="s">The same rooms</td>
+<td data-label="In Lopal" class="s">360,2208</td>
 </tr>
 <tr>
-<td>7</td>
-<td data-label="Taskmaster">Runecrafting</td>
-<td data-label="In Lotor&#x27;s Summer Palace">The same rooms</td>
-<td data-label="In Lopal"></td>
+<td data-label="No.">7</td>
+<td data-label="Taskmaster" class="s">Runecrafting</td>
+<td data-label="In Lotor&#x27;s Summer Palace" class="s">The same rooms</td>
+<td data-label="In Lopal" class="s"></td>
 </tr>
 <tr>
-<td>8</td>
-<td data-label="Taskmaster">Jewelcrafting</td>
+<td data-label="No.">8</td>
+<td data-label="Taskmaster" class="s">Jewelcrafting</td>
 <td data-label="In Lotor&#x27;s Summer Palace">By Canuelle's Jewelry Shop (789,690)</td>
-<td data-label="In Lopal"></td>
+<td data-label="In Lopal" class="s"></td>
 </tr>
 <tr>
-<td>9</td>
-<td data-label="Taskmaster">Alchemy</td>
+<td data-label="No.">9</td>
+<td data-label="Taskmaster" class="s">Alchemy</td>
 <td data-label="In Lotor&#x27;s Summer Palace">761,682, by Doyle Trobush's Magic Shop (756,677)</td>
-<td data-label="In Lopal">379,2235</td>
+<td data-label="In Lopal" class="s">379,2235</td>
 </tr>
 </tbody>
 </table></div>
@@ -481,8 +481,8 @@ character can gather for another, and four more backpack slots: see <a href="exp
 <td>Blacksmithing</td>
 <td data-label="Skills and their attribute">Iron Forging (Str), Iron Smelting (Int)</td>
 <td data-label="What it makes">Metal weapons and armor</td>
-<td data-label="Feeds on">Mining (Str)</td>
-<td data-label="Expansion">None</td>
+<td data-label="Feeds on" class="s">Mining (Str)</td>
+<td data-label="Expansion" class="s">None</td>
 <td data-label="For a beginner">See <a href="tradesgear.html#trades-making-gear">Trades: making gear</a></td>
 </tr>
 <tr>
@@ -490,15 +490,15 @@ character can gather for another, and four more backpack slots: see <a href="exp
 <td data-label="Skills and their attribute">Carpentry (Dex), Milling (Dex)</td>
 <td data-label="What it makes">Bows, arrows and bolts, shields, crates, tools for other trades</td>
 <td data-label="Feeds on">Lumberjacking (Str)</td>
-<td data-label="Expansion">None</td>
+<td data-label="Expansion" class="s">None</td>
 <td data-label="For a beginner">See <a href="tradesgear.html#trades-making-gear">Trades: making gear</a></td>
 </tr>
 <tr>
 <td>Leathercrafting</td>
 <td data-label="Skills and their attribute">Leatherworking (Dex), Tanning (Int)</td>
 <td data-label="What it makes">Leather armor, bags</td>
-<td data-label="Feeds on">Skinning (Dex)</td>
-<td data-label="Expansion">None</td>
+<td data-label="Feeds on" class="s">Skinning (Dex)</td>
+<td data-label="Expansion" class="s">None</td>
 <td data-label="For a beginner">See <a href="tradesgear.html#trades-making-gear">Trades: making gear</a></td>
 </tr>
 <tr>
@@ -506,7 +506,7 @@ character can gather for another, and four more backpack slots: see <a href="exp
 <td data-label="Skills and their attribute">Sewing (Dex), Spinning (Dex), Weaving (Dex)</td>
 <td data-label="What it makes">Cloth armor, bandages</td>
 <td data-label="Feeds on">Planting (cotton), shearing</td>
-<td data-label="Expansion">None</td>
+<td data-label="Expansion" class="s">None</td>
 <td data-label="For a beginner">See <a href="tradesgear.html#trades-making-gear">Trades: making gear</a></td>
 </tr>
 <tr>
@@ -519,7 +519,7 @@ character can gather for another, and four more backpack slots: see <a href="exp
 </tr>
 <tr>
 <td>Alchemy</td>
-<td data-label="Skills and their attribute">Alchemy (Int)</td>
+<td data-label="Skills and their attribute" class="s">Alchemy (Int)</td>
 <td data-label="What it makes">Healing, cure and repair potions</td>
 <td data-label="Feeds on">Hunting, Foraging</td>
 <td data-label="Expansion">None; some high recipes need Sands of Creation or Talazar's Revenge</td>
@@ -530,30 +530,30 @@ character can gather for another, and four more backpack slots: see <a href="exp
 <td data-label="Skills and their attribute">Mixing (Dex), Baking (Int), Roasting (Int)</td>
 <td data-label="What it makes">Food that adds to attributes for 30 minutes</td>
 <td data-label="Feeds on">Hunting, farming, fishing</td>
-<td data-label="Expansion">None</td>
+<td data-label="Expansion" class="s">None</td>
 <td data-label="For a beginner">Roast from the first day. Bake when you farm</td>
 </tr>
 <tr>
 <td>Brewing</td>
-<td data-label="Skills and their attribute">Brewing (Int)</td>
+<td data-label="Skills and their attribute" class="s">Brewing (Int)</td>
 <td data-label="What it makes">Drinks that add to attributes for 60 minutes, on top of a food</td>
 <td data-label="Feeds on">Shops; farming for sugar</td>
-<td data-label="Expansion">None</td>
+<td data-label="Expansion" class="s">None</td>
 <td data-label="For a beginner">Cheap to try, every recipe is open at once</td>
 </tr>
 <tr>
 <td>Farming</td>
 <td data-label="Skills and their attribute">Foraging (Int), Planting (Int), Harvesting (Dex)</td>
 <td data-label="What it makes">Seeds, crops, Bloodroot, flour, sugar, cotton</td>
-<td data-label="Feeds on">Itself</td>
-<td data-label="Expansion">None</td>
+<td data-label="Feeds on" class="s">Itself</td>
+<td data-label="Expansion" class="s">None</td>
 <td data-label="For a beginner">Take the Valinor trainer for the crate. Forage if you brew potions</td>
 </tr>
 <tr>
 <td>Fishing</td>
 <td data-label="Skills and their attribute">Fly-casting (Dex)</td>
 <td data-label="What it makes">Fish to roast; later oysters, pearls, lobsters</td>
-<td data-label="Feeds on">Itself</td>
+<td data-label="Feeds on" class="s">Itself</td>
 <td data-label="Expansion">None; oysters need Talazar's Revenge, lobsters Tides of Fate</td>
 <td data-label="For a beginner">Yes, as far as the Tackle Box</td>
 </tr>
@@ -567,18 +567,18 @@ character can gather for another, and four more backpack slots: see <a href="exp
 </tr>
 <tr>
 <td>First Aid</td>
-<td data-label="Skills and their attribute">First Aid</td>
+<td data-label="Skills and their attribute" class="s">First Aid</td>
 <td data-label="What it makes">Healing with bandages</td>
 <td data-label="Feeds on">Shops, Tailoring</td>
-<td data-label="Expansion">None</td>
+<td data-label="Expansion" class="s">None</td>
 <td data-label="For a beginner">You have it anyway. It takes pool</td>
 </tr>
 <tr>
 <td>Identification</td>
-<td data-label="Skills and their attribute">Identification</td>
+<td data-label="Skills and their attribute" class="s">Identification</td>
 <td data-label="What it makes">Entries in the Hunter's Handbook</td>
-<td data-label="Feeds on">Hunting</td>
-<td data-label="Expansion">None</td>
+<td data-label="Feeds on" class="s">Hunting</td>
+<td data-label="Expansion" class="s">None</td>
 <td data-label="For a beginner">Do the Valinor quest, then when you feel like it</td>
 </tr>
 </tbody>
@@ -586,7 +586,7 @@ character can gather for another, and four more backpack slots: see <a href="exp
 <h3 id="which-trades-to-start-by-build">Which trades to start, by build</h3>
 <p>Start with the trades that lean on your own attributes and pay off at low skill. A warrior has 5 Intelligence,
 and Alchemy, Baking, Roasting, Brewing, Foraging and Planting all lean on it, so expect more failures there.</p>
-<div class="tw c3"><table>
+<div class="tw c3 stack"><table>
 <thead>
 <tr>
 <th>Build</th>
@@ -597,18 +597,18 @@ and Alchemy, Baking, Roasting, Brewing, Foraging and Planting all lean on it, so
 <tbody>
 <tr id="u-warrior-str-con">
 <td>Warrior (Str, Con)</td>
-<td>Roasting, Fishing, and one gear trade</td>
-<td>Bear meat roasts into +5 Str and bears start at level 8. A Striped Thod is +4 Str. Fishing leans on Dexterity, not Intelligence, and gives the Tackle Box at Fly-casting 5. Brewing is worth a try later for Lotors Pale Ale (+5 Str for an hour), since every brew is open from the first level</td>
+<td data-label="Start with">Roasting, Fishing, and one gear trade</td>
+<td data-label="Why">Bear meat roasts into +5 Str and bears start at level 8. A Striped Thod is +4 Str. Fishing leans on Dexterity, not Intelligence, and gives the Tackle Box at Fly-casting 5. Brewing is worth a try later for Lotors Pale Ale (+5 Str for an hour), since every brew is open from the first level</td>
 </tr>
 <tr id="u-archer-dex-str">
 <td>Archer (Dex, Str)</td>
-<td>Fishing, Mixing and Baking, Carpentry</td>
-<td>Fly-casting, Mixing and Carpentry all lean on Dexterity. Red Fleming is +4 Dex, a Cooked Crescent +6 Dex from flour, an egg and milk. Carpentry makes your arrows (see <a href="tradesgear.html#trades-making-gear">Trades: making gear</a>)</td>
+<td data-label="Start with">Fishing, Mixing and Baking, Carpentry</td>
+<td data-label="Why">Fly-casting, Mixing and Carpentry all lean on Dexterity. Red Fleming is +4 Dex, a Cooked Crescent +6 Dex from flour, an egg and milk. Carpentry makes your arrows (see <a href="tradesgear.html#trades-making-gear">Trades: making gear</a>)</td>
 </tr>
 <tr id="u-mage-int-con-or-dex">
 <td>Mage (Int, Con or Dex)</td>
-<td>Alchemy with Foraging, then Baking or Brewing</td>
-<td>Every one of them leans on Intelligence. You already cast Nature spells, and Alchemy needs one (Enchant Flora) for its main ingredient. Bluefin is +4 Int, Banana Bread +5 Int, Teylan Ale +7 Int at the price of 3 Con</td>
+<td data-label="Start with">Alchemy with Foraging, then Baking or Brewing</td>
+<td data-label="Why">Every one of them leans on Intelligence. You already cast Nature spells, and Alchemy needs one (Enchant Flora) for its main ingredient. Bluefin is +4 Int, Banana Bread +5 Int, Teylan Ale +7 Int at the price of 3 Con</td>
 </tr>
 </tbody>
 </table></div>

@@ -11,7 +11,7 @@
 <meta property="og:type" content="article">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%238a4b12' transform='rotate(45 16 16)'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-<noscript><style>#menu, .find, #top { display: none } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 }</style></noscript>
+<noscript><style>#menu, .find, #top { display: none } header .site { display: block } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 } @media (max-width: 1200px) { .frame { flex-direction: column } nav { order: 2; flex: none; align-self: stretch; padding: 1rem; border-top: 1px solid var(--line) } }</style></noscript>
 </head>
 <body class="page-level40">
 <a class="skip" href="#main">Skip to the text</a>
@@ -23,7 +23,8 @@
 <div class="frame">
 <nav id="nav" aria-label="The guide's pages"><ul><li class="group"><span>The route</span><ul><li><a href="index.html">Start here</a></li><li><a href="character.html">Your character</a></li><li><a href="valinor.html">Valinor, level 1 to 10</a></li><li><a href="mainland.html">The mainland and the patron</a></li><li><a href="krog.html">Krog</a></li><li><a href="silvest.html">Silvest</a></li><li><a href="whisperdale.html">Whisperdale</a></li><li><a href="after.html">Level 25 to 50</a></li><li class="here"><a href="level40.html" aria-current="page">Level 40 and up</a><ul><li class="l2"><a href="#level-40-on-the-trading-mercenary">Level 40 on: the Trading Mercenary</a></li><li class="l3"><a href="#what-you-need">What you need</a></li><li class="l3"><a href="#getting-there-the-first-time">Getting there the first time</a></li><li class="l3"><a href="#the-loop">The loop</a></li><li class="l3"><a href="#choosing-the-mission">Choosing the mission</a></li><li class="l3"><a href="#what-to-hunt-at-40-to-55">What to hunt at 40 to 55</a></li><li class="l3"><a href="#if-you-do-not-have-the-expansion">If you do not have the expansion</a></li><li class="l2"><a href="#the-parian-warlords-from-start-to-finish">The Parian Warlords, from start to finish</a></li><li class="l3"><a href="#the-steps">The steps</a></li><li class="l3"><a href="#what-to-bring">What to bring</a></li><li class="l3"><a href="#count-every-kill-twice">Count every kill twice</a></li><li class="l3"><a href="#darushk-and-your-standing">Darushk and your standing</a></li></ul></li></ul></li><li class="group"><span>Look it up</span><ul><li><a href="gear.html">What to wear</a></li><li><a href="patroncreatures.html">Patron creatures</a></li><li><a href="bosses.html">Bosses</a></li><li><a href="events.html">Events through the year</a></li><li><a href="expansions.html">Expansions and VIP</a></li><li><a href="requirements.html">What quests ask of you</a></li></ul></li><li class="group"><span>How things work</span><ul><li><a href="basics.html">How the game works</a></li><li><a href="followers.html">Followers and taming</a></li><li><a href="magic.html">Magic: every spell</a></li></ul></li><li class="group"><span>Trades</span><ul><li><a href="trades.html">Trades and Taskmasters</a></li><li><a href="tradesgear.html">Making gear</a></li><li><a href="tradesrest.html">Potions, food and the rest</a></li></ul></li><li class="group"><span>About</span><ul><li><a href="about.html">Credits</a></li></ul></li></ul></nav>
 <main id="main">
-<h1 id="level-40-on-the-trading-mercenary"><img class="gi gi-item" src="icons/27d1476e71629d0f.png" alt="" width="34" height="39" title="Raft">Level 40 on: the Trading Mercenary</h1>
+<h1>Level 40 and up</h1>
+<h2 id="level-40-on-the-trading-mercenary"><img class="gi gi-item" src="icons/27d1476e71629d0f.png" alt="" width="34" height="39" title="Raft">Level 40 on: the Trading Mercenary</h2>
 <p><strong>From level 40, if you own the Tides of Fate expansion, stop leveling any other way.</strong> The Dransik Trading
 Mercenary hands out kill missions that pay more experience, and more experience pool, than anything else in the
 game. Players call them DTMs, and from 40 to the level cap they are how people level.</p>
@@ -58,9 +59,7 @@ number, you kill that many of any creature of that kind, wherever you like, and 
 </table></div>
 <h3 id="getting-there-the-first-time">Getting there the first time</h3>
 <ol>
-<li><strong>Get the free raft</strong>, from the raft man in Lotor's Summer Palace (792,593).</li>
-<li><strong>Put to sea</strong>: equip the raft, stand by a dock's ship bell and the water, click the bell, then the water.
-   <a href="expansions.html#tides-of-fate-boats">Boats</a> has both steps in full.</li>
+<li><strong>Get the free raft and learn to launch it</strong>: both are under <a href="expansions.html#tides-of-fate-boats">boats</a>.</li>
 <li><strong>Sail to Roycroft from Valmond.</strong> Take the Valmond portal in Lotor's Summer Palace (it needs Talazar's
    Revenge) and walk to the west dock, at the far left of the town. Captain Rictor stands there: take his quest
    <a href="expansions.html#tides-of-fate-boats">Nautical Knowhow</a> before you leave, since it sends you to Roycroft anyway and pays a
@@ -72,11 +71,11 @@ number, you kill that many of any creature of that kind, wherever you like, and 
 </ol>
 <p><strong>Without Talazar's Revenge</strong>, sail from Josody: its portal in Lotor's Summer Palace needs no expansion.
 Roycroft's south docks lie due east of Josody's dock (1406,2518), about 1,050 tiles away, but two pieces of land
-lie on that line: the shore just east of the dock, and a jungle island from about 1730 to 2100. Sail north-east
-round the shore, keeping north of 2460 until you are past 1720. Then turn south through the strait between the
-shore and the island, down to 2570. Hold east along 2570, which clears the island and Roycroft's south-west
-shore, and turn north to the docks at 2450. Squid (45) and Shallow Sea Scallywags (50) swim here. Your Sextant
-shows your position.</p>
+lie on that line: the shore just east of the dock, and a jungle island from about 1730 to 2010. Sail north-east
+round the shore, keeping north of 2450 until you are past 1720. Then turn south at once: the strait between the
+shore and the island is some 25 tiles wide. Go down to 2570 and hold east along it, which clears the island and
+Roycroft's south-west shore, and at x 2450 turn north to the docks. Squid (45) and Shallow Sea Scallywags (50)
+swim here. Your Sextant shows your position.</p>
 <h3 id="the-loop">The loop</h3>
 <ol>
 <li>Take a mission. He tells you the number in chat, and the mission shows in your quest log (<code>L</code>) as <strong>For Prosperity</strong>.</li>
@@ -165,7 +164,7 @@ shows your position.</p>
 <h3 id="what-to-hunt-at-40-to-55"><img class="gi gi-creature" src="icons/0f0c4dfae9269594.png" alt="" width="32" height="48" title="Hobgoblin">What to hunt at 40 to 55</h3>
 <p>Pick the kind whose creatures you can kill fast at your level, and take along the one-off quests that want the
 same creatures.</p>
-<div class="tw c3"><table>
+<div class="tw c3 stack"><table>
 <thead>
 <tr>
 <th>Kind</th>
@@ -176,41 +175,40 @@ same creatures.</p>
 <tbody>
 <tr>
 <td>Undead</td>
-<td>Spectral Orcs (33 to 47) in Valekar's Fortress south of Dawat; Raging Spirits (38) in the Valley of the Dead east of Silvest; Mummies (44) under Jeel; Ghost Willows (55) north of Dawat</td>
-<td>"Valekar's Fortress" in Arda; "Treasures" in Dawat</td>
+<td data-label="Creatures of about your level">Spectral Orcs (33 to 47) in Valekar's Fortress south of Dawat; Raging Spirits (38) in the Valley of the Dead east of Silvest; Mummies (44) under Jeel; Ghost Willows (55) north of Dawat</td>
+<td data-label="Goes with">"Valekar's Fortress" in Arda; "Treasures" in Dawat</td>
 </tr>
 <tr>
 <td>Minotaurs</td>
-<td>Minotaurs and Injured Minotaurs (40) around the Emporium Abbey</td>
-<td>"Maid Nelly's Locket" and "Minotaur Ambush": the speed boots and 20 healing potions</td>
+<td data-label="Creatures of about your level">Minotaurs and Injured Minotaurs (40) around the Emporium Abbey</td>
+<td data-label="Goes with">"Maid Nelly's Locket" and "Minotaur Ambush": the speed boots and 20 healing potions</td>
 </tr>
 <tr>
 <td>Giants (from 45)</td>
-<td>Ogres (35) at the pond by Arda; Golems (52) east of Arda; Ettins (54)</td>
-<td>"Hooky" and "Struggling" in Arda; "Berry Big Problem" in Vrethpool</td>
+<td data-label="Creatures of about your level">Ogres (35) at the pond by Arda; Golems (52) east of Arda; Ettins (54)</td>
+<td data-label="Goes with">"Hooky" and "Struggling" in Arda; "Berry Big Problem" in Vrethpool</td>
 </tr>
 <tr>
 <td>Humanoids</td>
-<td>Gluttons (32) at Glutton Lake; Talazarian Warriors (33) south of Vrethpool; Hunters (50) east of Parian</td>
-<td>"Clear the Room" in Vrethpool; the first steps of <a href="#the-parian-warlords-from-start-to-finish">the Parian Warlords</a></td>
+<td data-label="Creatures of about your level">Gluttons (32) at Glutton Lake; Talazarian Warriors (33) south of Vrethpool; Hunters (50) east of Parian</td>
+<td data-label="Goes with">"Clear the Room" in Vrethpool; the first steps of <a href="#the-parian-warlords-from-start-to-finish">the Parian Warlords</a></td>
 </tr>
 <tr>
 <td>Insects</td>
-<td>Wasps (32) and Wasp Warriors (47) at the hive near Hothbra; Termigon Warriors (24) in the cave by Ethera Palace</td>
-<td>"Pegi's Picnic"; "Honey for Money"</td>
+<td data-label="Creatures of about your level">Wasps (32) and Wasp Warriors (47) at the hive near Hothbra; Termigon Warriors (24) in the cave by Ethera Palace</td>
+<td data-label="Goes with">"Pegi's Picnic"; "Honey for Money"</td>
 </tr>
 <tr>
 <td>Animals</td>
-<td>Wolverines (40), Dire Wolves (50), in the snow north of Valmond</td>
-<td>Needs Talazar's Revenge</td>
+<td data-label="Creatures of about your level">Wolverines (40), Dire Wolves (50), in the snow north of Valmond</td>
+<td data-label="Goes with">Needs Talazar's Revenge</td>
 </tr>
 </tbody>
 </table></div>
 <p>The quests named here are in <a href="after.html#the-highlands-level-15-to-50">the Highlands table</a> and under
 <a href="after.html#vrethpool-around-level-30">Vrethpool</a>.</p>
 <p><strong>Stack the missions.</strong> The mercenary's mission, your town patron's and a Lotorian Knight's all run at the same
-time (the knights stand in the halls of the large towns and give the same sort of mission), and with Talazar's
-Revenge a Chaos Knight's runs beside them. When two of them want the same creature, every kill counts for both.</p>
+time, and with Talazar's Revenge a Chaos Knight's runs beside them. When two of them want the same creature, every kill counts for both.</p>
 <h3 id="if-you-do-not-have-the-expansion">If you do not have the expansion</h3>
 <p>Then nothing changes at 40. Your patron pays well up to level 50, the Lotorian Knights have missions at any
 level, the Highlands have quests into the 50s, and
@@ -225,7 +223,7 @@ Archer's set). In the quest log the line is <strong>Strength of Blade</strong> (
 Flight</strong> (Isbraen). The ghost's errand is logged as <strong>The Trouble of the Living</strong>, Horibus's as <strong>The King's
 Land</strong>, Anton's as <strong>Into Darushk</strong>.</p>
 <h3 id="the-steps">The steps</h3>
-<div class="tw c3 slim"><table>
+<div class="tw c3 stack slim"><table>
 <thead>
 <tr>
 <th>Step</th>
@@ -235,74 +233,74 @@ Land</strong>, Anton's as <strong>Into Darushk</strong>.</p>
 </thead>
 <tbody>
 <tr>
-<td>1</td>
-<td>500 Hunters (50), in the woods east of Parian (around 3867,2702)</td>
-<td>Glowing Storage Crate (32 slots), about 440,000 pool</td>
+<td data-label="Step">1</td>
+<td data-label="What">500 Hunters (50), in the woods east of Parian (around 3867,2702)</td>
+<td data-label="Reward">Glowing Storage Crate (32 slots), about 440,000 pool</td>
 </tr>
 <tr>
-<td>2</td>
-<td>The Dead Warrior, a ghost east of Parian: hug the left wall of the U-shaped mountains south of the hunters and he appears. He wants to know of the occupation: read the book in the red room of the government hall's basement (a ladder in the back rooms; the book lies in the left corner), and go back to him</td>
-<td></td>
+<td data-label="Step">2</td>
+<td data-label="What">The Dead Warrior, a ghost east of Parian: hug the left wall of the U-shaped mountains south of the hunters and he appears. He wants to know of the occupation: read the book in the red room of the government hall's basement (a ladder in the back rooms; the book lies in the left corner), and go back to him</td>
+<td data-label="Reward" class="s"></td>
 </tr>
 <tr>
-<td>3</td>
-<td>The ghost's enemy: <img class="gi gi-creatures" src="icons/4c1f6d6a22eb4a2d.png" alt="" width="26" height="48" title="The Adversary"><strong>The Adversary</strong>, a <a href="bosses.html#bosses">boss</a> (55, 1,050 to 1,330 health). Kill the Hauntings (48) north of the ghost, around 3718,2810, until he appears among them</td>
-<td>About 200,000 pool, and a buried treasure: dig with a shovel all around the U until you strike it. The spot and the prize are different for every character: a Worn Quiver, a Stout Helm or gold, among others</td>
+<td data-label="Step">3</td>
+<td data-label="What">The ghost's enemy: <img class="gi gi-creatures" src="icons/4c1f6d6a22eb4a2d.png" alt="" width="26" height="48" title="The Adversary"><strong>The Adversary</strong>, a <a href="bosses.html#bosses">boss</a> (55, 1,050 to 1,330 health). Kill the Hauntings (48) north of the ghost, around 3718,2810, until he appears among them</td>
+<td data-label="Reward">About 200,000 pool, and a buried treasure: dig with a shovel all around the U until you strike it. The spot and the prize are different for every character: a Worn Quiver, a Stout Helm or gold, among others</td>
 </tr>
 <tr>
-<td>4</td>
-<td>Back to your warlord</td>
-<td>The helm</td>
+<td data-label="Step">4</td>
+<td data-label="What">Back to your warlord</td>
+<td data-label="Reward" class="s">The helm</td>
 </tr>
 <tr>
-<td>5</td>
-<td>Horibus, on the north shore of Glutton Lake north of Parian: <strong>20 Parian Stout</strong> for his workers, then <strong>200 Gluttons</strong> (32) around the lake</td>
-<td>About 300,000 pool</td>
+<td data-label="Step">5</td>
+<td data-label="What">Horibus, on the north shore of Glutton Lake north of Parian: <strong>20 Parian Stout</strong> for his workers, then <strong>200 Gluttons</strong> (32) around the lake</td>
+<td data-label="Reward">About 300,000 pool</td>
 </tr>
 <tr>
-<td>6</td>
-<td>Horibus's stone: show it to Gabryll in Dunmarrow (follow the inside of the town wall on the right), go back to Horibus, then see the priest Warrog in Krog's temple. Bring Horibus <strong>5 Heartwood Planks, 1 Bolt of Malacinth Fabric and 30 Rubies</strong></td>
-<td>About 135,000 pool twice</td>
+<td data-label="Step">6</td>
+<td data-label="What">Horibus's stone: show it to Gabryll in Dunmarrow (follow the inside of the town wall on the right), go back to Horibus, then see the priest Warrog in Krog's temple. Bring Horibus <strong>5 Heartwood Planks, 1 Bolt of Malacinth Fabric and 30 Rubies</strong></td>
+<td data-label="Reward">About 135,000 pool twice</td>
 </tr>
 <tr>
-<td>7</td>
-<td>Back to your warlord</td>
-<td>The boots, about 75,000 pool</td>
+<td data-label="Step">7</td>
+<td data-label="What">Back to your warlord</td>
+<td data-label="Reward">The boots, about 75,000 pool</td>
 </tr>
 <tr>
-<td>8</td>
-<td>300 Undead Priests (55), in the mountains north of Parian (around 3200,2425)</td>
-<td>The gauntlets, 300,000 pool</td>
+<td data-label="Step">8</td>
+<td data-label="What">300 Undead Priests (55), in the mountains north of Parian (around 3200,2425)</td>
+<td data-label="Reward">The gauntlets, 300,000 pool</td>
 </tr>
 <tr>
-<td>9</td>
-<td>Anton Darushk, in the government building of Darushk (east of Parian): 150 Greater Skeletons (70), north of town by the coast</td>
-<td>Pool from Anton; then the cape and more pool from your warlord</td>
+<td data-label="Step">9</td>
+<td data-label="What">Anton Darushk, in the government building of Darushk (east of Parian): 150 Greater Skeletons (70), north of town by the coast</td>
+<td data-label="Reward">Pool from Anton; then the cape and more pool from your warlord</td>
 </tr>
 <tr>
-<td>10</td>
-<td>250 Liches (64), north of Parian (around 3366,2525)</td>
-<td>The leggings, about 90,000 pool</td>
+<td data-label="Step">10</td>
+<td data-label="What">250 Liches (64), north of Parian (around 3366,2525)</td>
+<td data-label="Reward">The leggings, about 90,000 pool</td>
 </tr>
 <tr>
-<td>11</td>
-<td>500 Sickly Trolls (65), far to the north of Parian (around 3412,1911)</td>
-<td>The belt, about 90,000 pool</td>
+<td data-label="Step">11</td>
+<td data-label="What">500 Sickly Trolls (65), far to the north of Parian (around 3412,1911)</td>
+<td data-label="Reward">The belt, about 90,000 pool</td>
 </tr>
 <tr>
-<td>12</td>
-<td>500 Chiromorphs (68), north of Parian (around 3336,2288)</td>
-<td>The ring and the necklace, about 90,000 pool</td>
+<td data-label="Step">12</td>
+<td data-label="What">500 Chiromorphs (68), north of Parian (around 3336,2288)</td>
+<td data-label="Reward">The ring and the necklace, about 90,000 pool</td>
 </tr>
 <tr>
-<td>13</td>
-<td>250 Death Tyrants (72), in the highlands north of Parian (around 3596,2429)</td>
-<td>The chest</td>
+<td data-label="Step">13</td>
+<td data-label="What">250 Death Tyrants (72), in the highlands north of Parian (around 3596,2429)</td>
+<td data-label="Reward" class="s">The chest</td>
 </tr>
 <tr>
-<td>14</td>
-<td>1,000 Elite Fighters (75), far to the north of Parian (around 3596,1798)</td>
-<td>The shield, 300,000 pool</td>
+<td data-label="Step">14</td>
+<td data-label="What">1,000 Elite Fighters (75), far to the north of Parian (around 3596,1798)</td>
+<td data-label="Reward">The shield, 300,000 pool</td>
 </tr>
 </tbody>
 </table></div>
@@ -332,33 +330,33 @@ mission that comes closest to the block.</p>
 </thead>
 <tbody>
 <tr>
-<td>1 and 5</td>
+<td data-label="Steps">1 and 5</td>
 <td data-label="Kind">Humanoids (Hunters, Gluttons)</td>
-<td data-label="Kills">700</td>
+<td data-label="Kills" class="s">700</td>
 <td data-label="Mercenary mission to take">Humanoids, about 700</td>
 </tr>
 <tr>
-<td>8 to 10</td>
+<td data-label="Steps">8 to 10</td>
 <td data-label="Kind">Undead (Undead Priests, Greater Skeletons, Liches)</td>
-<td data-label="Kills">700</td>
+<td data-label="Kills" class="s">700</td>
 <td data-label="Mercenary mission to take">Undead, about 700</td>
 </tr>
 <tr>
-<td>11</td>
+<td data-label="Steps">11</td>
 <td data-label="Kind">Giants (Sickly Trolls)</td>
-<td data-label="Kills">500</td>
+<td data-label="Kills" class="s">500</td>
 <td data-label="Mercenary mission to take">Giants (from level 45), about 500</td>
 </tr>
 <tr>
-<td>12 and 13</td>
+<td data-label="Steps">12 and 13</td>
 <td data-label="Kind">Demons (Chiromorphs, Death Tyrants)</td>
-<td data-label="Kills">750</td>
+<td data-label="Kills" class="s">750</td>
 <td data-label="Mercenary mission to take">Demons, about 750, if you are 75 by then (the mercenary's demons need it)</td>
 </tr>
 <tr>
-<td>14</td>
+<td data-label="Steps">14</td>
 <td data-label="Kind">Humanoids (Elite Fighters)</td>
-<td data-label="Kills">1,000</td>
+<td data-label="Kills" class="s">1,000</td>
 <td data-label="Mercenary mission to take">Humanoids, about 1,000</td>
 </tr>
 </tbody>

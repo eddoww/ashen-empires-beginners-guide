@@ -11,7 +11,7 @@
 <meta property="og:type" content="article">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%238a4b12' transform='rotate(45 16 16)'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-<noscript><style>#menu, .find, #top { display: none } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 }</style></noscript>
+<noscript><style>#menu, .find, #top { display: none } header .site { display: block } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 } @media (max-width: 1200px) { .frame { flex-direction: column } nav { order: 2; flex: none; align-self: stretch; padding: 1rem; border-top: 1px solid var(--line) } }</style></noscript>
 </head>
 <body class="page-tradesrest">
 <a class="skip" href="#main">Skip to the text</a>
@@ -42,7 +42,7 @@ on Intelligence, and its main ingredient has to be enchanted with a Nature spell
 detour: magic shops sell potions, a Potion of Minor Healing costs 25 gold, and quests hand out the better ones
 in tens (30 Potions of Greater Healing from "Sting Operation" in Krog alone).</p>
 <p><strong>How to start</strong></p>
-<div class="tw c3"><table>
+<div class="tw c3 stack"><table>
 <thead>
 <tr>
 <th>You need</th>
@@ -53,28 +53,28 @@ in tens (30 Potions of Greater Healing from "Sting Operation" in Krog alone).</p
 <tbody>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/f8b261c994b8879c.png" alt="" width="15" height="13" title="Alchemist&#x27;s Mortar"><span>Alchemist's Mortar</span></span></td>
-<td>939</td>
-<td>Magic shops: Valinor 783,114; Krog 3121,3768; Silvest 1101,1359; Whisperdale 403,3435; Lotor's Summer Palace 756,677. A carpenter makes one at Carpentry 27</td>
+<td data-label="Price" class="s">939</td>
+<td data-label="Where">Magic shops: Valinor 783,114; Krog 3121,3768; Silvest 1101,1359; Whisperdale 403,3435; Lotor's Summer Palace 756,677. A carpenter makes one at Carpentry 27</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/dbfd784e3f370487.png" alt="" width="24" height="23" title="Alchemy Guidebook"><span>Alchemy Guidebook (optional)</span></span></td>
-<td>50</td>
-<td>The same shops, on Valinor too. It holds the five recipes below skill 15</td>
+<td data-label="Price" class="s">50</td>
+<td data-label="Where">The same shops, on Valinor too. It holds the five recipes below skill 15</td>
 </tr>
 <tr>
 <td>A cauldron</td>
-<td>Free to use</td>
-<td>In almost every magic shop. Click it to light it</td>
+<td data-label="Price" class="s">Free to use</td>
+<td data-label="Where">In almost every magic shop. Click it to light it</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/df99c25d9d5a6f9e.png" alt="" width="29" height="41" title="Foraging Stick"><span>Foraging Stick</span></span></td>
-<td>175</td>
-<td>Farm shops. The Farming trainer on Valinor gives one</td>
+<td data-label="Price" class="s">175</td>
+<td data-label="Where">Farm shops. The Farming trainer on Valinor gives one</td>
 </tr>
 <tr>
 <td>A wand and a Rune of Nature</td>
-<td></td>
-<td>The Nature trainer on Valinor gives both</td>
+<td data-label="Price" class="s"></td>
+<td data-label="Where">The Nature trainer on Valinor gives both</td>
 </tr>
 </tbody>
 </table></div>
@@ -100,43 +100,43 @@ Valinor, Warg Teeth from Goblin Shaman Runts (level 5).</p>
 </thead>
 <tbody>
 <tr>
-<td>0 to 6</td>
+<td data-label="Skill">0 to 6</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/859ecd75d1bc5eb7.png" alt="" width="11" height="20" title="Potion of Minor Healing">Potion of Minor Healing</td>
 <td data-label="Needs">1 Ear of Bat (Bats, level 1), 1 Enchanted Bloodroot</td>
 <td data-label="Why">The only recipe at 0, and you will drink them</td>
 </tr>
 <tr>
-<td>6 to 10</td>
+<td data-label="Skill">6 to 10</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/77144cff181d78be.png" alt="" width="13" height="19" title="Potion of Cure Minor Poison">Potion of Cure Minor Poison</td>
 <td data-label="Needs">The same, and 1 Scorpion Sting (Scorpions, level 5)</td>
 <td data-label="Why">One more ingredient, from a level 5 creature</td>
 </tr>
 <tr>
-<td>10 to 14</td>
+<td data-label="Skill">10 to 14</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/6fee5c10bad6840e.png" alt="" width="12" height="22" title="Potion of Minor Poison">Potion of Minor Poison</td>
 <td data-label="Needs">2 Ant Legs (Fire Ants, level 8), 1 Scorpion Sting</td>
 <td data-label="Why">No Bloodroot, so no foraging and no spell. From 10 the <a href="trades.html#taskmasters">Alchemy Taskmaster</a> is open</td>
 </tr>
 <tr>
-<td>14 to 22</td>
+<td data-label="Skill">14 to 22</td>
 <td data-label="Make">Potion of Minor Repair</td>
 <td data-label="Needs">1 Rat Tail (Rats, level 1; Krog Rats, 11), 2 Warg Teeth (Wargs, level 14)</td>
 <td data-label="Why">No Bloodroot either, and a shop pays 220 gold for each</td>
 </tr>
 <tr>
-<td>22 to 44</td>
+<td data-label="Skill">22 to 44</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/b368d4fa372776d6.png" alt="" width="11" height="28" title="Potion of Healing">Potion of Healing</td>
 <td data-label="Needs">1 Ear of Bat, 2 Enchanted Bloodroot</td>
 <td data-label="Why">250 health for two Bloodroot: the potion worth making in bulk</td>
 </tr>
 <tr>
-<td>44 to 52</td>
+<td data-label="Skill">44 to 52</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/9cf7b39fe1a89bb7.png" alt="" width="21" height="20" title="Blood Bandage">Blood Bandage</td>
 <td data-label="Needs">1 Enchanted Bloodroot, 1 Torn Silk Bandage (dropped by some 90 kinds of creature, from level 5)</td>
 <td data-label="Why">One Bloodroot each</td>
 </tr>
 <tr>
-<td>52 on</td>
+<td data-label="Skill">52 on</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/ca86bbe6e8b38d48.png" alt="" width="17" height="29" title="Potion of Greater Healing">Potion of Greater Healing</td>
 <td data-label="Needs">3 Enchanted Bloodroot, 1 Shambleweed (Shamblers, level 22; Swamp Slugs, 27)</td>
 <td data-label="Why">550 health, from ingredients of level 22 creatures</td>
@@ -163,68 +163,68 @@ Repair are made from the ingredients above, without Sulphur or giant's blood.</p
 <tbody>
 <tr id="i-potion-of-minor-healing">
 <td><span class="nm"><img class="gi gi-items" src="icons/859ecd75d1bc5eb7.png" alt="" width="11" height="20" title="Potion of Minor Healing"><span>Potion of Minor Healing</span></span></td>
-<td data-label="Skill">0</td>
-<td data-label="What it does">+75 health</td>
+<td data-label="Skill" class="s">0</td>
+<td data-label="What it does" class="s">+75 health</td>
 <td data-label="Needs">1 Ear of Bat, 1 Enchanted Bloodroot</td>
 </tr>
 <tr id="i-potion-of-minor-stamina">
 <td><span class="nm"><img class="gi gi-items" src="icons/20a30adde5bc4d89.png" alt="" width="11" height="21" title="Potion of Minor Stamina"><span>Potion of Minor Stamina</span></span></td>
-<td data-label="Skill">4</td>
-<td data-label="What it does">+50 stamina</td>
+<td data-label="Skill" class="s">4</td>
+<td data-label="What it does" class="s">+50 stamina</td>
 <td data-label="Needs">1 Bear Claw (Small Grizzly Bears, level 8), 2 Toad Eyes (Plague Toads, 11)</td>
 </tr>
 <tr id="i-potion-of-cure-minor-poison">
 <td><span class="nm"><img class="gi gi-items" src="icons/77144cff181d78be.png" alt="" width="13" height="19" title="Potion of Cure Minor Poison"><span>Potion of Cure Minor Poison</span></span></td>
-<td data-label="Skill">6</td>
+<td data-label="Skill" class="s">6</td>
 <td data-label="What it does">Cures weak poison</td>
 <td data-label="Needs">1 Ear of Bat, 1 Enchanted Bloodroot, 1 Scorpion Sting</td>
 </tr>
 <tr id="i-potion-of-cure-minor-disease">
 <td><span class="nm"><img class="gi gi-items" src="icons/3dcbf49cea84946b.png" alt="" width="12" height="18" title="Potion of Cure Minor Disease"><span>Potion of Cure Minor Disease</span></span></td>
-<td data-label="Skill">8</td>
+<td data-label="Skill" class="s">8</td>
 <td data-label="What it does">Cures weak disease</td>
 <td data-label="Needs">1 Ant Leg, 1 Enchanted Bloodroot, 1 Scorpion Sting</td>
 </tr>
 <tr id="i-potion-of-minor-repair">
 <td>Potion of Minor Repair</td>
-<td data-label="Skill">14</td>
+<td data-label="Skill" class="s">14</td>
 <td data-label="What it does">Gives 50 health back to a piece of gear</td>
 <td data-label="Needs">1 Rat Tail, 2 Warg Teeth</td>
 </tr>
 <tr id="i-potion-of-healing">
 <td><span class="nm"><img class="gi gi-items" src="icons/b368d4fa372776d6.png" alt="" width="11" height="28" title="Potion of Healing"><span>Potion of Healing</span></span></td>
-<td data-label="Skill">22</td>
-<td data-label="What it does">+250 health</td>
+<td data-label="Skill" class="s">22</td>
+<td data-label="What it does" class="s">+250 health</td>
 <td data-label="Needs">1 Ear of Bat, 2 Enchanted Bloodroot</td>
 </tr>
 <tr id="i-potion-of-cure-poison">
 <td><span class="nm"><img class="gi gi-items" src="icons/d05ce2948c2756cc.png" alt="" width="12" height="27" title="Potion of Cure Poison"><span>Potion of Cure Poison</span></span></td>
-<td data-label="Skill">26</td>
+<td data-label="Skill" class="s">26</td>
 <td data-label="What it does">Cures ordinary poison</td>
 <td data-label="Needs">2 Ears of Bat, 3 Enchanted Bloodroot, 2 Scorpion Stings</td>
 </tr>
 <tr id="i-potion-of-cure-disease">
 <td><span class="nm"><img class="gi gi-items" src="icons/3dcbf49cea84946b.png" alt="" width="12" height="18" title="Potion of Cure Disease"><span>Potion of Cure Disease</span></span></td>
-<td data-label="Skill">28</td>
+<td data-label="Skill" class="s">28</td>
 <td data-label="What it does">Cures ordinary disease</td>
 <td data-label="Needs">2 Deadroot (Deadwillow Roots, level 24), 3 Enchanted Bloodroot, 1 Torn Silk Bandage</td>
 </tr>
 <tr id="i-potion-of-plant-growth">
 <td>Potion of Plant Growth</td>
-<td data-label="Skill">30</td>
+<td data-label="Skill" class="s">30</td>
 <td data-label="What it does">Crops grow faster</td>
 <td data-label="Needs">1 Deadroot, 1 Shambleweed, 1 Toad Eye</td>
 </tr>
 <tr id="i-blood-bandage">
 <td><span class="nm"><img class="gi gi-items" src="icons/9cf7b39fe1a89bb7.png" alt="" width="21" height="20" title="Blood Bandage"><span>Blood Bandage</span></span></td>
-<td data-label="Skill">44</td>
+<td data-label="Skill" class="s">44</td>
 <td data-label="What it does">Heals, and cures poison and disease; +20 First Aid</td>
 <td data-label="Needs">1 Enchanted Bloodroot, 1 Torn Silk Bandage</td>
 </tr>
 <tr id="i-potion-of-greater-healing">
 <td><span class="nm"><img class="gi gi-items" src="icons/ca86bbe6e8b38d48.png" alt="" width="17" height="29" title="Potion of Greater Healing"><span>Potion of Greater Healing</span></span></td>
-<td data-label="Skill">52</td>
-<td data-label="What it does">+550 health</td>
+<td data-label="Skill" class="s">52</td>
+<td data-label="What it does" class="s">+550 health</td>
 <td data-label="Needs">3 Enchanted Bloodroot, 1 Shambleweed</td>
 </tr>
 </tbody>
@@ -287,7 +287,7 @@ ammunition (36 to 68); the Oil of Restoration (92), which raises a dead player; 
 </tbody>
 </table></div>
 <p>A plain stick takes whatever the bush holds. Three tools forage selectively, each for its own group:</p>
-<div class="tw c3"><table>
+<div class="tw c3 slim"><table>
 <thead>
 <tr>
 <th>Tool</th>
@@ -340,7 +340,7 @@ you grow your own wheat, or if you want the pies, which add +6 to your attribute
 flour and two books. His six tasks are the best first lessons: 10 bread doughs, 10 cooked spider legs, 10 loaves
 of plain bread, 5 baked biscuits, 10 cooked chicken legs, and then Frump the Cook for his spoon. The first five
 pay about 6,200 pool between them.</p>
-<div class="tw c3"><table>
+<div class="tw c3 stack"><table>
 <thead>
 <tr>
 <th>You need</th>
@@ -351,48 +351,48 @@ pay about 6,200 pool between them.</p>
 <tbody>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/be37096baaeec1da.png" alt="" width="14" height="11" title="Mixing Bowl"><span>Mixing Bowl, Mixing Spoon</span></span></td>
-<td>18 and 13</td>
-<td>Taverns. A carpenter makes the bowl at Carpentry 2 and the spoon at 4</td>
+<td data-label="Price" class="s">18 and 13</td>
+<td data-label="Where">Taverns. A carpenter makes the bowl at Carpentry 2 and the spoon at 4</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/a076e9301035e2d0.png" alt="" width="16" height="22" title="Empty Bucket"><span>Empty Bucket</span></span></td>
-<td>75</td>
-<td>Farm shops; a carpenter makes one at Carpentry 11. Fill it at a well; a full bucket serves four recipes</td>
+<td data-label="Price" class="s">75</td>
+<td data-label="Where">Farm shops; a carpenter makes one at Carpentry 11. Fill it at a well; a full bucket serves four recipes</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/7f7898b574b5b1af.png" alt="" width="15" height="14" title="Flour Bag"><span>Flour Bag</span></span></td>
-<td>8</td>
-<td>On Valinor the provisioner at 734,115; or mill your own</td>
+<td data-label="Price" class="s">8</td>
+<td data-label="Where">On Valinor the provisioner at 734,115; or mill your own</td>
 </tr>
 <tr>
 <td>Empty Milk Bottle</td>
-<td>22</td>
-<td>Provisioners. Click a cow, then the bottle. A full bottle serves four recipes</td>
+<td data-label="Price" class="s">22</td>
+<td data-label="Where">Provisioners. Click a cow, then the bottle. A full bottle serves four recipes</td>
 </tr>
 <tr>
 <td>Eggs</td>
-<td>4</td>
-<td>Click a chicken, or buy them</td>
+<td data-label="Price" class="s">4</td>
+<td data-label="Where">Click a chicken, or buy them</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/d6b267508ae86ea1.png" alt="" width="15" height="6" title="Cake Knife"><span>Cake Knife</span></span></td>
-<td>45</td>
-<td>Shops. Pies and cakes must be cut before they can be eaten</td>
+<td data-label="Price" class="s">45</td>
+<td data-label="Where">Shops. Pies and cakes must be cut before they can be eaten</td>
 </tr>
 <tr>
 <td>An oven</td>
-<td>Free to use</td>
-<td>In pubs, taverns and general stores. Click it to light it</td>
+<td data-label="Price" class="s">Free to use</td>
+<td data-label="Where">In pubs, taverns and general stores. Click it to light it</td>
 </tr>
 <tr>
 <td>A mill</td>
-<td>Free to use</td>
-<td>In most towns. It grinds wheat, sugar cane and cinnamon</td>
+<td data-label="Price" class="s">Free to use</td>
+<td data-label="Where">In most towns. It grinds wheat, sugar cane and cinnamon</td>
 </tr>
 <tr>
 <td>A fire, for roasting</td>
-<td>2 for a piece of Kindling</td>
-<td>An oven, a campfire, or the Nature spell Ignite</td>
+<td data-label="Price">2 for a piece of Kindling</td>
+<td data-label="Where">An oven, a campfire, or the Nature spell Ignite</td>
 </tr>
 </tbody>
 </table></div>
@@ -415,11 +415,11 @@ the easiest. Work up from few ingredients to many, and from cheap to dear:</p>
 <td>Roasting, from the start</td>
 <td data-label="Make">Whatever meat you loot</td>
 <td data-label="Needs">Spider legs, bat wings, snake meat, chicken legs, later bear meat and beef</td>
-<td data-label="Why">Free</td>
+<td data-label="Why" class="s">Free</td>
 </tr>
 <tr>
 <td>Mixing and Baking, first</td>
-<td data-label="Make">Plain Bread</td>
+<td data-label="Make" class="s">Plain Bread</td>
 <td data-label="Needs">1 flour, 1 water</td>
 <td data-label="Why">The easiest dish; 8 gold a loaf</td>
 </tr>
@@ -437,7 +437,7 @@ the easiest. Work up from few ingredients to many, and from cheap to dear:</p>
 </tr>
 <tr>
 <td>Last</td>
-<td data-label="Make">Pies and cake</td>
+<td data-label="Make" class="s">Pies and cake</td>
 <td data-label="Needs">Flour, sugar, an egg, water and 3 fruits</td>
 <td data-label="Why">Sugar costs 83 a bag; grow sugar cane and one cane mills into 6 bags</td>
 </tr>
@@ -458,93 +458,93 @@ the easiest. Work up from few ingredients to many, and from cheap to dear:</p>
 <tbody>
 <tr id="i-cooked-bear-meat">
 <td><span class="nm"><img class="gi gi-items" src="icons/ababba4333ea316b.png" alt="" width="22" height="14" title="Cooked Bear Meat"><span>Cooked Bear Meat</span></span></td>
-<td data-label="What it adds">+5 Str</td>
+<td data-label="What it adds" class="s">+5 Str</td>
 <td data-label="Needs">Roast Bear Meat (Small Grizzly Bears, level 8; Brown Bears, 23)</td>
 <td data-label="For">Warriors, from level 8</td>
 </tr>
 <tr id="i-cooked-striped-thod">
 <td><span class="nm"><img class="gi gi-items" src="icons/24168cc4eec73939.png" alt="" width="28" height="18" title="Cooked Striped Thod"><span>Cooked Striped Thod</span></span></td>
-<td data-label="What it adds">+4 Str</td>
-<td data-label="Needs">Roast the fish</td>
-<td data-label="For">Warriors</td>
+<td data-label="What it adds" class="s">+4 Str</td>
+<td data-label="Needs" class="s">Roast the fish</td>
+<td data-label="For" class="s">Warriors</td>
 </tr>
 <tr id="i-cooked-red-fleming">
 <td><span class="nm"><img class="gi gi-items" src="icons/ebef18fb52265e0e.png" alt="" width="26" height="18" title="Cooked Red Fleming"><span>Cooked Red Fleming</span></span></td>
-<td data-label="What it adds">+4 Dex</td>
-<td data-label="Needs">Roast the fish</td>
-<td data-label="For">Archers</td>
+<td data-label="What it adds" class="s">+4 Dex</td>
+<td data-label="Needs" class="s">Roast the fish</td>
+<td data-label="For" class="s">Archers</td>
 </tr>
 <tr id="i-cooked-rabbit-meat">
 <td><span class="nm"><img class="gi gi-items" src="icons/a71c5b6d3a302dcc.png" alt="" width="16" height="15" title="Cooked Rabbit Meat"><span>Cooked Rabbit Meat</span></span></td>
-<td data-label="What it adds">+3 Dex</td>
-<td data-label="Needs">Roast</td>
-<td data-label="For">Archers</td>
+<td data-label="What it adds" class="s">+3 Dex</td>
+<td data-label="Needs" class="s">Roast</td>
+<td data-label="For" class="s">Archers</td>
 </tr>
 <tr id="i-cooked-bluefin">
 <td><span class="nm"><img class="gi gi-items" src="icons/7bf2202e718bb608.png" alt="" width="34" height="18" title="Cooked Bluefin"><span>Cooked Bluefin</span></span></td>
-<td data-label="What it adds">+4 Int</td>
-<td data-label="Needs">Roast the fish</td>
-<td data-label="For">Mages</td>
+<td data-label="What it adds" class="s">+4 Int</td>
+<td data-label="Needs" class="s">Roast the fish</td>
+<td data-label="For" class="s">Mages</td>
 </tr>
 <tr id="i-cooked-chicken-leg">
 <td><span class="nm"><img class="gi gi-items" src="icons/f1c823253c4851ee.png" alt="" width="18" height="12" title="Cooked Chicken Leg"><span>Cooked Chicken Leg</span></span></td>
-<td data-label="What it adds">+3 Int</td>
-<td data-label="Needs">Roast</td>
+<td data-label="What it adds" class="s">+3 Int</td>
+<td data-label="Needs" class="s">Roast</td>
 <td data-label="For">Mages, on Valinor</td>
 </tr>
 <tr id="i-cooked-greely">
 <td><span class="nm"><img class="gi gi-items" src="icons/8b898aa44b23e023.png" alt="" width="34" height="15" title="Cooked Greely"><span>Cooked Greely</span></span></td>
-<td data-label="What it adds">+4 Con</td>
-<td data-label="Needs">Roast the fish</td>
-<td data-label="For">Anyone</td>
+<td data-label="What it adds" class="s">+4 Con</td>
+<td data-label="Needs" class="s">Roast the fish</td>
+<td data-label="For" class="s">Anyone</td>
 </tr>
 <tr id="i-cooked-casucs">
 <td><span class="nm"><img class="gi gi-items" src="icons/b51beefe82278f39.png" alt="" width="23" height="18" title="Cooked Casucs"><span>Cooked Casucs</span></span></td>
 <td data-label="What it adds">+1 Dex, +1 stamina regeneration</td>
-<td data-label="Needs">Roast the fish</td>
+<td data-label="Needs" class="s">Roast the fish</td>
 <td data-label="For">Anyone short of stamina</td>
 </tr>
 <tr id="i-raisin-bread">
 <td><span class="nm"><img class="gi gi-items" src="icons/0b34e975f5027582.png" alt="" width="16" height="13" title="Raisin Bread"><span>Raisin Bread</span></span></td>
-<td data-label="What it adds">+5 Str</td>
+<td data-label="What it adds" class="s">+5 Str</td>
 <td data-label="Needs">Flour, water, 1 grape</td>
-<td data-label="For">Warriors</td>
+<td data-label="For" class="s">Warriors</td>
 </tr>
 <tr id="i-cinnamon-twists">
 <td><span class="nm"><img class="gi gi-items" src="icons/dcc8f44c23bfec7b.png" alt="" width="14" height="15" title="Cinnamon Twists"><span>Cinnamon Twists</span></span></td>
-<td data-label="What it adds">+6 Str</td>
+<td data-label="What it adds" class="s">+6 Str</td>
 <td data-label="Needs">Flour, water, cinnamon, sugar</td>
-<td data-label="For">Warriors</td>
+<td data-label="For" class="s">Warriors</td>
 </tr>
 <tr id="i-cornbread">
 <td><span class="nm"><img class="gi gi-items" src="icons/28a177cc94b074e5.png" alt="" width="25" height="16" title="Cornbread"><span>Cornbread</span></span></td>
-<td data-label="What it adds">+6 Str +4 Con</td>
+<td data-label="What it adds" class="s">+6 Str +4 Con</td>
 <td data-label="Needs">Flour, milk, 2 corn</td>
-<td data-label="For">Warriors</td>
+<td data-label="For" class="s">Warriors</td>
 </tr>
 <tr id="i-nut-bread">
 <td><span class="nm"><img class="gi gi-items" src="icons/7c95602e619de372.png" alt="" width="16" height="13" title="Nut Bread"><span>Nut Bread</span></span></td>
-<td data-label="What it adds">+5 Dex</td>
+<td data-label="What it adds" class="s">+5 Dex</td>
 <td data-label="Needs">Flour, water, 1 pecan</td>
-<td data-label="For">Archers</td>
+<td data-label="For" class="s">Archers</td>
 </tr>
 <tr id="i-cooked-crescent">
 <td><span class="nm"><img class="gi gi-items" src="icons/e3319ea94540fd55.png" alt="" width="13" height="12" title="Cooked Crescent"><span>Cooked Crescent</span></span></td>
-<td data-label="What it adds">+6 Dex</td>
+<td data-label="What it adds" class="s">+6 Dex</td>
 <td data-label="Needs">Flour, egg, milk</td>
-<td data-label="For">Archers</td>
+<td data-label="For" class="s">Archers</td>
 </tr>
 <tr id="i-banana-bread">
 <td><span class="nm"><img class="gi gi-items" src="icons/50912afcb9c4a2ea.png" alt="" width="16" height="13" title="Banana Bread"><span>Banana Bread</span></span></td>
-<td data-label="What it adds">+5 Int</td>
+<td data-label="What it adds" class="s">+5 Int</td>
 <td data-label="Needs">Flour, water, 1 banana</td>
-<td data-label="For">Mages</td>
+<td data-label="For" class="s">Mages</td>
 </tr>
 <tr id="i-cinnamon-bread">
 <td><span class="nm"><img class="gi gi-items" src="icons/c389e66069817728.png" alt="" width="16" height="13" title="Cinnamon Bread"><span>Cinnamon Bread</span></span></td>
 <td data-label="What it adds">+5 Con, +50 health</td>
 <td data-label="Needs">Flour, water, cinnamon</td>
-<td data-label="For">Anyone</td>
+<td data-label="For" class="s">Anyone</td>
 </tr>
 <tr id="i-cherry-apple-banana-pie-slice">
 <td>Cherry, Apple, Banana Pie Slice</td>
@@ -556,25 +556,25 @@ the easiest. Work up from few ingredients to many, and from cheap to dear:</p>
 <td><span class="nm"><img class="gi gi-items" src="icons/9cb347b711a700a2.png" alt="" width="16" height="13" title="Orange Tart Slice"><span>Orange Tart Slice</span></span></td>
 <td data-label="What it adds">+4 Str +4 Dex +4 Int</td>
 <td data-label="Needs">Flour, sugar, egg, water, 3 oranges</td>
-<td data-label="For">Mixed builds</td>
+<td data-label="For" class="s">Mixed builds</td>
 </tr>
 <tr id="i-knoll-s-lemon-meringue">
 <td><span class="nm"><img class="gi gi-items" src="icons/6a085e14abc245f6.png" alt="" width="35" height="19" title="Knoll&#x27;s Lemon Meringue"><span>Knoll's Lemon Meringue</span></span></td>
 <td data-label="What it adds">+5 Str +5 Con, +1 stamina regeneration</td>
 <td data-label="Needs">Flour, sugar, egg, water, 3 lemons</td>
-<td data-label="For">Warriors</td>
+<td data-label="For" class="s">Warriors</td>
 </tr>
 <tr id="i-slice-of-cake">
 <td><span class="nm"><img class="gi gi-items" src="icons/af4d562d949f23f9.png" alt="" width="13" height="10" title="Slice of Cake"><span>Slice of Cake</span></span></td>
 <td data-label="What it adds">+6 Con, +1 stamina regeneration</td>
 <td data-label="Needs">2 flour, sugar, 3 eggs, milk, water</td>
-<td data-label="For">Anyone</td>
+<td data-label="For" class="s">Anyone</td>
 </tr>
 <tr id="i-lemonade">
 <td><span class="nm"><img class="gi gi-items" src="icons/aa7554641c36fc93.png" alt="" width="9" height="21" title="Lemonade"><span>Lemonade</span></span></td>
 <td data-label="What it adds">+10 health regeneration</td>
 <td data-label="Needs">Water, sugar, 1 lemon. Mixed only, not baked</td>
-<td data-label="For">Anyone</td>
+<td data-label="For" class="s">Anyone</td>
 </tr>
 </tbody>
 </table></div>
@@ -592,7 +592,7 @@ is a second bonus on top of the first. Every recipe but one is open at skill 0, 
 ale on the first day; what stands in the way is the price of sugar and, for most strong brews, a loss of
 Intelligence. Worth a look for a warrior or an archer with gold to spare. For a mage there is Teylan Ale.</p>
 <p><strong>How to start</strong></p>
-<div class="tw c3"><table>
+<div class="tw c3 stack"><table>
 <thead>
 <tr>
 <th>You need</th>
@@ -603,38 +603,38 @@ Intelligence. Worth a look for a warrior or an archer with gold to spare. For a 
 <tbody>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/c4e95766cbb9a56e.png" alt="" width="36" height="39" title="Brewkettle"><span>Brewkettle</span></span></td>
-<td>350</td>
-<td>Pubs</td>
+<td data-label="Price" class="s">350</td>
+<td data-label="Where" class="s">Pubs</td>
 </tr>
 <tr>
 <td>Bucket of water</td>
-<td>75 for the bucket</td>
-<td>A quarter bucket per brew</td>
+<td data-label="Price">75 for the bucket</td>
+<td data-label="Where">A quarter bucket per brew</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/a58243e67577370e.png" alt="" width="16" height="17" title="Yeast Packet"><span>Yeast Packet, Aroma, Bitterness and Flavor Hops, Malt Syrup</span></span></td>
-<td>10, 20, 40, 60, 50</td>
-<td>Pubs</td>
+<td data-label="Price">10, 20, 40, 60, 50</td>
+<td data-label="Where" class="s">Pubs</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/294646ad181ba07f.png" alt="" width="15" height="14" title="Sugar Bag"><span>Sugar Bag</span></span></td>
-<td>83</td>
-<td>Pubs, or mill sugar cane: 6 bags a cane</td>
+<td data-label="Price" class="s">83</td>
+<td data-label="Where">Pubs, or mill sugar cane: 6 bags a cane</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/0304ef4ecfebf914.png" alt="" width="8" height="23" title="Wheat Malt Syrup"><span>Wheat Malt Syrup, Barley Malt Syrup</span></span></td>
-<td>112 and 99</td>
-<td>Combine a Wheat Grain or a Cut Barley with Malt Syrup. One Cut Barley gives 5 Barley Malt Syrup</td>
+<td data-label="Price" class="s">112 and 99</td>
+<td data-label="Where">Combine a Wheat Grain or a Cut Barley with Malt Syrup. One Cut Barley gives 5 Barley Malt Syrup</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/fd5875f718ea4fdb.png" alt="" width="7" height="25" title="Honey Malt"><span>Honey Malt</span></span></td>
-<td>80</td>
-<td>Combine a Honey Comb with Malt Syrup. Honey Comb drops from Wasps (level 32), Wasp Warriors (47) and the Wasp Queen (65): on the coast south-east of the road from Hothbra to Lotor's Castle, and east of Dunmarrow</td>
+<td data-label="Price" class="s">80</td>
+<td data-label="Where">Combine a Honey Comb with Malt Syrup. Honey Comb drops from Wasps (level 32), Wasp Warriors (47) and the Wasp Queen (65): on the coast south-east of the road from Hothbra to Lotor's Castle, and east of Dunmarrow</td>
 </tr>
 <tr>
 <td>An oven</td>
-<td>Free to use</td>
-<td>Pubs and taverns. A Camp Stove works too</td>
+<td data-label="Price" class="s">Free to use</td>
+<td data-label="Where">Pubs and taverns. A Camp Stove works too</td>
 </tr>
 </tbody>
 </table></div>
@@ -660,7 +660,7 @@ lit oven. One kettle gives 12 to 24 pints.</p>
 <tr>
 <td>10 on</td>
 <td data-label="Make">Whatever the <a href="trades.html#taskmasters">Brewing Taskmaster</a> asks</td>
-<td data-label="Needs, and what a kettle costs"></td>
+<td data-label="Needs, and what a kettle costs" class="s"></td>
 <td data-label="Why">His tasks pay Brewing experience</td>
 </tr>
 <tr>
@@ -759,7 +759,7 @@ everybody.</p>
 <p>The Farming trainer on Valinor (772,114) gives the tools and six tasks: forage 2 tomato seeds and 5 orange
 seeds, plant a seed, harvest 10 wheat grains and a cinnamon bundle, and kill the Goblin Farmer for his stick.
 The reward is a <img class="gi gi-items" src="icons/6a4928b4097bd5ef.png" alt="" width="40" height="39" title="Storage Crate"><strong>Storage Crate</strong> (24 slots).</p>
-<div class="tw c3"><table>
+<div class="tw c3 stack"><table>
 <thead>
 <tr>
 <th>You need</th>
@@ -770,33 +770,33 @@ The reward is a <img class="gi gi-items" src="icons/6a4928b4097bd5ef.png" alt=""
 <tbody>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/df99c25d9d5a6f9e.png" alt="" width="29" height="41" title="Foraging Stick"><span>Foraging Stick</span></span></td>
-<td>175</td>
-<td>Farm shops: Krog 3145,3781; Silvest 1079,1380; Whisperdale 366,3456; Lotor's Summer Palace 860,713</td>
+<td data-label="Price" class="s">175</td>
+<td data-label="Where">Farm shops: Krog 3145,3781; Silvest 1079,1380; Whisperdale 366,3456; Lotor's Summer Palace 860,713</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/673cbf1c7b1c47ea.png" alt="" width="48" height="21" title="Shovel"><span>Shovel</span></span></td>
-<td>175</td>
-<td>The same</td>
+<td data-label="Price" class="s">175</td>
+<td data-label="Where" class="s">The same</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/b4cb32a90c2e7443.png" alt="" width="37" height="29" title="Farm Scythe"><span>Farm Scythe</span></span></td>
-<td>80</td>
-<td>The same</td>
+<td data-label="Price" class="s">80</td>
+<td data-label="Where" class="s">The same</td>
 </tr>
 <tr>
 <td>Seeds</td>
-<td>5 to 48 each; wheat 20</td>
-<td>The same, or foraged</td>
+<td data-label="Price">5 to 48 each; wheat 20</td>
+<td data-label="Where">The same, or foraged</td>
 </tr>
 <tr>
 <td>Farmland</td>
-<td></td>
-<td>The ploughed fields on the edge of most towns</td>
+<td data-label="Price" class="s"></td>
+<td data-label="Where">The ploughed fields on the edge of most towns</td>
 </tr>
 <tr>
 <td>A mill</td>
-<td>Free to use</td>
-<td>In most towns</td>
+<td data-label="Price" class="s">Free to use</td>
+<td data-label="Where" class="s">In most towns</td>
 </tr>
 </tbody>
 </table></div>
@@ -924,7 +924,7 @@ matters here:</p>
 It is the calmest way to feed yourself, the six common fish cover all four attributes, and five levels of it
 open Paezer's quests in Whisperdale, whose first reward is the Tackle Box. Yes for a beginner, at least that far.</p>
 <p><strong>How to start</strong></p>
-<div class="tw c3 slim"><table>
+<div class="tw c3 stack slim"><table>
 <thead>
 <tr>
 <th>You need</th>
@@ -935,23 +935,23 @@ open Paezer's quests in Whisperdale, whose first reward is the Tackle Box. Yes f
 <tbody>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/6f9e90354154e989.png" alt="" width="32" height="33" title="Fishing Pole"><span>Fishing Pole</span></span></td>
-<td>150</td>
-<td>Shipyards: Whisperdale 339,3479, beside Paezer (345,3484); Maraket 3090,4020; Lotor's Summer Palace 790,593. Or make one from a Pole (90 in a general store; Carpentry 6 from 3 logs) and a String (2 gold): click the string, then the pole. Silvest has no shipyard, so bring a pole or make one</td>
+<td data-label="Price" class="s">150</td>
+<td data-label="Where">Shipyards: Whisperdale 339,3479, beside Paezer (345,3484); Maraket 3090,4020; Lotor's Summer Palace 790,593. Or make one from a Pole (90 in a general store; Carpentry 6 from 3 logs) and a String (2 gold): click the string, then the pole. Silvest has no shipyard, so bring a pole or make one</td>
 </tr>
 <tr>
 <td>Water</td>
-<td></td>
-<td>Any blue water. When a spot is fished out the game tells you; move on</td>
+<td data-label="Price" class="s"></td>
+<td data-label="Where">Any blue water. When a spot is fished out the game tells you; move on</td>
 </tr>
 <tr>
 <td>A fire</td>
-<td></td>
-<td>To roast the catch</td>
+<td data-label="Price" class="s"></td>
+<td data-label="Where">To roast the catch</td>
 </tr>
 </tbody>
 </table></div>
 <p>Later tools:</p>
-<div class="tw c3"><table>
+<div class="tw c3 stack"><table>
 <thead>
 <tr>
 <th>Tool</th>
@@ -962,28 +962,28 @@ open Paezer's quests in Whisperdale, whose first reward is the Tackle Box. Yes f
 <tbody>
 <tr id="i-fishing-lure">
 <td><span class="nm"><img class="gi gi-items" src="icons/f33871df706bf5bd.png" alt="" width="38" height="31" title="Fishing Lure"><span>Fishing Lure</span></span></td>
-<td></td>
-<td>Brings the fish back to a spot that is fished out. It has a cooldown. A reward of "Adventure Bites"</td>
+<td data-label="Needs" class="s"></td>
+<td data-label="What it does">Brings the fish back to a spot that is fished out. It has a cooldown. A reward of "Adventure Bites"</td>
 </tr>
 <tr id="i-casting-pole">
 <td><span class="nm"><img class="gi gi-items" src="icons/6f9e90354154e989.png" alt="" width="32" height="33" title="Casting Pole"><span>Casting Pole</span></span></td>
-<td>Talazar's Revenge</td>
-<td>Fishes at a distance. 600 gold, or free from "Oyster Chowder" in Valmond</td>
+<td data-label="Needs">Talazar's Revenge</td>
+<td data-label="What it does">Fishes at a distance. 600 gold, or free from "Oyster Chowder" in Valmond</td>
 </tr>
 <tr id="i-oyster-bucket">
 <td><span class="nm"><img class="gi gi-items" src="icons/32aa65c821974043.png" alt="" width="25" height="26" title="Oyster Bucket"><span>Oyster Bucket</span></span></td>
-<td>Talazar's Revenge</td>
-<td>Use it on water to collect oysters, then open them for Oyster Meat and, now and then, a pearl. Ben in Valmond hands you one when "Oyster Chowder" starts</td>
+<td data-label="Needs">Talazar's Revenge</td>
+<td data-label="What it does">Use it on water to collect oysters, then open them for Oyster Meat and, now and then, a pearl. Ben in Valmond hands you one when "Oyster Chowder" starts</td>
 </tr>
 <tr id="i-lobster-trap">
 <td><span class="nm"><img class="gi gi-items" src="icons/0906e8b24e9072c7.png" alt="" width="40" height="19" title="Lobster Trap"><span>Lobster Trap</span></span></td>
-<td>Tides of Fate</td>
-<td>Set it in the water, come back and pick up the full trap: lobsters, seaweed, a moldy boot, or a broken trap. Each trap works once. Carpenters make them at Carpentry 50, and the Nature spell Repair Wood mends a broken one</td>
+<td data-label="Needs" class="s">Tides of Fate</td>
+<td data-label="What it does">Set it in the water, come back and pick up the full trap: lobsters, seaweed, a moldy boot, or a broken trap. Each trap works once. Carpenters make them at Carpentry 50, and the Nature spell Repair Wood mends a broken one</td>
 </tr>
 <tr id="i-casting-net">
 <td><span class="nm"><img class="gi gi-items" src="icons/65c07a109965ecf5.png" alt="" width="32" height="30" title="Casting Net"><span>Casting Net</span></span></td>
-<td>Fly-casting 40</td>
-<td>Takes several fish at a cast, on shallow water only: the light blue water along a shore. It brings up rubbish too. Tailors sew one at Sewing 50 from 5 Imbued Malacinth</td>
+<td data-label="Needs" class="s">Fly-casting 40</td>
+<td data-label="What it does">Takes several fish at a cast, on shallow water only: the light blue water along a shore. It brings up rubbish too. Tailors sew one at Sewing 50 from 5 Imbued Malacinth</td>
 </tr>
 </tbody>
 </table></div>
@@ -1000,40 +1000,40 @@ you. His line has a quest for about every ten levels, up to 90.</p>
 </thead>
 <tbody>
 <tr>
-<td>Nothing</td>
+<td data-label="Needs Fly-casting">0</td>
 <td data-label="Do">"Spice It Up" in Silvest: 50 Bluefin at the docks (1133,1472)</td>
-<td data-label="Pays">500 gold</td>
+<td data-label="Pays" class="s">500 gold</td>
 <td data-label="Skill after it, if you started it at 5">Paezer wants 5 next; keep fishing until you have it</td>
 </tr>
 <tr>
-<td>5</td>
+<td data-label="Needs Fly-casting">5</td>
 <td data-label="Do">"Fishing for Friends": out-fish Paezer for five minutes, then 30 of one kind of fish for Mizzander</td>
 <td data-label="Pays">20,000 and 33,000 experience, the <img class="gi gi-items" src="icons/0c2269d6a65ad9c1.png" alt="" width="27" height="27" title="Tackle Box"><strong>Tackle Box</strong></td>
-<td data-label="Skill after it, if you started it at 5">14</td>
+<td data-label="Skill after it, if you started it at 5" class="s">14</td>
 </tr>
 <tr>
-<td></td>
+<td data-label="Needs Fly-casting">5</td>
 <td data-label="Do">"Adventure Bites": four trophies from Wargs, Flesh Blobs, Blue Triddles and a Spider Queen. It opens once "Noisy Neighbors" is done</td>
 <td data-label="Pays">55,000 experience, a Fishing Lure</td>
-<td data-label="Skill after it, if you started it at 5">18</td>
+<td data-label="Skill after it, if you started it at 5" class="s">18</td>
 </tr>
 <tr>
-<td></td>
+<td data-label="Needs Fly-casting">5</td>
 <td data-label="Do">"An Elaborate Game": bottles from wells and ponds as far as Gulley and Redwake, fished with the Modified Fishing Pole that Paezer gives you</td>
 <td data-label="Pays">The <img class="gi gi-items" src="icons/46998c5cbd64371f.png" alt="" width="14" height="30" title="Fishing Vest"><strong>Fishing Vest</strong> (+10)</td>
-<td data-label="Skill after it, if you started it at 5"></td>
+<td data-label="Skill after it, if you started it at 5" class="s"></td>
 </tr>
 <tr>
-<td>20</td>
+<td data-label="Needs Fly-casting">20</td>
 <td data-label="Do">Messages in a Bottle start to come up: small fishing quests you can repeat</td>
-<td data-label="Pays"></td>
-<td data-label="Skill after it, if you started it at 5"></td>
+<td data-label="Pays" class="s"></td>
+<td data-label="Skill after it, if you started it at 5" class="s"></td>
 </tr>
 <tr>
-<td>30, 40, 50, 60</td>
+<td data-label="Needs Fly-casting">30, 40, 50, 60</td>
 <td data-label="Do">Parts 4 to 7 of Paezer's line, one at each level. Part 6 needs Talazar's Revenge</td>
-<td data-label="Pays"></td>
-<td data-label="Skill after it, if you started it at 5"></td>
+<td data-label="Pays" class="s"></td>
+<td data-label="Skill after it, if you started it at 5" class="s"></td>
 </tr>
 </tbody>
 </table></div>
@@ -1041,7 +1041,7 @@ you. His line has a quest for about every ten levels, up to 90.</p>
 Messages in a Bottle as well: at the end of the line they earn treasure maps. The whole line is walked through
 <a href="https://ashenempires.fandom.com/wiki/Fishing_for_Friends">on the wiki</a>.</p>
 <p><strong>What it gives a character of level 1 to 50.</strong> Each lasts 30 minutes once roasted.</p>
-<div class="tw c3"><table>
+<div class="tw c3 slim"><table>
 <thead>
 <tr>
 <th>Fish</th>
@@ -1093,7 +1093,7 @@ expansion, so for most beginners the answer is no. If you own the expansion it i
 first totems are made at skill 5 to 20 from gems that creatures of level 7 to 20 drop, and a mage can make
 their own runes.</p>
 <p><strong>How to start</strong></p>
-<div class="tw c3"><table>
+<div class="tw c3 stack"><table>
 <thead>
 <tr>
 <th>You need</th>
@@ -1104,28 +1104,28 @@ their own runes.</p>
 <tbody>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/6a4e2399bb87c99e.png" alt="" width="36" height="25" title="Gem Mortar"><span>Gem Mortar</span></span></td>
-<td>450</td>
-<td>Sold in Lotor's Summer Palace, Khafra and Rahura. Runecrafting shops: Panteo's in Lotor's Summer Palace (789,660), Rin Flacol's in Roycroft (2468,2373)</td>
+<td data-label="Price" class="s">450</td>
+<td data-label="Where">Sold in Lotor's Summer Palace, Khafra and Rahura. Runecrafting shops: Panteo's in Lotor's Summer Palace (789,660), Rin Flacol's in Roycroft (2468,2373)</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/8274ea3fb73a8ad2.png" alt="" width="23" height="31" title="Runecrafting Tool"><span>Runecrafting Tool</span></span></td>
-<td>250</td>
-<td>For runes. A carpenter makes one at Carpentry 39</td>
+<td data-label="Price" class="s">250</td>
+<td data-label="Where">For runes. A carpenter makes one at Carpentry 39</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/2eb539bdc42ebb25.png" alt="" width="43" height="43" title="Totem Mold"><span>Totem Mold</span></span></td>
-<td>1,200</td>
-<td>For totems. A carpenter makes one at Carpentry 60</td>
+<td data-label="Price" class="s">1,200</td>
+<td data-label="Where">For totems. A carpenter makes one at Carpentry 60</td>
 </tr>
 <tr>
 <td>A Runecrafting Table</td>
-<td>Free to use</td>
-<td>In every town of Sands of Creation, and under the smithy of Lotor's Summer Palace</td>
+<td data-label="Price" class="s">Free to use</td>
+<td data-label="Where">In every town of Sands of Creation, and under the smithy of Lotor's Summer Palace</td>
 </tr>
 <tr>
 <td>Gems</td>
-<td></td>
-<td>Dropped (below), or mined. Pearls and Black Pearls come out of oysters</td>
+<td data-label="Price" class="s"></td>
+<td data-label="Where">Dropped (below), or mined. Pearls and Black Pearls come out of oysters</td>
 </tr>
 </tbody>
 </table></div>
@@ -1148,44 +1148,44 @@ their own runes.</p>
 </thead>
 <tbody>
 <tr>
-<td>0 to 5</td>
+<td data-label="Skill">0 to 5</td>
 <td data-label="Make">The four plain crystals</td>
 <td data-label="Needs">Green: 1 Amethyst, 1 Topaz. Red: 2 Garnet, 1 Hematite. Yellow: 2 Garnet, 2 Topaz. Blue: 2 Blue Topaz, 1 Garnet</td>
 <td data-label="Why">Everything else is made of these. Green takes the fewest gems</td>
 </tr>
 <tr>
-<td>0 to 5</td>
+<td data-label="Skill">0 to 5</td>
 <td data-label="Make">Runes of Body, Mind, Nature, Soul</td>
 <td data-label="Needs">2 crystals of the matching colour: Red, Blue, Green, Yellow</td>
 <td data-label="Why">A mage uses them up</td>
 </tr>
 <tr>
-<td>5</td>
+<td data-label="Skill">5</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/baa0aee254967697.png" alt="" width="23" height="33" title="Totem of Triddle Strength">Totem of Triddle Strength</td>
-<td data-label="Needs">2 Green, 2 Red</td>
+<td data-label="Needs" class="s">2 Green, 2 Red</td>
 <td data-label="Why">The first totem</td>
 </tr>
 <tr>
-<td>10</td>
+<td data-label="Skill">10</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/6860b867f1522fbb.png" alt="" width="34" height="23" title="Totem of the Bear&#x27;s Will">Totem of the Bear's Will; the <a href="trades.html#taskmasters">Runecrafting Taskmaster</a></td>
 <td data-label="Needs">2 Blue, 2 Yellow</td>
-<td data-label="Why"></td>
+<td data-label="Why" class="s"></td>
 </tr>
 <tr>
-<td>15</td>
+<td data-label="Skill">15</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/6a2b6cb15ae21886.png" alt="" width="29" height="30" title="Totem of the Nimble Kobold">Totem of the Nimble Kobold</td>
-<td data-label="Needs">2 Blue, 2 Red</td>
-<td data-label="Why"></td>
+<td data-label="Needs" class="s">2 Blue, 2 Red</td>
+<td data-label="Why" class="s"></td>
 </tr>
 <tr>
-<td>20</td>
+<td data-label="Skill">20</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/639e61de852fe69e.png" alt="" width="33" height="25" title="Totem of Mental Clarity">Totem of Mental Clarity</td>
 <td data-label="Needs">2 Green, 2 Yellow</td>
-<td data-label="Why"></td>
+<td data-label="Why" class="s"></td>
 </tr>
 <tr>
-<td>30 to 45</td>
-<td data-label="Make">The +10 totems</td>
+<td data-label="Skill">30 to 45</td>
+<td data-label="Make" class="s">The +10 totems</td>
 <td data-label="Needs">Sky Crystals (2 Diamonds, 3 Sapphires) and Dark Crystals (2 Black Pearls, 2 Hematite)</td>
 <td data-label="Why">Diamonds cost 2,000 each: this is where it turns costly</td>
 </tr>
@@ -1206,61 +1206,61 @@ and more than sixty kinds of creature above them. Blue Topaz drops from the Trid
 <tbody>
 <tr id="i-totem-of-triddle-strength">
 <td><span class="nm"><img class="gi gi-items" src="icons/baa0aee254967697.png" alt="" width="23" height="33" title="Totem of Triddle Strength"><span>Totem of Triddle Strength</span></span></td>
-<td data-label="Skill">5</td>
-<td data-label="What it does">+5 Str</td>
-<td data-label="Needs">2 Green, 2 Red</td>
+<td data-label="Skill" class="s">5</td>
+<td data-label="What it does" class="s">+5 Str</td>
+<td data-label="Needs" class="s">2 Green, 2 Red</td>
 </tr>
 <tr id="i-totem-of-the-bear-s-will">
 <td><span class="nm"><img class="gi gi-items" src="icons/6860b867f1522fbb.png" alt="" width="34" height="23" title="Totem of the Bear&#x27;s Will"><span>Totem of the Bear's Will</span></span></td>
-<td data-label="Skill">10</td>
-<td data-label="What it does">+5 Con</td>
+<td data-label="Skill" class="s">10</td>
+<td data-label="What it does" class="s">+5 Con</td>
 <td data-label="Needs">2 Blue, 2 Yellow</td>
 </tr>
 <tr id="i-totem-of-the-nimble-kobold">
 <td><span class="nm"><img class="gi gi-items" src="icons/6a2b6cb15ae21886.png" alt="" width="29" height="30" title="Totem of the Nimble Kobold"><span>Totem of the Nimble Kobold</span></span></td>
-<td data-label="Skill">15</td>
-<td data-label="What it does">+5 Dex</td>
-<td data-label="Needs">2 Blue, 2 Red</td>
+<td data-label="Skill" class="s">15</td>
+<td data-label="What it does" class="s">+5 Dex</td>
+<td data-label="Needs" class="s">2 Blue, 2 Red</td>
 </tr>
 <tr id="i-totem-of-mental-clarity">
 <td><span class="nm"><img class="gi gi-items" src="icons/639e61de852fe69e.png" alt="" width="33" height="25" title="Totem of Mental Clarity"><span>Totem of Mental Clarity</span></span></td>
-<td data-label="Skill">20</td>
-<td data-label="What it does">+5 Int</td>
+<td data-label="Skill" class="s">20</td>
+<td data-label="What it does" class="s">+5 Int</td>
 <td data-label="Needs">2 Green, 2 Yellow</td>
 </tr>
 <tr id="i-totem-of-the-druid-wizard-necromancer-cleric">
 <td><span class="nm"><img class="gi gi-items" src="icons/2fddc91f9e2eca37.png" alt="" width="29" height="27" title="Totem of the Druid"><span>Totem of the Druid, Wizard, Necromancer, Cleric</span></span></td>
-<td data-label="Skill">25, 30, 35, 40</td>
+<td data-label="Skill" class="s">25, 30, 35, 40</td>
 <td data-label="What it does">+5% to Nature, Mind, Soul or Body for 15 minutes</td>
 <td data-label="Needs">3 plain crystals and a Sky Crystal (the Cleric: 2 Crimson, 3 Red)</td>
 </tr>
 <tr id="i-totem-of-troll-strength">
 <td><span class="nm"><img class="gi gi-items" src="icons/54a6b30c892b7342.png" alt="" width="23" height="33" title="Totem of Troll Strength"><span>Totem of Troll Strength</span></span></td>
-<td data-label="Skill">30</td>
-<td data-label="What it does">+10 Str</td>
-<td data-label="Needs">3 Red, 1 Sky</td>
+<td data-label="Skill" class="s">30</td>
+<td data-label="What it does" class="s">+10 Str</td>
+<td data-label="Needs" class="s">3 Red, 1 Sky</td>
 </tr>
 <tr id="i-totem-of-the-giant-s-will">
 <td><span class="nm"><img class="gi gi-items" src="icons/0275b1d6aacfb22d.png" alt="" width="34" height="23" title="Totem of the Giant&#x27;s Will"><span>Totem of the Giant's Will</span></span></td>
-<td data-label="Skill">35</td>
-<td data-label="What it does">+10 Con</td>
-<td data-label="Needs">1 Dark, 2 Sky</td>
+<td data-label="Skill" class="s">35</td>
+<td data-label="What it does" class="s">+10 Con</td>
+<td data-label="Needs" class="s">1 Dark, 2 Sky</td>
 </tr>
 <tr id="i-totem-of-alacrity">
 <td><span class="nm"><img class="gi gi-items" src="icons/fb3d86bc82b0d59e.png" alt="" width="29" height="30" title="Totem of Alacrity"><span>Totem of Alacrity</span></span></td>
-<td data-label="Skill">40</td>
-<td data-label="What it does">+10 Dex</td>
+<td data-label="Skill" class="s">40</td>
+<td data-label="What it does" class="s">+10 Dex</td>
 <td data-label="Needs">2 Dark, 2 Green</td>
 </tr>
 <tr id="i-totem-of-brilliance">
 <td><span class="nm"><img class="gi gi-items" src="icons/03bc265014f7e9ee.png" alt="" width="33" height="25" title="Totem of Brilliance"><span>Totem of Brilliance</span></span></td>
-<td data-label="Skill">45</td>
-<td data-label="What it does">+10 Int</td>
+<td data-label="Skill" class="s">45</td>
+<td data-label="What it does" class="s">+10 Int</td>
 <td data-label="Needs">3 Blue, 2 Crimson</td>
 </tr>
 <tr id="i-totem-of-hardiness">
 <td><span class="nm"><img class="gi gi-items" src="icons/925f6952ed5e14a6.png" alt="" width="26" height="29" title="Totem of Hardiness"><span>Totem of Hardiness</span></span></td>
-<td data-label="Skill">50</td>
+<td data-label="Skill" class="s">50</td>
 <td data-label="What it does">+100 health and more stamina</td>
 <td data-label="Needs">3 Green, 1 Twisted</td>
 </tr>

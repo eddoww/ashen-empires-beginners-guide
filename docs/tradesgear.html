@@ -11,7 +11,7 @@
 <meta property="og:type" content="article">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%238a4b12' transform='rotate(45 16 16)'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-<noscript><style>#menu, .find, #top { display: none } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 }</style></noscript>
+<noscript><style>#menu, .find, #top { display: none } header .site { display: block } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 } @media (max-width: 1200px) { .frame { flex-direction: column } nav { order: 2; flex: none; align-self: stretch; padding: 1rem; border-top: 1px solid var(--line) } }</style></noscript>
 </head>
 <body class="page-tradesgear">
 <a class="skip" href="#main">Skip to the text</a>
@@ -65,7 +65,7 @@ Sewing and Jewelry Making. Each sits at the end of a chain of three skills: one 
 <td>Leatherworking</td>
 <td data-label="Gathering, refining">Skinning, Tanning</td>
 <td data-label="Best early product">An 8-slot bag at skill 1, the leather set (level 10) at 0 to 12</td>
-<td data-label="Starts to pay">Level 1</td>
+<td data-label="Starts to pay" class="s">Level 1</td>
 </tr>
 <tr>
 <td>Sewing</td>
@@ -81,12 +81,11 @@ Sewing and Jewelry Making. Each sits at the end of a chain of three skills: one 
 </tr>
 </tbody>
 </table></div>
-<p>Taskmasters, who hand out crafting orders for experience, stand in Lotor's Summer Palace and on Scarab Island.
-They ask for a subscription and level 10 in the trade, and are the fastest way to take a trade far: see
-<a href="trades.html#taskmasters">Taskmasters</a>. How skill gain works, and where the forges and vats are, is under
+<p><a href="trades.html#taskmasters">Taskmasters</a>, who hand out crafting orders for experience, are the fastest way to take a trade
+far. How skill gain works, and where the forges and vats are, is under
 <a href="trades.html#trades-how-they-work">Trades: how they work</a>.</p>
-<p><strong>How to read the ladders.</strong> One try pays the recipe's figure x (12 + your skill level) / 1,000 in skill
-experience, whatever the level of the recipe. So the fastest way up is the recipe with the highest figure per
+<p><strong>How to read the ladders.</strong> One try pays the recipe's figure, scaled by your skill and whatever the level of
+the recipe (<a href="trades.html#how-a-skill-grows">How a skill grows</a> has the sum). So the fastest way up is the recipe with the highest figure per
 piece of material that you can make, and you stay on it until a better one opens. Each ladder below names that
 recipe for every stretch of skill. The counts of material are for a run with no failures and no bonus
 experience.</p>
@@ -120,66 +119,66 @@ make the highest small weapon or tool you can until skill 16, then Scissors, and
 </thead>
 <tbody>
 <tr>
-<td>0</td>
-<td data-label="Make">Small Dagger</td>
-<td data-label="Needs">1 Iron Ingot</td>
-<td data-label="Figure per ingot">4,253</td>
+<td data-label="Forging skill">0</td>
+<td data-label="Make" class="s">Small Dagger</td>
+<td data-label="Needs" class="s">1 Iron Ingot</td>
+<td data-label="Figure per ingot" class="s">4,253</td>
 <td data-label="Why">The only recipe</td>
 </tr>
 <tr>
-<td>1 to 2</td>
+<td data-label="Forging skill">1 to 2</td>
 <td data-label="Make">Hatchet, then Dagger (2)</td>
-<td data-label="Needs">1</td>
-<td data-label="Figure per ingot">4,295, 4,337</td>
+<td data-label="Needs" class="s">1</td>
+<td data-label="Figure per ingot" class="s">4,295, 4,337</td>
 <td data-label="Why">One ingot a try. The Skinning Knife (1) takes 3 ingots; make one for yourself</td>
 </tr>
 <tr>
-<td>2 to 5</td>
+<td data-label="Forging skill">2 to 5</td>
 <td data-label="Make">Pick Axe (2), Leatherworking Tools or Light Axe (3), Saw or Great Dagger (4)</td>
-<td data-label="Needs">2</td>
-<td data-label="Figure per ingot">4,274 to 4,316</td>
+<td data-label="Needs" class="s">2</td>
+<td data-label="Figure per ingot" class="s">4,274 to 4,316</td>
 <td data-label="Why">Per ingot the Dagger still leads; these take two ingots a try, so they are twice as fast, and three of them are tools you will use</td>
 </tr>
 <tr>
-<td>5 to 9</td>
+<td data-label="Forging skill">5 to 9</td>
 <td data-label="Make">Blacksmith Hammer or Small Mace (5), Axe or Sword (6)</td>
-<td data-label="Needs">2</td>
-<td data-label="Figure per ingot">4,337 to 4,358</td>
+<td data-label="Needs" class="s">2</td>
+<td data-label="Figure per ingot" class="s">4,337 to 4,358</td>
 <td data-label="Why">Helm (7) and Battle Helm (8) give the same per ingot with 3 and 4 a try</td>
 </tr>
 <tr>
-<td>9 to 13</td>
+<td data-label="Forging skill">9 to 13</td>
 <td data-label="Make">Mace (9), Rapier or Carpenters Tools (10), Battle Axe (11), Short Stiletto (12)</td>
-<td data-label="Needs">2</td>
-<td data-label="Figure per ingot">4,421 to 4,484</td>
-<td data-label="Why"></td>
+<td data-label="Needs" class="s">2</td>
+<td data-label="Figure per ingot" class="s">4,421 to 4,484</td>
+<td data-label="Why" class="s"></td>
 </tr>
 <tr>
-<td>13 to 16</td>
-<td data-label="Make">Dirk or Flail</td>
-<td data-label="Needs">2</td>
-<td data-label="Figure per ingot">4,506</td>
+<td data-label="Forging skill">13 to 16</td>
+<td data-label="Make" class="s">Dirk or Flail</td>
+<td data-label="Needs" class="s">2</td>
+<td data-label="Figure per ingot" class="s">4,506</td>
 <td data-label="Why">The last of the full-figure weapons</td>
 </tr>
 <tr>
-<td>16 on</td>
+<td data-label="Forging skill">16 on</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/ba5b2c8063e9c0d0.png" alt="" width="18" height="12" title="Scissors"><strong>Scissors</strong></td>
-<td data-label="Needs">1</td>
-<td data-label="Figure per ingot">7,600</td>
+<td data-label="Needs" class="s">1</td>
+<td data-label="Figure per ingot" class="s">7,600</td>
 <td data-label="Why">The best figure per ingot of any iron recipe, and tailors need them. The next small weapon, the Sabre (22), gives 4,148</td>
 </tr>
 <tr>
-<td>25 to 36, with thrallenite</td>
+<td data-label="Forging skill">25 to 36, with thrallenite</td>
 <td data-label="Make">Keen Hatchet (25), Keen Axe or Light Axe (26), Keen Small Dagger or Small Mace (27)</td>
 <td data-label="Needs">2 Thrallenite Ingot</td>
-<td data-label="Figure per ingot">4,737</td>
+<td data-label="Figure per ingot" class="s">4,737</td>
 <td data-label="Why">Needs Mining 30. The best use of thrallenite; per ingot, Scissors teach more</td>
 </tr>
 <tr>
-<td>36 on, with brimidian</td>
+<td data-label="Forging skill">36 on, with brimidian</td>
 <td data-label="Make">Fine Hatchet or Light Axe (36), Fine Axe (38), Fine Battle Axe (43), Fine Small Mace (45)</td>
 <td data-label="Needs">2 Brimidian Ingot</td>
-<td data-label="Figure per ingot">5,417</td>
+<td data-label="Figure per ingot" class="s">5,417</td>
 <td data-label="Why">Needs Mining 45 and an Obelisk</td>
 </tr>
 </tbody>
@@ -204,163 +203,163 @@ Delay is the weapon's speed; lower is faster.</p>
 <tbody>
 <tr id="i-chain-coif">
 <td><span class="nm"><img class="gi gi-items" src="icons/17139ea0be392b2c.png" alt="" width="20" height="22" title="Chain Coif"><span>Chain Coif</span></span></td>
-<td data-label="Forging">2</td>
-<td data-label="Ingots">3</td>
-<td data-label="Needs">Str 8</td>
-<td data-label="Stats">Armor 8</td>
-<td data-label="Good for">A first helmet</td>
+<td data-label="Forging" class="s">2</td>
+<td data-label="Ingots" class="s">3</td>
+<td data-label="Needs" class="s">Str 8</td>
+<td data-label="Stats" class="s">Armor 8</td>
+<td data-label="Good for" class="s">A first helmet</td>
 </tr>
 <tr id="i-chainmail-gloves">
 <td><span class="nm"><img class="gi gi-items" src="icons/8bba7678b1352fe7.png" alt="" width="28" height="24" title="Chainmail Gloves"><span>Chainmail Gloves</span></span></td>
-<td data-label="Forging">10</td>
-<td data-label="Ingots">4</td>
-<td data-label="Needs">none</td>
-<td data-label="Stats">Armor 12</td>
+<td data-label="Forging" class="s">10</td>
+<td data-label="Ingots" class="s">4</td>
+<td data-label="Needs" class="s">none</td>
+<td data-label="Stats" class="s">Armor 12</td>
 <td data-label="Good for">Hands, where the quests give little before 15</td>
 </tr>
 <tr id="i-shield">
 <td>Shield</td>
-<td data-label="Forging">12</td>
-<td data-label="Ingots">5</td>
-<td data-label="Needs">Str 5</td>
-<td data-label="Stats">Armor 15</td>
-<td data-label="Good for">A first shield</td>
+<td data-label="Forging" class="s">12</td>
+<td data-label="Ingots" class="s">5</td>
+<td data-label="Needs" class="s">Str 5</td>
+<td data-label="Stats" class="s">Armor 15</td>
+<td data-label="Good for" class="s">A first shield</td>
 </tr>
 <tr id="i-steel-battle-helm">
 <td><span class="nm"><img class="gi gi-items" src="icons/49660115f6b11cd1.png" alt="" width="25" height="15" title="Steel Battle Helm"><span>Steel Battle Helm</span></span></td>
-<td data-label="Forging">15</td>
-<td data-label="Ingots">4</td>
+<td data-label="Forging" class="s">15</td>
+<td data-label="Ingots" class="s">4</td>
 <td data-label="Needs">Level 10, Str 7</td>
 <td data-label="Stats">+1 Str, armor 14</td>
-<td data-label="Good for">The steel set</td>
+<td data-label="Good for" class="s">The steel set</td>
 </tr>
 <tr id="i-chainmail-leggings">
 <td><span class="nm"><img class="gi gi-items" src="icons/5b1ef3cb499b510f.png" alt="" width="14" height="29" title="Chainmail Leggings"><span>Chainmail Leggings</span></span></td>
-<td data-label="Forging">16</td>
-<td data-label="Ingots">4</td>
-<td data-label="Needs">none</td>
-<td data-label="Stats">Armor 16</td>
+<td data-label="Forging" class="s">16</td>
+<td data-label="Ingots" class="s">4</td>
+<td data-label="Needs" class="s">none</td>
+<td data-label="Stats" class="s">Armor 16</td>
 <td data-label="Good for">Same armor as Shadow Leggings, without the +2 to all</td>
 </tr>
 <tr id="i-steel-belt">
 <td><span class="nm"><img class="gi gi-items" src="icons/813bd7ef5c748bb4.png" alt="" width="25" height="18" title="Steel Belt"><span>Steel Belt</span></span></td>
-<td data-label="Forging">17</td>
-<td data-label="Ingots">3</td>
+<td data-label="Forging" class="s">17</td>
+<td data-label="Ingots" class="s">3</td>
 <td data-label="Needs">Level 10, Str 7</td>
 <td data-label="Stats">+1 Str, armor 5</td>
-<td data-label="Good for">The steel set</td>
+<td data-label="Good for" class="s">The steel set</td>
 </tr>
 <tr id="i-chainmail">
 <td><span class="nm"><img class="gi gi-items" src="icons/0b366ebfbc3c941a.png" alt="" width="18" height="26" title="Chainmail"><span>Chainmail</span></span></td>
-<td data-label="Forging">18</td>
-<td data-label="Ingots">5</td>
-<td data-label="Needs">none</td>
-<td data-label="Stats">Armor 20</td>
+<td data-label="Forging" class="s">18</td>
+<td data-label="Ingots" class="s">5</td>
+<td data-label="Needs" class="s">none</td>
+<td data-label="Stats" class="s">Armor 20</td>
 <td data-label="Good for">Chest, against Triddle Shell Armor's 12</td>
 </tr>
 <tr id="i-war-axe">
 <td><span class="nm"><img class="gi gi-items" src="icons/68f40df2557e7398.png" alt="" width="29" height="16" title="War Axe"><span>War Axe</span></span></td>
-<td data-label="Forging">19</td>
-<td data-label="Ingots">2</td>
-<td data-label="Needs">no skill</td>
-<td data-label="Stats">9-44, delay 3</td>
+<td data-label="Forging" class="s">19</td>
+<td data-label="Ingots" class="s">2</td>
+<td data-label="Needs" class="s">no skill</td>
+<td data-label="Stats" class="s">9-44, delay 3</td>
 <td data-label="Good for">The hardest hit a new warrior can swing; Sword of the Island Guard is 7-18, delay 1.8</td>
 </tr>
 <tr id="i-steel-shield">
 <td><span class="nm"><img class="gi gi-items" src="icons/3d63fed026f9b656.png" alt="" width="30" height="23" title="Steel Shield"><span>Steel Shield</span></span></td>
-<td data-label="Forging">19</td>
-<td data-label="Ingots">7</td>
+<td data-label="Forging" class="s">19</td>
+<td data-label="Ingots" class="s">7</td>
 <td data-label="Needs">Level 8, Str 10</td>
-<td data-label="Stats">Armor 23</td>
-<td data-label="Good for"></td>
+<td data-label="Stats" class="s">Armor 23</td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-giant-axe">
 <td><span class="nm"><img class="gi gi-items" src="icons/e630521b1f6fc8f5.png" alt="" width="15" height="39" title="Giant Axe"><span>Giant Axe</span></span></td>
-<td data-label="Forging">20</td>
-<td data-label="Ingots">3</td>
-<td data-label="Needs">Axes 23</td>
+<td data-label="Forging" class="s">20</td>
+<td data-label="Ingots" class="s">3</td>
+<td data-label="Needs" class="s">Axes 23</td>
 <td data-label="Stats">19-41, delay 2.5</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-steel-bow">
 <td><span class="nm"><img class="gi gi-items" src="icons/8d251e61ca5290e3.png" alt="" width="26" height="26" title="Steel Bow"><span>Steel Bow</span></span></td>
-<td data-label="Forging">20</td>
-<td data-label="Ingots">2</td>
-<td data-label="Needs">Bows 40</td>
+<td data-label="Forging" class="s">20</td>
+<td data-label="Ingots" class="s">2</td>
+<td data-label="Needs" class="s">Bows 40</td>
 <td data-label="Stats">11-27, delay 1.25</td>
 <td data-label="Good for">An archer's bow for later, made of iron</td>
 </tr>
 <tr id="i-platemail">
 <td><span class="nm"><img class="gi gi-items" src="icons/1a68d1d31f176b80.png" alt="" width="30" height="21" title="Platemail"><span>Platemail</span></span></td>
-<td data-label="Forging">22</td>
-<td data-label="Ingots">6</td>
-<td data-label="Needs">Str 5</td>
-<td data-label="Stats">Armor 25</td>
-<td data-label="Good for"></td>
+<td data-label="Forging" class="s">22</td>
+<td data-label="Ingots" class="s">6</td>
+<td data-label="Needs" class="s">Str 5</td>
+<td data-label="Stats" class="s">Armor 25</td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-steel-boots">
 <td><span class="nm"><img class="gi gi-items" src="icons/f75866f2fbb80d22.png" alt="" width="24" height="25" title="Steel Boots"><span>Steel Boots</span></span></td>
-<td data-label="Forging">22</td>
-<td data-label="Ingots">6</td>
+<td data-label="Forging" class="s">22</td>
+<td data-label="Ingots" class="s">6</td>
 <td data-label="Needs">Level 10, Str 7</td>
 <td data-label="Stats">+1 Str, armor 4</td>
-<td data-label="Good for">The steel set</td>
+<td data-label="Good for" class="s">The steel set</td>
 </tr>
 <tr id="i-rugged-plate">
 <td><span class="nm"><img class="gi gi-items" src="icons/3a45f0b81504d599.png" alt="" width="32" height="34" title="Rugged Plate"><span>Rugged Plate</span></span></td>
-<td data-label="Forging">23</td>
-<td data-label="Ingots">6</td>
-<td data-label="Needs">Level 10</td>
-<td data-label="Stats">Armor 28</td>
+<td data-label="Forging" class="s">23</td>
+<td data-label="Ingots" class="s">6</td>
+<td data-label="Needs" class="s">Level 10</td>
+<td data-label="Stats" class="s">Armor 28</td>
 <td data-label="Good for">Chest; Worn Guard Halfplate (level 15) has 22 with +2 Str +2 Dex</td>
 </tr>
 <tr id="i-steel-gauntlets">
 <td><span class="nm"><img class="gi gi-items" src="icons/c20add206775672f.png" alt="" width="29" height="27" title="Steel Gauntlets"><span>Steel Gauntlets</span></span></td>
-<td data-label="Forging">23</td>
-<td data-label="Ingots">6</td>
+<td data-label="Forging" class="s">23</td>
+<td data-label="Ingots" class="s">6</td>
 <td data-label="Needs">Level 10, Str 7</td>
 <td data-label="Stats">+1 Str, armor 16</td>
-<td data-label="Good for">The steel set</td>
+<td data-label="Good for" class="s">The steel set</td>
 </tr>
 <tr id="i-broadsword">
 <td>Broadsword</td>
-<td data-label="Forging">24</td>
-<td data-label="Ingots">2</td>
+<td data-label="Forging" class="s">24</td>
+<td data-label="Ingots" class="s">2</td>
 <td data-label="Needs">Large Blades 20</td>
 <td data-label="Stats">12-27, delay 1.75</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-steel-plate-leggings">
 <td><span class="nm"><img class="gi gi-items" src="icons/3e6689c1d22f8eb3.png" alt="" width="23" height="33" title="Steel Plate Leggings"><span>Steel Plate Leggings</span></span></td>
-<td data-label="Forging">27</td>
-<td data-label="Ingots">8</td>
+<td data-label="Forging" class="s">27</td>
+<td data-label="Ingots" class="s">8</td>
 <td data-label="Needs">Level 10, Str 7</td>
 <td data-label="Stats">+1 Str, armor 25</td>
-<td data-label="Good for">The steel set</td>
+<td data-label="Good for" class="s">The steel set</td>
 </tr>
 <tr id="i-steel-platemail">
 <td><span class="nm"><img class="gi gi-items" src="icons/ba1b33aefbeed6f0.png" alt="" width="32" height="33" title="Steel Platemail"><span>Steel Platemail</span></span></td>
-<td data-label="Forging">30</td>
-<td data-label="Ingots">10</td>
+<td data-label="Forging" class="s">30</td>
+<td data-label="Ingots" class="s">10</td>
 <td data-label="Needs">Level 10, Str 7</td>
 <td data-label="Stats">+1 Str, armor 29</td>
-<td data-label="Good for">The steel set</td>
+<td data-label="Good for" class="s">The steel set</td>
 </tr>
 <tr id="i-double-axe">
 <td><span class="nm"><img class="gi gi-items" src="icons/1509315eacaa40d8.png" alt="" width="38" height="24" title="Double Axe"><span>Double Axe</span></span></td>
-<td data-label="Forging">37</td>
-<td data-label="Ingots">5</td>
-<td data-label="Needs">Axes 30</td>
+<td data-label="Forging" class="s">37</td>
+<td data-label="Ingots" class="s">5</td>
+<td data-label="Needs" class="s">Axes 30</td>
 <td data-label="Stats">33-50, delay 2.5</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-greatsword">
 <td><span class="nm"><img class="gi gi-items" src="icons/9a9042d5ef569300.png" alt="" width="44" height="23" title="Greatsword"><span>Greatsword</span></span></td>
-<td data-label="Forging">38</td>
-<td data-label="Ingots">5</td>
+<td data-label="Forging" class="s">38</td>
+<td data-label="Ingots" class="s">5</td>
 <td data-label="Needs">Large Blades 19</td>
 <td data-label="Stats">21-37, delay 2.5</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 </tbody>
 </table></div>
@@ -418,53 +417,53 @@ the guidebook.</p>
 </thead>
 <tbody>
 <tr>
-<td>0 to 5</td>
+<td data-label="Carpentry skill">0 to 5</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/d34ab90ac413202a.png" alt="" width="22" height="22" title="Torch">Torch</td>
-<td data-label="Needs">1 Log</td>
-<td data-label="Figure per piece">5,255</td>
+<td data-label="Needs" class="s">1 Log</td>
+<td data-label="Figure per piece" class="s">5,255</td>
 <td data-label="Why">Four times what Arrows give per log (3 logs, 4,158). Make arrows when you need arrows</td>
 </tr>
 <tr>
-<td>5 to 10</td>
-<td data-label="Make">Small Crate</td>
-<td data-label="Needs">1 Plank</td>
-<td data-label="Figure per piece">6,275</td>
+<td data-label="Carpentry skill">5 to 10</td>
+<td data-label="Make" class="s">Small Crate</td>
+<td data-label="Needs" class="s">1 Plank</td>
+<td data-label="Figure per piece" class="s">6,275</td>
 <td data-label="Why">An 8-slot box each time; the first plank recipe</td>
 </tr>
 <tr>
-<td>10 to 14</td>
+<td data-label="Carpentry skill">10 to 14</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/0a36850d1dc6f551.png" alt="" width="15" height="14" title="Music Box">Music Box (10)</td>
-<td data-label="Needs">1 Plank</td>
-<td data-label="Figure per piece">6,275</td>
+<td data-label="Needs" class="s">1 Plank</td>
+<td data-label="Figure per piece" class="s">6,275</td>
 <td data-label="Why">Same figure, also 8 slots</td>
 </tr>
 <tr>
-<td>14 on</td>
+<td data-label="Carpentry skill">14 on</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/b4cb32a90c2e7443.png" alt="" width="37" height="29" title="Farm Scythe">Farm Scythe (14)</td>
-<td data-label="Needs">1 Plank</td>
-<td data-label="Figure per piece">6,875</td>
+<td data-label="Needs" class="s">1 Plank</td>
+<td data-label="Figure per piece" class="s">6,875</td>
 <td data-label="Why">The best plain-plank figure. Footchest (19) gives 6,275 and is a 12-slot box</td>
 </tr>
 <tr>
-<td>25 to 33, with Fine Wood</td>
+<td data-label="Carpentry skill">25 to 33, with Fine Wood</td>
 <td data-label="Make">Keen Club or Heavy Foraging Stick (25), Alchemist's Mortar (27)</td>
 <td data-label="Needs">2 Fine Wood Plank</td>
-<td data-label="Figure per piece">4,156 to 4,456</td>
+<td data-label="Figure per piece" class="s">4,156 to 4,456</td>
 <td data-label="Why">Needs Lumberjacking 30. The best use of Fine Wood; per plank, the Farm Scythe teaches more</td>
 </tr>
 <tr>
-<td>33 on, with Heartwood</td>
-<td data-label="Make">Fine Club (33)</td>
+<td data-label="Carpentry skill">33 on, with Heartwood</td>
+<td data-label="Make" class="s">Fine Club (33)</td>
 <td data-label="Needs">2 Heartwood Plank</td>
-<td data-label="Figure per piece">4,940</td>
+<td data-label="Figure per piece" class="s">4,940</td>
 <td data-label="Why">Lumberjacking 45 and an Obelisk</td>
 </tr>
 <tr>
-<td>50, with Fine Wood</td>
+<td data-label="Carpentry skill">50, with Fine Wood</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/0906e8b24e9072c7.png" alt="" width="40" height="19" title="Lobster Trap">Lobster Trap</td>
 <td data-label="Needs">2 Fine Wood Plank</td>
-<td data-label="Figure per piece">5,500</td>
-<td data-label="Why">Tides of Fate</td>
+<td data-label="Figure per piece" class="s">5,500</td>
+<td data-label="Why" class="s">Tides of Fate</td>
 </tr>
 </tbody>
 </table></div>
@@ -485,163 +484,163 @@ The ladder takes about 1,330 logs and planks to skill 25.</p>
 <tbody>
 <tr id="i-arrows-bolts">
 <td><span class="nm"><img class="gi gi-items" src="icons/01cfd40515044c46.png" alt="" width="16" height="27" title="Arrows"><span>Arrows, Bolts</span></span></td>
-<td data-label="Carpentry">0</td>
-<td data-label="Needs to make">3 Logs</td>
-<td data-label="Needs to use">none</td>
-<td data-label="Stats">Damage +1</td>
-<td data-label="Good for">Every archer</td>
+<td data-label="Carpentry" class="s">0</td>
+<td data-label="Needs to make" class="s">3 Logs</td>
+<td data-label="Needs to use" class="s">none</td>
+<td data-label="Stats" class="s">Damage +1</td>
+<td data-label="Good for" class="s">Every archer</td>
 </tr>
 <tr id="i-short-bow">
 <td><span class="nm"><img class="gi gi-items" src="icons/2cca748661b3cd04.png" alt="" width="22" height="22" title="Short Bow"><span>Short Bow</span></span></td>
-<td data-label="Carpentry">11</td>
-<td data-label="Needs to make">2 Planks</td>
-<td data-label="Needs to use">no skill</td>
+<td data-label="Carpentry" class="s">11</td>
+<td data-label="Needs to make" class="s">2 Planks</td>
+<td data-label="Needs to use" class="s">no skill</td>
 <td data-label="Stats">4-14, delay 1.75</td>
 <td data-label="Good for">Weaker than the Island Archers Bow (5-15, delay 1.5)</td>
 </tr>
 <tr id="i-battle-staff">
 <td>Battle Staff</td>
-<td data-label="Carpentry">12</td>
-<td data-label="Needs to make">3 Planks</td>
-<td data-label="Needs to use">no skill</td>
+<td data-label="Carpentry" class="s">12</td>
+<td data-label="Needs to make" class="s">3 Planks</td>
+<td data-label="Needs to use" class="s">no skill</td>
 <td data-label="Stats">2-14, delay 1.5</td>
 <td data-label="Good for">A first polearm</td>
 </tr>
 <tr id="i-elfin-arrows">
 <td><span class="nm"><img class="gi gi-items" src="icons/8dcf1ada4d019cf5.png" alt="" width="32" height="24" title="Elfin Arrows"><span>Elfin Arrows</span></span></td>
-<td data-label="Carpentry">14</td>
+<td data-label="Carpentry" class="s">14</td>
 <td data-label="Needs to make">3 Enchanted Wood Planks</td>
-<td data-label="Needs to use">none</td>
+<td data-label="Needs to use" class="s">none</td>
 <td data-label="Stats">Damage 5, +20 Archery</td>
 <td data-label="Good for">The planks must be enchanted with the Enchant Wood spell</td>
 </tr>
 <tr id="i-aspirants-staff">
 <td><span class="nm"><img class="gi gi-items" src="icons/6116eb0ae15a6064.png" alt="" width="45" height="25" title="Aspirants Staff"><span>Aspirants Staff</span></span></td>
-<td data-label="Carpentry">17</td>
+<td data-label="Carpentry" class="s">17</td>
 <td data-label="Needs to make">6 Enchanted Wood Planks</td>
 <td data-label="Needs to use">Mage Weapons 10, Int 15</td>
-<td data-label="Stats">+3 Int</td>
+<td data-label="Stats" class="s">+3 Int</td>
 <td data-label="Good for">A mage's first crafted staff</td>
 </tr>
 <tr id="i-wooden-bow">
 <td><span class="nm"><img class="gi gi-items" src="icons/c2700b0885544a9e.png" alt="" width="26" height="26" title="Wooden Bow"><span>Wooden Bow</span></span></td>
-<td data-label="Carpentry">18</td>
-<td data-label="Needs to make">3 Planks</td>
-<td data-label="Needs to use">Bows 5</td>
-<td data-label="Stats">2-17, delay 1</td>
+<td data-label="Carpentry" class="s">18</td>
+<td data-label="Needs to make" class="s">3 Planks</td>
+<td data-label="Needs to use" class="s">Bows 5</td>
+<td data-label="Stats" class="s">2-17, delay 1</td>
 <td data-label="Good for">The fastest early bow</td>
 </tr>
 <tr id="i-light-crossbow">
 <td><span class="nm"><img class="gi gi-items" src="icons/bee0b375b03466ce.png" alt="" width="20" height="17" title="Light Crossbow"><span>Light Crossbow</span></span></td>
-<td data-label="Carpentry">19</td>
-<td data-label="Needs to make">4 Planks</td>
-<td data-label="Needs to use">no skill</td>
+<td data-label="Carpentry" class="s">19</td>
+<td data-label="Needs to make" class="s">4 Planks</td>
+<td data-label="Needs to use" class="s">no skill</td>
 <td data-label="Stats">4-11, delay 1.5</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-fancy-bow">
 <td><span class="nm"><img class="gi gi-items" src="icons/db108d44b0fcda31.png" alt="" width="28" height="28" title="Fancy Bow"><span>Fancy Bow</span></span></td>
-<td data-label="Carpentry">20</td>
-<td data-label="Needs to make">5 Planks</td>
-<td data-label="Needs to use">Bows 15</td>
+<td data-label="Carpentry" class="s">20</td>
+<td data-label="Needs to make" class="s">5 Planks</td>
+<td data-label="Needs to use" class="s">Bows 15</td>
 <td data-label="Stats">7-22, delay 1.45</td>
 <td data-label="Good for">The bow for Bows 15 to 25</td>
 </tr>
 <tr id="i-oak-bow">
 <td><span class="nm"><img class="gi gi-items" src="icons/aa228672a722e5d8.png" alt="" width="29" height="29" title="Oak Bow"><span>Oak Bow</span></span></td>
-<td data-label="Carpentry">21</td>
-<td data-label="Needs to make">7 Planks</td>
-<td data-label="Needs to use">Bows 25</td>
+<td data-label="Carpentry" class="s">21</td>
+<td data-label="Needs to make" class="s">7 Planks</td>
+<td data-label="Needs to use" class="s">Bows 25</td>
 <td data-label="Stats">8-33, delay 1.75</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-broadhead-arrows">
 <td><span class="nm"><img class="gi gi-items" src="icons/082b3a90bc6b4f3b.png" alt="" width="30" height="16" title="Broadhead Arrows"><span>Broadhead Arrows</span></span></td>
-<td data-label="Carpentry">21</td>
+<td data-label="Carpentry" class="s">21</td>
 <td data-label="Needs to make">3 Enchanted Wood Planks</td>
-<td data-label="Needs to use">none</td>
+<td data-label="Needs to use" class="s">none</td>
 <td data-label="Stats">Damage 5, extra blunt damage</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-prestidigitators-wand">
 <td><span class="nm"><img class="gi gi-items" src="icons/b9d3f2d54b6fed45.png" alt="" width="33" height="16" title="Prestidigitators Wand"><span>Prestidigitators Wand</span></span></td>
-<td data-label="Carpentry">22</td>
+<td data-label="Carpentry" class="s">22</td>
 <td data-label="Needs to make">10 Enchanted Wood Planks</td>
 <td data-label="Needs to use">Mage Weapons 15, Int 15</td>
 <td data-label="Stats">+1 Int, +25 health</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-pole-axe">
 <td><span class="nm"><img class="gi gi-items" src="icons/262f1c2f79c66d49.png" alt="" width="9" height="41" title="Pole Axe"><span>Pole Axe</span></span></td>
-<td data-label="Carpentry">22</td>
-<td data-label="Needs to make">8 Planks</td>
-<td data-label="Needs to use">Axes 16</td>
+<td data-label="Carpentry" class="s">22</td>
+<td data-label="Needs to make" class="s">8 Planks</td>
+<td data-label="Needs to use" class="s">Axes 16</td>
 <td data-label="Stats">15-36, delay 2.5</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-crossbow">
 <td><span class="nm"><img class="gi gi-items" src="icons/44626873faf077b5.png" alt="" width="25" height="25" title="Crossbow"><span>Crossbow</span></span></td>
-<td data-label="Carpentry">23</td>
-<td data-label="Needs to make">7 Planks</td>
-<td data-label="Needs to use">Crossbows 10</td>
+<td data-label="Carpentry" class="s">23</td>
+<td data-label="Needs to make" class="s">7 Planks</td>
+<td data-label="Needs to use" class="s">Crossbows 10</td>
 <td data-label="Stats">7-26, delay 1.85</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-brown-shield">
 <td><span class="nm"><img class="gi gi-items" src="icons/4fed87923dd39c72.png" alt="" width="27" height="21" title="Brown Shield"><span>Brown Shield</span></span></td>
-<td data-label="Carpentry">23</td>
-<td data-label="Needs to make">4 Planks</td>
-<td data-label="Needs to use">none</td>
-<td data-label="Stats">Armor 15</td>
+<td data-label="Carpentry" class="s">23</td>
+<td data-label="Needs to make" class="s">4 Planks</td>
+<td data-label="Needs to use" class="s">none</td>
+<td data-label="Stats" class="s">Armor 15</td>
 <td data-label="Good for">The same armor as the iron Shield</td>
 </tr>
 <tr id="i-glaive">
 <td><span class="nm"><img class="gi gi-items" src="icons/7563e1c8e71021d8.png" alt="" width="47" height="24" title="Glaive"><span>Glaive</span></span></td>
-<td data-label="Carpentry">24</td>
-<td data-label="Needs to make">10 Planks</td>
-<td data-label="Needs to use">Polearms 11</td>
-<td data-label="Stats">15-34, delay 3</td>
+<td data-label="Carpentry" class="s">24</td>
+<td data-label="Needs to make" class="s">10 Planks</td>
+<td data-label="Needs to use" class="s">Polearms 11</td>
+<td data-label="Stats" class="s">15-34, delay 3</td>
 <td data-label="Good for">Island Guard Lance is 7-20, delay 1.95</td>
 </tr>
 <tr id="i-heavy-crossbow">
 <td><span class="nm"><img class="gi gi-items" src="icons/330b5a9d6e306c88.png" alt="" width="33" height="28" title="Heavy Crossbow"><span>Heavy Crossbow</span></span></td>
-<td data-label="Carpentry">25</td>
-<td data-label="Needs to make">12 Planks</td>
-<td data-label="Needs to use">Crossbows 25</td>
+<td data-label="Carpentry" class="s">25</td>
+<td data-label="Needs to make" class="s">12 Planks</td>
+<td data-label="Needs to use" class="s">Crossbows 25</td>
 <td data-label="Stats">12-47, delay 2.5</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-keen-wooden-bow">
 <td>Keen Wooden Bow</td>
-<td data-label="Carpentry">26</td>
+<td data-label="Carpentry" class="s">26</td>
 <td data-label="Needs to make">3 Fine Wood Planks</td>
-<td data-label="Needs to use">Bows 22</td>
+<td data-label="Needs to use" class="s">Bows 22</td>
 <td data-label="Stats">7-25, delay 1.7</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-piercing-arrows">
 <td><span class="nm"><img class="gi gi-items" src="icons/a510e940face2ce7.png" alt="" width="19" height="14" title="Piercing Arrows"><span>Piercing Arrows</span></span></td>
-<td data-label="Carpentry">26</td>
+<td data-label="Carpentry" class="s">26</td>
 <td data-label="Needs to make">3 Enchanted Wood Planks</td>
-<td data-label="Needs to use">none</td>
+<td data-label="Needs to use" class="s">none</td>
 <td data-label="Stats">Damage 6, extra pierce damage</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-conjurering-staff">
 <td><span class="nm"><img class="gi gi-items" src="icons/4477a2ddd5e898c5.png" alt="" width="44" height="24" title="Conjurering Staff"><span>Conjurering Staff</span></span></td>
-<td data-label="Carpentry">33</td>
+<td data-label="Carpentry" class="s">33</td>
 <td data-label="Needs to make">10 Enchanted Fine Wood</td>
 <td data-label="Needs to use">Mage Weapons 17, Int 25</td>
-<td data-label="Stats">+2 Int +2 Con</td>
-<td data-label="Good for"></td>
+<td data-label="Stats" class="s">+2 Int +2 Con</td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-lance">
 <td><span class="nm"><img class="gi gi-items" src="icons/7dc48c5ae6b3098b.png" alt="" width="48" height="24" title="Lance"><span>Lance</span></span></td>
-<td data-label="Carpentry">41</td>
-<td data-label="Needs to make">12 Planks</td>
-<td data-label="Needs to use">Polearms 15</td>
-<td data-label="Stats">19-40, delay 3</td>
-<td data-label="Good for"></td>
+<td data-label="Carpentry" class="s">41</td>
+<td data-label="Needs to make" class="s">12 Planks</td>
+<td data-label="Needs to use" class="s">Polearms 15</td>
+<td data-label="Stats" class="s">19-40, delay 3</td>
+<td data-label="Good for" class="s"></td>
 </tr>
 </tbody>
 </table></div>
@@ -663,149 +662,149 @@ Greater Heartwood weapons, boat repair kits (45, 70, 90) and the mage staves up 
 <tbody>
 <tr id="i-small-crate">
 <td>Small Crate</td>
-<td data-label="Carpentry">5</td>
-<td data-label="Needs">1 Plank</td>
-<td data-label="Slots">8</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Carpentry" class="s">5</td>
+<td data-label="Needs" class="s">1 Plank</td>
+<td data-label="Slots" class="s">8</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-music-box">
 <td><span class="nm"><img class="gi gi-items" src="icons/0a36850d1dc6f551.png" alt="" width="15" height="14" title="Music Box"><span>Music Box</span></span></td>
-<td data-label="Carpentry">10</td>
-<td data-label="Needs">1 Plank</td>
-<td data-label="Slots">8</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Carpentry" class="s">10</td>
+<td data-label="Needs" class="s">1 Plank</td>
+<td data-label="Slots" class="s">8</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-footchest">
 <td>Footchest</td>
-<td data-label="Carpentry">19</td>
-<td data-label="Needs">1 Plank</td>
-<td data-label="Slots">12</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Carpentry" class="s">19</td>
+<td data-label="Needs" class="s">1 Plank</td>
+<td data-label="Slots" class="s">12</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-chest">
 <td>Chest</td>
-<td data-label="Carpentry">24</td>
-<td data-label="Needs">2 Planks</td>
-<td data-label="Slots">16</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Carpentry" class="s">24</td>
+<td data-label="Needs" class="s">2 Planks</td>
+<td data-label="Slots" class="s">16</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-tool-chest">
 <td><span class="nm"><img class="gi gi-items" src="icons/8eda5e603695148d.png" alt="" width="25" height="23" title="Tool Chest"><span>Tool Chest</span></span></td>
-<td data-label="Carpentry">26</td>
-<td data-label="Needs">6 Planks</td>
-<td data-label="Slots">16</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Carpentry" class="s">26</td>
+<td data-label="Needs" class="s">6 Planks</td>
+<td data-label="Slots" class="s">16</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-storage-crate">
 <td><span class="nm"><img class="gi gi-items" src="icons/6a4928b4097bd5ef.png" alt="" width="40" height="39" title="Storage Crate"><span>Storage Crate</span></span></td>
-<td data-label="Carpentry">35</td>
+<td data-label="Carpentry" class="s">35</td>
 <td data-label="Needs">8 Fine Wood Planks</td>
-<td data-label="Slots">24</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Slots" class="s">24</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-jewelry-case">
 <td><span class="nm"><img class="gi gi-items" src="icons/64b27405e19c9110.png" alt="" width="25" height="23" title="Jewelry Case"><span>Jewelry Case</span></span></td>
-<td data-label="Carpentry">40</td>
+<td data-label="Carpentry" class="s">40</td>
 <td data-label="Needs">6 Enchanted Heartwood</td>
-<td data-label="Slots">24</td>
-<td data-label="Holds">Jewelry</td>
+<td data-label="Slots" class="s">24</td>
+<td data-label="Holds" class="s">Jewelry</td>
 </tr>
 <tr id="i-scroll-case">
 <td><span class="nm"><img class="gi gi-items" src="icons/b0edeee31a0c26e5.png" alt="" width="33" height="35" title="Scroll Case"><span>Scroll Case</span></span></td>
-<td data-label="Carpentry">43</td>
+<td data-label="Carpentry" class="s">43</td>
 <td data-label="Needs">8 Enchanted Heartwood</td>
-<td data-label="Slots">24</td>
-<td data-label="Holds">Scrolls</td>
+<td data-label="Slots" class="s">24</td>
+<td data-label="Holds" class="s">Scrolls</td>
 </tr>
 <tr id="i-weapons-cabinet">
 <td><span class="nm"><img class="gi gi-items" src="icons/6a4928b4097bd5ef.png" alt="" width="40" height="39" title="Weapons Cabinet"><span>Weapons Cabinet</span></span></td>
-<td data-label="Carpentry">45</td>
-<td data-label="Needs">14 Planks</td>
-<td data-label="Slots">64</td>
-<td data-label="Holds">Melee weapons</td>
+<td data-label="Carpentry" class="s">45</td>
+<td data-label="Needs" class="s">14 Planks</td>
+<td data-label="Slots" class="s">64</td>
+<td data-label="Holds" class="s">Melee weapons</td>
 </tr>
 <tr id="i-missile-weapons-cabinet">
 <td><span class="nm"><img class="gi gi-items" src="icons/4249d957afc797d6.png" alt="" width="20" height="40" title="Missile Weapons Cabinet"><span>Missile Weapons Cabinet</span></span></td>
-<td data-label="Carpentry">47</td>
-<td data-label="Needs">14 Planks</td>
-<td data-label="Slots">64</td>
+<td data-label="Carpentry" class="s">47</td>
+<td data-label="Needs" class="s">14 Planks</td>
+<td data-label="Slots" class="s">64</td>
 <td data-label="Holds">Ranged weapons (Talazar's Revenge)</td>
 </tr>
 <tr id="i-wooden-trunk">
 <td><span class="nm"><img class="gi gi-items" src="icons/d6f164e52961ba9c.png" alt="" width="27" height="28" title="Wooden Trunk"><span>Wooden Trunk</span></span></td>
-<td data-label="Carpentry">60</td>
+<td data-label="Carpentry" class="s">60</td>
 <td data-label="Needs">8 Enchanted Heartwood</td>
-<td data-label="Slots">16</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Slots" class="s">16</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-alchemy-chest">
 <td><span class="nm"><img class="gi gi-items" src="icons/64b27405e19c9110.png" alt="" width="25" height="23" title="Alchemy Chest"><span>Alchemy Chest</span></span></td>
-<td data-label="Carpentry">64</td>
+<td data-label="Carpentry" class="s">64</td>
 <td data-label="Needs">6 Enchanted Heartwood</td>
-<td data-label="Slots">64</td>
+<td data-label="Slots" class="s">64</td>
 <td data-label="Holds">Alchemy items, half weight (Talazar's Revenge)</td>
 </tr>
 <tr id="i-scholar-s-trunk">
 <td><span class="nm"><img class="gi gi-items" src="icons/a080784da4a7b532.png" alt="" width="27" height="26" title="Scholar&#x27;s Trunk"><span>Scholar's Trunk</span></span></td>
-<td data-label="Carpentry">69</td>
+<td data-label="Carpentry" class="s">69</td>
 <td data-label="Needs">15 Enchanted Greater Heartwood</td>
-<td data-label="Slots">48</td>
-<td data-label="Holds">Scrolls</td>
+<td data-label="Slots" class="s">48</td>
+<td data-label="Holds" class="s">Scrolls</td>
 </tr>
 <tr id="i-glowing-storage-crate">
 <td><span class="nm"><img class="gi gi-items" src="icons/6a4928b4097bd5ef.png" alt="" width="40" height="39" title="Glowing Storage Crate"><span>Glowing Storage Crate</span></span></td>
-<td data-label="Carpentry">70</td>
+<td data-label="Carpentry" class="s">70</td>
 <td data-label="Needs">3 Greater Heartwood Planks</td>
-<td data-label="Slots">32</td>
+<td data-label="Slots" class="s">32</td>
 <td data-label="Holds">Anything, a quarter of the weight</td>
 </tr>
 <tr id="i-glowing-jewelry-case">
 <td><span class="nm"><img class="gi gi-items" src="icons/64b27405e19c9110.png" alt="" width="25" height="23" title="Glowing Jewelry Case"><span>Glowing Jewelry Case</span></span></td>
-<td data-label="Carpentry">70</td>
+<td data-label="Carpentry" class="s">70</td>
 <td data-label="Needs">1 Enchanted Greater Heartwood</td>
-<td data-label="Slots">64</td>
-<td data-label="Holds">Jewelry</td>
+<td data-label="Slots" class="s">64</td>
+<td data-label="Holds" class="s">Jewelry</td>
 </tr>
 <tr id="i-treasure-hunter-s-chest">
 <td><span class="nm"><img class="gi gi-items" src="icons/87ddfe7a2e305892.png" alt="" width="33" height="28" title="Treasure Hunter&#x27;s Chest"><span>Treasure Hunter's Chest</span></span></td>
-<td data-label="Carpentry">75</td>
+<td data-label="Carpentry" class="s">75</td>
 <td data-label="Needs">75 Enchanted Greater Heartwood</td>
-<td data-label="Slots">64</td>
+<td data-label="Slots" class="s">64</td>
 <td data-label="Holds">Scrolls and maps</td>
 </tr>
 <tr id="i-feather-box">
 <td><span class="nm"><img class="gi gi-items" src="icons/b0e8fe4fe2ab2153.png" alt="" width="17" height="17" title="Feather Box"><span>Feather Box</span></span></td>
-<td data-label="Carpentry">82</td>
+<td data-label="Carpentry" class="s">82</td>
 <td data-label="Needs">10 Fine Wood Planks</td>
-<td data-label="Slots">12</td>
+<td data-label="Slots" class="s">12</td>
 <td data-label="Holds">Anything, a quarter of the weight</td>
 </tr>
 <tr id="i-armor-cabinet">
 <td><span class="nm"><img class="gi gi-items" src="icons/f666b3f744b065b7.png" alt="" width="40" height="33" title="Armor Cabinet"><span>Armor Cabinet</span></span></td>
-<td data-label="Carpentry">86</td>
+<td data-label="Carpentry" class="s">86</td>
 <td data-label="Needs">9 Enchanted Greater Heartwood</td>
-<td data-label="Slots">64</td>
+<td data-label="Slots" class="s">64</td>
 <td data-label="Holds">Armor (Talazar's Revenge)</td>
 </tr>
 <tr id="i-head-case">
 <td><span class="nm"><img class="gi gi-items" src="icons/4ba096f4e2a26d45.png" alt="" width="36" height="29" title="Head Case"><span>Head Case</span></span></td>
-<td data-label="Carpentry">90</td>
+<td data-label="Carpentry" class="s">90</td>
 <td data-label="Needs">10 Greater Heartwood Planks</td>
-<td data-label="Slots">128</td>
-<td data-label="Holds">Player heads</td>
+<td data-label="Slots" class="s">128</td>
+<td data-label="Holds" class="s">Player heads</td>
 </tr>
 <tr id="i-all-weapons-cabinet">
 <td><span class="nm"><img class="gi gi-items" src="icons/22f194fdb8095a68.png" alt="" width="32" height="29" title="All Weapons Cabinet"><span>All Weapons Cabinet</span></span></td>
-<td data-label="Carpentry">92</td>
+<td data-label="Carpentry" class="s">92</td>
 <td data-label="Needs">10 Enchanted Greater Heartwood</td>
-<td data-label="Slots">64</td>
+<td data-label="Slots" class="s">64</td>
 <td data-label="Holds">All weapons (Talazar's Revenge)</td>
 </tr>
 <tr id="i-cannon-ball-sail-and-cannon-chests">
 <td>Cannon Ball, Sail and Cannon Chests</td>
-<td data-label="Carpentry">97, 98, 99</td>
+<td data-label="Carpentry" class="s">97, 98, 99</td>
 <td data-label="Needs">10, 15, 20 Heartwood Planks</td>
-<td data-label="Slots">16 each</td>
+<td data-label="Slots" class="s">16 each</td>
 <td data-label="Holds">Ship's gear, half weight (Tides of Fate)</td>
 </tr>
 </tbody>
@@ -823,7 +822,7 @@ Crate that Valinor's Farming trainer gives away is a skill 35 recipe of Fine Woo
 </tr>
 </thead>
 <tbody>
-<tr id="q-carpenter-training" class="has-pr"><td>Carpenter Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer">AE Guides</a></span></td><td data-label="Where">The Carpentry Trainer, Valinor (753,116)</td><td data-label="What">Bring 10 Logs, 10 Planks, 20 Arrows, a Mixing Bowl (Carpentry 2), a Mixing Spoon (4), then kill the Goblin Carpenter at Lanore</td><td data-label="Gives">Axe, saw, tools and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps</td></tr><tr class="pr"><td colspan="4"><details><summary>11 pictures of Carpenter Training</summary><div class="pics"><a class="pic" href="img/ac24c50021459.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Lumber Jack Axe"><img loading="lazy" src="img/ac24c50021459.t.webp" alt=""><span>Lumber Jack Axe</span><i>AE</i></a><a class="pic" href="img/a7df7ee80b1bf.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Saw"><img loading="lazy" src="img/a7df7ee80b1bf.t.webp" alt=""><span>Saw</span><i>AE</i></a><a class="pic" href="img/a00c407dc0d50.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Carpenters Tools"><img loading="lazy" src="img/a00c407dc0d50.t.webp" alt=""><span>Carpenters Tools</span><i>AE</i></a><a class="pic" href="img/a70b58730d04f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Carpenter Guidebook"><img loading="lazy" src="img/a70b58730d04f.t.webp" alt=""><span>Carpenter Guidebook</span><i>AE</i></a><a class="pic" href="img/a507a038385ac.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Carpentry Trainer"><img loading="lazy" src="img/a507a038385ac.t.webp" alt=""><span>Carpentry Trainer</span><i>AE</i></a><a class="pic" href="img/a8d76bcd03285.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Plank"><img loading="lazy" src="img/a8d76bcd03285.t.webp" alt=""><span>Plank</span><i>AE</i></a><a class="pic" href="img/a501c70eed4f0.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Arrows"><img loading="lazy" src="img/a501c70eed4f0.t.webp" alt=""><span>Arrows</span><i>AE</i></a><a class="pic" href="img/a419e83164569.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Mixing Bowl"><img loading="lazy" src="img/a419e83164569.t.webp" alt=""><span>Mixing Bowl</span><i>AE</i></a><a class="pic" href="img/a14081aad136a.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Mixing Spoon"><img loading="lazy" src="img/a14081aad136a.t.webp" alt=""><span>Mixing Spoon</span><i>AE</i></a><a class="pic" href="img/a817fb6c477ba.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Goblin Carpenter"><img loading="lazy" src="img/a817fb6c477ba.t.webp" alt=""><span>Goblin Carpenter</span><i>AE</i></a><a class="pic" href="img/aad9fd70bdc6e.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Map of the location of Goblin Carpenter"><img loading="lazy" src="img/aad9fd70bdc6e.t.webp" alt=""><span>Map of the location of Goblin Carpenter</span><i>AE</i></a></div></details></td></tr>
+<tr id="q-carpenter-training" class="has-pr"><td>Carpenter Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer">AE Guides</a></span></td><td data-label="Where">The Carpentry Trainer, Valinor (753,116)</td><td data-label="What">Bring 10 Logs, 10 Planks, 20 Arrows, a Mixing Bowl (Carpentry 2), a Mixing Spoon (4), then kill the Goblin Carpenter in the sewers under Lanore</td><td data-label="Gives">Axe, saw, tools and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps</td></tr><tr class="pr"><td colspan="4"><details><summary>11 pictures of Carpenter Training</summary><div class="pics"><a class="pic" href="img/ac24c50021459.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Lumber Jack Axe"><img loading="lazy" src="img/ac24c50021459.t.webp" alt=""><span>Lumber Jack Axe</span><i>AE</i></a><a class="pic" href="img/a7df7ee80b1bf.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Saw"><img loading="lazy" src="img/a7df7ee80b1bf.t.webp" alt=""><span>Saw</span><i>AE</i></a><a class="pic" href="img/a00c407dc0d50.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Carpenters Tools"><img loading="lazy" src="img/a00c407dc0d50.t.webp" alt=""><span>Carpenters Tools</span><i>AE</i></a><a class="pic" href="img/a70b58730d04f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Carpenter Guidebook"><img loading="lazy" src="img/a70b58730d04f.t.webp" alt=""><span>Carpenter Guidebook</span><i>AE</i></a><a class="pic" href="img/a507a038385ac.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Carpentry Trainer"><img loading="lazy" src="img/a507a038385ac.t.webp" alt=""><span>Carpentry Trainer</span><i>AE</i></a><a class="pic" href="img/a8d76bcd03285.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Plank"><img loading="lazy" src="img/a8d76bcd03285.t.webp" alt=""><span>Plank</span><i>AE</i></a><a class="pic" href="img/a501c70eed4f0.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Arrows"><img loading="lazy" src="img/a501c70eed4f0.t.webp" alt=""><span>Arrows</span><i>AE</i></a><a class="pic" href="img/a419e83164569.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Mixing Bowl"><img loading="lazy" src="img/a419e83164569.t.webp" alt=""><span>Mixing Bowl</span><i>AE</i></a><a class="pic" href="img/a14081aad136a.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Mixing Spoon"><img loading="lazy" src="img/a14081aad136a.t.webp" alt=""><span>Mixing Spoon</span><i>AE</i></a><a class="pic" href="img/a817fb6c477ba.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Goblin Carpenter"><img loading="lazy" src="img/a817fb6c477ba.t.webp" alt=""><span>Goblin Carpenter</span><i>AE</i></a><a class="pic" href="img/aad9fd70bdc6e.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#carpentryTrainer" data-cap="Map of the location of Goblin Carpenter"><img loading="lazy" src="img/aad9fd70bdc6e.t.webp" alt=""><span>Map of the location of Goblin Carpenter</span><i>AE</i></a></div></details></td></tr>
 <tr id="q-mukk-the-lumberjack"><td>Mukk The Lumberjack<span class="src"><a href="https://ashenempires.fandom.com/wiki/Mukk_The_Lumberjack">Wiki</a></span></td><td data-label="Where">Mukk, east of the spawn gate west of Vrethpool</td><td data-label="What">Carry firewood to his wife Renn inside the south wall of Hothbra, and lunch back. No fight; the road passes New Korelth</td><td data-label="Gives">About 36,000 and 33,000 experience and 33,000 Lumberjacking experience: Lumberjacking 12 from nothing</td></tr>
 <tr id="q-fellow-archer"><td>Fellow Archer<span class="src"><a href="https://ashenempires.fandom.com/wiki/Fellow_Archer">Wiki</a></span></td><td data-label="Where">Klaresh, Lotor's Castle (258,1151)</td><td data-label="What">Asks for 12 Planks, which you can mill yourself</td><td data-label="Gives">Archery experience; see <a href="silvest.html#other-skill-quests-on-krythan">Other skill quests on Krythan</a></td></tr>
 </tbody>
@@ -858,31 +857,31 @@ Snakes (2) are all around every town.</p>
 </thead>
 <tbody>
 <tr>
-<td>0 to 22</td>
+<td data-label="Leatherworking skill">0 to 22</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/7ac0bffd433bbaf5.png" alt="" width="14" height="12" title="Leather Cap">Leather Cap, the one worn from level 10</td>
-<td data-label="Needs">1 Leather</td>
-<td data-label="Figure per leather">4,792</td>
+<td data-label="Needs" class="s">1 Leather</td>
+<td data-label="Figure per leather" class="s">4,792</td>
 <td data-label="Why">The best figure of any plain-leather recipe, and the first set piece. The seven colored caps (skill 1) take 2 leather for the same figure</td>
 </tr>
 <tr>
-<td>1 on, when you want bags</td>
+<td data-label="Leatherworking skill">1 on, when you want bags</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/4d496ac203e62885.png" alt="" width="12" height="13" title="Leather Bag">Leather Bag</td>
-<td data-label="Needs">1 Leather</td>
-<td data-label="Figure per leather">4,192</td>
+<td data-label="Needs" class="s">1 Leather</td>
+<td data-label="Figure per leather" class="s">4,192</td>
 <td data-label="Why">An 8-slot bag each time, for seven-eighths of the cap's figure</td>
 </tr>
 <tr>
-<td>22 to 50</td>
+<td data-label="Leatherworking skill">22 to 50</td>
 <td data-label="Make">Bag of Dimension</td>
 <td data-label="Needs">1 Quality Leather</td>
-<td data-label="Figure per leather">7,697</td>
+<td data-label="Figure per leather" class="s">7,697</td>
 <td data-label="Why">Needs Skinning 30. An 8-slot bag that takes off 54% of the weight. The Rough Scroll (27) gives 7,055</td>
 </tr>
 <tr>
-<td>50 on</td>
+<td data-label="Leatherworking skill">50 on</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/fab8e90ac7b7aabc.png" alt="" width="17" height="22" title="Vellum">Vellum</td>
 <td data-label="Needs">1 Superior Leather</td>
-<td data-label="Figure per leather">11,330</td>
+<td data-label="Figure per leather" class="s">11,330</td>
 <td data-label="Why">Skinning 45 and an Obelisk</td>
 </tr>
 </tbody>
@@ -907,139 +906,139 @@ leather) or on anything of Zombie Skin (60 to 130 per skin).</p>
 <tbody>
 <tr id="i-leather-cap">
 <td><span class="nm"><img class="gi gi-items" src="icons/7ac0bffd433bbaf5.png" alt="" width="14" height="12" title="Leather Cap"><span>Leather Cap</span></span></td>
-<td data-label="Leatherworking">0</td>
-<td data-label="Needs to make">1 Leather</td>
+<td data-label="Leatherworking" class="s">0</td>
+<td data-label="Needs to make" class="s">1 Leather</td>
 <td data-label="Needs to wear">Level 10, Dex 7</td>
 <td data-label="Stats">+1 Dex, armor 10</td>
 <td data-label="Good for">The leather set</td>
 </tr>
 <tr id="i-leather-gloves">
 <td><span class="nm"><img class="gi gi-items" src="icons/11d3af35a4cba38d.png" alt="" width="28" height="24" title="Leather Gloves"><span>Leather Gloves</span></span></td>
-<td data-label="Leatherworking">3</td>
-<td data-label="Needs to make">1 Leather</td>
+<td data-label="Leatherworking" class="s">3</td>
+<td data-label="Needs to make" class="s">1 Leather</td>
 <td data-label="Needs to wear">Level 10, Dex 7</td>
 <td data-label="Stats">+1 Dex, armor 13</td>
 <td data-label="Good for">The leather set</td>
 </tr>
 <tr id="i-leather-sling">
 <td>Leather Sling</td>
-<td data-label="Leatherworking">4</td>
-<td data-label="Needs to make">2 Leather</td>
-<td data-label="Needs to wear">no skill</td>
+<td data-label="Leatherworking" class="s">4</td>
+<td data-label="Needs to make" class="s">2 Leather</td>
+<td data-label="Needs to wear" class="s">no skill</td>
 <td data-label="Stats">4-9, delay 1.25</td>
 <td data-label="Good for">A thrown weapon; a smith makes Pebbles for it at Forging 1</td>
 </tr>
 <tr id="i-leather-leggings">
 <td><span class="nm"><img class="gi gi-items" src="icons/d8ce47ea5d2a5ec6.png" alt="" width="12" height="26" title="Leather Leggings"><span>Leather Leggings</span></span></td>
-<td data-label="Leatherworking">6</td>
-<td data-label="Needs to make">2 Leather</td>
+<td data-label="Leatherworking" class="s">6</td>
+<td data-label="Needs to make" class="s">2 Leather</td>
 <td data-label="Needs to wear">Level 10, Dex 7</td>
 <td data-label="Stats">+1 Dex, armor 16</td>
 <td data-label="Good for">The leather set</td>
 </tr>
 <tr id="i-leather-belt">
 <td><span class="nm"><img class="gi gi-items" src="icons/e889d9ccd5ff1b31.png" alt="" width="25" height="18" title="Leather Belt"><span>Leather Belt</span></span></td>
-<td data-label="Leatherworking">8</td>
-<td data-label="Needs to make">2 Leather</td>
+<td data-label="Leatherworking" class="s">8</td>
+<td data-label="Needs to make" class="s">2 Leather</td>
 <td data-label="Needs to wear">Level 10, Dex 7</td>
 <td data-label="Stats">+1 Dex, armor 5</td>
 <td data-label="Good for">The leather set</td>
 </tr>
 <tr id="i-leather-shoes">
 <td><span class="nm"><img class="gi gi-items" src="icons/60cdd25dbdb94328.png" alt="" width="25" height="23" title="Leather Shoes"><span>Leather Shoes</span></span></td>
-<td data-label="Leatherworking">11</td>
-<td data-label="Needs to make">4 Leather</td>
+<td data-label="Leatherworking" class="s">11</td>
+<td data-label="Needs to make" class="s">4 Leather</td>
 <td data-label="Needs to wear">Level 10, Dex 7</td>
 <td data-label="Stats">+1 Dex, armor 4</td>
 <td data-label="Good for">The leather set</td>
 </tr>
 <tr id="i-leather-armor">
 <td><span class="nm"><img class="gi gi-items" src="icons/db6174404546d173.png" alt="" width="22" height="29" title="Leather Armor"><span>Leather Armor</span></span></td>
-<td data-label="Leatherworking">12</td>
-<td data-label="Needs to make">2 Leather</td>
+<td data-label="Leatherworking" class="s">12</td>
+<td data-label="Needs to make" class="s">2 Leather</td>
 <td data-label="Needs to wear">Level 10, Dex 7</td>
 <td data-label="Stats">+1 Dex, armor 22</td>
 <td data-label="Good for">The leather set</td>
 </tr>
 <tr id="i-cestus">
 <td><span class="nm"><img class="gi gi-items" src="icons/2ff04d57209a2167.png" alt="" width="27" height="26" title="Cestus"><span>Cestus</span></span></td>
-<td data-label="Leatherworking">15</td>
-<td data-label="Needs to make">4 Leather</td>
-<td data-label="Needs to wear">none</td>
+<td data-label="Leatherworking" class="s">15</td>
+<td data-label="Needs to make" class="s">4 Leather</td>
+<td data-label="Needs to wear" class="s">none</td>
 <td data-label="Stats">+10 Unarmed, armor 9</td>
-<td data-label="Good for">Fist fighters</td>
+<td data-label="Good for" class="s">Fist fighters</td>
 </tr>
 <tr id="i-belt-of-the-undying">
 <td><span class="nm"><img class="gi gi-items" src="icons/064412ed34e0027a.png" alt="" width="26" height="21" title="Belt of the Undying"><span>Belt of the Undying</span></span></td>
-<td data-label="Leatherworking">15</td>
-<td data-label="Needs to make">10 Zombie Skin</td>
+<td data-label="Leatherworking" class="s">15</td>
+<td data-label="Needs to make" class="s">10 Zombie Skin</td>
 <td data-label="Needs to wear">Level 25, Dex 30</td>
 <td data-label="Stats">+1 Int +2 Dex +1 Con, +1 Leatherworking, armor 7</td>
 <td data-label="Good for">The Undying set</td>
 </tr>
 <tr id="i-gloves-of-the-undying">
 <td><span class="nm"><img class="gi gi-items" src="icons/a625e4b4ee9478dc.png" alt="" width="28" height="24" title="Gloves of the Undying"><span>Gloves of the Undying</span></span></td>
-<td data-label="Leatherworking">15</td>
-<td data-label="Needs to make">15 Zombie Skin</td>
+<td data-label="Leatherworking" class="s">15</td>
+<td data-label="Needs to make" class="s">15 Zombie Skin</td>
 <td data-label="Needs to wear">Level 25, Dex 30</td>
 <td data-label="Stats">+3 Int +3 Dex, +1 Tanning, armor 10</td>
 <td data-label="Good for">The Undying set</td>
 </tr>
 <tr id="i-helm-of-the-undying">
 <td><span class="nm"><img class="gi gi-items" src="icons/012eb01e6db4df3f.png" alt="" width="14" height="12" title="Helm of the Undying"><span>Helm of the Undying</span></span></td>
-<td data-label="Leatherworking">15</td>
-<td data-label="Needs to make">25 Zombie Skin</td>
+<td data-label="Leatherworking" class="s">15</td>
+<td data-label="Needs to make" class="s">25 Zombie Skin</td>
 <td data-label="Needs to wear">Level 25, Dex 30</td>
 <td data-label="Stats">+3 Int +3 Dex, +2 Leatherworking, armor 12</td>
 <td data-label="Good for">The Undying set</td>
 </tr>
 <tr id="i-boots-of-the-undying">
 <td><span class="nm"><img class="gi gi-items" src="icons/ec96d341aca76b4b.png" alt="" width="22" height="21" title="Boots of the Undying"><span>Boots of the Undying</span></span></td>
-<td data-label="Leatherworking">15</td>
-<td data-label="Needs to make">25 Zombie Skin</td>
+<td data-label="Leatherworking" class="s">15</td>
+<td data-label="Needs to make" class="s">25 Zombie Skin</td>
 <td data-label="Needs to wear">Level 25, Dex 30</td>
 <td data-label="Stats">+2 Int +2 Dex +2 Con, +1 Tanning, armor 7</td>
 <td data-label="Good for">The Undying set</td>
 </tr>
 <tr id="i-cloak-of-the-undying">
 <td><span class="nm"><img class="gi gi-items" src="icons/004213c6dfdfc702.png" alt="" width="12" height="24" title="Cloak of the Undying"><span>Cloak of the Undying</span></span></td>
-<td data-label="Leatherworking">15</td>
-<td data-label="Needs to make">30 Zombie Skin</td>
+<td data-label="Leatherworking" class="s">15</td>
+<td data-label="Needs to make" class="s">30 Zombie Skin</td>
 <td data-label="Needs to wear">Level 25, Dex 30</td>
 <td data-label="Stats">+4 Dex +2 Con, +1 Leatherworking, +1 Tanning, armor 7</td>
 <td data-label="Good for">The Undying set</td>
 </tr>
 <tr id="i-legs-of-the-undying">
 <td><span class="nm"><img class="gi gi-items" src="icons/518bdd68eccf1d9f.png" alt="" width="14" height="29" title="Legs of the Undying"><span>Legs of the Undying</span></span></td>
-<td data-label="Leatherworking">15</td>
-<td data-label="Needs to make">30 Zombie Skin</td>
+<td data-label="Leatherworking" class="s">15</td>
+<td data-label="Needs to make" class="s">30 Zombie Skin</td>
 <td data-label="Needs to wear">Level 25, Dex 30</td>
 <td data-label="Stats">+3 Int +3 Dex +2 Con, +2 Tanning, armor 13</td>
 <td data-label="Good for">The Undying set</td>
 </tr>
 <tr id="i-hardened-ribcage">
 <td><span class="nm"><img class="gi gi-items" src="icons/9a5e54a8315443ff.png" alt="" width="31" height="23" title="Hardened Ribcage"><span>Hardened Ribcage</span></span></td>
-<td data-label="Leatherworking">15</td>
-<td data-label="Needs to make">30 Zombie Skin</td>
+<td data-label="Leatherworking" class="s">15</td>
+<td data-label="Needs to make" class="s">30 Zombie Skin</td>
 <td data-label="Needs to wear">Level 25, Dex 30</td>
 <td data-label="Stats">+2 Int +4 Dex +2 Con, +1 Leatherworking, armor 15</td>
 <td data-label="Good for">The Undying set</td>
 </tr>
 <tr id="i-staff-sling">
 <td><span class="nm"><img class="gi gi-items" src="icons/e82076dea18cdb23.png" alt="" width="25" height="35" title="Staff Sling"><span>Staff Sling</span></span></td>
-<td data-label="Leatherworking">18</td>
-<td data-label="Needs to make">4 Leather</td>
+<td data-label="Leatherworking" class="s">18</td>
+<td data-label="Needs to make" class="s">4 Leather</td>
 <td data-label="Needs to wear">Thrown Weapons 3</td>
 <td data-label="Stats">6-18, delay 1.75</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-good-leather-sling">
 <td>Good Leather Sling</td>
-<td data-label="Leatherworking">26</td>
+<td data-label="Leatherworking" class="s">26</td>
 <td data-label="Needs to make">2 Quality Leather</td>
 <td data-label="Needs to wear">Thrown Weapons 10</td>
 <td data-label="Stats">10-23, delay 1.2</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 </tbody>
 </table></div>
@@ -1073,65 +1072,65 @@ dragon sets at 100.</p>
 <tbody>
 <tr id="i-leather-bag">
 <td><span class="nm"><img class="gi gi-items" src="icons/4d496ac203e62885.png" alt="" width="12" height="13" title="Leather Bag"><span>Leather Bag</span></span></td>
-<td data-label="Leatherworking">1</td>
-<td data-label="Needs">1 Leather</td>
-<td data-label="Slots">8</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Leatherworking" class="s">1</td>
+<td data-label="Needs" class="s">1 Leather</td>
+<td data-label="Slots" class="s">8</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-ore-pouch">
 <td><span class="nm"><img class="gi gi-items" src="icons/0281a657ebb06fb3.png" alt="" width="22" height="27" title="Ore Pouch"><span>Ore Pouch</span></span></td>
-<td data-label="Leatherworking">5</td>
-<td data-label="Needs">3 Leather</td>
-<td data-label="Slots">8</td>
+<td data-label="Leatherworking" class="s">5</td>
+<td data-label="Needs" class="s">3 Leather</td>
+<td data-label="Slots" class="s">8</td>
 <td data-label="Holds">Ore, a quarter off the weight</td>
 </tr>
 <tr id="i-leather-purse">
 <td><span class="nm"><img class="gi gi-items" src="icons/58e245d0c287816d.png" alt="" width="16" height="24" title="Leather Purse"><span>Leather Purse</span></span></td>
-<td data-label="Leatherworking">14</td>
-<td data-label="Needs">4 Leather</td>
-<td data-label="Slots">12</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Leatherworking" class="s">14</td>
+<td data-label="Needs" class="s">4 Leather</td>
+<td data-label="Slots" class="s">12</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-bag-of-dimension">
 <td>Bag of Dimension</td>
-<td data-label="Leatherworking">22</td>
+<td data-label="Leatherworking" class="s">22</td>
 <td data-label="Needs">1 Quality Leather</td>
-<td data-label="Slots">8</td>
+<td data-label="Slots" class="s">8</td>
 <td data-label="Holds">Anything, 54% off the weight</td>
 </tr>
 <tr id="i-potion-bag">
 <td><span class="nm"><img class="gi gi-items" src="icons/3f537760b00b89a7.png" alt="" width="18" height="22" title="Potion Bag"><span>Potion Bag</span></span></td>
-<td data-label="Leatherworking">62</td>
+<td data-label="Leatherworking" class="s">62</td>
 <td data-label="Needs">6 Superior Leather</td>
-<td data-label="Slots">24</td>
+<td data-label="Slots" class="s">24</td>
 <td data-label="Holds">Potions, 15% off (Talazar's Revenge)</td>
 </tr>
 <tr id="i-large-mining-pack">
 <td><span class="nm"><img class="gi gi-items" src="icons/0281a657ebb06fb3.png" alt="" width="22" height="27" title="Large Mining Pack"><span>Large Mining Pack</span></span></td>
-<td data-label="Leatherworking">68</td>
+<td data-label="Leatherworking" class="s">68</td>
 <td data-label="Needs">6 Flawless Leather</td>
-<td data-label="Slots">16</td>
+<td data-label="Slots" class="s">16</td>
 <td data-label="Holds">Blacksmith items, 20% off (Talazar's Revenge)</td>
 </tr>
 <tr id="i-wyvern-leather-satchel">
 <td><span class="nm"><img class="gi gi-items" src="icons/ac920f321c41e291.png" alt="" width="41" height="31" title="Wyvern Leather Satchel"><span>Wyvern Leather Satchel</span></span></td>
-<td data-label="Leatherworking">100</td>
+<td data-label="Leatherworking" class="s">100</td>
 <td data-label="Needs">25 Immaculate Wyvern Leather</td>
-<td data-label="Slots">16</td>
+<td data-label="Slots" class="s">16</td>
 <td data-label="Holds">Anything, 90% off</td>
 </tr>
 <tr id="i-wyvern-leather-quiver">
 <td><span class="nm"><img class="gi gi-items" src="icons/fe1845cf569e829b.png" alt="" width="24" height="38" title="Wyvern Leather Quiver"><span>Wyvern Leather Quiver</span></span></td>
-<td data-label="Leatherworking">100</td>
+<td data-label="Leatherworking" class="s">100</td>
 <td data-label="Needs">20 Immaculate Wyvern Leather</td>
-<td data-label="Slots">24</td>
+<td data-label="Slots" class="s">24</td>
 <td data-label="Holds">Arrows, 99% off</td>
 </tr>
 <tr id="i-adventurer-s-pack">
 <td><span class="nm"><img class="gi gi-items" src="icons/df6a6e7c72bf04e1.png" alt="" width="40" height="44" title="Adventurer&#x27;s Pack"><span>Adventurer's Pack</span></span></td>
-<td data-label="Leatherworking">100</td>
+<td data-label="Leatherworking" class="s">100</td>
 <td data-label="Needs">40 Immaculate Wyvern Leather</td>
-<td data-label="Slots">48</td>
+<td data-label="Slots" class="s">48</td>
 <td data-label="Holds">Anything, 99% off</td>
 </tr>
 </tbody>
@@ -1148,7 +1147,7 @@ dragon sets at 100.</p>
 </tr>
 </thead>
 <tbody>
-<tr id="q-leatherworking-training" class="has-pr"><td>Leatherworking Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer">AE Guides</a></span></td><td data-label="Where">The Leatherworking Trainer, Valinor (753,108)</td><td data-label="What">Bring 10 Skinned Hides, 10 Leather, a Leather Cap, a Sling (Leatherworking 4), Leather Leggings (6), then kill the Goblin Leatherworker at Lanore</td><td data-label="Gives">Knife, tools and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps</td></tr><tr class="pr"><td colspan="4"><details><summary>12 pictures of Leatherworking Training</summary><div class="pics"><a class="pic" href="img/a904a6b138f84.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Skinning Knife"><img loading="lazy" src="img/a904a6b138f84.t.webp" alt=""><span>Skinning Knife</span><i>AE</i></a><a class="pic" href="img/a85f543ff8ffb.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leatherworking Tools"><img loading="lazy" src="img/a85f543ff8ffb.t.webp" alt=""><span>Leatherworking Tools</span><i>AE</i></a><a class="pic" href="img/a0e071364ffd8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leathercrafting Guidebook"><img loading="lazy" src="img/a0e071364ffd8.t.webp" alt=""><span>Leathercrafting Guidebook</span><i>AE</i></a><a class="pic" href="img/a713a454d5a8f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leatherworking Trainer"><img loading="lazy" src="img/a713a454d5a8f.t.webp" alt=""><span>Leatherworking Trainer</span><i>AE</i></a><a class="pic" href="img/a269af62972ab.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Carcass"><img loading="lazy" src="img/a269af62972ab.t.webp" alt=""><span>Carcass</span><i>AE</i></a><a class="pic" href="img/af452b3530da8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Tanning Vat"><img loading="lazy" src="img/af452b3530da8.t.webp" alt=""><span>Tanning Vat</span><i>AE</i></a><a class="pic" href="img/ab60c29d83cc7.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Workbench"><img loading="lazy" src="img/ab60c29d83cc7.t.webp" alt=""><span>Leather Workbench</span><i>AE</i></a><a class="pic" href="img/a7ee685451158.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Cap"><img loading="lazy" src="img/a7ee685451158.t.webp" alt=""><span>Leather Cap</span><i>AE</i></a><a class="pic" href="img/ac623a44b3824.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Sling"><img loading="lazy" src="img/ac623a44b3824.t.webp" alt=""><span>Leather Sling</span><i>AE</i></a><a class="pic" href="img/a0e418c520f55.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Leggings"><img loading="lazy" src="img/a0e418c520f55.t.webp" alt=""><span>Leather Leggings</span><i>AE</i></a><a class="pic" href="img/a66d66ad99f43.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Goblin Leatherworker"><img loading="lazy" src="img/a66d66ad99f43.t.webp" alt=""><span>Goblin Leatherworker</span><i>AE</i></a><a class="pic" href="img/a7045bf0fc478.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Map of the location of Goblin Leatherworker"><img loading="lazy" src="img/a7045bf0fc478.t.webp" alt=""><span>Map of the location of Goblin Leatherworker</span><i>AE</i></a></div></details></td></tr>
+<tr id="q-leatherworking-training" class="has-pr"><td>Leatherworking Training<span class="src"><a href="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer">AE Guides</a></span></td><td data-label="Where">The Leatherworking Trainer, Valinor (753,108)</td><td data-label="What">Bring 10 Skinned Hides, 10 Leather, a Leather Cap, a Sling (Leatherworking 4), Leather Leggings (6), then kill the Goblin Leatherworker in the sewers under Lanore</td><td data-label="Gives">Knife, tools and guidebook at the start; 330, 660, 990, 1,320 and 2,887 experience pool for the first five steps</td></tr><tr class="pr"><td colspan="4"><details><summary>12 pictures of Leatherworking Training</summary><div class="pics"><a class="pic" href="img/a904a6b138f84.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Skinning Knife"><img loading="lazy" src="img/a904a6b138f84.t.webp" alt=""><span>Skinning Knife</span><i>AE</i></a><a class="pic" href="img/a85f543ff8ffb.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leatherworking Tools"><img loading="lazy" src="img/a85f543ff8ffb.t.webp" alt=""><span>Leatherworking Tools</span><i>AE</i></a><a class="pic" href="img/a0e071364ffd8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leathercrafting Guidebook"><img loading="lazy" src="img/a0e071364ffd8.t.webp" alt=""><span>Leathercrafting Guidebook</span><i>AE</i></a><a class="pic" href="img/a713a454d5a8f.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leatherworking Trainer"><img loading="lazy" src="img/a713a454d5a8f.t.webp" alt=""><span>Leatherworking Trainer</span><i>AE</i></a><a class="pic" href="img/a269af62972ab.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Carcass"><img loading="lazy" src="img/a269af62972ab.t.webp" alt=""><span>Carcass</span><i>AE</i></a><a class="pic" href="img/af452b3530da8.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Tanning Vat"><img loading="lazy" src="img/af452b3530da8.t.webp" alt=""><span>Tanning Vat</span><i>AE</i></a><a class="pic" href="img/ab60c29d83cc7.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Workbench"><img loading="lazy" src="img/ab60c29d83cc7.t.webp" alt=""><span>Leather Workbench</span><i>AE</i></a><a class="pic" href="img/a7ee685451158.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Cap"><img loading="lazy" src="img/a7ee685451158.t.webp" alt=""><span>Leather Cap</span><i>AE</i></a><a class="pic" href="img/ac623a44b3824.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Sling"><img loading="lazy" src="img/ac623a44b3824.t.webp" alt=""><span>Leather Sling</span><i>AE</i></a><a class="pic" href="img/a0e418c520f55.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Leather Leggings"><img loading="lazy" src="img/a0e418c520f55.t.webp" alt=""><span>Leather Leggings</span><i>AE</i></a><a class="pic" href="img/a66d66ad99f43.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Goblin Leatherworker"><img loading="lazy" src="img/a66d66ad99f43.t.webp" alt=""><span>Goblin Leatherworker</span><i>AE</i></a><a class="pic" href="img/a7045bf0fc478.webp" data-credit="AE Guides" data-page="https://bofur24.github.io/AEGuides/valinorQuest.html#leatherworkingTrainer" data-cap="Map of the location of Goblin Leatherworker"><img loading="lazy" src="img/a7045bf0fc478.t.webp" alt=""><span>Map of the location of Goblin Leatherworker</span><i>AE</i></a></div></details></td></tr>
 <tr id="q-zebra-hide-gear"><td>Zebra Hide Gear</td><td data-label="Where">Patrick Darby, Newtown (Tides of Fate)</td><td data-label="What">50 Panthers, then 30, 50 and 150 Zebra hides at Skinning 45, 55 and 65</td><td data-label="Gives"><img class="gi gi-items" src="icons/a6501820bbe8ee46.png" alt="" width="23" height="46" title="Zebra Hide Leggings">Zebra Hide Leggings, Cloak and Armor</td></tr>
 </tbody>
 </table></div>
@@ -1172,8 +1171,8 @@ trade Tailoring.</p>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/090dc61e7285a2ec.png" alt="" width="13" height="13" title="Cotton"><span>Cotton</span></span></td>
 <td data-label="From">Grown from Cotton Seed, which farm shops sell; or buy String from the provisioner Whiliam Rosen on Valinor</td>
-<td data-label="Spun into">String</td>
-<td data-label="Woven into">Cloth</td>
+<td data-label="Spun into" class="s">String</td>
+<td data-label="Woven into" class="s">Cloth</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/385391c79706d308.png" alt="" width="15" height="12" title="Wool"><span>Wool</span></span></td>
@@ -1220,52 +1219,52 @@ cloth. Provisioners sell Scissors, a smith forges them at skill 16, and the Tail
 </thead>
 <tbody>
 <tr>
-<td>0 to 3</td>
+<td data-label="Sewing skill">0 to 3</td>
 <td data-label="Make">Silk Cap if you have silk; Bandage if you have cotton</td>
 <td data-label="Needs">1 Silk Cloth; 1 Cloth</td>
-<td data-label="Figure per cloth">4,283; 2,483</td>
+<td data-label="Figure per cloth" class="s">4,283; 2,483</td>
 <td data-label="Why">Bandages are worth having whatever they teach</td>
 </tr>
 <tr>
-<td>1 to 3</td>
+<td data-label="Sewing skill">1 to 3</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/a625e4b4ee9478dc.png" alt="" width="28" height="24" title="Cloth Gloves">Cloth Gloves</td>
-<td data-label="Needs">1 Cloth</td>
-<td data-label="Figure per cloth">3,283</td>
+<td data-label="Needs" class="s">1 Cloth</td>
+<td data-label="Figure per cloth" class="s">3,283</td>
 <td data-label="Why">The better cotton recipe</td>
 </tr>
 <tr>
-<td>3 to 4</td>
+<td data-label="Sewing skill">3 to 4</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/50ac8650108304b1.png" alt="" width="18" height="24" title="Cloth Bag">Cloth Bag</td>
-<td data-label="Needs">1 Cloth</td>
-<td data-label="Figure per cloth">4,230</td>
+<td data-label="Needs" class="s">1 Cloth</td>
+<td data-label="Figure per cloth" class="s">4,230</td>
 <td data-label="Why">An 8-slot bag each time</td>
 </tr>
 <tr>
-<td>4 to 9</td>
+<td data-label="Sewing skill">4 to 9</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/338534fab2053eb7.png" alt="" width="14" height="9" title="Silk Bandage">Silk Bandage</td>
-<td data-label="Needs">1 Silk Cloth</td>
-<td data-label="Figure per cloth">4,550</td>
-<td data-label="Why"></td>
+<td data-label="Needs" class="s">1 Silk Cloth</td>
+<td data-label="Figure per cloth" class="s">4,550</td>
+<td data-label="Why" class="s"></td>
 </tr>
 <tr>
-<td>9 to 12</td>
+<td data-label="Sewing skill">9 to 12</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/ab133b16c4639d22.png" alt="" width="26" height="20" title="Woolen Gloves">Woolen Gloves</td>
 <td data-label="Needs">1 Woolen Fabric</td>
-<td data-label="Figure per cloth">4,539</td>
-<td data-label="Why">A set piece</td>
+<td data-label="Figure per cloth" class="s">4,539</td>
+<td data-label="Why" class="s">A set piece</td>
 </tr>
 <tr>
-<td>12 on</td>
+<td data-label="Sewing skill">12 on</td>
 <td data-label="Make"><img class="gi gi-items" src="icons/45f227be7f0c65ad.png" alt="" width="23" height="18" title="Woolen Slippers">Woolen Slippers</td>
 <td data-label="Needs">1 Woolen Fabric</td>
-<td data-label="Figure per cloth">4,935</td>
+<td data-label="Figure per cloth" class="s">4,935</td>
 <td data-label="Why">A set piece. Nothing of two or more cloths comes near: Silk Pants (17) 3,376, Silk Tunic (23) 2,331</td>
 </tr>
 <tr>
-<td>25 on, with Malacinth</td>
+<td data-label="Sewing skill">25 on, with Malacinth</td>
 <td data-label="Make">Superior Cloth Cap (25), Superior Cloth Gloves (34)</td>
 <td data-label="Needs">2 Malacinth Fabric</td>
-<td data-label="Figure per cloth">3,616, 3,839</td>
+<td data-label="Figure per cloth" class="s">3,616, 3,839</td>
 <td data-label="Why">The best use of Malacinth Fabric until the Gem Bag (64), at 5,000 a piece</td>
 </tr>
 </tbody>
@@ -1285,171 +1284,171 @@ cloth. Provisioners sell Scissors, a smith forges them at skill 16, and the Tail
 <tbody>
 <tr id="i-bandage">
 <td><span class="nm"><img class="gi gi-items" src="icons/999baa017fee0154.png" alt="" width="14" height="9" title="Bandage"><span>Bandage</span></span></td>
-<td data-label="Sewing">0</td>
+<td data-label="Sewing" class="s">0</td>
 <td data-label="Needs to make">1 Cloth, makes 10</td>
-<td data-label="Needs to wear">none</td>
-<td data-label="Stats">Heals</td>
-<td data-label="Good for">Everyone</td>
+<td data-label="Needs to wear" class="s">none</td>
+<td data-label="Stats" class="s">Heals</td>
+<td data-label="Good for" class="s">Everyone</td>
 </tr>
 <tr id="i-woolen-cap">
 <td><span class="nm"><img class="gi gi-items" src="icons/cbdb040a2cd30c34.png" alt="" width="12" height="9" title="Woolen Cap"><span>Woolen Cap</span></span></td>
-<td data-label="Sewing">2</td>
+<td data-label="Sewing" class="s">2</td>
 <td data-label="Needs to make">1 Woolen Fabric</td>
 <td data-label="Needs to wear">Level 10, Int 7</td>
 <td data-label="Stats">+1 Int, armor 9</td>
-<td data-label="Good for">The wool set</td>
+<td data-label="Good for" class="s">The wool set</td>
 </tr>
 <tr id="i-silk-bandage">
 <td><span class="nm"><img class="gi gi-items" src="icons/338534fab2053eb7.png" alt="" width="14" height="9" title="Silk Bandage"><span>Silk Bandage</span></span></td>
-<td data-label="Sewing">4</td>
+<td data-label="Sewing" class="s">4</td>
 <td data-label="Needs to make">1 Silk Cloth, makes 10</td>
-<td data-label="Needs to wear">none</td>
-<td data-label="Stats">Heals</td>
-<td data-label="Good for"></td>
+<td data-label="Needs to wear" class="s">none</td>
+<td data-label="Stats" class="s">Heals</td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-woolen-gloves">
 <td><span class="nm"><img class="gi gi-items" src="icons/ab133b16c4639d22.png" alt="" width="26" height="20" title="Woolen Gloves"><span>Woolen Gloves</span></span></td>
-<td data-label="Sewing">9</td>
+<td data-label="Sewing" class="s">9</td>
 <td data-label="Needs to make">1 Woolen Fabric</td>
 <td data-label="Needs to wear">Level 10, Int 7</td>
 <td data-label="Stats">+1 Int, armor 7</td>
-<td data-label="Good for">The wool set</td>
+<td data-label="Good for" class="s">The wool set</td>
 </tr>
 <tr id="i-woolen-sash">
 <td><span class="nm"><img class="gi gi-items" src="icons/27d152f4ca46a7ce.png" alt="" width="26" height="20" title="Woolen Sash"><span>Woolen Sash</span></span></td>
-<td data-label="Sewing">11</td>
+<td data-label="Sewing" class="s">11</td>
 <td data-label="Needs to make">2 Woolen Fabric</td>
 <td data-label="Needs to wear">Level 10, Int 7</td>
 <td data-label="Stats">+1 Int, +3 Nature, armor 5</td>
-<td data-label="Good for">The wool set</td>
+<td data-label="Good for" class="s">The wool set</td>
 </tr>
 <tr id="i-woolen-slippers">
 <td><span class="nm"><img class="gi gi-items" src="icons/45f227be7f0c65ad.png" alt="" width="23" height="18" title="Woolen Slippers"><span>Woolen Slippers</span></span></td>
-<td data-label="Sewing">12</td>
+<td data-label="Sewing" class="s">12</td>
 <td data-label="Needs to make">1 Woolen Fabric</td>
 <td data-label="Needs to wear">Level 10, Int 7</td>
 <td data-label="Stats">+1 Int, armor 4</td>
-<td data-label="Good for">The wool set</td>
+<td data-label="Good for" class="s">The wool set</td>
 </tr>
 <tr id="i-silk-gloves">
 <td><span class="nm"><img class="gi gi-items" src="icons/414eda5a13726933.png" alt="" width="28" height="24" title="Silk Gloves"><span>Silk Gloves</span></span></td>
-<td data-label="Sewing">13</td>
-<td data-label="Needs to make">2 Silk Cloth</td>
-<td data-label="Needs to wear">none</td>
+<td data-label="Sewing" class="s">13</td>
+<td data-label="Needs to make" class="s">2 Silk Cloth</td>
+<td data-label="Needs to wear" class="s">none</td>
 <td data-label="Stats">+2 Int +1 Con, armor 8</td>
 <td data-label="Good for">A mage's hands from level 1</td>
 </tr>
 <tr id="i-woolen-cloak">
 <td><span class="nm"><img class="gi gi-items" src="icons/1f2b8b7c7321fcee.png" alt="" width="10" height="26" title="Woolen Cloak"><span>Woolen Cloak</span></span></td>
-<td data-label="Sewing">15</td>
+<td data-label="Sewing" class="s">15</td>
 <td data-label="Needs to make">3 Woolen Fabric</td>
 <td data-label="Needs to wear">Level 10, Int 7</td>
 <td data-label="Stats">+1 Int, armor 3</td>
-<td data-label="Good for">The wool set</td>
+<td data-label="Good for" class="s">The wool set</td>
 </tr>
 <tr id="i-woolen-pants">
 <td><span class="nm"><img class="gi gi-items" src="icons/e70667b6ecaa8f29.png" alt="" width="14" height="30" title="Woolen Pants"><span>Woolen Pants</span></span></td>
-<td data-label="Sewing">15</td>
+<td data-label="Sewing" class="s">15</td>
 <td data-label="Needs to make">2 Woolen Fabric</td>
 <td data-label="Needs to wear">Level 10, Int 7</td>
 <td data-label="Stats">+1 Int, armor 10</td>
-<td data-label="Good for">The wool set</td>
+<td data-label="Good for" class="s">The wool set</td>
 </tr>
 <tr id="i-silk-sash">
 <td><span class="nm"><img class="gi gi-items" src="icons/7656e691169c1904.png" alt="" width="25" height="25" title="Silk Sash"><span>Silk Sash</span></span></td>
-<td data-label="Sewing">16</td>
-<td data-label="Needs to make">2 Silk Cloth</td>
-<td data-label="Needs to wear">none</td>
+<td data-label="Sewing" class="s">16</td>
+<td data-label="Needs to make" class="s">2 Silk Cloth</td>
+<td data-label="Needs to wear" class="s">none</td>
 <td data-label="Stats">+1 Int, armor 6</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-silk-pants">
 <td><span class="nm"><img class="gi gi-items" src="icons/cfba5f721daddf68.png" alt="" width="17" height="28" title="Silk Pants"><span>Silk Pants</span></span></td>
-<td data-label="Sewing">17</td>
-<td data-label="Needs to make">2 Silk Cloth</td>
-<td data-label="Needs to wear">Level 15</td>
+<td data-label="Sewing" class="s">17</td>
+<td data-label="Needs to make" class="s">2 Silk Cloth</td>
+<td data-label="Needs to wear" class="s">Level 15</td>
 <td data-label="Stats">+1 Str +1 Int, armor 8</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-long-cape">
 <td><span class="nm"><img class="gi gi-items" src="icons/441533e81969819c.png" alt="" width="10" height="27" title="Long Cape"><span>Long Cape</span></span></td>
-<td data-label="Sewing">18</td>
-<td data-label="Needs to make">2 Silk Cloth</td>
+<td data-label="Sewing" class="s">18</td>
+<td data-label="Needs to make" class="s">2 Silk Cloth</td>
 <td data-label="Needs to wear">Level 10, Str 7</td>
 <td data-label="Stats">+1 Str, armor 3</td>
 <td data-label="Good for">A cloak for the steel set</td>
 </tr>
 <tr id="i-silk-tunic">
 <td><span class="nm"><img class="gi gi-items" src="icons/33010076ab9403f1.png" alt="" width="19" height="29" title="Silk Tunic"><span>Silk Tunic</span></span></td>
-<td data-label="Sewing">23</td>
-<td data-label="Needs to make">3 Silk Cloth</td>
-<td data-label="Needs to wear">Level 15</td>
+<td data-label="Sewing" class="s">23</td>
+<td data-label="Needs to make" class="s">3 Silk Cloth</td>
+<td data-label="Needs to wear" class="s">Level 15</td>
 <td data-label="Stats">+1 Str +2 Int +1 Con, armor 11</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-yellow-silk-robe">
 <td><span class="nm"><img class="gi gi-items" src="icons/954d8319e225846b.png" alt="" width="14" height="28" title="Yellow Silk Robe"><span>Yellow Silk Robe</span></span></td>
-<td data-label="Sewing">23</td>
-<td data-label="Needs to make">15 Silk Cloth</td>
-<td data-label="Needs to wear">Level 10</td>
+<td data-label="Sewing" class="s">23</td>
+<td data-label="Needs to make" class="s">15 Silk Cloth</td>
+<td data-label="Needs to wear" class="s">Level 10</td>
 <td data-label="Stats">+4 Int, armor 13</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-woolen-robe">
 <td><span class="nm"><img class="gi gi-items" src="icons/e16f5ec92025dae7.png" alt="" width="24" height="33" title="Woolen Robe"><span>Woolen Robe</span></span></td>
-<td data-label="Sewing">27</td>
+<td data-label="Sewing" class="s">27</td>
 <td data-label="Needs to make">4 Woolen Fabric</td>
 <td data-label="Needs to wear">Level 10, Int 7</td>
 <td data-label="Stats">+1 Int, armor 15</td>
-<td data-label="Good for">The wool set</td>
+<td data-label="Good for" class="s">The wool set</td>
 </tr>
 <tr id="i-silk-dress">
 <td><span class="nm"><img class="gi gi-items" src="icons/51140f9e4fd37ff4.png" alt="" width="14" height="40" title="Silk Dress"><span>Silk Dress</span></span></td>
-<td data-label="Sewing">29</td>
-<td data-label="Needs to make">3 Silk Cloth</td>
-<td data-label="Needs to wear">Level 25</td>
+<td data-label="Sewing" class="s">29</td>
+<td data-label="Needs to make" class="s">3 Silk Cloth</td>
+<td data-label="Needs to wear" class="s">Level 25</td>
 <td data-label="Stats">+2 Str +2 Int +1 Con, armor 15</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-silken-robe">
 <td><span class="nm"><img class="gi gi-items" src="icons/7937caada414f897.png" alt="" width="24" height="35" title="Silken Robe"><span><strong>Silken Robe</strong></span></span></td>
-<td data-label="Sewing">31</td>
-<td data-label="Needs to make">4 Silk Cloth</td>
-<td data-label="Needs to wear">none</td>
+<td data-label="Sewing" class="s">31</td>
+<td data-label="Needs to make" class="s">4 Silk Cloth</td>
+<td data-label="Needs to wear" class="s">none</td>
 <td data-label="Stats">+2 Str +5 Int +2 Con, armor 23</td>
-<td data-label="Good for">See below</td>
+<td data-label="Good for" class="s">See below</td>
 </tr>
 <tr id="i-long-silk-cape">
 <td><span class="nm"><img class="gi gi-items" src="icons/e99a229339724871.png" alt="" width="10" height="26" title="Long Silk Cape"><span>Long Silk Cape</span></span></td>
-<td data-label="Sewing">33</td>
-<td data-label="Needs to make">8 Silk Cloth</td>
-<td data-label="Needs to wear">Level 25</td>
+<td data-label="Sewing" class="s">33</td>
+<td data-label="Needs to make" class="s">8 Silk Cloth</td>
+<td data-label="Needs to wear" class="s">Level 25</td>
 <td data-label="Stats">+4 Int +1 Con, armor 11</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-mystic-gloves">
 <td><span class="nm"><img class="gi gi-items" src="icons/834ad6179c2c8f0c.png" alt="" width="28" height="24" title="Mystic Gloves"><span>Mystic Gloves</span></span></td>
-<td data-label="Sewing">39</td>
+<td data-label="Sewing" class="s">39</td>
 <td data-label="Needs to make">6 Malacinth Fabric</td>
 <td data-label="Needs to wear">Level 16, Int 25</td>
 <td data-label="Stats">+2 Int, armor 14</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 <tr id="i-mystic-robe">
 <td><span class="nm"><img class="gi gi-items" src="icons/8d1c7aef104a4537.png" alt="" width="14" height="27" title="Mystic Robe"><span>Mystic Robe</span></span></td>
-<td data-label="Sewing">43</td>
+<td data-label="Sewing" class="s">43</td>
 <td data-label="Needs to make">8 Malacinth Fabric</td>
-<td data-label="Needs to wear">Level 24</td>
+<td data-label="Needs to wear" class="s">Level 24</td>
 <td data-label="Stats">+10 Int, armor 20</td>
 <td data-label="Good for">A mage's chest after the Clockwork Robe</td>
 </tr>
 <tr id="i-enchanted-mage-s-cape">
 <td><span class="nm"><img class="gi gi-items" src="icons/a2edadbc822fff89.png" alt="" width="15" height="33" title="Enchanted Mage&#x27;s Cape"><span>Enchanted Mage's Cape</span></span></td>
-<td data-label="Sewing">48</td>
+<td data-label="Sewing" class="s">48</td>
 <td data-label="Needs to make">12 Imbued Malacinth</td>
-<td data-label="Needs to wear">Level 13</td>
+<td data-label="Needs to wear" class="s">Level 13</td>
 <td data-label="Stats">+5 Int, armor 8</td>
-<td data-label="Good for"></td>
+<td data-label="Good for" class="s"></td>
 </tr>
 </tbody>
 </table></div>
@@ -1474,65 +1473,65 @@ Talazar's Revenge), Shimmering Silk and Verdant Soluri (58 to 92), Moonsilk (81 
 <tbody>
 <tr id="i-cloth-bag">
 <td><span class="nm"><img class="gi gi-items" src="icons/50ac8650108304b1.png" alt="" width="18" height="24" title="Cloth Bag"><span>Cloth Bag</span></span></td>
-<td data-label="Sewing">3</td>
-<td data-label="Needs">1 Cloth</td>
-<td data-label="Slots">8</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Sewing" class="s">3</td>
+<td data-label="Needs" class="s">1 Cloth</td>
+<td data-label="Slots" class="s">8</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-seed-bag">
 <td><span class="nm"><img class="gi gi-items" src="icons/90d840a4b1c566c6.png" alt="" width="22" height="27" title="Seed Bag"><span>Seed Bag</span></span></td>
-<td data-label="Sewing">15</td>
+<td data-label="Sewing" class="s">15</td>
 <td data-label="Needs">2 Woolen Fabric</td>
-<td data-label="Slots">28</td>
-<td data-label="Holds">Seeds</td>
+<td data-label="Slots" class="s">28</td>
+<td data-label="Holds" class="s">Seeds</td>
 </tr>
 <tr id="i-laundry-bag">
 <td><span class="nm"><img class="gi gi-items" src="icons/d13715040e7d151d.png" alt="" width="15" height="28" title="Laundry Bag"><span>Laundry Bag</span></span></td>
-<td data-label="Sewing">38</td>
+<td data-label="Sewing" class="s">38</td>
 <td data-label="Needs">5 Malacinth Fabric</td>
-<td data-label="Slots">24</td>
-<td data-label="Holds">Cloth items</td>
+<td data-label="Slots" class="s">24</td>
+<td data-label="Holds" class="s">Cloth items</td>
 </tr>
 <tr id="i-cloth-sack">
 <td><span class="nm"><img class="gi gi-items" src="icons/3e802b104fcdc009.png" alt="" width="15" height="26" title="Cloth Sack"><span>Cloth Sack</span></span></td>
-<td data-label="Sewing">42</td>
-<td data-label="Needs">10 Silk Cloth</td>
-<td data-label="Slots">16</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Sewing" class="s">42</td>
+<td data-label="Needs" class="s">10 Silk Cloth</td>
+<td data-label="Slots" class="s">16</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-gem-bag">
 <td><span class="nm"><img class="gi gi-items" src="icons/542d75c59749a979.png" alt="" width="16" height="25" title="Gem Bag"><span>Gem Bag</span></span></td>
-<td data-label="Sewing">64</td>
+<td data-label="Sewing" class="s">64</td>
 <td data-label="Needs">3 Malacinth Fabric</td>
-<td data-label="Slots">16</td>
-<td data-label="Holds">Gems</td>
+<td data-label="Slots" class="s">16</td>
+<td data-label="Holds" class="s">Gems</td>
 </tr>
 <tr id="i-rune-bag">
 <td><span class="nm"><img class="gi gi-items" src="icons/3f537760b00b89a7.png" alt="" width="18" height="22" title="Rune Bag"><span>Rune Bag</span></span></td>
-<td data-label="Sewing">69</td>
+<td data-label="Sewing" class="s">69</td>
 <td data-label="Needs">15 Imbued Malacinth</td>
-<td data-label="Slots">24</td>
+<td data-label="Slots" class="s">24</td>
 <td data-label="Holds">Runes, a quarter of the weight</td>
 </tr>
 <tr id="i-bag-of-many-things">
 <td><span class="nm"><img class="gi gi-items" src="icons/0213226cd03f7f98.png" alt="" width="10" height="20" title="Bag of Many Things"><span>Bag of Many Things</span></span></td>
-<td data-label="Sewing">70</td>
+<td data-label="Sewing" class="s">70</td>
 <td data-label="Needs">6 Malacinth Fabric</td>
-<td data-label="Slots">32</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Slots" class="s">32</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-large-sack">
 <td><span class="nm"><img class="gi gi-items" src="icons/c68a56c10b923c55.png" alt="" width="13" height="22" title="Large Sack"><span>Large Sack</span></span></td>
-<td data-label="Sewing">73</td>
-<td data-label="Needs">12 Silk Cloth</td>
-<td data-label="Slots">8</td>
-<td data-label="Holds">Anything</td>
+<td data-label="Sewing" class="s">73</td>
+<td data-label="Needs" class="s">12 Silk Cloth</td>
+<td data-label="Slots" class="s">8</td>
+<td data-label="Holds" class="s">Anything</td>
 </tr>
 <tr id="i-hemp-sack">
 <td><span class="nm"><img class="gi gi-items" src="icons/6e0c10ce0ffd1983.png" alt="" width="29" height="36" title="Hemp Sack"><span>Hemp Sack</span></span></td>
-<td data-label="Sewing">100</td>
-<td data-label="Needs">20 Hemp Cloth</td>
-<td data-label="Slots">72</td>
+<td data-label="Sewing" class="s">100</td>
+<td data-label="Needs" class="s">20 Hemp Cloth</td>
+<td data-label="Slots" class="s">72</td>
 <td data-label="Holds">Anything (Tides of Fate)</td>
 </tr>
 </tbody>
@@ -1578,141 +1577,141 @@ a buyer will wear. A silver ingot teaches less than half of what an iron ingot t
 <tbody>
 <tr id="i-ring-of-lesser-health-wisdom-dexterity-strength">
 <td><span class="nm"><img class="gi gi-items" src="icons/b6e25a27e7f46f45.png" alt="" width="9" height="11" title="Ring of Lesser Health"><span>Ring of Lesser Health, Wisdom, Dexterity, Strength</span></span></td>
-<td data-label="Jewelry Making">4, 5, 7, 9</td>
-<td data-label="Ingots">2 Silver</td>
-<td data-label="Needs to wear">Level 10</td>
+<td data-label="Jewelry Making" class="s">4, 5, 7, 9</td>
+<td data-label="Ingots" class="s">2 Silver</td>
+<td data-label="Needs to wear" class="s">Level 10</td>
 <td data-label="Stats">+1 Con, Int, Dex or Str</td>
 </tr>
 <tr id="i-amulet-of-lesser-health-wisdom-dexterity-strength">
 <td><span class="nm"><img class="gi gi-items" src="icons/d1d7e3febc943c05.png" alt="" width="13" height="20" title="Amulet of Lesser Health"><span>Amulet of Lesser Health, Wisdom, Dexterity, Strength</span></span></td>
-<td data-label="Jewelry Making">6, 8, 10, 11</td>
-<td data-label="Ingots">3 Silver</td>
-<td data-label="Needs to wear">Level 10</td>
+<td data-label="Jewelry Making" class="s">6, 8, 10, 11</td>
+<td data-label="Ingots" class="s">3 Silver</td>
+<td data-label="Needs to wear" class="s">Level 10</td>
 <td data-label="Stats">+1 Con, Int, Dex or Str</td>
 </tr>
 <tr id="i-ring-of-vigor">
 <td><span class="nm"><img class="gi gi-items" src="icons/30c7745c63a9716a.png" alt="" width="10" height="13" title="Ring of Vigor"><span>Ring of Vigor</span></span></td>
-<td data-label="Jewelry Making">12</td>
-<td data-label="Ingots">3 Silver</td>
+<td data-label="Jewelry Making" class="s">12</td>
+<td data-label="Ingots" class="s">3 Silver</td>
 <td data-label="Needs to wear">Level 15, Con 6</td>
 <td data-label="Stats">+2 Con, +5 health</td>
 </tr>
 <tr id="i-ring-of-focus">
 <td><span class="nm"><img class="gi gi-items" src="icons/18ba0de22f1bb2b5.png" alt="" width="10" height="13" title="Ring of Focus"><span>Ring of Focus</span></span></td>
-<td data-label="Jewelry Making">14</td>
-<td data-label="Ingots">3 Silver</td>
+<td data-label="Jewelry Making" class="s">14</td>
+<td data-label="Ingots" class="s">3 Silver</td>
 <td data-label="Needs to wear">Level 15, Int 6</td>
 <td data-label="Stats">+2 Int, +5 health</td>
 </tr>
 <tr id="i-amulet-of-vigor">
 <td><span class="nm"><img class="gi gi-items" src="icons/9986eb9e48a5a930.png" alt="" width="12" height="19" title="Amulet of Vigor"><span>Amulet of Vigor</span></span></td>
-<td data-label="Jewelry Making">15</td>
-<td data-label="Ingots">4 Silver</td>
+<td data-label="Jewelry Making" class="s">15</td>
+<td data-label="Ingots" class="s">4 Silver</td>
 <td data-label="Needs to wear">Level 15, Con 6</td>
 <td data-label="Stats">+2 Con, +15 health</td>
 </tr>
 <tr id="i-ring-of-balance">
 <td><span class="nm"><img class="gi gi-items" src="icons/76ca3e27924dedc1.png" alt="" width="9" height="9" title="Ring of Balance"><span>Ring of Balance</span></span></td>
-<td data-label="Jewelry Making">16</td>
-<td data-label="Ingots">3 Silver</td>
-<td data-label="Needs to wear">Level 15</td>
+<td data-label="Jewelry Making" class="s">16</td>
+<td data-label="Ingots" class="s">3 Silver</td>
+<td data-label="Needs to wear" class="s">Level 15</td>
 <td data-label="Stats">+1 Int +1 Dex, +10 health</td>
 </tr>
 <tr id="i-choker-of-focus">
 <td><span class="nm"><img class="gi gi-items" src="icons/cadb629f5dc9a050.png" alt="" width="16" height="17" title="Choker of Focus"><span>Choker of Focus</span></span></td>
-<td data-label="Jewelry Making">17</td>
-<td data-label="Ingots">4 Silver</td>
+<td data-label="Jewelry Making" class="s">17</td>
+<td data-label="Ingots" class="s">4 Silver</td>
 <td data-label="Needs to wear">Level 15, Int 10</td>
 <td data-label="Stats">+3 Int, +15 health</td>
 </tr>
 <tr id="i-silver-torc-of-arms">
 <td><span class="nm"><img class="gi gi-items" src="icons/339c8ee716f122d7.png" alt="" width="15" height="11" title="Silver Torc of Arms"><span>Silver Torc of Arms</span></span></td>
-<td data-label="Jewelry Making">18</td>
-<td data-label="Ingots">5 Silver</td>
+<td data-label="Jewelry Making" class="s">18</td>
+<td data-label="Ingots" class="s">5 Silver</td>
 <td data-label="Needs to wear">Level 20, Str 6</td>
 <td data-label="Stats">+2 Str, +1 to all melee skills</td>
 </tr>
 <tr id="i-ring-of-brawn">
 <td><span class="nm"><img class="gi gi-items" src="icons/e1920b858db55daf.png" alt="" width="10" height="13" title="Ring of Brawn"><span>Ring of Brawn</span></span></td>
-<td data-label="Jewelry Making">19</td>
-<td data-label="Ingots">4 Silver</td>
+<td data-label="Jewelry Making" class="s">19</td>
+<td data-label="Ingots" class="s">4 Silver</td>
 <td data-label="Needs to wear">Level 15, Str 10</td>
 <td data-label="Stats">+3 Str, +10 health</td>
 </tr>
 <tr id="i-amulet-of-the-archer">
 <td><span class="nm"><img class="gi gi-items" src="icons/163572d1b30fa024.png" alt="" width="16" height="17" title="Amulet of the Archer"><span>Amulet of the Archer</span></span></td>
-<td data-label="Jewelry Making">20</td>
-<td data-label="Ingots">6 Silver</td>
+<td data-label="Jewelry Making" class="s">20</td>
+<td data-label="Ingots" class="s">6 Silver</td>
 <td data-label="Needs to wear">Level 20, Dex 10</td>
 <td data-label="Stats">+3 Dex, +2 Archery</td>
 </tr>
 <tr id="i-amulet-of-balance">
 <td><span class="nm"><img class="gi gi-items" src="icons/5f995e9d172fa964.png" alt="" width="16" height="17" title="Amulet of Balance"><span>Amulet of Balance</span></span></td>
-<td data-label="Jewelry Making">21</td>
-<td data-label="Ingots">5 Silver</td>
+<td data-label="Jewelry Making" class="s">21</td>
+<td data-label="Ingots" class="s">5 Silver</td>
 <td data-label="Needs to wear">Level 20, Str 6, Dex 6</td>
 <td data-label="Stats">+2 Str +2 Dex, +10 health</td>
 </tr>
 <tr id="i-amulet-of-brawn">
 <td><span class="nm"><img class="gi gi-items" src="icons/c255837558596f90.png" alt="" width="12" height="19" title="Amulet of Brawn"><span>Amulet of Brawn</span></span></td>
-<td data-label="Jewelry Making">22</td>
-<td data-label="Ingots">5 Silver</td>
+<td data-label="Jewelry Making" class="s">22</td>
+<td data-label="Ingots" class="s">5 Silver</td>
 <td data-label="Needs to wear">Level 20, Str 13</td>
 <td data-label="Stats">+4 Str, +15 health</td>
 </tr>
 <tr id="i-enchanted-ruby-ring">
 <td><span class="nm"><img class="gi gi-items" src="icons/e1920b858db55daf.png" alt="" width="10" height="13" title="Enchanted Ruby Ring"><span>Enchanted Ruby Ring</span></span></td>
-<td data-label="Jewelry Making">23</td>
-<td data-label="Ingots">5 Silver</td>
+<td data-label="Jewelry Making" class="s">23</td>
+<td data-label="Ingots" class="s">5 Silver</td>
 <td data-label="Needs to wear">Level 20, Str 10</td>
 <td data-label="Stats">+3 Str +1 Int, +10 health</td>
 </tr>
 <tr id="i-aura-amulet">
 <td><span class="nm"><img class="gi gi-items" src="icons/c255837558596f90.png" alt="" width="12" height="19" title="Aura Amulet"><span>Aura Amulet</span></span></td>
-<td data-label="Jewelry Making">24</td>
-<td data-label="Ingots">7 Silver</td>
+<td data-label="Jewelry Making" class="s">24</td>
+<td data-label="Ingots" class="s">7 Silver</td>
 <td data-label="Needs to wear">Level 20, Int 13</td>
 <td data-label="Stats">+4 Int, +10 health</td>
 </tr>
 <tr id="i-glowing-pendant">
 <td><span class="nm"><img class="gi gi-items" src="icons/7c8006396582a8a8.png" alt="" width="13" height="19" title="Glowing Pendant"><span>Glowing Pendant</span></span></td>
-<td data-label="Jewelry Making">26</td>
-<td data-label="Ingots">7 Silver</td>
-<td data-label="Needs to wear">Level 22</td>
+<td data-label="Jewelry Making" class="s">26</td>
+<td data-label="Ingots" class="s">7 Silver</td>
+<td data-label="Needs to wear" class="s">Level 22</td>
 <td data-label="Stats">+1 to all four, +20 health</td>
 </tr>
 <tr id="i-golden-rings-of-stamina-intuition-finesse-valor">
 <td>Golden Rings of Stamina, Intuition, Finesse, Valor</td>
-<td data-label="Jewelry Making">25 to 32</td>
-<td data-label="Ingots">2 Gold</td>
+<td data-label="Jewelry Making" class="s">25 to 32</td>
+<td data-label="Ingots" class="s">2 Gold</td>
 <td data-label="Needs to wear">Level 25, 10 to 13 of the attribute</td>
 <td data-label="Stats">+3 or +4 to one, +15 health</td>
 </tr>
 <tr id="i-necklaces-of-stamina-intuition-finesse-valor">
 <td>Necklaces of Stamina, Intuition, Finesse, Valor</td>
-<td data-label="Jewelry Making">29 to 36</td>
-<td data-label="Ingots">3 Gold</td>
+<td data-label="Jewelry Making" class="s">29 to 36</td>
+<td data-label="Ingots" class="s">3 Gold</td>
 <td data-label="Needs to wear">Level 25, 11 to 20 of the attribute</td>
 <td data-label="Stats">+4 to +6 to one, +20 health</td>
 </tr>
 <tr id="i-dark-iron-collar">
 <td><span class="nm"><img class="gi gi-items" src="icons/e82c838a0684ef01.png" alt="" width="21" height="13" title="Dark Iron Collar"><span>Dark Iron Collar</span></span></td>
-<td data-label="Jewelry Making">33</td>
-<td data-label="Ingots">1 Dark</td>
+<td data-label="Jewelry Making" class="s">33</td>
+<td data-label="Ingots" class="s">1 Dark</td>
 <td data-label="Needs to wear">Level 30, Str 6, Int 6</td>
 <td data-label="Stats">+2 Str +2 Int +1 Dex +1 Con, +30 health</td>
 </tr>
 <tr id="i-auric-rings-and-chokers">
 <td>Auric Rings and Chokers</td>
-<td data-label="Jewelry Making">37 to 45</td>
-<td data-label="Ingots">4 or 5 Gold</td>
+<td data-label="Jewelry Making" class="s">37 to 45</td>
+<td data-label="Ingots" class="s">4 or 5 Gold</td>
 <td data-label="Needs to wear">Level 30 (one at 25), 14 to 20 of the attribute</td>
 <td data-label="Stats">+5 or +6 to one, +15 or +20 health</td>
 </tr>
 <tr id="i-bands-and-pendants-of-the-minotaur-arcane-imp-strength">
 <td>Bands and Pendants of the Minotaur, Arcane, Imp, Strength</td>
-<td data-label="Jewelry Making">48 to 62</td>
-<td data-label="Ingots">6 or 8 Gold</td>
+<td data-label="Jewelry Making" class="s">48 to 62</td>
+<td data-label="Ingots" class="s">6 or 8 Gold</td>
 <td data-label="Needs to wear">Level 35 or 40, 21 to 25 of the attribute</td>
 <td data-label="Stats">+7 or +8 to one, +20 or +25 health</td>
 </tr>

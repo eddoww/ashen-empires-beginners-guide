@@ -35,14 +35,20 @@ Include the generated changes under `docs/` in the commit.
   the tables of what quests ask and is found as a quest. Head a table that only mentions such things differently
   ("Boss fight"), or its rows are found as bosses.
 - The search also finds every heading, and the words in `ALSO` in the script: what players type that no heading
-  says ("DTM", "raft", "Soulstone"), each with the anchor of the section that answers it. Add to it when a
-  common word finds nothing.
-- On a phone, a table of four columns or more is shown one block a row, each cell under its column's heading.
-  So a column heading must make sense as a label, and a first cell as a title.
+  says ("DTM", "raft", "Soulstone", "Cerberus"), each with the anchor of the section or of the row that answers
+  it. Add to it when a common word finds nothing.
+- On a phone, a table of four columns or more (or of three with long cells) is shown one block a row, each cell
+  under its column's heading. So a column heading must make sense as a label, and a first cell as a title; a
+  first column of numbers shows its heading too. Leave no first cell empty. A table that repeats its headings
+  (`Key | Opens | Key | Does`) becomes rows of two.
 - `::: jump` on a line of its own, under a `### ` heading, becomes a line of links to the `#### ` sections under
   that heading. `::: jump Boss` becomes a list of every boss in the page's tables, band by band.
-- A section whose first line is `<!-- until 2027-02-14 -->` (a calendar of what is coming) is hidden from that
-  day on and left out by the next build.
+- A section whose first line is `<!-- until 2027-02-14 -->` (a calendar of what is coming) is hidden in the
+  reader's browser from the day after, and left out by the first build after it: so the same text builds
+  differently once the day has passed. Never link to such a section from outside it; the build refuses.
+- A page of one chapter is titled by that chapter, a page of several by its name in the menu. `DESCRIBED` in the
+  script holds a page's line for search engines where its first paragraph would not do.
+- The build writes nothing until every link has been checked, and removes any `docs/*.html` it did not write.
 - A `::: pictures` block becomes a row of pictures; the README shows the format. A line is matched to its
   picture by the file it names, so blocks can be moved freely.
 - A quotation that starts with a bold `Warning.`, `Tip.` or `Veterans.` becomes a coloured box:
@@ -60,7 +66,14 @@ points at a page, an anchor or a picture file that does not exist.
 
 Anchors are the heading text in lower case, with runs of other characters turned into `-`; an apostrophe simply
 vanishes ("Talazar's Revenge: the north" is `#talazars-revenge-the-north`). Other pages link to headings by
-anchor, so when you rename a heading, search `guide.md` and `images/pictures.json` for the old anchor.
+anchor, so when you rename a heading, search `guide.md`, `images/pictures.json` and `ALSO` for the old anchor;
+the build names any it still finds.
+
+A row of a found table has an anchor too, and a link may point at it from any page: `#q-` and the quest's name
+for a quest (`[Sting Operation](#q-sting-operation)`), `#b-` for a boss (`#b-lord-cerebus`), `#c-` creature,
+`#s-` spell, `#i-` item. In a row's anchor every run of other characters is a `-`, apostrophes included
+(`#q-pegi-s-picnic`). Link to the row when the text names the quest or the boss, to the heading when it names
+the chapter.
 
 To look at the site locally, run `python3 -m http.server 8000 -d docs` and open http://localhost:8000/.
 

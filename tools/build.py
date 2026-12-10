@@ -16,6 +16,7 @@ import re
 import struct
 
 import markdown
+from markdown.extensions.toc import slugify
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs")
@@ -38,7 +39,7 @@ MENU = [
         ("krog", "Krog", ["Krog and the Black Swamp"]),
         ("silvest", "Silvest", ["Silvest and the Silvest Valley"]),
         ("whisperdale", "Whisperdale", ["Whisperdale and the Darkwoods"]),
-        ("after", "Level 25 to 50", ["After your starting region"]),
+        ("after", "Level 25 to 50", ["Level 25 to 50: after your starting region"]),
         ("level40", "Level 40 and up", ["Level 40 on: the Trading Mercenary",
                                         "The Parian Warlords, from start to finish"]),
     ]),
@@ -81,13 +82,37 @@ FOUND = {"Boss": "boss", "Creature": "creature", "Spell": "spell", "Feat": "feat
          "Item": "item", "Totem": "item", "Tool": "item", "Container": "item", "Potion": "item", "Food": "item",
          "Drink": "item", "Tome": "item", "Bag": "item", "Dish": "item", "Fish": "item", "Build": "build",
          "Event": "event"}
-# The first letter of a found row's anchor, kind by kind.
+# The first letter of a found row's anchor, kind by kind, and what the search calls a hit of that kind.
 LETTER = {"boss": "b", "creature": "c", "spell": "s", "feat": "f", "quest": "q", "item": "i", "build": "u",
           "event": "e"}
+KINDS = {"boss": "Boss", "creature": "Creature", "spell": "Spell", "feat": "Feat", "quest": "Quest", "item": "Item",
+         "build": "Build", "event": "Event"}
+# A page's own line for search engines, where its first paragraph does not say what the page is.
+DESCRIBED = {
+    "mainland": "What to do in your first ten minutes in Krog, Silvest or Whisperdale, how the patron's missions level "
+                "you to 40, and the quests worth a portal trip.",
+    "valinor": "Valinor, the island every character starts on, quest by quest from level 1 to 10: which trainer to "
+               "take, the order, and what to carry to the mainland.",
+    "gear": "What to wear from level 8 to 25, slot by slot, and the Gear Optimizer's ready builds for every other level.",
+}
 # Pages whose tables repeat what has its home elsewhere: their rows come last among the search's hits.
 ASIDE = {"requirements"}
-# Words players type that no heading or row is named by -> the section that answers them.
+# Words players type that no heading or row is named by -> the anchor of the section, or of the row, that answers
+# them.
 ALSO = {
+    "Cerberus (Lord Cerebus)": "b-lord-cerebus",
+    "Calendar of events, New Year": "events-through-the-year",
+    "Quest requirements": "what-all-the-quests-ask-of-you",
+    "Night elf, human, orc": "race",
+    "Hotbar, keyboard, shortcuts": "the-keys",
+    "Party: how to form one": "talking-parties-and-guilds",
+    "Selling and buying": "shops-the-bank-and-trading",
+    "Backpack and inventory": "bags",
+    "Meaty Roast, Pure Water": "summoned-bosses-what-to-bring",
+    "Minotaur Island": "the-lair-of-minos",
+    "Fishing, the trade": "fishing-or-fly-casting",
+    "Knights of Talazar": "knight-of-talazar-every-month",
+    "Pickaxe, fishing pole and other tools": "all-trades-in-one-view",
     "DTM (Dransik Trading Mercenary)": "level-40-on-the-trading-mercenary",
     "Mercenary missions": "level-40-on-the-trading-mercenary",
     "Roycroft, and how to get there": "getting-there-the-first-time",
@@ -119,6 +144,8 @@ ALSO = {
     "Bank": "shops-the-bank-and-trading",
     "Guilds and parties": "talking-parties-and-guilds",
     "Double experience": "power-hours-and-spawn-increase",
+    "Strip a buff": "buffs-which-strips-which",
+    "Spells": "magic-every-spell-school-by-school",
     "Totem of the Wolf Pup": "totems",
     "Nautical Knowhow: your first sail": "tides-of-fate-boats",
 }
@@ -201,9 +228,10 @@ def quest_tables(body, page, quests, index):
             if not cells:
                 return found_row.group(0)
             name = quest_key(cells[0])
-            anchor = "q-" + slug(strip(cells[0]))
-            while anchor in seen:
-                anchor += "-"
+            anchor, again = "q-" + slug(strip(cells[0])), 1
+            while anchor in seen:  # the quest named a second time on the page
+                again += 1
+                anchor = "q-%s-%d" % (slug(strip(cells[0])), again)
             seen.add(anchor)
             entry = {"n": strip(cells[0]), "p": page, "a": anchor,
                      "l": level_of(cells[level_at]) if level_at is not None else ""}
@@ -240,7 +268,7 @@ def quest_tables(body, page, quests, index):
             if anchor in seen:  # named a second time on the page: the first one is the one to find
                 return found_row.group(0)
             seen.add(anchor)
-            entry = {"n": name, "p": page, "a": anchor, "k": kind,
+            entry = {"n": re.sub(r" \(.*$", "", name) if kind == "item" else name, "p": page, "a": anchor, "k": kind,
                      "l": level_of(cells[level_at]) if level_at is not None and level_at < len(cells) else ""}
             if page in ASIDE:
                 entry["x"] = 1
@@ -254,14 +282,21 @@ def quest_tables(body, page, quests, index):
 
 
 def framed(body):
-    """Every table in a box that can scroll sideways. The box says how many columns the table has, the first
-    cell of a row keeps its picture and its name together, and in a table of four columns or more each cell
-    carries its column's heading, so that a narrow screen can show a row as a block of labelled lines."""
+    """Every table in a box that can scroll sideways. The box says how many columns the table has, and the first
+    cell of a row keeps its picture and its name together. A table of four columns or more, or of three with long
+    cells, is marked "stack": each cell carries its column's heading, so that a narrow screen can show a row as a
+    block of labelled lines, short cells side by side."""
 
     def table(found):
         whole = found.group(0)
         heads = [strip(h) for h in re.findall(r"<th[^>]*>([\s\S]*?)</th>", whole)]
-        stack = len(heads) >= 4 and len(set(heads)) == len(heads)  # not Key, What, Key, What
+        rows = [cells for cells in (re.findall(r"<td[^>]*>([\s\S]*?)</td>", one)
+                                    for one in re.findall(r'<tr(?![^>]*class="pr")[^>]*>[\s\S]*?</tr>', whole)) if cells]
+        longest = max((len(strip(cell)) for cells in rows for cell in cells[1:]), default=0)
+        # Key, What, Key, What keeps its shape
+        stack = len(set(heads)) == len(heads) and (len(heads) >= 4 or (len(heads) == 3 and longest > 90))
+        # a first column of levels or counts needs its heading to make sense as a block's title
+        numbered = stack and bool(rows) and all(re.match(r"\d", strip(cells[0])) for cells in rows)
 
         def row(found_row):
             if 'class="pr"' in found_row.group(1):
@@ -271,48 +306,56 @@ def framed(body):
             def cell(found_cell):
                 i, inner = at[0], found_cell.group(2)
                 at[0] += 1
-                label = ' data-label="%s"' % html.escape(heads[i], True) if stack and 0 < i < len(heads) and heads[i] else ""
+                more = ""
+                if stack and (i > 0 or numbered) and i < len(heads) and heads[i]:
+                    more = ' data-label="%s"' % html.escape(heads[i], True)
+                    if i > 0 and len(strip(inner)) <= 14 and "<img" not in inner:
+                        more += ' class="s"'
                 if i == 0 and inner.startswith('<img class="gi'):
                     picture, _, rest = inner.partition(">")
                     inner = '<span class="nm">%s><span>%s</span></span>' % (picture, rest)
-                return "<td%s%s>%s</td>" % (found_cell.group(1), label, inner)
+                return "<td%s%s>%s</td>" % (found_cell.group(1), more, inner)
 
             return "<tr%s>%s</tr>" % (found_row.group(1), re.sub(r"<td([^>]*)>([\s\S]*?)</td>", cell, found_row.group(2)))
 
-        firsts = [len(strip(cells[0])) for cells in (re.findall(r"<td[^>]*>([\s\S]*?)</td>", one)
-                                                     for one in re.findall(r"<tr>[\s\S]*?</tr>", whole)) if cells]
-        slim = " slim" if firsts and max(firsts) <= 12 else ""  # a first column of numbers or single words
+        slim = " slim" if rows and max(len(strip(cells[0])) for cells in rows) <= 12 else ""  # numbers, single words
         whole = re.sub(r"<tr([^>]*)>([\s\S]*?)</tr>", row, whole)
         return '<div class="tw c%d%s%s">%s</div>' % (min(len(heads), 7), " stack" if stack else "", slim, whole)
 
     return re.sub(r"<table>[\s\S]*?</table>", table, body)
 
 
-def jumps(body):
+def jumps(body, page, index):
     """A "::: jump" line of the guide -> links to the sections under the heading it stands under; "::: jump Boss"
     -> every boss of the page's tables, band by band, each a link to its row."""
 
     def links(found):
         at, kind = found.start(), found.group(1)
         if kind:
-            letter = LETTER[FOUND[kind]]
+            if kind not in FOUND:
+                raise SystemExit('"::: jump %s": no table is headed "%s" (see FOUND in tools/build.py)' % (kind, kind))
+            named = {entry["a"]: entry for entry in index if entry["p"] == page and entry.get("k") == FOUND[kind]}
             bands, band = [], None
-            for mark in re.finditer(r'<h3 id="([^"]+)">([\s\S]*?)</h3>|<tr id="%s-([^"]+)">\s*<td[^>]*>([\s\S]*?)</td>\s*'
-                                    r'<td[^>]*>([\s\S]*?)</td>' % letter, body):
+            for mark in re.finditer(r'<h3 id="([^"]+)">([\s\S]*?)</h3>|<tr id="(%s-[^"]+)"' % LETTER[FOUND[kind]], body):
                 if mark.group(1):
                     band = (mark.group(1), strip(mark.group(2)), [])
                     bands.append(band)
-                elif band:
-                    band[2].append('<a href="#%s-%s">%s <small>%s</small></a>' % (
-                        letter, mark.group(3), html.escape(strip(mark.group(4))), html.escape(level_of(mark.group(5)))))
+                elif mark.group(3) in named:
+                    if band is None:
+                        raise SystemExit('"::: jump %s": the table of %s stands before the first "### " heading'
+                                         % (kind, named[mark.group(3)]["n"]))
+                    band[2].append('<a href="#%s">%s <small>%s</small></a>' % (
+                        mark.group(3), html.escape(named[mark.group(3)]["n"]), html.escape(named[mark.group(3)]["l"])))
             return '<div class="jump by">%s</div>' % "".join(
                 '<p><b><a href="#%s">%s</a></b> %s</p>' % (anchor, html.escape(title), " ".join(rows))
                 for anchor, title, rows in bands if rows)
         end = re.search(r"<h[23] ", body[at:])
         part = body[at:at + end.start()] if end else body[at:]
-        return '<p class="jump">%s</p>' % " ".join(
-            '<a href="#%s">%s</a>' % (anchor, html.escape(strip(title)))
-            for anchor, title in re.findall(r'<h4 id="([^"]+)">([\s\S]*?)</h4>', part))
+        under = re.findall(r'<h4 id="([^"]+)">([\s\S]*?)</h4>', part)
+        if not under:
+            raise SystemExit('a "::: jump" line on the page "%s" has no "#### " sections under it to link to' % page)
+        return '<p class="jump">%s</p>' % " ".join('<a href="#%s">%s</a>' % (anchor, html.escape(strip(title)))
+                                                   for anchor, title in under)
 
     return re.sub(r'<div class="jump" data-of="([^"]*)"></div>', links, body)
 
@@ -488,6 +531,7 @@ ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0
 
 
 def layout(page, title, body, sections, older, newer, credits_line):
+    """One page. A page of one chapter is titled by that chapter; a page of several by its name in the menu."""
     menu = []
     for group, pages in MENU:
         menu.append('<li class="group"><span>%s</span><ul>' % group)
@@ -502,13 +546,14 @@ def layout(page, title, body, sections, older, newer, credits_line):
     step = "".join('<a class="older" href="%s.html">&larr; %s</a>' % one for one in older)
     step += '<span class="newer">%s</span>' % "".join('<a href="%s.html">%s &rarr;</a>' % one for one in newer)
     home = page == "index"
-    if body.lstrip().startswith("<h2"):  # the page's first chapter is its title
+    if body.lstrip().startswith("<h2") and len(re.findall(r"<h2 ", body)) == 1:
         body = re.sub(r'<h2 id="([^"]+)">([\s\S]*?)</h2>', r'<h1 id="\1">\2</h1>', body, count=1)
         head = ""
     else:
         head = "<h1>%s</h1>\n" % html.escape(title)
     first = re.search(r"<p(?: class=\"lead\")?>([\s\S]*?)</p>", body)
     about = ABOUT if home or not first else re.sub(r"\s+", " ", strip(first.group(1)))
+    about = DESCRIBED.get(page, about)
     if len(about) > 158:
         about = about[:156].rsplit(" ", 1)[0].rstrip(",;:") + " ..."
     head_title = TITLE if home else "%s - %s" % (title, TITLE)
@@ -525,7 +570,7 @@ def layout(page, title, body, sections, older, newer, credits_line):
 <meta property="og:type" content="article">
 <link rel="icon" href="%(icon)s">
 <link rel="stylesheet" href="style.css">
-<noscript><style>#menu, .find, #top { display: none } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 }</style></noscript>
+<noscript><style>#menu, .find, #top { display: none } header .site { display: block } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 } @media (max-width: 1200px) { .frame { flex-direction: column } nav { order: 2; flex: none; align-self: stretch; padding: 1rem; border-top: 1px solid var(--line) } }</style></noscript>
 </head>
 <body class="page-%(page)s">
 <a class="skip" href="#main">Skip to the text</a>
@@ -584,9 +629,9 @@ def once(index):
     return kept
 
 
-def broken_links():
-    """Every link inside the site whose page, anchor or picture file does not exist, as (page, link)."""
-    pages = {name + ".html": open(os.path.join(OUT, name + ".html"), encoding="utf-8").read() for name, _, _ in PAGES}
+def broken_links(pages):
+    """Every link inside the site ({file name: its HTML}) whose page, anchor or picture file does not exist, as
+    (page, link)."""
     ids = {name: set(re.findall(r'\bid="([^"]+)"', text)) for name, text in pages.items()}
     lost = []
     for name, text in pages.items():
@@ -602,15 +647,35 @@ def broken_links():
     return sorted(set(lost))
 
 
+UNTIL = {}  # the anchor of a dated section -> its last day
+
+
 def dated(text):
     """A section whose first line is "<!-- until 2027-02-14 -->" is left out once that day has passed; until
-    then the page carries the date, and the reader's browser hides the section from that day on."""
-    def section(found):
-        if datetime.date.fromisoformat(found.group(2)) < datetime.date.today():
-            print("left out, its last day has passed:", found.group(1).strip())
-            return ""
-        return '%s\n\n<div class="until" data-until="%s"></div>\n%s' % (found.group(1), found.group(2), found.group(3))
-    return re.sub(r"^(#{2,4} .*)\n\n<!-- until (\d{4}-\d\d-\d\d) -->\n([\s\S]*?)(?=^#{2,4} )", section, text, flags=re.M)
+    then the page carries the date, and the reader's browser hides the section from that day on. Nothing outside
+    the section may link to it."""
+    mark = re.compile(r"^(#{2,4}) (.*)\n\n<!-- until (\d{4}-\d\d-\d\d) -->\n", re.M)
+    while True:
+        found = mark.search(text)
+        if not found:
+            break
+        level, title, day = len(found.group(1)), found.group(2).strip(), found.group(3)
+        after = re.compile(r"^#{2,%d} " % level, re.M).search(text, found.end())  # the next heading of its rank or above
+        end = after.start() if after else len(text)
+        anchor = slugify(title, "-")
+        if "(#%s)" % anchor in text[:found.start()] + text[end:]:
+            raise SystemExit('guide.md links to "%s", a section that is gone after %s: link to something that stays'
+                             % (title, day))
+        if datetime.date.fromisoformat(day) < datetime.date.today():
+            print("left out, its last day has passed:", title)
+            text = text[:found.start()] + text[end:]
+        else:
+            UNTIL[anchor] = day
+            text = (text[:found.start()] + "%s %s\n\n" % (found.group(1), title) +
+                    '<div class="until" data-until="%s"></div>\n' % day + text[found.end():])
+    if "<!-- until" in text:
+        raise SystemExit('a "<!-- until YYYY-MM-DD -->" line must be the first line under a heading, after one empty line')
+    return text
 
 
 def main():
@@ -635,9 +700,6 @@ def main():
         for head in heads:
             for anchor in re.findall(r'<h[2-4] id="([^"]+)"', parts[head]):
                 home[anchor] = name
-    lost = sorted(anchor for anchor in ALSO.values() if anchor not in home)
-    if lost:
-        raise SystemExit("ALSO names sections that do not exist: %s" % ", ".join(lost))
 
     pictures = [p for q in manifest["quests"].values() for p in q["pictures"]] + manifest.get("extra", [])
     shown = {p["key"]: p for p in pictures if not p.get("missing")}
@@ -652,8 +714,11 @@ def main():
 
     quest_names = set(manifest["quests"]) | set(found.get("quests", []))
     placed = json.load(open(os.path.join(ROOT, "images", "pictures.json"), encoding="utf-8")).get("headings", {})
+    lost = sorted(set(placed) - set(home))
+    if lost:
+        raise SystemExit("images/pictures.json names headings that do not exist: %s" % ", ".join(lost))
     labels = {name: label for name, label, _ in PAGES}
-    index = []
+    index, built = [], []
     for at, (name, label, heads) in enumerate(PAGES):
         body = "".join(parts[h] for h in heads)
         if name == "about":
@@ -664,41 +729,60 @@ def main():
         body = with_icons(body, icons, quest_names)
         body = heading_pictures(body, found, placed)
         body = quest_tables(body, name, manifest["quests"], index)
-        body = jumps(framed(body))
+        body = jumps(framed(body), name, index)
         body = callouts(body)
-        sections = []
+        sections, chapters = [], []
         for level, anchor, title in re.findall(r'<h([234]) id="([^"]+)">([\s\S]*?)</h\1>', body):
-            index.append({"n": strip(title), "p": name, "a": anchor, "l": "", "h": int(level)})
-            if level != "4":
-                sections.append((int(level), anchor, strip(title)))
-        chapter = next((title for level, _, title in sections if level == 2), "")
-        if not slug(chapter).startswith(slug(label)):  # the menu's name for the page, where no chapter begins with it
-            index.append({"n": label, "p": name, "a": "", "l": "", "h": 1})
-        if body.lstrip().startswith("<h2") and len([s for s in sections if s[0] == 2]) == 1:
+            entry = {"n": strip(title), "p": name, "a": anchor, "l": "", "h": int(level)}
+            if anchor in UNTIL:
+                entry["u"] = UNTIL[anchor]
+            index.append(entry)
+            if level == "2":
+                chapters.append(entry)
+            if level != "4":  # what stands before the first chapter is a part of the page, not of a chapter
+                sections.append((int(level) if chapters else 2, anchor, strip(title)))
+        if len(chapters) == 1 and body.lstrip().startswith("<h2"):
+            if not slug(chapters[0]["n"]).startswith(slug(label)):
+                chapters[0]["m"] = label  # found by the menu's name for the page as well
             sections = sections[1:]  # the page's one chapter is its title: the menu need not name it twice
+        else:
+            index.append({"n": label, "p": name, "a": "", "l": "", "h": 1})
         before, after = STEPS.get(name, ([PAGES[at - 1][0]] if at else [], [PAGES[at + 1][0]] if at + 1 < len(PAGES) else []))
-        page = layout(name, label if name != "index" else TITLE, body, sections, [(n, labels[n]) for n in before],
-                      [(n, labels[n]) for n in after], credits_line)
-        with open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8") as file:
-            file.write(page)
+        built.append((name, label, body, sections, before, after))
+    rows = {}  # the anchor of a quest's, a boss's or another found row -> the first page that has it
+    for entry in index:
+        if not entry.get("h"):
+            rows.setdefault(entry["a"], entry["p"])
+    written = {}  # file name -> what goes into it; nothing is written before the links have been checked
+    for name, label, body, sections, before, after in built:
+        own = set(re.findall(r'\bid="([^"]+)"', body))
+        body = re.sub(r'href="#([^"]+)"',  # a link to a row that another page has
+                      lambda m: 'href="%s#%s"' % ("" if m.group(1) in own or m.group(1) not in rows
+                                                  else rows[m.group(1)] + ".html", m.group(1)), body)
+        written[name + ".html"] = layout(name, label if name != "index" else TITLE, body, sections,
+                                         [(n, labels[n]) for n in before], [(n, labels[n]) for n in after], credits_line)
+    lost = sorted(anchor for anchor in ALSO.values() if anchor not in home and anchor not in rows)
+    if lost:
+        raise SystemExit("ALSO names sections or rows that do not exist: %s" % ", ".join(lost))
     for words, anchor in ALSO.items():
-        index.append({"n": words, "p": home[anchor], "a": anchor, "l": "", "h": 3})
+        index.append({"n": words, "p": home.get(anchor) or rows[anchor], "a": anchor, "l": "", "h": 3, "w": 1})
     index = once(index)
-    with open(os.path.join(OUT, "quests.js"), "w", encoding="utf-8") as file:
-        file.write("var PAGES=%s;\nvar QUESTS=%s;\n" % (json.dumps(labels, separators=(",", ":")),
-                                                         json.dumps(index, separators=(",", ":"))))
-    open(os.path.join(OUT, ".nojekyll"), "w").close()
-    for name, (to, elsewhere) in MOVED.items():
-        with open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8") as file:
-            file.write(moved(to, elsewhere))
-    kept = {name + ".html" for name, _, _ in PAGES} | {name + ".html" for name in MOVED}
-    for name in os.listdir(OUT):
-        if name.endswith(".html") and name not in kept:
-            os.remove(os.path.join(OUT, name))
-    lost = broken_links()
+    lost = broken_links(written)
     if lost:
         raise SystemExit("links to pages, sections or pictures that do not exist:\n" +
                          "\n".join("  %s -> %s" % pair for pair in lost))
+    written["quests.js"] = "var PAGES=%s;\nvar KINDS=%s;\nvar QUESTS=%s;\n" % (
+        json.dumps(labels, separators=(",", ":")), json.dumps(KINDS, separators=(",", ":")),
+        json.dumps(index, separators=(",", ":")))
+    for name, (to, elsewhere) in MOVED.items():
+        written[name + ".html"] = moved(to, elsewhere)
+    for name, content in written.items():
+        with open(os.path.join(OUT, name), "w", encoding="utf-8") as file:
+            file.write(content)
+    open(os.path.join(OUT, ".nojekyll"), "w").close()
+    for name in os.listdir(OUT):  # pages of an earlier build that no longer exist
+        if name.endswith(".html") and name not in written:
+            os.remove(os.path.join(OUT, name))
     used = {key for key in shown}
     stray = [f for f in os.listdir(os.path.join(OUT, "img")) if f.split(".")[0] not in used]
     for name in stray:

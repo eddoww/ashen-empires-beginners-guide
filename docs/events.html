@@ -11,7 +11,7 @@
 <meta property="og:type" content="article">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%238a4b12' transform='rotate(45 16 16)'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-<noscript><style>#menu, .find, #top { display: none } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 }</style></noscript>
+<noscript><style>#menu, .find, #top { display: none } header .site { display: block } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 } @media (max-width: 1200px) { .frame { flex-direction: column } nav { order: 2; flex: none; align-self: stretch; padding: 1rem; border-top: 1px solid var(--line) } }</style></noscript>
 </head>
 <body class="page-events">
 <a class="skip" href="#main">Skip to the text</a>
@@ -54,71 +54,71 @@ in the game.</p>
 <tbody>
 <tr id="e-power-hour-weekend">
 <td><a href="#power-hours-and-spawn-increase">Power Hour weekend</a></td>
-<td data-label="When">Every weekend</td>
-<td data-label="Suits">Everyone</td>
-<td data-label="You need">Nothing</td>
+<td data-label="When" class="s">Every weekend</td>
+<td data-label="Suits" class="s">Everyone</td>
+<td data-label="You need" class="s">Nothing</td>
 <td data-label="Worth it below level 50?"><strong>Yes.</strong> Do your levelling then</td>
 </tr>
 <tr id="e-spawn-increase">
 <td><a href="#power-hours-and-spawn-increase">Spawn Increase</a></td>
 <td data-label="When">Third weekend of the month</td>
-<td data-label="Suits">Everyone</td>
-<td data-label="You need">Nothing</td>
+<td data-label="Suits" class="s">Everyone</td>
+<td data-label="You need" class="s">Nothing</td>
 <td data-label="Worth it below level 50?"><strong>Yes</strong>, for "kill 50 of ..." quests</td>
 </tr>
 <tr id="e-double-experience">
 <td><a href="#christmas-double-experience-snow-elves-and-the-grinch">Double experience</a></td>
 <td data-label="When">About two weeks over Christmas</td>
-<td data-label="Suits">Everyone</td>
-<td data-label="You need">Nothing</td>
+<td data-label="Suits" class="s">Everyone</td>
+<td data-label="You need" class="s">Nothing</td>
 <td data-label="Worth it below level 50?"><strong>Yes.</strong> The best fortnight of the year</td>
 </tr>
 <tr id="e-gobbler-canuck-gobbler-amuck">
 <td><a href="#thanksgiving-gobbler-canuck-and-gobbler-amuck">Gobbler Canuck, Gobbler Amuck</a></td>
 <td data-label="When">October, and late November</td>
 <td data-label="Suits">From level 25: turkeys are 30, their boss 80</td>
-<td data-label="You need">Nothing</td>
-<td data-label="Worth it below level 50?"><strong>Yes</strong></td>
+<td data-label="You need" class="s">Nothing</td>
+<td data-label="Worth it below level 50?" class="s"><strong>Yes</strong></td>
 </tr>
 <tr id="e-spring-fling">
 <td><a href="#spring-fling-festive-eggs">Spring Fling</a></td>
 <td data-label="When">Two weeks in spring</td>
 <td data-label="Suits">From level 25: the egg-carriers are 30</td>
-<td data-label="You need">Nothing</td>
-<td data-label="Worth it below level 50?"><strong>Yes</strong></td>
+<td data-label="You need" class="s">Nothing</td>
+<td data-label="Worth it below level 50?" class="s"><strong>Yes</strong></td>
 </tr>
 <tr id="e-spooky-dungeon">
 <td><a href="#halloween-the-spooky-dungeon">Spooky Dungeon</a></td>
 <td data-label="When">Mid-October to 1 November</td>
 <td data-label="Suits">From level 25: its creatures run from 30 to 130, its bosses are 125 and 180</td>
 <td data-label="You need">The way to Parian</td>
-<td data-label="Worth it below level 50?"><strong>Yes</strong></td>
+<td data-label="Worth it below level 50?" class="s"><strong>Yes</strong></td>
 </tr>
 <tr id="e-knight-of-talazar">
 <td><span class="nm"><img class="gi gi-creatures" src="icons/3fcb05fe4f3ca061.png" alt="" width="23" height="48" title="Knight of Talazar"><span><a href="#knight-of-talazar-every-month">Knight of Talazar</a></span></span></td>
 <td data-label="When">Once or twice a month</td>
 <td data-label="Suits">100 and up: the Knights are 200</td>
-<td data-label="You need">VIP, to loot</td>
-<td data-label="Worth it below level 50?">To watch</td>
+<td data-label="You need" class="s">VIP, to loot</td>
+<td data-label="Worth it below level 50?" class="s">To watch</td>
 </tr>
 <tr id="e-the-gauntlet">
 <td><a href="#the-gauntlet">The Gauntlet</a></td>
 <td data-label="When">Whenever you like</td>
-<td data-label="Suits">Level 50</td>
+<td data-label="Suits" class="s">Level 50</td>
 <td data-label="You need">5 event tickets</td>
-<td data-label="Worth it below level 50?">Later</td>
+<td data-label="Worth it below level 50?" class="s">Later</td>
 </tr>
 <tr id="e-fishing-tournament">
 <td><a href="#the-fishing-tournament">Fishing Tournament</a></td>
 <td data-label="When">Whenever a player starts one</td>
-<td data-label="Suits">Anglers</td>
+<td data-label="Suits" class="s">Anglers</td>
 <td data-label="You need">10 event tickets</td>
-<td data-label="Worth it below level 50?">If you fish</td>
+<td data-label="Worth it below level 50?" class="s">If you fish</td>
 </tr>
 <tr id="e-hell-siege">
 <td><a href="#hell-siege-four-times-a-year">Hell Siege</a></td>
 <td data-label="When">Four times a year, two weeks each</td>
-<td data-label="Suits">110 and up</td>
+<td data-label="Suits" class="s">110 and up</td>
 <td data-label="You need">VIP, for the spires' loot</td>
 <td data-label="Worth it below level 50?"><strong>No.</strong> Keep out of towns under siege</td>
 </tr>
@@ -249,7 +249,7 @@ again when you log in while one is on, and ends it with "The Gods have resumed t
   million gold or items worth 1 million.</li>
 <li><strong>Double experience weekends</strong> are held now and then as well, and are announced like the other events.</li>
 </ul>
-<p>What to do with this as a new player: gather, prepare and travel in the week, and keep the hunting, the quest
+<p>What to do with this: gather, prepare and travel in the week, and keep the hunting, the quest
 turn-ins and the crafting itself for the weekend, the third one best of all.</p>
 <h3 id="thanksgiving-gobbler-canuck-and-gobbler-amuck">Thanksgiving: Gobbler Canuck and Gobbler Amuck</h3>
 <p class="under"><img class="gi gi-gui" src="icons/b33589ab35bf5baf.png" alt="" width="140" height="29"></p>
@@ -265,7 +265,7 @@ talk to and nowhere to sign up.</p>
    and now and then the Totem of Thanksgiving.</li>
 <li><strong>Watch the chat for Gobble Wobble.</strong> The boss turkey is level 80 with 25,000 to 45,000 health. A system
    message says roughly where he is ("Gobble Wobble has been spotted near Chlera!"), and another tells everyone
-   when he falls. His five places are in <a href="bosses.html#event-bosses">his row</a> of the Bosses chapter. Players race to find
+   when he falls. His five places are in <a href="bosses.html#b-gobble-wobble">his row</a> of the Bosses chapter. Players race to find
    him; join them and land a blow if you can. He drops one of the four totems and a few pieces of gear: the
    Battle Armor of Waking, the Lotorian Battle Helm, Royal Steel Gauntlets, the Robe of the Starlight and
    Sandals of the Fleet among others.</li>
@@ -361,7 +361,7 @@ something to fight all the way up to the Great Pumpkin.</p>
    the fun.</li>
 <li><strong>Kill for Candy Corn.</strong> The Spooky Trees (level 30) and Moldy Mummies (50) are there for the lower levels,
    the Black Cats (85) for the higher, and Hungry Pumpkins (130) roam the whole dungeon. Two bosses hold it: the
-   Wicked Witch (125, every 2 hours) and the Great Pumpkin (180), whose loot goes to those who hurt it.
+   Wicked Witch (125, every 2 hours) and the Great Pumpkin (180).
    Stronger creatures drop more corn.</li>
 <li><strong>Spend it with the Pumpkin Collector</strong>, or keep it: Candy Corn lasts until next year.</li>
 </ol>
@@ -427,11 +427,10 @@ has turned the hard-working Snow Elves and Reindeer of the frozen north into "ev
 <li>Snow Elves (level 130) and Reindeer (117) drop <strong>Gifts</strong>, which open into a random prize, and <strong>Lumps of
   Coal</strong>.</li>
 <li>Kill enough Snow Elves and the <img class="gi gi-creatures" src="icons/11bf2187b6a825ca.png" alt="" width="22" height="48" title="Christmas Grinch"><strong>Christmas Grinch</strong> himself appears: level 200, 450,000 health, with Helpers
-  of level 150 at his side. Among his drops are Santa's Big Sack (a bag of 128 slots, 75% off the weight),
-  Grinch's Black Heart (a shield for level 105: +30 Str, +30 Dex, +50 Int, +250 health), the Ring of Sleighing
-  and a Santa Hat. Where he has been met is in <a href="bosses.html#event-bosses">his row</a> of the Bosses chapter.</li>
+  of level 150 at his side. His six places and what he drops are in <a href="bosses.html#b-christmas-grinch">his row</a> of the
+  Bosses chapter.</li>
 <li>Trade the coal with <strong>Blizzard Stonebiter</strong> in Maroven. Maroven's guards attack characters of good standing;
-  see <a href="requirements.html#faction-and-standing">Faction and standing</a>.</li>
+  see <a href="basics.html#lotor-talazar-or-neither">Lotor, Talazar, or neither</a>.</li>
 </ul>
 <p>The one part for lower levels: the Angry Snowmen (level 42) are there all year and drop no holiday prizes, but
 while the event runs, Jo Cashig in Hammerfist counts the event's snowmen as well as the ordinary ones for his
@@ -461,8 +460,8 @@ Talazar's Revenge.</p>
 smelting, sawing, spinning, weaving and tanning), the Soul Pact ring, and the Knight's weapons and armor. The
 Tradesman's Cloak alone is worth a crafter's attention, and a reason to come back to this fight with VIP later.</p>
 <h3 id="hell-siege-four-times-a-year">Hell Siege, four times a year</h3>
-<p>The end-game event, about two weeks long each time; the next one is in the
-<a href="#coming-up-this-winter">calendar</a>. It is for level 110 and up, but it reaches everyone: during a Hell Siege, demons attack
+<p>The end-game event, about two weeks long each time; the staff announce each one on
+<a href="https://discord.gg/hfewEHmfYg">Discord</a>. It is for level 110 and up, but it reaches everyone: during a Hell Siege, demons attack
 towns you may be using.</p>
 <ul>
 <li><strong>What.</strong> Ancient Demons (level 115) and Ancient Balrons (130) take over Hell Island and the Badlands. Demon
@@ -534,13 +533,13 @@ gear, the hunting spots and the maps.</p>
 <tbody>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/c6ccf48213e3f2a1.png" alt="" width="29" height="20" title="Candy Corn"><span>Candy Corn</span></span></td>
-<td data-label="Event">Halloween</td>
+<td data-label="Event" class="s">Halloween</td>
 <td data-label="Spend it with">The Pumpkin Collector, in the first room of the Spooky Dungeon</td>
 <td data-label="Good buys">A mask (50), the Choker (200) and the Band (500) early; save up for the Cauldron (20,000)</td>
 </tr>
 <tr>
 <td><span class="nm"><img class="gi gi-items" src="icons/76738cd062fb5f7c.png" alt="" width="16" height="14" title="Festive Eggs"><span>Festive Eggs</span></span></td>
-<td data-label="Event">Spring Fling</td>
+<td data-label="Event" class="s">Spring Fling</td>
 <td data-label="Spend it with">The Egg Collector, in Parian's east farm</td>
 <td data-label="Good buys">Golden Eggs, 40 each</td>
 </tr>
@@ -552,13 +551,13 @@ gear, the hunting spots and the maps.</p>
 </tr>
 <tr>
 <td>Lumps of Coal</td>
-<td data-label="Event">Christmas</td>
+<td data-label="Event" class="s">Christmas</td>
 <td data-label="Spend it with">Blizzard Stonebiter, Maroven</td>
-<td data-label="Good buys">Holiday prizes</td>
+<td data-label="Good buys" class="s">Holiday prizes</td>
 </tr>
 <tr>
 <td>Evil Trinkets</td>
-<td data-label="Event">Hell Siege</td>
+<td data-label="Event" class="s">Hell Siege</td>
 <td data-label="Spend it with">Gallos, in Vrethpool beside the spawn gate</td>
 <td data-label="Good buys">Stones to Duremar or Newtown (10, 20 uses each), Wicked Dice (25), Hell's Gate Hammer (50, +30 Iron Forging), Totem of Siege (100)</td>
 </tr>

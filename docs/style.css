@@ -35,11 +35,13 @@ header .site::before { content: ""; display: inline-block; width: .7rem; height:
 .find { position: relative; margin-left: auto; width: min(26rem, 50vw); }
 #find { width: 100%; padding: .42rem .9rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--bg);
   color: var(--ink); font: inherit; }
+#find { text-overflow: ellipsis; }
 #find:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 #find::placeholder { color: var(--soft); opacity: 1; }
 #found { position: absolute; right: 0; left: 0; top: 2.5rem; margin: 0; padding: .25rem; list-style: none; background: var(--panel);
   border: 1px solid var(--line); border-radius: .6rem; box-shadow: 0 8px 28px #0004; max-height: 72vh; overflow: auto; }
 #found:empty { display: none; }
+#found li.note { padding: .4rem .6rem; color: var(--soft); font-size: .85rem; }
 #found a { display: flex; align-items: baseline; gap: .5rem; padding: .4rem .6rem; border-radius: .4rem; color: var(--ink);
   text-decoration: none; }
 #found a:hover, #found a.on { background: var(--accent-soft); }
@@ -67,6 +69,7 @@ nav li.here ul a.now { color: var(--accent); font-weight: 600; }
 main { flex: 1; min-width: 0; padding: 1rem 2.2rem 3rem; }
 h1 { font-size: 2rem; line-height: 1.2; margin: .6rem 0 1rem; }
 h2 { font-size: 1.5rem; line-height: 1.25; margin: 2.6rem 0 .7rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+h1 + h2 { margin-top: 1.2rem; padding-top: 0; border-top: 0; }
 h3 { font-size: 1.18rem; margin: 2rem 0 .45rem; }
 h4 { font-size: 1.06rem; margin: 1.9rem 0 .35rem; padding-top: .7rem; border-top: 1px dashed var(--line); }
 h3 + h4, .jump + h4 { border-top: 0; padding-top: 0; margin-top: 1.2rem; }
@@ -125,7 +128,8 @@ td:first-child { font-weight: 600; min-width: 9rem; }
 .tw.more { box-shadow: var(--shadow), inset -1.6rem 0 1rem -1rem #0003; }
 .nm { display: flex; align-items: center; gap: .15rem; }
 .nm img.gi { flex: none; margin-top: 0; margin-bottom: 0; }
-tr:target > td { background: var(--mark) !important; }
+tr:target > td, tr:target + tr.pr > td { background: var(--mark) !important; }
+tr[id] { scroll-margin-top: 6rem; }
 .src { display: block; font-weight: 400; font-size: .8rem; margin-top: .15rem; }
 .src a { color: var(--soft); }
 tr.pr > td { padding: 0 .75rem .5rem; font-weight: 400; }
@@ -172,14 +176,16 @@ body.far #top { display: block; }
 #next { right: 1rem; top: 50%; }
 
 /* Wide screens keep the column headings of a long table in sight. */
-@media (min-width: 1440px) {
+@media screen and (min-width: 1280px) {
   .tw { overflow: visible; }
   thead th { position: sticky; top: 3.25rem; z-index: 2; }
   thead th:first-child { border-top-left-radius: .5rem; }
   thead th:last-child { border-top-right-radius: .5rem; }
+  tbody tr:last-child > td:first-child { border-bottom-left-radius: .5rem; }
+  tbody tr:last-child > td:last-child { border-bottom-right-radius: .5rem; }
 }
-/* Up to the width of a tablet on its side the menu folds away behind its button. */
-@media (max-width: 1040px) {
+/* Below that the menu folds away behind its button, so that the tables have the width. */
+@media (max-width: 1200px) {
   #menu { display: block; }
   nav { display: none; position: fixed; top: 3.25rem; left: 0; bottom: 0; z-index: 4; width: 18rem; max-width: 88vw;
     background: var(--panel); border-right: 1px solid var(--line); box-shadow: 0 0 40px #0006; }
@@ -202,7 +208,7 @@ body.far #top { display: block; }
 }
 /* A phone. A table of four columns or more becomes one block a row, each cell under its column's name; a
    table that keeps its shape (the keys) scrolls sideways and holds its first column in place. */
-@media (max-width: 700px) {
+@media screen and (max-width: 700px) {
   .cards { grid-template-columns: 1fr; }
   .cards.lookup { grid-template-columns: 1fr 1fr; gap: .5rem; }
   .cards.lookup .card { padding: .6rem .7rem; }
@@ -211,10 +217,15 @@ body.far #top { display: block; }
   .jump.by p > a { display: none; }
   .jump.by b { display: inline-block; margin: .2rem .3rem .2rem 0; }
   .jump.by b a { padding: .12rem .6rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--bg); color: var(--accent); }
-  .tw.c4:not(.stack) table { min-width: 31rem; }
-  .tw.c4:not(.stack) td:first-child { position: sticky; left: 0; z-index: 1; min-width: 0; max-width: 8.5rem; background: var(--panel);
-    box-shadow: 1px 0 0 var(--line); }
-  .tw.c4:not(.stack) tbody tr:nth-child(even of :not(.pr)) > td:first-child { background: var(--stripe); }
+  #found a { flex-wrap: wrap; }
+  #found small { flex-basis: 100%; margin-left: 4.1rem; text-align: left; }
+  .tw.c4:not(.stack) { overflow: visible; }
+  .tw.c4:not(.stack) table, .tw.c4:not(.stack) tbody { display: block; min-width: 0; }
+  .tw.c4:not(.stack) thead { display: none; }
+  .tw.c4:not(.stack) tr { display: grid; grid-template-columns: 7.5rem 1fr; }
+  .tw.c4:not(.stack) td { border-bottom: 1px solid var(--line); min-width: 0; }
+  .tw.c4:not(.stack) td:first-child, .tw.c4:not(.stack) td:nth-child(3) { font-weight: 600; }
+  .tw.c4:not(.stack) td:empty { display: none; }
   .tw.stack { overflow: visible; border: 0; background: none; box-shadow: none; }
   .tw.stack table, .tw.stack tbody { display: block; }
   .tw.stack thead { display: none; }
@@ -227,13 +238,15 @@ body.far #top { display: block; }
   .tw.stack td[data-label]::before { content: attr(data-label); display: inline-block; margin-right: .45rem; font-size: .7rem;
     font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--soft); }
   .tw.stack td[data-label]:empty { display: none; }
-  .tw.stack tr:target { background: var(--mark); border-color: var(--accent); }
+  .tw.stack td.s { display: inline-block; margin-right: 1.3rem; }
+  .tw.stack tr:target, .tw.stack tr:target + tr.pr { background: var(--mark); border-color: var(--accent); }
 }
 @media print {
   header, nav, .step, #box, #top, tr.pr, .pics, .skip, .jump { display: none !important; }
   .tw { border: 0; overflow: visible; box-shadow: none; }
   main { padding: 0; }
   tr { break-inside: avoid; }
+  tr.has-pr > td { border-bottom: 1px solid var(--line); }
   h1, h2, h3, h4 { break-after: avoid; }
 }
 th:empty { padding: 0; border: 0; }
@@ -241,6 +254,8 @@ th:empty { padding: 0; border: 0; }
 /* The game's own pictures beside what they show (tools/fetch_icons.py): pixel art, never smoothed. */
 img.gi { image-rendering: pixelated; vertical-align: middle; max-height: 32px; width: auto; margin: -6px .4rem -4px 0; }
 img.gi-creatures { max-height: 48px; }
+td img.gi-spells, td img.gi-feats, td img.gi-spell, td img.gi-feat { max-height: 33px; }
+td img.gi-items, td img.gi-item { max-height: 40px; }
 p img.gi, li img.gi { max-height: 24px; margin: -4px .3rem -2px 0; }
 img.gi-gui { max-height: 28px; }
 img.gi-glow { background: #1d1b19; border-radius: 5px; padding: 2px; max-height: 40px; }

@@ -11,7 +11,7 @@
 <meta property="og:type" content="article">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%238a4b12' transform='rotate(45 16 16)'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-<noscript><style>#menu, .find, #top { display: none } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 }</style></noscript>
+<noscript><style>#menu, .find, #top { display: none } header .site { display: block } nav { display: block; position: static; width: auto; max-height: none; box-shadow: none; border: 0 } @media (max-width: 1200px) { .frame { flex-direction: column } nav { order: 2; flex: none; align-self: stretch; padding: 1rem; border-top: 1px solid var(--line) } }</style></noscript>
 </head>
 <body class="page-character">
 <a class="skip" href="#main">Skip to the text</a>
@@ -42,20 +42,20 @@ the end.</p>
 <tbody>
 <tr>
 <td>Human</td>
-<td data-label="Home town">Silvest</td>
-<td data-label="One orb every 20 levels (five in all)">Intelligence</td>
+<td data-label="Home town" class="s">Silvest</td>
+<td data-label="One orb every 20 levels (five in all)" class="s">Intelligence</td>
 <td data-label="Other bonuses">+5 to the four schools of magic, +10 Mage Weapons, 50% more stamina</td>
 </tr>
 <tr>
 <td>Night elf</td>
-<td data-label="Home town">Whisperdale</td>
-<td data-label="One orb every 20 levels (five in all)">Dexterity</td>
+<td data-label="Home town" class="s">Whisperdale</td>
+<td data-label="One orb every 20 levels (five in all)" class="s">Dexterity</td>
 <td data-label="Other bonuses">+5 to Bows, Crossbows and Thrown Weapons, 10% more armor, 5% resistance to magic, sees further in the dark</td>
 </tr>
 <tr>
 <td>Orc</td>
-<td data-label="Home town">Krog</td>
-<td data-label="One orb every 20 levels (five in all)">Strength</td>
+<td data-label="Home town" class="s">Krog</td>
+<td data-label="One orb every 20 levels (five in all)" class="s">Strength</td>
 <td data-label="Other bonuses">5% more health, 7% resistance to poison and disease, 3% resistance to large and small blades</td>
 </tr>
 </tbody>
@@ -171,23 +171,23 @@ question:</p>
 <tbody>
 <tr>
 <td>Krog</td>
-<td data-label="People">Orcs</td>
-<td data-label="Extra orb">+1 Strength</td>
-<td data-label="Patron">Lord Targon</td>
+<td data-label="People" class="s">Orcs</td>
+<td data-label="Extra orb" class="s">+1 Strength</td>
+<td data-label="Patron" class="s">Lord Targon</td>
 <td data-label="Patron set gives">+40 Str, +14 Con, +295 health</td>
 </tr>
 <tr>
 <td>Silvest</td>
-<td data-label="People">Humans</td>
+<td data-label="People" class="s">Humans</td>
 <td data-label="Extra orb">+1 Intelligence</td>
-<td data-label="Patron">Lord Aelfwyn</td>
+<td data-label="Patron" class="s">Lord Aelfwyn</td>
 <td data-label="Patron set gives">+40 Int, +14 Str, +295 health</td>
 </tr>
 <tr>
 <td>Whisperdale</td>
-<td data-label="People">Night elves</td>
-<td data-label="Extra orb">+1 Dexterity</td>
-<td data-label="Patron">Lord Vezryl</td>
+<td data-label="People" class="s">Night elves</td>
+<td data-label="Extra orb" class="s">+1 Dexterity</td>
+<td data-label="Patron" class="s">Lord Vezryl</td>
 <td data-label="Patron set gives">+40 Dex, +14 Str, +295 health</td>
 </tr>
 </tbody>
@@ -259,7 +259,7 @@ the weapons and armor you want to end up in before you align: the town decides w
 <tr id="u-cursestriker">
 <td><span class="nm"><img class="gi gi-items" src="icons/0f99769645777fcc.png" alt="" width="36" height="36" title="Cursestriker"><span><strong>Cursestriker</strong></span></span></td>
 <td data-label="Orbs at the end">101 Str, 80 Dex, 50 Con</td>
-<td data-label="What it is">An archer who can do everything a little. The Cursestriker bow it was built for now asks only for level 99, 30 Str and 75 Dex, so a Strength and Dexterity build, a pure archer or a Druid can carry it too</td>
+<td data-label="What it is">An archer who can do everything a little. The Cursestriker bow it was built for now asks only for Bows 99, 30 Str and 75 Dex, so a Strength and Dexterity build, a pure archer or a Druid can carry it too</td>
 <td data-label="Built for">Cursestriker; Ranger Lord Gear (110), Frost, Calamity, Eternium, Paladin and Minotaur Gear</td>
 </tr>
 <tr id="u-druid">
@@ -312,8 +312,8 @@ and the west. They belong to the Talazar's Revenge expansion.</p>
 </tr>
 </tbody>
 </table></div>
-<p>Syldural teaches five of the six. It is an evil town: go with a neutral name, or learn the skills in the other
-towns (see <a href="basics.html#lotor-talazar-or-neither">Lotor, Talazar, or neither</a>). Once learned, each is raised with
+<p>Syldural teaches five of the six. Syldural and Maroven are evil towns: go there with a neutral name, or learn
+each skill in one of the other towns (see <a href="basics.html#lotor-talazar-or-neither">Lotor, Talazar, or neither</a>). Once learned, each is raised with
 <a href="basics.html#the-experience-pool">the experience pool</a> and by the Chaos Knights' missions.</p>
 
 <p class="step"><a class="older" href="index.html">&larr; Start here</a><span class="newer"><a href="valinor.html">Valinor, level 1 to 10 &rarr;</a></span></p>
