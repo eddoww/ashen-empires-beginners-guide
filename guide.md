@@ -118,8 +118,9 @@ wiki Attributes_Description.png | What the game says each one does | Orbs_and_At
 
 **Where damage stops growing.** Your weapon skill and your Strength or Dexterity raise the damage of a hit until
 together they come to about 200. Past that only Strength adds more, through critical hits: their damage has no
-cap. With the same attributes and the same weapon, every build hits as hard; only a weapon special marked
-"Modified by STR" or "Modified by DEX" looks at the orbs you placed yourself.
+cap. With the same attributes and the same weapon, every build hits as hard. A weapon's special is the
+exception: many grow with the orbs you placed yourself, which gear and buffs cannot add to (see
+[Weapon specials and your orbs](#weapon-specials-and-your-orbs)).
 
 Every skill leans on one attribute too, the trades included: see [All trades in one view](#all-trades-in-one-view).
 
@@ -202,6 +203,55 @@ the weapons and armor you want to end up in before you align: the town decides w
 - **A first mage** does best as a Dexterity mage with 101 Intelligence.
 - The [Gear Optimizer's ready builds](#ready-builds-by-level) give the gear for a warrior, an archer, a mage and
   a tank at every level on the way.
+
+### Weapon specials and your orbs
+
+The special of a high weapon (its proc: the extra blow, poison or spell it throws in now and then) grows with
+some of your attributes, and the game counts two kinds. **Base** is what you placed yourself with orbs: gear,
+your race's orbs, food and buffs never raise it. **Total** is everything the character window shows. A special
+that grows with base Strength wants Strength placed, not bought with gear.
+
+| Item | Its special grows with |
+|---|---|
+| Battleblood Axe | Base and total Strength |
+| Edge of the Slayer | Base and total Strength |
+| Ghoul Blade | Base and total Strength |
+| Mallet of Reckoning | Base and total Strength |
+| Thought Harvester's Pick | Base and total Strength |
+| Thrakk's Tribute | Base and total Strength |
+| Virulent Axe | Base and total Strength |
+| Heartpiercer | Base and total Strength, total Dexterity |
+| The Laughing Blade | Base and total Strength, total Dexterity |
+| Thirsty Blade | Base and total Strength, total Dexterity |
+| Limbcrusher | Base and total Strength, total Constitution |
+| Frieda's Flayer | Total Strength |
+| Infectious Voulge | Total Strength |
+| Spearslinger Crossbow | Total Strength |
+| Sword of Agon's Fervor | Total Strength |
+| Spear of Titans | Total Strength and Constitution |
+| Bow of Darkening Skies | Total Dexterity |
+| Bow of Terror | Total Dexterity |
+| Frostbow | Base and total Dexterity |
+| Dragonbone Bow | Total Dexterity and Strength |
+| Dragonbone Dagger | Total Dexterity and Strength |
+| Blade of the Wyvern | Base Dexterity, total Strength |
+| Claws of Overwhelming Darkness | Base Dexterity, total Strength |
+| Death By a Thousand Cuts | Base Dexterity, total Strength |
+| Dirk of the Unleashed | Base Dexterity, total Strength |
+| Sword of Artraxis | Base Dexterity, total Strength |
+| Wyvern's Tooth | Base Dexterity, total Strength |
+| Gloves of the Giantess | Base Dexterity, total Strength and Dexterity |
+| Crossbow of the Northern Wastes | Total Strength and Intelligence |
+| Norco's Celestial Will | Total Intelligence and Strength |
+| Warmage's Fury | Base Intelligence, total Strength |
+| Deathmaul | Base Strength, total Intelligence |
+| Warmage Scathing Axe | Base Strength, total Intelligence |
+| Claws of the Northern Wastes | Base Dexterity, total Intelligence |
+| Sling of Nature's Wrath | Total Dexterity and Intelligence |
+| Spell Slinger | Total Dexterity and Intelligence |
+| Glaive of Contagion | Total Constitution |
+| Northern Cleric's Staff | Total Intelligence |
+| Northern Wizard's Staff | Total Intelligence |
 
 ### Advanced combat skills
 
@@ -3858,6 +3908,23 @@ school's spells stronger:
 | Tome of Demonic Inspiration | Soul | +10 critical blast, +5% Soul damage | Cannibalize heals up to 350 instead of 250; Parasitic Leech +10% |
 | Tome of Wild Magic | Nature | +10 critical blast, +5% Nature damage | Thunder Strike +25%, on top of the Totem of Thunderstrike; Venom does nearly three times the damage a second, for 75 seconds instead of 50 |
 | Tome of Maniacal Thoughts | Mind | +10 critical blast, +5% Mind damage | Mind Flay about 10% more |
+
+### Gear that changes your spells
+
+Beside the tomes, a few staffs, robes and pieces of jewelry make certain spells stronger, longer or easier to
+cast. Two of the same ring do no more than one.
+
+| Item | What it does to your spells |
+|---|---|
+| Robe of Dark Rites, Sorcerer's Tunic, Evil Council Robe | Buffs you cast last twice as long: Bulwark Might, Fortify, Holy Aura, Cerebral Thought, Resplendence, Alacrity, Grandeur, Speed of the Gazelle, Blessing of Malax, Faith, Aegis of Arna, and Dark Prayer (4 hours) |
+| Pendant of Arna's Blessings | Blessing of Arna without the Idol of Arna. Mage Storm +10%, on top of the Northern Cleric's Staff or the Tome of Perserverence; Repentenance +50%, on top of the staff |
+| Ring of Arcane Power | More damage to Thunder Strike and Soul Melt, on top of the Tome of Wild Magic |
+| Armor of the Cynosure | Claw of the Werewolf without Werewolf Claws, lasting twice as long (4 minutes, not against players). Weakness and Exposure twice as long (2 minutes) |
+| Northern Cleric's Staff | Superior Heal heals 12% more, Touch of Ulthian 17% more. More damage to Mage Storm, and to Repentenance against creatures |
+| Northern Wizard's Staff | Chlorojet heals 25% more on Legends. More damage to Ice Storm, Lightning Strike and Thunder Strike; Venom's poison does about three times as much |
+| Staff of Prismatic Waves | More damage to Mind Field, Mind Flay, Smashing Fist and Electrical Shock |
+| Necromancer's Channel | Cannibalize heals 100 more (350 at most). Kiss of the Vampire, Parasitic Leech, Soul Melt and Wrath of Malax +10%. Refresh also cures middling poison and disease. Transfusion heals 500 for the cost of 250 and ignores its cooldown |
+| Spell Slinger | Chloroplast heals more; Thunder Bolt does more damage and comes back sooner |
 
 ## Trades: how they work
 
