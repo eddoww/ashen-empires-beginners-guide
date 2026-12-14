@@ -111,10 +111,15 @@ wiki Attributes_Description.png | What the game says each one does | Orbs_and_At
 
 | Attribute | What it does |
 |---|---|
-| Strength | Damage of melee and ranged attacks, and how much you can carry |
-| Dexterity | Hitting and not being hit. Every 2 points add 1 to your armor |
+| Strength | Damage of melee and ranged attacks, how often you land a critical hit and how hard it hits, and how much you can carry |
+| Dexterity | Hitting and not being hit, and the damage of bows, crossbows and thrown weapons. Every 2 points add 1 to your armor |
 | Intelligence | Chance to cast, spell damage, stamina |
-| Constitution | Health, health regeneration, stamina |
+| Constitution | Health, health regeneration, stamina, and less damage from every blow and every spell that lands |
+
+**Where damage stops growing.** Your weapon skill and your Strength or Dexterity raise the damage of a hit until
+together they come to about 200. Past that only Strength adds more, through critical hits: their damage has no
+cap. With the same attributes and the same weapon, every build hits as hard; only a weapon special marked
+"Modified by STR" or "Modified by DEX" looks at the orbs you placed yourself.
 
 Every skill leans on one attribute too, the trades included: see [All trades in one view](#all-trades-in-one-view).
 
@@ -211,6 +216,10 @@ and the west. They belong to the Talazar's Revenge expansion.
 | Block | Duremar, Maroven, Syldural |
 | Dodge | Hammerfist, Ringhaven Citadel, Syldural |
 | Critical Heal | Hammerfist, Maroven |
+
+Each level of **Critical Hit**, **Double Attack**, **Block** or **Dodge** is 0.1% more chance: at level 100,
+one attack in ten. A bonus on gear ("+10 Critical Hit") adds levels the same way, so +10 is 1% more. Your
+attributes add a little on top, Strength to critical hits. Block works only with a shield.
 
 Syldural teaches five of the six. Syldural and Maroven are evil towns: go there with a neutral name, or learn
 each skill in one of the other towns (see [Lotor, Talazar, or neither](#lotor-talazar-or-neither)). Once learned, each is raised with
@@ -2919,7 +2928,13 @@ or `Esc` ends it.
   itself, at half the speed while your weapon is up or a spell is selected, so between fights leave attack mode,
   and as a mage deselect your spell as well. Food, potions and some gear make it return faster. So does a
   campfire: buy kindling, put a piece on the ground in the wild and click it.
-- **Armor** decides how often a blow misses you, weighed against the attacker's attack rating.
+- **Armor** decides how often a blow misses you, weighed against the attacker's hit rating. Every creature has
+  a hit rating of its own, set for it and not by its level; the higher your Identification skill, the more of a
+  creature it shows. With 1,000 armor, a creature with a hit rating of 100 or less misses you often, and one of
+  110 hardly ever does. One blow in ten misses whatever your armor.
+- **Damage that lands** is cut by Constitution and, less for each point, by armor. Against spells only
+  Constitution helps, and it has no cap.
+- **Set bonuses** are fixed: "20% damage reduction vs dragons" takes a flat 20% off what dragons do to you.
 - **Resistances** take a share off one kind of damage and come mostly from armor and jewelry. Up to 50% they
   count in full. Past that a soft cap applies: it takes 85% on your gear to reach the hard cap of 65%, and the
   character window then shows something like "90% (65%)", what your gear adds up to and what you really get.
