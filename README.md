@@ -36,8 +36,12 @@ A block like this in the text becomes a row of pictures:
 ::: pictures
 aeguides Images/Maps/Dawat.png | Dawat | https://bofur24.github.io/AEGuides/highlands.html
 wiki Portal.jpg | A granite portal | General_Gameplay
+own luna-root.png | Luna Root: forage this fern
 :::
 ```
+
+An `own` line shows a screenshot of our own from `images/own/`; `python3 tools/own_images.py` shrinks those into
+`docs/img`.
 
 After adding a quest or a picture block, fetch the pictures again (needs ImageMagick). The first script reads
 pages of the two sources that were downloaded beforehand: AE Guides' five `.html` pages in one folder, and the

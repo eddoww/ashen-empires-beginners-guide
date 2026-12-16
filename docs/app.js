@@ -157,9 +157,11 @@
     big.src = pic.href;
     big.alt = pic.dataset.cap || '';
     line.textContent = (pic.dataset.cap || '') + ' ';
-    var a = document.createElement('a');
-    a.href = pic.dataset.page; a.textContent = pic.dataset.credit; a.target = '_blank'; a.rel = 'noopener';
-    line.appendChild(document.createTextNode('(from ')); line.appendChild(a); line.appendChild(document.createTextNode(')'));
+    if (pic.dataset.credit) {  // a screenshot of the guide's own has none
+      var a = document.createElement('a');
+      a.href = pic.dataset.page; a.textContent = pic.dataset.credit; a.target = '_blank'; a.rel = 'noopener';
+      line.appendChild(document.createTextNode('(from ')); line.appendChild(a); line.appendChild(document.createTextNode(')'));
+    }
     prev.hidden = next.hidden = group.length < 2;
     if (box.hidden) { box.hidden = false; hold(true); shut.focus(); }
   }

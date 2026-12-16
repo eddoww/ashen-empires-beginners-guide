@@ -135,6 +135,8 @@ def prose_pictures():
             inside = False
         elif inside and line:
             source, rest = line.split(" ", 1)
+            if source == "own":  # our own screenshots, in images/own: tools/own_images.py, not the manifest
+                continue
             what, caption, page = [part.strip() for part in rest.split("|")]
             if source == "aeguides":
                 out.append({"from": "aeguides", "url": AEG_RAW + what.replace(" ", "%20"), "caption": caption,

@@ -164,6 +164,10 @@ def quest_key(cell):
 
 def figure(picture):
     caption = picture.get("caption") or ""
+    if picture["from"] == "own":  # a screenshot of our own: no source to credit, no badge
+        return ('<a class="pic" href="img/%s.webp" data-cap="%s"><img loading="lazy" src="img/%s.t.webp" alt="">'
+                '<span>%s</span></a>') % (picture["key"], html.escape(caption, True), picture["key"],
+                                          html.escape(caption))
     credit = SOURCE[picture["from"]]
     if picture.get("by"):
         credit += ", uploaded by " + picture["by"] + ", CC BY-SA"
@@ -191,6 +195,14 @@ def prose_galleries(text, extra):
             if "|" not in rest:
                 raise SystemExit('a "::: pictures" line needs "source name | caption": %s' % line.strip())
             name, caption = [part.strip() for part in rest.split("|")][:2]
+            if source == "own":  # images/own/<name>, shrunk into docs/img by tools/own_images.py
+                key = "o-" + os.path.splitext(name)[0]
+                for ending in (".webp", ".t.webp"):
+                    if not os.path.exists(os.path.join(ROOT, "docs", "img", key + ending)):
+                        raise SystemExit("no picture docs/img/%s%s for: %s (run tools/own_images.py)"
+                                         % (key, ending, line.strip()))
+                row.append(figure({"from": "own", "key": key, "caption": caption}))
+                continue
             picture = known.get((source, name.split("Images/", 1)[-1] if source == "aeguides" else name))
             if picture is None:
                 raise SystemExit("no picture in the manifest for: %s (run tools/collect_images.py)" % line.strip())
@@ -784,6 +796,8 @@ def main():
         if name.endswith(".html") and name not in written:
             os.remove(os.path.join(OUT, name))
     used = {key for key in shown}
+    own = os.path.join(ROOT, "images", "own")  # our own screenshots, shrunk by tools/own_images.py
+    used |= {"o-" + os.path.splitext(name)[0] for name in (os.listdir(own) if os.path.isdir(own) else [])}
     stray = [f for f in os.listdir(os.path.join(OUT, "img")) if f.split(".")[0] not in used]
     for name in stray:
         os.remove(os.path.join(OUT, "img", name))

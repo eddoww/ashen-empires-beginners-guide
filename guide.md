@@ -4759,7 +4759,12 @@ ammunition (36 to 68); the Oil of Restoration (92), which raises a dead player; 
 | 45 | Wild Mushrooms; the Enchanted Foraging Stick (+20) | A food: +6 Int, with a chance to poison you |
 | 55 | Raw Mushroom Steak | Roasts into +3 Int +3 Dex, +1 health regeneration |
 | 70 | Bitterwood Ash, Mandrake Seed, in Hell and the Badlands | The stamina and repair potions |
-| 90 | Luna Root | Planted, it grows Lunar Flax (Planting 55) |
+| 90 | Luna Root, all around Valmond and Resource Valley | Planted, it grows Lunar Flax (Planting 55) |
+
+::: pictures
+own mandrake-seed.png | Mandrake Seed: forage this bush, in Hell and the Badlands
+own luna-root.png | Luna Root: forage this fern, around Valmond and Resource Valley
+:::
 
 A plain stick takes whatever the bush holds. Three tools forage selectively, each for its own group:
 

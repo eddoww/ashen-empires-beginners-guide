@@ -87,6 +87,10 @@ python3 tools/fetch_images.py     # needs ImageMagick; downloads and shrinks int
 python3 tools/build.py
 ```
 
+A screenshot of our own (a plant to forage, a place) goes in `images/own/` as a PNG, already marked up (a circle,
+an arrow), and in a block as `own <file>.png | caption`, with no third column and no credit. Shrink it into
+`docs/img` with `python3 tools/own_images.py`, which needs no network, then `tools/build.py`.
+
 The two source folders already exist locally in `../ae-sources-archive/`: `aeguides/repo/` and `wiki/pages/`
 (`<Title>.wiki`). Quests with no entry in the manifest still work; their row simply has no links or pictures. To
 link such a quest anyway, write its name as a Markdown link to its wiki page.
